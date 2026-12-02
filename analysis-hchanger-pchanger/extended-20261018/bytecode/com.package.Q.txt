@@ -1,0 +1,203 @@
+Compiled from "c"
+public final class com.package.Q {
+  public final java.util.concurrent.ScheduledExecutorService anyValidIdentifierName;
+
+  public void anyValidIdentifierName();
+    Code:
+       0: aload_0
+       1: getfield      #10                 // Field anyValidIdentifierName:Ljava/util/concurrent/ScheduledExecutorService;
+       4: invokeinterface #16,  1           // InterfaceMethod java/util/concurrent/ScheduledExecutorService.shutdownNow:()Ljava/util/List;
+       9: pop
+      10: return
+
+  public java.util.concurrent.ScheduledFuture anyValidIdentifierName(com.package.y, java.util.function.BiConsumer, java.util.function.Supplier);
+    Code:
+       0: aconst_null
+       1: areturn
+
+  public static java.lang.Thread anyValidIdentifierName(java.lang.Runnable);
+    Code:
+       0: new           #22                 // class java/lang/Thread
+       3: dup
+       4: aload_0
+       5: ldc           #24                 // String \u000b:\b!\u0012\u000b%z\b.\u0002!\u000f
+       7: invokestatic  #29                 // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      10: invokespecial #33                 // Method java/lang/Thread."<init>":(Ljava/lang/Runnable;Ljava/lang/String;)V
+      13: dup
+      14: iconst_3
+      15: iconst_1
+      16: ishr
+      17: dup
+      18: dup
+      19: pop2
+      20: invokevirtual #37                 // Method java/lang/Thread.setDaemon:(Z)V
+      23: areturn
+
+  public com.package.Q();
+    Code:
+       0: iconst_m1
+       1: ineg
+       2: aload_0
+       3: dup_x1
+       4: invokespecial #40                 // Method java/lang/Object."<init>":()V
+       7: iconst_1
+       8: dup
+       9: pop2
+      10: invokedynamic #55,  0             // InvokeDynamic #0:newThread:()Ljava/util/concurrent/ThreadFactory;
+      15: invokestatic  #61                 // Method java/util/concurrent/Executors.newScheduledThreadPool:(ILjava/util/concurrent/ThreadFactory;)Ljava/util/concurrent/ScheduledExecutorService;
+      18: putfield      #10                 // Field anyValidIdentifierName:Ljava/util/concurrent/ScheduledExecutorService;
+      21: return
+
+  public static java.lang.String anyValidIdentifierName(java.lang.Object);
+    Code:
+       0: aload_0
+       1: astore_2
+       2: new           #63                 // class java/lang/StringBuffer
+       5: dup
+       6: new           #65                 // class java/lang/LinkageError
+       9: dup
+      10: invokespecial #66                 // Method java/lang/LinkageError."<init>":()V
+      13: invokevirtual #70                 // Method java/lang/LinkageError.getStackTrace:()[Ljava/lang/StackTraceElement;
+      16: iconst_m1
+      17: ineg
+      18: aaload
+      19: dup_x2
+      20: invokevirtual #76                 // Method java/lang/StackTraceElement.getClassName:()Ljava/lang/String;
+      23: invokespecial #79                 // Method java/lang/StringBuffer."<init>":(Ljava/lang/String;)V
+      26: swap
+      27: invokevirtual #82                 // Method java/lang/StackTraceElement.getMethodName:()Ljava/lang/String;
+      30: invokevirtual #86                 // Method java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+      33: invokevirtual #89                 // Method java/lang/StringBuffer.toString:()Ljava/lang/String;
+      36: dup
+      37: invokevirtual #95                 // Method java/lang/String.length:()I
+      40: iconst_2
+      41: iconst_3
+      42: ixor
+      43: isub
+      44: fconst_2
+      45: fconst_1
+      46: pop
+      47: bipush        -3
+      49: ineg
+      50: bipush        -5
+      52: ineg
+      53: ixor
+      54: bipush        -4
+      56: ineg
+      57: ishl
+      58: iconst_1
+      59: iconst_3
+      60: ixor
+      61: bipush        -5
+      63: ineg
+      64: ixor
+      65: iconst_4
+      66: iconst_5
+      67: ixor
+      68: ishl
+      69: ixor
+      70: bipush        -3
+      72: ineg
+      73: bipush        -5
+      75: ineg
+      76: ixor
+      77: bipush        -4
+      79: ineg
+      80: ishl
+      81: iconst_1
+      82: iconst_3
+      83: ixor
+      84: bipush        -5
+      86: ineg
+      87: ixor
+      88: ixor
+      89: bipush        -4
+      91: ineg
+      92: dup
+      93: ishl
+      94: iconst_1
+      95: iconst_3
+      96: ixor
+      97: bipush        -5
+      99: ineg
+     100: ixor
+     101: ixor
+     102: aload_2
+     103: checkcast     #91                 // class java/lang/String
+     106: dup
+     107: astore_2
+     108: invokevirtual #95                 // Method java/lang/String.length:()I
+     111: dup
+     112: newarray       char
+     114: iconst_1
+     115: dup
+     116: pop2
+     117: swap
+     118: iconst_m1
+     119: ineg
+     120: isub
+     121: dup_x2
+     122: istore_1
+     123: astore_3
+     124: istore        7
+     126: dup_x2
+     127: pop
+     128: istore        4
+     130: pop
+     131: swap
+     132: pop
+     133: swap
+     134: dup
+     135: istore_0
+     136: istore        5
+     138: swap
+     139: astore        6
+     141: goto          206
+     144: aload_3
+     145: iload         4
+     147: aload_2
+     148: iload_1
+     149: iinc          1, -1
+     152: dup_x2
+     153: invokevirtual #101                // Method java/lang/String.charAt:(I)C
+     156: aload         6
+     158: iload_0
+     159: invokevirtual #101                // Method java/lang/String.charAt:(I)C
+     162: ixor
+     163: ixor
+     164: i2c
+     165: castore
+     166: iload_1
+     167: ifge          173
+     170: goto          209
+     173: aload_3
+     174: iload         7
+     176: aload_2
+     177: iload_1
+     178: dup_x2
+     179: invokevirtual #101                // Method java/lang/String.charAt:(I)C
+     182: aload         6
+     184: iload_0
+     185: invokevirtual #101                // Method java/lang/String.charAt:(I)C
+     188: ixor
+     189: ixor
+     190: i2c
+     191: iinc          1, -1
+     194: iinc          0, -1
+     197: castore
+     198: iload_0
+     199: ifge          205
+     202: iload         5
+     204: istore_0
+     205: iload_1
+     206: ifge          144
+     209: new           #91                 // class java/lang/String
+     212: dup
+     213: aload_3
+     214: invokespecial #104                // Method java/lang/String."<init>":([C)V
+     217: areturn
+
+  public static void anyValidIdentifierName(com.package.y, java.util.function.Supplier, java.util.function.BiConsumer);
+    Code:
+       0: return
+}

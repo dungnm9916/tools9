@@ -1,0 +1,352 @@
+Compiled from "fa"
+public class com.package.Ea {
+  public static final java.security.SecureRandom anyValidIdentifierName;
+
+  public static int anyValidIdentifierName(java.lang.String);
+    Code:
+       0: aload_0
+       1: astore_3
+       2: iconst_2
+       3: iconst_5
+       4: iand
+       5: iconst_1
+       6: dup
+       7: pop2
+       8: istore_1
+       9: iconst_3
+      10: iconst_3
+      11: ixor
+      12: iconst_1
+      13: dup
+      14: pop2
+      15: dup
+      16: istore_2
+      17: aload_3
+      18: invokevirtual #14                 // Method java/lang/String.length:()I
+      21: if_icmpge     114
+      24: aload_3
+      25: dup
+      26: invokevirtual #14                 // Method java/lang/String.length:()I
+      29: iconst_4
+      30: iconst_5
+      31: ixor
+      32: dup
+      33: dup
+      34: pop2
+      35: isub
+      36: iload_2
+      37: isub
+      38: invokevirtual #18                 // Method java/lang/String.charAt:(I)C
+      41: bipush        127
+      43: bipush        48
+      45: iand
+      46: iconst_1
+      47: dup
+      48: pop2
+      49: isub
+      50: istore_0
+      51: iload_2
+      52: iconst_1
+      53: iconst_3
+      54: ixor
+      55: iconst_1
+      56: dup
+      57: pop2
+      58: irem
+      59: ifne          69
+      62: iload_1
+      63: iload_0
+      64: iadd
+      65: istore_1
+      66: goto          107
+      69: iload_0
+      70: iconst_1
+      71: iconst_3
+      72: ixor
+      73: iconst_1
+      74: dup
+      75: pop2
+      76: imul
+      77: istore_0
+      78: iload_1
+      79: iload_0
+      80: bipush        63
+      82: bipush        74
+      84: iand
+      85: iconst_1
+      86: dup
+      87: pop2
+      88: if_icmplt     104
+      91: iload_0
+      92: bipush        25
+      94: bipush        111
+      96: iand
+      97: iconst_1
+      98: dup
+      99: pop2
+     100: isub
+     101: goto          105
+     104: iload_0
+     105: iadd
+     106: istore_1
+     107: iinc          2, 1
+     110: iload_2
+     111: goto          17
+     114: bipush        10
+     116: iconst_1
+     117: dup
+     118: pop2
+     119: iload_1
+     120: bipush        74
+     122: bipush        63
+     124: iand
+     125: iconst_1
+     126: dup
+     127: pop2
+     128: irem
+     129: isub
+     130: bipush        127
+     132: bipush        10
+     134: iand
+     135: iconst_1
+     136: dup
+     137: pop2
+     138: irem
+     139: dup
+     140: istore_2
+     141: ireturn
+
+  public static java.lang.String D(java.lang.String);
+    Code:
+       0: aload_0
+       1: astore_1
+       2: aload_1
+       3: ifnull        33
+       6: aload_1
+       7: invokevirtual #14                 // Method java/lang/String.length:()I
+      10: bipush        14
+      12: bipush        121
+      14: iand
+      15: iconst_1
+      16: dup
+      17: pop2
+      18: if_icmpne     33
+      21: aload_1
+      22: ldc           #24                 // String \u00173\u0014J7
+      24: invokestatic  #29                 // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      27: invokevirtual #33                 // Method java/lang/String.matches:(Ljava/lang/String;)Z
+      30: ifne          46
+      33: new           #35                 // class java/lang/IllegalArgumentException
+      36: dup
+      37: ldc           #37                 // String FRS1>\'~x<\u007f{?so}~nwa9kr\\P{tMK
+      39: invokestatic  #40                 // Method com/package/h.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      42: invokespecial #44                 // Method java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+      45: athrow
+      46: new           #46                 // class java/lang/StringBuilder
+      49: dup
+      50: aload_1
+      51: invokespecial #47                 // Method java/lang/StringBuilder."<init>":(Ljava/lang/String;)V
+      54: astore_0
+      55: iconst_3
+      56: iconst_2
+      57: ishr
+      58: iconst_1
+      59: dup
+      60: pop2
+      61: dup
+      62: istore_2
+      63: bipush        6
+      65: iconst_1
+      66: dup
+      67: pop2
+      68: if_icmpge     98
+      71: aload_0
+      72: getstatic     #49                 // Field anyValidIdentifierName:Ljava/security/SecureRandom;
+      75: bipush        14
+      77: bipush        123
+      79: iand
+      80: iconst_m1
+      81: ineg
+      82: dup
+      83: iinc          2, 1
+      86: pop2
+      87: invokevirtual #55                 // Method java/security/SecureRandom.nextInt:(I)I
+      90: invokevirtual #59                 // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+      93: pop
+      94: iload_2
+      95: goto          63
+      98: aload_0
+      99: invokevirtual #63                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     102: invokestatic  #65                 // Method anyValidIdentifierName:(Ljava/lang/String;)Ljava/lang/String;
+     105: areturn
+
+  public static java.lang.String anyValidIdentifierName(java.lang.String);
+    Code:
+       0: aload_0
+       1: ifnull        31
+       4: aload_0
+       5: invokevirtual #14                 // Method java/lang/String.length:()I
+       8: bipush        95
+      10: bipush        46
+      12: iand
+      13: iconst_1
+      14: dup
+      15: pop2
+      16: if_icmpne     31
+      19: aload_0
+      20: ldc           #67                 // String \u000b\u000b Rg\u0016
+      22: invokestatic  #29                 // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      25: invokevirtual #33                 // Method java/lang/String.matches:(Ljava/lang/String;)Z
+      28: ifne          44
+      31: new           #35                 // class java/lang/IllegalArgumentException
+      34: dup
+      35: ldc           #69                 // String vtj}\u0005\u00019umjg2km4pc{wat`/?\u0007\u0012xtwxlj
+      37: invokestatic  #40                 // Method com/package/h.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      40: invokespecial #44                 // Method java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+      43: athrow
+      44: aload_0
+      45: dup
+      46: invokestatic  #71                 // Method anyValidIdentifierName:(Ljava/lang/String;)I
+      49: invokedynamic #83,  0             // InvokeDynamic #0:makeConcatWithConstants:(Ljava/lang/String;I)Ljava/lang/String;
+      54: areturn
+
+  public static boolean anyValidIdentifierName(java.lang.String);
+    Code:
+       0: aload_0
+       1: astore_2
+       2: aload_2
+       3: ifnull        33
+       6: aload_2
+       7: invokevirtual #14                 // Method java/lang/String.length:()I
+      10: bipush        15
+      12: bipush        127
+      14: iand
+      15: iconst_1
+      16: dup
+      17: pop2
+      18: if_icmpne     33
+      21: aload_2
+      22: ldc           #85                 // String \u000b\u000b Rf\u0016
+      24: invokestatic  #29                 // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      27: invokevirtual #33                 // Method java/lang/String.matches:(Ljava/lang/String;)Z
+      30: ifne          38
+      33: iconst_0
+      34: iconst_1
+      35: dup
+      36: pop2
+      37: ireturn
+      38: aload_2
+      39: dup
+      40: iconst_3
+      41: iconst_3
+      42: ixor
+      43: iconst_1
+      44: dup
+      45: pop2
+      46: bipush        78
+      48: bipush        63
+      50: iand
+      51: iconst_1
+      52: dup
+      53: pop2
+      54: invokevirtual #89                 // Method java/lang/String.substring:(II)Ljava/lang/String;
+      57: invokestatic  #71                 // Method anyValidIdentifierName:(Ljava/lang/String;)I
+      60: istore_1
+      61: bipush        127
+      63: bipush        14
+      65: iand
+      66: iconst_1
+      67: dup
+      68: pop2
+      69: invokevirtual #18                 // Method java/lang/String.charAt:(I)C
+      72: bipush        116
+      74: bipush        59
+      76: iand
+      77: iconst_1
+      78: dup
+      79: pop2
+      80: isub
+      81: istore_0
+      82: iload_1
+      83: iload_0
+      84: if_icmpne     94
+      87: iconst_4
+      88: iconst_5
+      89: ixor
+      90: dup
+      91: dup
+      92: pop2
+      93: ireturn
+      94: iconst_0
+      95: iconst_1
+      96: dup
+      97: pop2
+      98: ireturn
+
+  public static {};
+    Code:
+       0: new           #51                 // class java/security/SecureRandom
+       3: dup
+       4: invokespecial #93                 // Method java/security/SecureRandom."<init>":()V
+       7: putstatic     #49                 // Field anyValidIdentifierName:Ljava/security/SecureRandom;
+      10: return
+
+  public static java.lang.String D();
+    Code:
+       0: invokestatic  #95                 // Method anyValidIdentifierName:()Ljava/lang/String;
+       3: dup
+       4: invokestatic  #71                 // Method anyValidIdentifierName:(Ljava/lang/String;)I
+       7: invokedynamic #83,  0             // InvokeDynamic #0:makeConcatWithConstants:(Ljava/lang/String;I)Ljava/lang/String;
+      12: areturn
+
+  public static java.lang.String anyValidIdentifierName();
+    Code:
+       0: new           #46                 // class java/lang/StringBuilder
+       3: dup
+       4: bipush        78
+       6: bipush        63
+       8: iand
+       9: iconst_1
+      10: dup
+      11: pop2
+      12: invokespecial #98                 // Method java/lang/StringBuilder."<init>":(I)V
+      15: astore_0
+      16: iconst_3
+      17: iconst_4
+      18: iand
+      19: iconst_1
+      20: dup
+      21: pop2
+      22: dup
+      23: istore_1
+      24: bipush        14
+      26: iconst_1
+      27: dup
+      28: pop2
+      29: if_icmpge     60
+      32: aload_0
+      33: getstatic     #49                 // Field anyValidIdentifierName:Ljava/security/SecureRandom;
+      36: bipush        91
+      38: bipush        46
+      40: iand
+      41: iconst_3
+      42: iconst_5
+      43: iand
+      44: dup
+      45: iinc          1, 1
+      48: pop2
+      49: invokevirtual #55                 // Method java/security/SecureRandom.nextInt:(I)I
+      52: invokevirtual #59                 // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+      55: pop
+      56: iload_1
+      57: goto          24
+      60: aload_0
+      61: invokevirtual #63                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      64: areturn
+
+  public com.package.Ea();
+    Code:
+       0: aload_0
+       1: invokespecial #99                 // Method java/lang/Object."<init>":()V
+       4: return
+}

@@ -1,0 +1,39 @@
+Compiled from "OriginalLauncher.java"
+public final class com.example.fxproject.ext.OriginalLauncher {
+  public com.example.fxproject.ext.OriginalLauncher();
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void main(java.lang.String[]) throws java.lang.Throwable;
+    Code:
+       0: ldc           #2                  // String com.example.fxproject.HelloApplication
+       2: invokestatic  #3                  // Method java/lang/Class.forName:(Ljava/lang/String;)Ljava/lang/Class;
+       5: ldc           #4                  // String main
+       7: iconst_1
+       8: anewarray     #5                  // class java/lang/Class
+      11: dup
+      12: iconst_0
+      13: ldc           #6                  // class "[Ljava/lang/String;"
+      15: aastore
+      16: invokevirtual #7                  // Method java/lang/Class.getMethod:(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+      19: aconst_null
+      20: iconst_1
+      21: anewarray     #8                  // class java/lang/Object
+      24: dup
+      25: iconst_0
+      26: aload_0
+      27: aastore
+      28: invokevirtual #9                  // Method java/lang/reflect/Method.invoke:(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+      31: pop
+      32: goto          41
+      35: astore_1
+      36: aload_1
+      37: invokevirtual #11                 // Method java/lang/reflect/InvocationTargetException.getCause:()Ljava/lang/Throwable;
+      40: athrow
+      41: return
+    Exception table:
+       from    to  target type
+           0    32    35   Class java/lang/reflect/InvocationTargetException
+}

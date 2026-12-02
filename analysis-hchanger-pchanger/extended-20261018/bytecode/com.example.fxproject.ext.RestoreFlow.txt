@@ -1,0 +1,1709 @@
+Compiled from "RestoreFlow.java"
+public final class com.example.fxproject.ext.RestoreFlow {
+  private static final java.lang.ThreadLocal<com.example.fxproject.ext.RestoreFlow$Context> current;
+
+  private static final java.util.Set<java.lang.String> running;
+
+  private static com.example.fxproject.ext.AdbWifiConnection$KeyResolver resolver;
+
+  private static java.util.function.Supplier<com.android.ddmlib.IDevice[]> transports;
+
+  private com.example.fxproject.ext.RestoreFlow();
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static boolean isActive();
+    Code:
+       0: getstatic     #2                  // Field current:Ljava/lang/ThreadLocal;
+       3: invokevirtual #3                  // Method java/lang/ThreadLocal.get:()Ljava/lang/Object;
+       6: ifnull        13
+       9: iconst_1
+      10: goto          14
+      13: iconst_0
+      14: ireturn
+
+  private static java.nio.file.Path root();
+    Code:
+       0: ldc           #4                  // String pchanger.root
+       2: ldc           #5                  // String user.dir
+       4: invokestatic  #6                  // Method java/lang/System.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+       7: invokestatic  #7                  // Method java/lang/System.getProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      10: iconst_0
+      11: anewarray     #8                  // class java/lang/String
+      14: invokestatic  #9                  // Method java/nio/file/Paths.get:(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;
+      17: areturn
+
+  private static java.lang.Object field(java.lang.Object, java.lang.String) throws java.lang.Exception;
+    Code:
+       0: aload_0
+       1: invokevirtual #10                 // Method java/lang/Object.getClass:()Ljava/lang/Class;
+       4: aload_1
+       5: invokevirtual #11                 // Method java/lang/Class.getField:(Ljava/lang/String;)Ljava/lang/reflect/Field;
+       8: aload_0
+       9: invokevirtual #12                 // Method java/lang/reflect/Field.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      12: areturn
+
+  private static java.lang.Object call(java.lang.Object, java.lang.String, java.lang.Class<?>, java.lang.Object...) throws java.lang.Exception;
+    Code:
+       0: aload_0
+       1: invokevirtual #10                 // Method java/lang/Object.getClass:()Ljava/lang/Class;
+       4: invokevirtual #13                 // Method java/lang/Class.getMethods:()[Ljava/lang/reflect/Method;
+       7: astore        4
+       9: aload         4
+      11: arraylength
+      12: istore        5
+      14: iconst_0
+      15: istore        6
+      17: iload         6
+      19: iload         5
+      21: if_icmpge     156
+      24: aload         4
+      26: iload         6
+      28: aaload
+      29: astore        7
+      31: aload         7
+      33: invokevirtual #14                 // Method java/lang/reflect/Method.getName:()Ljava/lang/String;
+      36: aload_1
+      37: invokevirtual #15                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      40: ifeq          150
+      43: aload         7
+      45: invokevirtual #16                 // Method java/lang/reflect/Method.getReturnType:()Ljava/lang/Class;
+      48: aload_2
+      49: if_acmpne     150
+      52: aload         7
+      54: invokevirtual #17                 // Method java/lang/reflect/Method.getParameterCount:()I
+      57: aload_3
+      58: arraylength
+      59: if_icmpne     150
+      62: iconst_1
+      63: istore        8
+      65: aload         7
+      67: invokevirtual #18                 // Method java/lang/reflect/Method.getParameterTypes:()[Ljava/lang/Class;
+      70: astore        9
+      72: iconst_0
+      73: istore        10
+      75: iload         10
+      77: aload_3
+      78: arraylength
+      79: if_icmpge     113
+      82: aload_3
+      83: iload         10
+      85: aaload
+      86: ifnull        107
+      89: aload         9
+      91: iload         10
+      93: aaload
+      94: aload_3
+      95: iload         10
+      97: aaload
+      98: invokevirtual #19                 // Method java/lang/Class.isInstance:(Ljava/lang/Object;)Z
+     101: ifne          107
+     104: iconst_0
+     105: istore        8
+     107: iinc          10, 1
+     110: goto          75
+     113: iload         8
+     115: ifne          121
+     118: goto          150
+     121: aload         7
+     123: aload_0
+     124: aload_3
+     125: invokevirtual #20                 // Method java/lang/reflect/Method.invoke:(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+     128: areturn
+     129: astore        10
+     131: new           #22                 // class java/io/IOException
+     134: dup
+     135: aload_1
+     136: invokedynamic #23,  0             // InvokeDynamic #0:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     141: aload         10
+     143: invokevirtual #24                 // Method java/lang/reflect/InvocationTargetException.getCause:()Ljava/lang/Throwable;
+     146: invokespecial #25                 // Method java/io/IOException."<init>":(Ljava/lang/String;Ljava/lang/Throwable;)V
+     149: athrow
+     150: iinc          6, 1
+     153: goto          17
+     156: new           #26                 // class java/lang/NoSuchMethodException
+     159: dup
+     160: aload_1
+     161: invokespecial #27                 // Method java/lang/NoSuchMethodException."<init>":(Ljava/lang/String;)V
+     164: athrow
+    Exception table:
+       from    to  target type
+         121   128   129   Class java/lang/reflect/InvocationTargetException
+
+  private static void line(com.example.fxproject.ext.RestoreFlow$Context, java.lang.String);
+    Code:
+       0: aload_0
+       1: ifnull        11
+       4: aload_0
+       5: getfield      #28                 // Field com/example/fxproject/ext/RestoreFlow$Context.log:Ljava/nio/file/Path;
+       8: ifnonnull     12
+      11: return
+      12: aload_0
+      13: getfield      #28                 // Field com/example/fxproject/ext/RestoreFlow$Context.log:Ljava/nio/file/Path;
+      16: invokestatic  #29                 // Method java/time/Instant.now:()Ljava/time/Instant;
+      19: aload_0
+      20: getfield      #30                 // Field com/example/fxproject/ext/RestoreFlow$Context.phase:Ljava/lang/String;
+      23: aload_1
+      24: invokedynamic #31,  0             // InvokeDynamic #1:makeConcatWithConstants:(Ljava/time/Instant;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      29: iconst_2
+      30: anewarray     #32                 // class java/nio/file/OpenOption
+      33: dup
+      34: iconst_0
+      35: getstatic     #33                 // Field java/nio/file/StandardOpenOption.CREATE:Ljava/nio/file/StandardOpenOption;
+      38: aastore
+      39: dup
+      40: iconst_1
+      41: getstatic     #34                 // Field java/nio/file/StandardOpenOption.APPEND:Ljava/nio/file/StandardOpenOption;
+      44: aastore
+      45: invokestatic  #35                 // Method java/nio/file/Files.writeString:(Ljava/nio/file/Path;Ljava/lang/CharSequence;[Ljava/nio/file/OpenOption;)Ljava/nio/file/Path;
+      48: pop
+      49: goto          53
+      52: astore_2
+      53: return
+    Exception table:
+       from    to  target type
+          12    49    52   Class java/io/IOException
+
+  private static void status(com.example.fxproject.ext.RestoreFlow$Context, java.lang.String);
+    Code:
+       0: aload_0
+       1: ifnull        11
+       4: aload_0
+       5: getfield      #36                 // Field com/example/fxproject/ext/RestoreFlow$Context.ui:Ljava/lang/Object;
+       8: ifnonnull     12
+      11: return
+      12: aload_0
+      13: aload_1
+      14: invokedynamic #37,  0             // InvokeDynamic #2:run:(Lcom/example/fxproject/ext/RestoreFlow$Context;Ljava/lang/String;)Ljava/lang/Runnable;
+      19: invokestatic  #38                 // Method javafx/application/Platform.runLater:(Ljava/lang/Runnable;)V
+      22: return
+
+  public static java.nio.file.Path locate(java.nio.file.Path, java.lang.String) throws java.io.IOException;
+    Code:
+       0: aload_1
+       1: ifnull        14
+       4: aload_1
+       5: invokevirtual #39                 // Method java/lang/String.trim:()Ljava/lang/String;
+       8: invokevirtual #40                 // Method java/lang/String.isEmpty:()Z
+      11: ifeq          24
+      14: new           #22                 // class java/io/IOException
+      17: dup
+      18: ldc           #41                 // String Chưa chọn bản backup để Restore.
+      20: invokespecial #42                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+      23: athrow
+      24: aload_1
+      25: iconst_0
+      26: anewarray     #8                  // class java/lang/String
+      29: invokestatic  #9                  // Method java/nio/file/Paths.get:(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;
+      32: invokeinterface #43,  1           // InterfaceMethod java/nio/file/Path.toAbsolutePath:()Ljava/nio/file/Path;
+      37: invokeinterface #44,  1           // InterfaceMethod java/nio/file/Path.normalize:()Ljava/nio/file/Path;
+      42: astore_2
+      43: aload_2
+      44: iconst_0
+      45: anewarray     #45                 // class java/nio/file/LinkOption
+      48: invokestatic  #46                 // Method java/nio/file/Files.isDirectory:(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+      51: ifeq          56
+      54: aload_2
+      55: areturn
+      56: aload_1
+      57: bipush        92
+      59: bipush        47
+      61: invokevirtual #47                 // Method java/lang/String.replace:(CC)Ljava/lang/String;
+      64: astore_3
+      65: aload_3
+      66: getstatic     #48                 // Field java/util/Locale.ROOT:Ljava/util/Locale;
+      69: invokevirtual #49                 // Method java/lang/String.toLowerCase:(Ljava/util/Locale;)Ljava/lang/String;
+      72: ldc           #50                 // String /backup/
+      74: invokevirtual #51                 // Method java/lang/String.lastIndexOf:(Ljava/lang/String;)I
+      77: istore        4
+      79: iload         4
+      81: iflt          154
+      84: aload_0
+      85: ldc           #52                 // String backup
+      87: invokeinterface #53,  2           // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+      92: invokeinterface #43,  1           // InterfaceMethod java/nio/file/Path.toAbsolutePath:()Ljava/nio/file/Path;
+      97: invokeinterface #44,  1           // InterfaceMethod java/nio/file/Path.normalize:()Ljava/nio/file/Path;
+     102: astore        5
+     104: aload         5
+     106: aload_3
+     107: iload         4
+     109: bipush        8
+     111: iadd
+     112: invokevirtual #54                 // Method java/lang/String.substring:(I)Ljava/lang/String;
+     115: invokeinterface #53,  2           // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+     120: invokeinterface #44,  1           // InterfaceMethod java/nio/file/Path.normalize:()Ljava/nio/file/Path;
+     125: astore        6
+     127: aload         6
+     129: aload         5
+     131: invokeinterface #55,  2           // InterfaceMethod java/nio/file/Path.startsWith:(Ljava/nio/file/Path;)Z
+     136: ifeq          154
+     139: aload         6
+     141: iconst_0
+     142: anewarray     #45                 // class java/nio/file/LinkOption
+     145: invokestatic  #46                 // Method java/nio/file/Files.isDirectory:(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+     148: ifeq          154
+     151: aload         6
+     153: areturn
+     154: new           #22                 // class java/io/IOException
+     157: dup
+     158: aload_1
+     159: invokedynamic #56,  0             // InvokeDynamic #3:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     164: invokespecial #42                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+     167: athrow
+
+  private static void archive(java.nio.file.Path) throws java.lang.Exception;
+    Code:
+       0: aload_0
+       1: iconst_0
+       2: anewarray     #45                 // class java/nio/file/LinkOption
+       5: invokestatic  #57                 // Method java/nio/file/Files.isRegularFile:(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+       8: ifeq          27
+      11: aload_0
+      12: invokestatic  #58                 // Method java/nio/file/Files.isReadable:(Ljava/nio/file/Path;)Z
+      15: ifeq          27
+      18: aload_0
+      19: invokestatic  #59                 // Method java/nio/file/Files.size:(Ljava/nio/file/Path;)J
+      22: lconst_0
+      23: lcmp
+      24: ifne          41
+      27: new           #22                 // class java/io/IOException
+      30: dup
+      31: aload_0
+      32: invokedynamic #60,  0             // InvokeDynamic #4:makeConcatWithConstants:(Ljava/nio/file/Path;)Ljava/lang/String;
+      37: invokespecial #42                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+      40: athrow
+      41: new           #61                 // class java/io/BufferedInputStream
+      44: dup
+      45: aload_0
+      46: iconst_0
+      47: anewarray     #32                 // class java/nio/file/OpenOption
+      50: invokestatic  #62                 // Method java/nio/file/Files.newInputStream:(Ljava/nio/file/Path;[Ljava/nio/file/OpenOption;)Ljava/io/InputStream;
+      53: invokespecial #63                 // Method java/io/BufferedInputStream."<init>":(Ljava/io/InputStream;)V
+      56: astore_1
+      57: aload_1
+      58: bipush        16
+      60: invokevirtual #64                 // Method java/io/BufferedInputStream.mark:(I)V
+      63: aload_1
+      64: invokevirtual #65                 // Method java/io/BufferedInputStream.read:()I
+      67: istore_2
+      68: aload_1
+      69: invokevirtual #65                 // Method java/io/BufferedInputStream.read:()I
+      72: istore_3
+      73: aload_1
+      74: invokevirtual #66                 // Method java/io/BufferedInputStream.reset:()V
+      77: iload_2
+      78: bipush        31
+      80: if_icmpne     106
+      83: iload_3
+      84: sipush        139
+      87: if_icmpne     106
+      90: new           #67                 // class org/apache/commons/compress/compressors/CompressorStreamFactory
+      93: dup
+      94: invokespecial #68                 // Method org/apache/commons/compress/compressors/CompressorStreamFactory."<init>":()V
+      97: ldc           #69                 // String gz
+      99: aload_1
+     100: invokevirtual #70                 // Method org/apache/commons/compress/compressors/CompressorStreamFactory.createCompressorInputStream:(Ljava/lang/String;Ljava/io/InputStream;)Lorg/apache/commons/compress/compressors/CompressorInputStream;
+     103: goto          107
+     106: aload_1
+     107: astore        4
+     109: new           #71                 // class org/apache/commons/compress/archivers/tar/TarArchiveInputStream
+     112: dup
+     113: aload         4
+     115: invokespecial #72                 // Method org/apache/commons/compress/archivers/tar/TarArchiveInputStream."<init>":(Ljava/io/InputStream;)V
+     118: astore        5
+     120: aload         5
+     122: invokevirtual #73                 // Method org/apache/commons/compress/archivers/tar/TarArchiveInputStream.getNextTarEntry:()Lorg/apache/commons/compress/archivers/tar/TarArchiveEntry;
+     125: astore        6
+     127: aload         6
+     129: ifnull        150
+     132: aload         6
+     134: invokevirtual #74                 // Method org/apache/commons/compress/archivers/tar/TarArchiveEntry.isCheckSumOK:()Z
+     137: ifeq          150
+     140: aload         5
+     142: aload         6
+     144: invokevirtual #75                 // Method org/apache/commons/compress/archivers/tar/TarArchiveInputStream.canReadEntryData:(Lorg/apache/commons/compress/archivers/ArchiveEntry;)Z
+     147: ifne          164
+     150: new           #22                 // class java/io/IOException
+     153: dup
+     154: aload_0
+     155: invokedynamic #76,  0             // InvokeDynamic #5:makeConcatWithConstants:(Ljava/nio/file/Path;)Ljava/lang/String;
+     160: invokespecial #42                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+     163: athrow
+     164: aload         5
+     166: invokevirtual #77                 // Method org/apache/commons/compress/archivers/tar/TarArchiveInputStream.close:()V
+     169: goto          194
+     172: astore        6
+     174: aload         5
+     176: invokevirtual #77                 // Method org/apache/commons/compress/archivers/tar/TarArchiveInputStream.close:()V
+     179: goto          191
+     182: astore        7
+     184: aload         6
+     186: aload         7
+     188: invokevirtual #79                 // Method java/lang/Throwable.addSuppressed:(Ljava/lang/Throwable;)V
+     191: aload         6
+     193: athrow
+     194: aload_1
+     195: invokevirtual #80                 // Method java/io/BufferedInputStream.close:()V
+     198: goto          217
+     201: astore_2
+     202: aload_1
+     203: invokevirtual #80                 // Method java/io/BufferedInputStream.close:()V
+     206: goto          215
+     209: astore_3
+     210: aload_2
+     211: aload_3
+     212: invokevirtual #79                 // Method java/lang/Throwable.addSuppressed:(Ljava/lang/Throwable;)V
+     215: aload_2
+     216: athrow
+     217: goto          236
+     220: astore_1
+     221: new           #22                 // class java/io/IOException
+     224: dup
+     225: aload_0
+     226: invokedynamic #81,  0             // InvokeDynamic #6:makeConcatWithConstants:(Ljava/nio/file/Path;)Ljava/lang/String;
+     231: aload_1
+     232: invokespecial #25                 // Method java/io/IOException."<init>":(Ljava/lang/String;Ljava/lang/Throwable;)V
+     235: athrow
+     236: return
+    Exception table:
+       from    to  target type
+         120   164   172   Class java/lang/Throwable
+         174   179   182   Class java/lang/Throwable
+          57   194   201   Class java/lang/Throwable
+         202   206   209   Class java/lang/Throwable
+          41   217   220   Class java/io/IOException
+
+  public static java.nio.file.Path preflight(java.nio.file.Path, java.lang.String, java.lang.String, java.nio.file.Path) throws java.lang.Exception;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #82                 // Method locate:(Ljava/nio/file/Path;Ljava/lang/String;)Ljava/nio/file/Path;
+       5: astore        4
+       7: aload         4
+       9: ldc           #83                 // String file
+      11: invokeinterface #53,  2           // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+      16: invokestatic  #84                 // Method archive:(Ljava/nio/file/Path;)V
+      19: aload_2
+      20: ifnull        44
+      23: aload_2
+      24: ldc           #85                 // String Full
+      26: invokevirtual #86                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      29: ifeq          44
+      32: aload         4
+      34: ldc           #87                 // String full
+      36: invokeinterface #53,  2           // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+      41: invokestatic  #84                 // Method archive:(Ljava/nio/file/Path;)V
+      44: aload_3
+      45: ifnull        75
+      48: aload_3
+      49: iconst_0
+      50: anewarray     #45                 // class java/nio/file/LinkOption
+      53: invokestatic  #57                 // Method java/nio/file/Files.isRegularFile:(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+      56: ifeq          75
+      59: aload_3
+      60: invokestatic  #58                 // Method java/nio/file/Files.isReadable:(Ljava/nio/file/Path;)Z
+      63: ifeq          75
+      66: aload_3
+      67: invokestatic  #59                 // Method java/nio/file/Files.size:(Ljava/nio/file/Path;)J
+      70: lconst_0
+      71: lcmp
+      72: ifne          85
+      75: new           #22                 // class java/io/IOException
+      78: dup
+      79: ldc           #88                 // String Thiếu adbkey.pub của PC hiện tại; chưa bắt đầu Restore. Chạy ADB để tạo khóa rồi thử lại.
+      81: invokespecial #42                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+      84: athrow
+      85: aload         4
+      87: areturn
+
+  public static void begin(java.lang.Object) throws java.lang.Exception;
+    Code:
+       0: new           #89                 // class com/example/fxproject/ext/RestoreFlow$Context
+       3: dup
+       4: invokespecial #90                 // Method com/example/fxproject/ext/RestoreFlow$Context."<init>":()V
+       7: astore_1
+       8: aload_1
+       9: aload_0
+      10: putfield      #91                 // Field com/example/fxproject/ext/RestoreFlow$Context.worker:Ljava/lang/Object;
+      13: getstatic     #2                  // Field current:Ljava/lang/ThreadLocal;
+      16: aload_1
+      17: invokevirtual #92                 // Method java/lang/ThreadLocal.set:(Ljava/lang/Object;)V
+      20: aload_1
+      21: aload_0
+      22: ldc           #93                 // String anyValidIdentifierName
+      24: invokestatic  #94                 // Method field:(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+      27: putfield      #36                 // Field com/example/fxproject/ext/RestoreFlow$Context.ui:Ljava/lang/Object;
+      30: aload_1
+      31: aload_0
+      32: ldc           #95                 // String m
+      34: invokestatic  #94                 // Method field:(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+      37: putfield      #96                 // Field com/example/fxproject/ext/RestoreFlow$Context.record:Ljava/lang/Object;
+      40: aload_1
+      41: aload_1
+      42: getfield      #96                 // Field com/example/fxproject/ext/RestoreFlow$Context.record:Ljava/lang/Object;
+      45: ldc           #97                 // String d
+      47: invokestatic  #94                 // Method field:(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+      50: checkcast     #8                  // class java/lang/String
+      53: putfield      #98                 // Field com/example/fxproject/ext/RestoreFlow$Context.key:Ljava/lang/String;
+      56: invokestatic  #99                 // Method root:()Ljava/nio/file/Path;
+      59: ldc           #100                // String data/extended/logs
+      61: invokeinterface #53,  2           // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+      66: astore_2
+      67: aload_2
+      68: iconst_0
+      69: anewarray     #101                // class java/nio/file/attribute/FileAttribute
+      72: invokestatic  #102                // Method java/nio/file/Files.createDirectories:(Ljava/nio/file/Path;[Ljava/nio/file/attribute/FileAttribute;)Ljava/nio/file/Path;
+      75: pop
+      76: aload_1
+      77: aload_2
+      78: invokestatic  #103                // Method java/util/UUID.randomUUID:()Ljava/util/UUID;
+      81: invokedynamic #104,  0            // InvokeDynamic #7:makeConcatWithConstants:(Ljava/util/UUID;)Ljava/lang/String;
+      86: invokeinterface #53,  2           // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+      91: putfield      #28                 // Field com/example/fxproject/ext/RestoreFlow$Context.log:Ljava/nio/file/Path;
+      94: aload_1
+      95: aload_1
+      96: getfield      #98                 // Field com/example/fxproject/ext/RestoreFlow$Context.key:Ljava/lang/String;
+      99: invokedynamic #105,  0            // InvokeDynamic #8:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     104: invokestatic  #106                // Method line:(Lcom/example/fxproject/ext/RestoreFlow$Context;Ljava/lang/String;)V
+     107: aload_1
+     108: getstatic     #107                // Field running:Ljava/util/Set;
+     111: aload_1
+     112: getfield      #98                 // Field com/example/fxproject/ext/RestoreFlow$Context.key:Ljava/lang/String;
+     115: invokeinterface #108,  2          // InterfaceMethod java/util/Set.add:(Ljava/lang/Object;)Z
+     120: putfield      #109                // Field com/example/fxproject/ext/RestoreFlow$Context.locked:Z
+     123: aload_1
+     124: getfield      #109                // Field com/example/fxproject/ext/RestoreFlow$Context.locked:Z
+     127: ifne          140
+     130: new           #22                 // class java/io/IOException
+     133: dup
+     134: ldc           #110                // String Máy này đang Restore; không chạy thêm lần thứ hai.
+     136: invokespecial #42                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+     139: athrow
+     140: aload_0
+     141: ldc           #111                // String A
+     143: invokestatic  #94                 // Method field:(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+     146: astore_3
+     147: aload_3
+     148: ifnonnull     161
+     151: new           #22                 // class java/io/IOException
+     154: dup
+     155: ldc           #112                // String Chưa chọn tên backup để Restore.
+     157: invokespecial #42                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+     160: athrow
+     161: aload_3
+     162: ldc           #113                // String F
+     164: ldc           #8                  // class java/lang/String
+     166: iconst_0
+     167: anewarray     #114                // class java/lang/Object
+     170: invokestatic  #115                // Method call:(Ljava/lang/Object;Ljava/lang/String;Ljava/lang/Class;[Ljava/lang/Object;)Ljava/lang/Object;
+     173: checkcast     #8                  // class java/lang/String
+     176: astore        4
+     178: aload_3
+     179: ldc           #116                // String c
+     181: ldc           #8                  // class java/lang/String
+     183: iconst_0
+     184: anewarray     #114                // class java/lang/Object
+     187: invokestatic  #115                // Method call:(Ljava/lang/Object;Ljava/lang/String;Ljava/lang/Class;[Ljava/lang/Object;)Ljava/lang/Object;
+     190: checkcast     #8                  // class java/lang/String
+     193: astore        5
+     195: aload_1
+     196: invokestatic  #99                 // Method root:()Ljava/nio/file/Path;
+     199: aload         4
+     201: aload         5
+     203: ldc           #117                // String user.home
+     205: invokestatic  #6                  // Method java/lang/System.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+     208: iconst_1
+     209: anewarray     #8                  // class java/lang/String
+     212: dup
+     213: iconst_0
+     214: ldc           #118                // String .android/adbkey.pub
+     216: aastore
+     217: invokestatic  #9                  // Method java/nio/file/Paths.get:(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;
+     220: invokestatic  #119                // Method preflight:(Ljava/nio/file/Path;Ljava/lang/String;Ljava/lang/String;Ljava/nio/file/Path;)Ljava/nio/file/Path;
+     223: putfield      #120                // Field com/example/fxproject/ext/RestoreFlow$Context.folder:Ljava/nio/file/Path;
+     226: aload_1
+     227: aload_1
+     228: getfield      #120                // Field com/example/fxproject/ext/RestoreFlow$Context.folder:Ljava/nio/file/Path;
+     231: aload         5
+     233: aload_1
+     234: getfield      #120                // Field com/example/fxproject/ext/RestoreFlow$Context.folder:Ljava/nio/file/Path;
+     237: ldc           #83                 // String file
+     239: invokeinterface #53,  2           // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+     244: invokestatic  #59                 // Method java/nio/file/Files.size:(Ljava/nio/file/Path;)J
+     247: invokedynamic #121,  0            // InvokeDynamic #9:makeConcatWithConstants:(Ljava/nio/file/Path;Ljava/lang/String;J)Ljava/lang/String;
+     252: invokestatic  #106                // Method line:(Lcom/example/fxproject/ext/RestoreFlow$Context;Ljava/lang/String;)V
+     255: aload         4
+     257: aload_1
+     258: getfield      #120                // Field com/example/fxproject/ext/RestoreFlow$Context.folder:Ljava/nio/file/Path;
+     261: invokeinterface #122,  1          // InterfaceMethod java/nio/file/Path.toString:()Ljava/lang/String;
+     266: invokevirtual #15                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     269: ifne          332
+     272: aload_3
+     273: ldc           #123                // String i
+     275: invokestatic  #94                 // Method field:(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+     278: astore        6
+     280: aload         6
+     282: instanceof    #124                // class javafx/beans/property/ObjectProperty
+     285: ifne          298
+     288: new           #22                 // class java/io/IOException
+     291: dup
+     292: ldc           #125                // String Không cập nhật được đường dẫn bản backup đã di chuyển.
+     294: invokespecial #42                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+     297: athrow
+     298: new           #126                // class java/util/concurrent/CompletableFuture
+     301: dup
+     302: invokespecial #127                // Method java/util/concurrent/CompletableFuture."<init>":()V
+     305: astore        7
+     307: aload         6
+     309: aload_1
+     310: aload         7
+     312: invokedynamic #128,  0            // InvokeDynamic #10:run:(Ljava/lang/Object;Lcom/example/fxproject/ext/RestoreFlow$Context;Ljava/util/concurrent/CompletableFuture;)Ljava/lang/Runnable;
+     317: invokestatic  #38                 // Method javafx/application/Platform.runLater:(Ljava/lang/Runnable;)V
+     320: aload         7
+     322: ldc2_w        #129                // long 5l
+     325: getstatic     #131                // Field java/util/concurrent/TimeUnit.SECONDS:Ljava/util/concurrent/TimeUnit;
+     328: invokevirtual #132                // Method java/util/concurrent/CompletableFuture.get:(JLjava/util/concurrent/TimeUnit;)Ljava/lang/Object;
+     331: pop
+     332: aload_1
+     333: invokedynamic #133,  0            // InvokeDynamic #11:run:(Lcom/example/fxproject/ext/RestoreFlow$Context;)Ljava/lang/Runnable;
+     338: invokestatic  #38                 // Method javafx/application/Platform.runLater:(Ljava/lang/Runnable;)V
+     341: aload_1
+     342: ldc           #134                // String resolve-current-device
+     344: putfield      #30                 // Field com/example/fxproject/ext/RestoreFlow$Context.phase:Ljava/lang/String;
+     347: return
+
+  private static com.android.ddmlib.IDevice mapped(java.lang.String) throws java.lang.Exception;
+    Code:
+       0: getstatic     #135                // Field resolver:Lcom/example/fxproject/ext/AdbWifiConnection$KeyResolver;
+       3: aload_0
+       4: invokeinterface #136,  2          // InterfaceMethod com/example/fxproject/ext/AdbWifiConnection$KeyResolver.currentAdb:(Ljava/lang/String;)Ljava/lang/String;
+       9: astore_1
+      10: getstatic     #137                // Field transports:Ljava/util/function/Supplier;
+      13: invokeinterface #138,  1          // InterfaceMethod java/util/function/Supplier.get:()Ljava/lang/Object;
+      18: checkcast     #139                // class "[Lcom/android/ddmlib/IDevice;"
+      21: astore_2
+      22: aload_2
+      23: arraylength
+      24: istore_3
+      25: iconst_0
+      26: istore        4
+      28: iload         4
+      30: iload_3
+      31: if_icmpge     73
+      34: aload_2
+      35: iload         4
+      37: aaload
+      38: astore        5
+      40: aload_1
+      41: aload         5
+      43: invokeinterface #140,  1          // InterfaceMethod com/android/ddmlib/IDevice.getSerialNumber:()Ljava/lang/String;
+      48: invokevirtual #15                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      51: ifeq          67
+      54: aload         5
+      56: invokeinterface #141,  1          // InterfaceMethod com/android/ddmlib/IDevice.isOnline:()Z
+      61: ifeq          67
+      64: aload         5
+      66: areturn
+      67: iinc          4, 1
+      70: goto          28
+      73: new           #22                 // class java/io/IOException
+      76: dup
+      77: aload_1
+      78: invokedynamic #142,  0            // InvokeDynamic #12:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      83: invokespecial #42                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+      86: athrow
+
+  public static com.android.ddmlib.IDevice selectRecovery(com.android.ddmlib.IDevice[], java.lang.String);
+    Code:
+       0: aload_0
+       1: ifnonnull     6
+       4: aconst_null
+       5: areturn
+       6: aload_0
+       7: astore_2
+       8: aload_2
+       9: arraylength
+      10: istore_3
+      11: iconst_0
+      12: istore        4
+      14: iload         4
+      16: iload_3
+      17: if_icmpge     67
+      20: aload_2
+      21: iload         4
+      23: aaload
+      24: astore        5
+      26: aload         5
+      28: ifnull        61
+      31: aload_1
+      32: aload         5
+      34: invokeinterface #140,  1          // InterfaceMethod com/android/ddmlib/IDevice.getSerialNumber:()Ljava/lang/String;
+      39: invokevirtual #15                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      42: ifeq          61
+      45: aload         5
+      47: invokeinterface #143,  1          // InterfaceMethod com/android/ddmlib/IDevice.getState:()Lcom/android/ddmlib/IDevice$DeviceState;
+      52: getstatic     #144                // Field com/android/ddmlib/IDevice$DeviceState.RECOVERY:Lcom/android/ddmlib/IDevice$DeviceState;
+      55: if_acmpne     61
+      58: aload         5
+      60: areturn
+      61: iinc          4, 1
+      64: goto          14
+      67: aconst_null
+      68: areturn
+
+  public static com.android.ddmlib.IDevice recovery(com.android.ddmlib.IDevice, java.lang.String) throws java.lang.Exception;
+    Code:
+       0: getstatic     #2                  // Field current:Ljava/lang/ThreadLocal;
+       3: invokevirtual #3                  // Method java/lang/ThreadLocal.get:()Ljava/lang/Object;
+       6: checkcast     #89                 // class com/example/fxproject/ext/RestoreFlow$Context
+       9: astore_2
+      10: aload_2
+      11: ldc           #145                // String enter-recovery
+      13: putfield      #30                 // Field com/example/fxproject/ext/RestoreFlow$Context.phase:Ljava/lang/String;
+      16: aload_1
+      17: ifnull        29
+      20: aload_1
+      21: ldc           #146                // String [a-zA-Z0-9._:-]{1,128}
+      23: invokevirtual #147                // Method java/lang/String.matches:(Ljava/lang/String;)Z
+      26: ifne          39
+      29: new           #22                 // class java/io/IOException
+      32: dup
+      33: ldc           #148                // String Chưa có serial gốc hợp lệ để nhận đúng máy trong TWRP; chưa gửi reboot.
+      35: invokespecial #42                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+      38: athrow
+      39: getstatic     #137                // Field transports:Ljava/util/function/Supplier;
+      42: invokeinterface #138,  1          // InterfaceMethod java/util/function/Supplier.get:()Ljava/lang/Object;
+      47: checkcast     #139                // class "[Lcom/android/ddmlib/IDevice;"
+      50: aload_1
+      51: invokestatic  #149                // Method selectRecovery:([Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Lcom/android/ddmlib/IDevice;
+      54: astore_3
+      55: aload_3
+      56: ifnull        82
+      59: aload_2
+      60: aload_3
+      61: invokeinterface #140,  1          // InterfaceMethod com/android/ddmlib/IDevice.getSerialNumber:()Ljava/lang/String;
+      66: invokedynamic #150,  0            // InvokeDynamic #13:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      71: invokestatic  #106                // Method line:(Lcom/example/fxproject/ext/RestoreFlow$Context;Ljava/lang/String;)V
+      74: aload_2
+      75: ldc           #151                // String recovery-prepare
+      77: putfield      #30                 // Field com/example/fxproject/ext/RestoreFlow$Context.phase:Ljava/lang/String;
+      80: aload_3
+      81: areturn
+      82: aload_2
+      83: getfield      #98                 // Field com/example/fxproject/ext/RestoreFlow$Context.key:Ljava/lang/String;
+      86: invokestatic  #152                // Method mapped:(Ljava/lang/String;)Lcom/android/ddmlib/IDevice;
+      89: astore        4
+      91: aload_2
+      92: aload         4
+      94: invokeinterface #140,  1          // InterfaceMethod com/android/ddmlib/IDevice.getSerialNumber:()Ljava/lang/String;
+      99: aload_1
+     100: invokedynamic #153,  0            // InvokeDynamic #14:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+     105: invokestatic  #106                // Method line:(Lcom/example/fxproject/ext/RestoreFlow$Context;Ljava/lang/String;)V
+     108: aload         4
+     110: ldc           #154                // String recovery
+     112: invokeinterface #155,  2          // InterfaceMethod com/android/ddmlib/IDevice.reboot:(Ljava/lang/String;)V
+     117: aload_2
+     118: ldc           #156                // String reboot recovery sent
+     120: invokestatic  #106                // Method line:(Lcom/example/fxproject/ext/RestoreFlow$Context;Ljava/lang/String;)V
+     123: aload_2
+     124: ldc           #157                // String wait-physical-recovery
+     126: putfield      #30                 // Field com/example/fxproject/ext/RestoreFlow$Context.phase:Ljava/lang/String;
+     129: invokestatic  #158                // Method java/lang/System.nanoTime:()J
+     132: getstatic     #131                // Field java/util/concurrent/TimeUnit.SECONDS:Ljava/util/concurrent/TimeUnit;
+     135: ldc2_w        #159                // long 90l
+     138: invokevirtual #161                // Method java/util/concurrent/TimeUnit.toNanos:(J)J
+     141: ladd
+     142: lstore        5
+     144: invokestatic  #158                // Method java/lang/System.nanoTime:()J
+     147: lload         5
+     149: lcmp
+     150: ifge          205
+     153: getstatic     #137                // Field transports:Ljava/util/function/Supplier;
+     156: invokeinterface #138,  1          // InterfaceMethod java/util/function/Supplier.get:()Ljava/lang/Object;
+     161: checkcast     #139                // class "[Lcom/android/ddmlib/IDevice;"
+     164: aload_1
+     165: invokestatic  #149                // Method selectRecovery:([Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Lcom/android/ddmlib/IDevice;
+     168: astore_3
+     169: aload_3
+     170: ifnull        196
+     173: aload_2
+     174: aload_3
+     175: invokeinterface #140,  1          // InterfaceMethod com/android/ddmlib/IDevice.getSerialNumber:()Ljava/lang/String;
+     180: invokedynamic #162,  0            // InvokeDynamic #15:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     185: invokestatic  #106                // Method line:(Lcom/example/fxproject/ext/RestoreFlow$Context;Ljava/lang/String;)V
+     188: aload_2
+     189: ldc           #151                // String recovery-prepare
+     191: putfield      #30                 // Field com/example/fxproject/ext/RestoreFlow$Context.phase:Ljava/lang/String;
+     194: aload_3
+     195: areturn
+     196: ldc2_w        #163                // long 1000l
+     199: invokestatic  #165                // Method java/lang/Thread.sleep:(J)V
+     202: goto          144
+     205: new           #22                 // class java/io/IOException
+     208: dup
+     209: aload_1
+     210: invokedynamic #166,  0            // InvokeDynamic #16:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     215: invokespecial #42                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+     218: athrow
+
+  public static java.lang.String verifiedOutput(java.lang.String, java.lang.String) throws java.io.IOException;
+    Code:
+       0: aload_0
+       1: ifnull        48
+       4: aload_0
+       5: aload_1
+       6: invokevirtual #86                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+       9: ifeq          48
+      12: aload_0
+      13: ldc           #167                // String Error:
+      15: invokevirtual #86                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      18: ifne          48
+      21: aload_0
+      22: ldc           #168                // String Failed
+      24: invokevirtual #86                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      27: ifne          48
+      30: aload_0
+      31: ldc           #169                // String failed
+      33: invokevirtual #86                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      36: ifne          48
+      39: aload_0
+      40: ldc           #170                // String No such file
+      42: invokevirtual #86                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      45: ifeq          85
+      48: new           #22                 // class java/io/IOException
+      51: dup
+      52: aload_0
+      53: ifnonnull     61
+      56: ldc           #171                // String không có phản hồi
+      58: goto          76
+      61: aload_0
+      62: iconst_0
+      63: aload_0
+      64: invokevirtual #172                // Method java/lang/String.length:()I
+      67: sipush        1600
+      70: invokestatic  #173                // Method java/lang/Math.min:(II)I
+      73: invokevirtual #174                // Method java/lang/String.substring:(II)Ljava/lang/String;
+      76: invokedynamic #175,  0            // InvokeDynamic #17:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      81: invokespecial #42                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+      84: athrow
+      85: aload_0
+      86: aload_1
+      87: ldc           #176                // String
+      89: invokevirtual #177                // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+      92: invokevirtual #39                 // Method java/lang/String.trim:()Ljava/lang/String;
+      95: areturn
+
+  public static java.lang.String checkedShellScript(java.lang.String, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokedynamic #178,  0            // InvokeDynamic #18:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       7: areturn
+
+  public static java.lang.String shell(com.android.ddmlib.IDevice, com.android.ddmlib.CollectingOutputReceiver, java.lang.String) throws java.lang.Exception;
+    Code:
+       0: getstatic     #2                  // Field current:Ljava/lang/ThreadLocal;
+       3: invokevirtual #3                  // Method java/lang/ThreadLocal.get:()Ljava/lang/Object;
+       6: checkcast     #89                 // class com/example/fxproject/ext/RestoreFlow$Context
+       9: astore_3
+      10: aload_3
+      11: ifnull        20
+      14: aload_3
+      15: ldc           #179                // String shell
+      17: putfield      #30                 // Field com/example/fxproject/ext/RestoreFlow$Context.phase:Ljava/lang/String;
+      20: aload_3
+      21: aload_0
+      22: invokeinterface #140,  1          // InterfaceMethod com/android/ddmlib/IDevice.getSerialNumber:()Ljava/lang/String;
+      27: aload_2
+      28: invokedynamic #180,  0            // InvokeDynamic #19:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      33: invokestatic  #106                // Method line:(Lcom/example/fxproject/ext/RestoreFlow$Context;Ljava/lang/String;)V
+      36: new           #181                // class com/android/ddmlib/CollectingOutputReceiver
+      39: dup
+      40: invokespecial #182                // Method com/android/ddmlib/CollectingOutputReceiver."<init>":()V
+      43: astore        4
+      45: aload_2
+      46: invokevirtual #39                 // Method java/lang/String.trim:()Ljava/lang/String;
+      49: ldc           #183                // String reboot
+      51: invokevirtual #15                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      54: ifeq          80
+      57: aload_0
+      58: aload_2
+      59: aload         4
+      61: ldc           #184                // int 120000
+      63: invokeinterface #185,  4          // InterfaceMethod com/android/ddmlib/IDevice.executeShellCommand:(Ljava/lang/String;Lcom/android/ddmlib/IShellOutputReceiver;I)V
+      68: aload_3
+      69: ldc           #186                // String reboot sent
+      71: invokestatic  #106                // Method line:(Lcom/example/fxproject/ext/RestoreFlow$Context;Ljava/lang/String;)V
+      74: aload         4
+      76: invokevirtual #187                // Method com/android/ddmlib/CollectingOutputReceiver.getOutput:()Ljava/lang/String;
+      79: areturn
+      80: invokestatic  #103                // Method java/util/UUID.randomUUID:()Ljava/util/UUID;
+      83: invokevirtual #188                // Method java/util/UUID.toString:()Ljava/lang/String;
+      86: ldc           #189                // String -
+      88: ldc           #176                // String
+      90: invokevirtual #177                // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+      93: invokedynamic #190,  0            // InvokeDynamic #20:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      98: astore        5
+     100: aload_0
+     101: aload_2
+     102: aload         5
+     104: invokestatic  #191                // Method checkedShellScript:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+     107: aload         4
+     109: ldc           #184                // int 120000
+     111: invokeinterface #185,  4          // InterfaceMethod com/android/ddmlib/IDevice.executeShellCommand:(Ljava/lang/String;Lcom/android/ddmlib/IShellOutputReceiver;I)V
+     116: aload         4
+     118: invokevirtual #187                // Method com/android/ddmlib/CollectingOutputReceiver.getOutput:()Ljava/lang/String;
+     121: astore        6
+     123: aload_3
+     124: aload         6
+     126: iconst_0
+     127: aload         6
+     129: invokevirtual #172                // Method java/lang/String.length:()I
+     132: sipush        10000
+     135: invokestatic  #173                // Method java/lang/Math.min:(II)I
+     138: invokevirtual #174                // Method java/lang/String.substring:(II)Ljava/lang/String;
+     141: invokedynamic #192,  0            // InvokeDynamic #21:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     146: invokestatic  #106                // Method line:(Lcom/example/fxproject/ext/RestoreFlow$Context;Ljava/lang/String;)V
+     149: aload         6
+     151: aload         5
+     153: invokestatic  #193                // Method verifiedOutput:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+     156: astore        7
+     158: aload_2
+     159: invokevirtual #39                 // Method java/lang/String.trim:()Ljava/lang/String;
+     162: ldc           #194                // String twrp format data
+     164: invokevirtual #15                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     167: ifeq          254
+     170: aload_3
+     171: ldc           #195                // String wait-data-after-format
+     173: putfield      #30                 // Field com/example/fxproject/ext/RestoreFlow$Context.phase:Ljava/lang/String;
+     176: ldc           #176                // String
+     178: astore        8
+     180: iconst_0
+     181: istore        9
+     183: iload         9
+     185: bipush        30
+     187: if_icmpge     244
+     190: new           #181                // class com/android/ddmlib/CollectingOutputReceiver
+     193: dup
+     194: invokespecial #182                // Method com/android/ddmlib/CollectingOutputReceiver."<init>":()V
+     197: astore        10
+     199: aload_0
+     200: ldc           #196                // String mount /data >/dev/null 2>&1 || true; awk \'$2==\"/data\" {found=1} END {exit !found}\' /proc/mounts && touch /data/.pchanger-restore-ready && rm /data/.pchanger-restore-ready && echo PCHANGER_DATA_READY
+     202: aload         10
+     204: sipush        15000
+     207: invokeinterface #185,  4          // InterfaceMethod com/android/ddmlib/IDevice.executeShellCommand:(Ljava/lang/String;Lcom/android/ddmlib/IShellOutputReceiver;I)V
+     212: aload         10
+     214: invokevirtual #187                // Method com/android/ddmlib/CollectingOutputReceiver.getOutput:()Ljava/lang/String;
+     217: astore        8
+     219: aload         8
+     221: ldc           #197                // String PCHANGER_DATA_READY
+     223: invokevirtual #86                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     226: ifeq          232
+     229: aload         7
+     231: areturn
+     232: ldc2_w        #163                // long 1000l
+     235: invokestatic  #165                // Method java/lang/Thread.sleep:(J)V
+     238: iinc          9, 1
+     241: goto          183
+     244: new           #22                 // class java/io/IOException
+     247: dup
+     248: ldc           #198                // String Format Data đã chạy nhưng /data chưa ghi được; dừng Restore, không format lại tự động.
+     250: invokespecial #42                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+     253: athrow
+     254: aload         7
+     256: areturn
+
+  public static java.lang.String readShell(com.android.ddmlib.IDevice, java.lang.String) throws java.lang.Exception;
+    Code:
+       0: aload_1
+       1: invokestatic  #199                // Method optionalUninstallScript:(Ljava/lang/String;)Ljava/lang/String;
+       4: astore_2
+       5: aload_2
+       6: ifnull        16
+       9: aload_0
+      10: aconst_null
+      11: aload_2
+      12: invokestatic  #200                // Method shell:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+      15: areturn
+      16: aload_1
+      17: ldc           #201                // String cat /sdcard/restore
+      19: invokevirtual #15                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      22: ifeq          33
+      25: aload_0
+      26: aconst_null
+      27: ldc           #202                // String if [ -f /sdcard/restore ]; then cat /sdcard/restore; else printf NoName; fi
+      29: invokestatic  #200                // Method shell:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+      32: areturn
+      33: aload_1
+      34: ldc           #203                // String NoName
+      36: invokevirtual #15                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      39: ifeq          45
+      42: ldc           #176                // String
+      44: areturn
+      45: getstatic     #2                  // Field current:Ljava/lang/ThreadLocal;
+      48: invokevirtual #3                  // Method java/lang/ThreadLocal.get:()Ljava/lang/Object;
+      51: checkcast     #89                 // class com/example/fxproject/ext/RestoreFlow$Context
+      54: astore_3
+      55: aload_3
+      56: ifnull        114
+      59: aload_1
+      60: ldc           #204                // String tar -cvf /tmp/telephony.tar.gz data/user_de/0/com.android.providers.telephony/databases
+      62: invokevirtual #15                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      65: ifeq          114
+      68: aload_3
+      69: iconst_0
+      70: putfield      #205                // Field com/example/fxproject/ext/RestoreFlow$Context.telephonySaved:Z
+      73: aload_0
+      74: aconst_null
+      75: ldc           #206                // String rm -f /tmp/telephony.tar.gz; if [ -d /data/user_de/0/com.android.providers.telephony/databases ]; then tar -cvf /tmp/telephony.tar.gz data/user_de/0/com.android.providers.telephony/databases && echo PCHANGER_TELEPHONY_SAVED; else echo PCHANGER_TELEPHONY_ABSENT; fi
+      77: invokestatic  #200                // Method shell:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+      80: astore        4
+      82: aload_3
+      83: aload         4
+      85: ldc           #207                // String PCHANGER_TELEPHONY_SAVED
+      87: invokevirtual #86                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      90: putfield      #205                // Field com/example/fxproject/ext/RestoreFlow$Context.telephonySaved:Z
+      93: aload_3
+      94: aload_3
+      95: getfield      #205                // Field com/example/fxproject/ext/RestoreFlow$Context.telephonySaved:Z
+      98: ifeq          106
+     101: ldc           #208                // String optional telephony saved
+     103: goto          108
+     106: ldc           #209                // String optional telephony absent; skip preservation
+     108: invokestatic  #106                // Method line:(Lcom/example/fxproject/ext/RestoreFlow$Context;Ljava/lang/String;)V
+     111: aload         4
+     113: areturn
+     114: aload_3
+     115: ifnull        159
+     118: aload_1
+     119: ldc           #210                // String tar -xvf /tmp/telephony.tar.gz
+     121: invokevirtual #15                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     124: ifeq          159
+     127: aload_3
+     128: getfield      #205                // Field com/example/fxproject/ext/RestoreFlow$Context.telephonySaved:Z
+     131: ifne          143
+     134: aload_3
+     135: ldc           #211                // String skip optional telephony restore; no archive created in this operation
+     137: invokestatic  #106                // Method line:(Lcom/example/fxproject/ext/RestoreFlow$Context;Ljava/lang/String;)V
+     140: ldc           #176                // String
+     142: areturn
+     143: aload_0
+     144: aconst_null
+     145: aload_1
+     146: invokestatic  #200                // Method shell:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+     149: astore        4
+     151: aload_3
+     152: iconst_0
+     153: putfield      #205                // Field com/example/fxproject/ext/RestoreFlow$Context.telephonySaved:Z
+     156: aload         4
+     158: areturn
+     159: aload_3
+     160: ifnull        218
+     163: aload_1
+     164: ldc           #212                // String tar -cvf /tmp/wifi.tar.gz data/misc/wifi data/misc/apexdata/com.android.wifi
+     166: invokevirtual #15                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     169: ifeq          218
+     172: aload_3
+     173: iconst_0
+     174: putfield      #213                // Field com/example/fxproject/ext/RestoreFlow$Context.wifiSaved:Z
+     177: aload_0
+     178: aconst_null
+     179: ldc           #214                // String rm -f /tmp/wifi.tar.gz; set --; for p in data/misc/wifi data/misc/apexdata/com.android.wifi; do if [ -d /$p ]; then set -- \"$@\" \"$p\"; fi; done; if [ $# -gt 0 ]; then tar -cvf /tmp/wifi.tar.gz \"$@\" && echo PCHANGER_WIFI_SAVED; else echo PCHANGER_WIFI_ABSENT; fi
+     181: invokestatic  #200                // Method shell:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+     184: astore        4
+     186: aload_3
+     187: aload         4
+     189: ldc           #215                // String PCHANGER_WIFI_SAVED
+     191: invokevirtual #86                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     194: putfield      #213                // Field com/example/fxproject/ext/RestoreFlow$Context.wifiSaved:Z
+     197: aload_3
+     198: aload_3
+     199: getfield      #213                // Field com/example/fxproject/ext/RestoreFlow$Context.wifiSaved:Z
+     202: ifeq          210
+     205: ldc           #216                // String optional Android Wi-Fi saved
+     207: goto          212
+     210: ldc           #217                // String optional Android Wi-Fi absent; skip preservation
+     212: invokestatic  #106                // Method line:(Lcom/example/fxproject/ext/RestoreFlow$Context;Ljava/lang/String;)V
+     215: aload         4
+     217: areturn
+     218: aload_3
+     219: ifnull        263
+     222: aload_1
+     223: ldc           #218                // String tar -xvf /tmp/wifi.tar.gz
+     225: invokevirtual #15                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     228: ifeq          263
+     231: aload_3
+     232: getfield      #213                // Field com/example/fxproject/ext/RestoreFlow$Context.wifiSaved:Z
+     235: ifne          247
+     238: aload_3
+     239: ldc           #219                // String skip optional Android Wi-Fi restore; no archive created in this operation
+     241: invokestatic  #106                // Method line:(Lcom/example/fxproject/ext/RestoreFlow$Context;Ljava/lang/String;)V
+     244: ldc           #176                // String
+     246: areturn
+     247: aload_0
+     248: aconst_null
+     249: aload_1
+     250: invokestatic  #200                // Method shell:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+     253: astore        4
+     255: aload_3
+     256: iconst_0
+     257: putfield      #213                // Field com/example/fxproject/ext/RestoreFlow$Context.wifiSaved:Z
+     260: aload         4
+     262: areturn
+     263: aload_1
+     264: ldc           #220                // String ls /data/data/com.shopee.vn/app_webview_com.shopee.vn/Default/Cookies
+     266: invokevirtual #15                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     269: ifne          281
+     272: aload_1
+     273: ldc           #221                // String ls /data/data/com.ss.android.ugc.trill/app_webview/Default/Cookies
+     275: invokevirtual #15                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     278: ifeq          337
+     281: aload_1
+     282: iconst_3
+     283: invokevirtual #54                 // Method java/lang/String.substring:(I)Ljava/lang/String;
+     286: astore        4
+     288: aload_0
+     289: aconst_null
+     290: aload         4
+     292: invokestatic  #222                // Method com/example/fxproject/ext/DeviceWifi.quote:(Ljava/lang/String;)Ljava/lang/String;
+     295: aload         4
+     297: invokestatic  #222                // Method com/example/fxproject/ext/DeviceWifi.quote:(Ljava/lang/String;)Ljava/lang/String;
+     300: invokedynamic #223,  0            // InvokeDynamic #22:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+     305: invokestatic  #200                // Method shell:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+     308: astore        5
+     310: aload         5
+     312: ldc           #224                // String PCHANGER_OPTIONAL_COOKIE_ABSENT
+     314: invokevirtual #86                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     317: ifeq          334
+     320: aload_3
+     321: aload         4
+     323: invokedynamic #225,  0            // InvokeDynamic #23:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     328: invokestatic  #106                // Method line:(Lcom/example/fxproject/ext/RestoreFlow$Context;Ljava/lang/String;)V
+     331: ldc           #226                // String No such file or directory
+     333: areturn
+     334: aload         5
+     336: areturn
+     337: aload_0
+     338: aconst_null
+     339: aload_1
+     340: invokestatic  #200                // Method shell:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+     343: areturn
+
+  public static java.lang.String optionalUninstallScript(java.lang.String);
+    Code:
+       0: aload_0
+       1: invokevirtual #39                 // Method java/lang/String.trim:()Ljava/lang/String;
+       4: ldc           #227                // String \\s*&&\\s*
+       6: invokevirtual #228                // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+       9: astore_1
+      10: new           #229                // class java/lang/StringBuilder
+      13: dup
+      14: invokespecial #230                // Method java/lang/StringBuilder."<init>":()V
+      17: astore_2
+      18: aload_1
+      19: astore_3
+      20: aload_3
+      21: arraylength
+      22: istore        4
+      24: iconst_0
+      25: istore        5
+      27: iload         5
+      29: iload         4
+      31: if_icmpge     134
+      34: aload_3
+      35: iload         5
+      37: aaload
+      38: astore        6
+      40: ldc           #231                // String pm uninstall -k --user 0 (com\\.android\\.vending|com\\.google\\.android\\.gms|com\\.google\\.android\\.googlequicksearchbox)
+      42: invokestatic  #232                // Method java/util/regex/Pattern.compile:(Ljava/lang/String;)Ljava/util/regex/Pattern;
+      45: aload         6
+      47: invokevirtual #233                // Method java/util/regex/Pattern.matcher:(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
+      50: astore        7
+      52: aload         7
+      54: invokevirtual #234                // Method java/util/regex/Matcher.matches:()Z
+      57: ifne          62
+      60: aconst_null
+      61: areturn
+      62: aload         7
+      64: iconst_1
+      65: invokevirtual #235                // Method java/util/regex/Matcher.group:(I)Ljava/lang/String;
+      68: astore        8
+      70: aload_2
+      71: ldc           #236                // String pchanger_package_state=$(pm list packages --user 0
+      73: invokevirtual #237                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      76: aload         8
+      78: invokestatic  #222                // Method com/example/fxproject/ext/DeviceWifi.quote:(Ljava/lang/String;)Ljava/lang/String;
+      81: invokevirtual #237                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      84: ldc           #238                // String ) || exit $?;\n
+      86: invokevirtual #237                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      89: ldc           #239                // String case \"\n$pchanger_package_state\n\" in *\"\npackage:
+      91: invokevirtual #237                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      94: aload         8
+      96: invokevirtual #237                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      99: ldc           #240                // String \n\"*) pm uninstall -k --user 0
+     101: invokevirtual #237                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     104: aload         8
+     106: invokestatic  #222                // Method com/example/fxproject/ext/DeviceWifi.quote:(Ljava/lang/String;)Ljava/lang/String;
+     109: invokevirtual #237                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     112: ldc           #241                // String ;; *) echo PCHANGER_OPTIONAL_PACKAGE_ABSENT:
+     114: invokevirtual #237                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     117: aload         8
+     119: invokevirtual #237                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     122: ldc           #242                // String ;; esac;\n
+     124: invokevirtual #237                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     127: pop
+     128: iinc          5, 1
+     131: goto          27
+     134: aload_2
+     135: invokevirtual #243                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     138: areturn
+
+  public static void push(com.android.ddmlib.IDevice, java.lang.String, java.lang.String) throws java.lang.Exception;
+    Code:
+       0: getstatic     #2                  // Field current:Ljava/lang/ThreadLocal;
+       3: invokevirtual #3                  // Method java/lang/ThreadLocal.get:()Ljava/lang/Object;
+       6: checkcast     #89                 // class com/example/fxproject/ext/RestoreFlow$Context
+       9: astore_3
+      10: aload_3
+      11: aload_2
+      12: invokedynamic #244,  0            // InvokeDynamic #24:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      17: putfield      #30                 // Field com/example/fxproject/ext/RestoreFlow$Context.phase:Ljava/lang/String;
+      20: aload_1
+      21: iconst_0
+      22: anewarray     #8                  // class java/lang/String
+      25: invokestatic  #9                  // Method java/nio/file/Paths.get:(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;
+      28: astore        4
+      30: aload         4
+      32: iconst_0
+      33: anewarray     #45                 // class java/nio/file/LinkOption
+      36: invokestatic  #57                 // Method java/nio/file/Files.isRegularFile:(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+      39: ifeq          52
+      42: aload         4
+      44: invokestatic  #59                 // Method java/nio/file/Files.size:(Ljava/nio/file/Path;)J
+      47: lconst_0
+      48: lcmp
+      49: ifne          67
+      52: new           #22                 // class java/io/IOException
+      55: dup
+      56: aload         4
+      58: invokedynamic #245,  0            // InvokeDynamic #25:makeConcatWithConstants:(Ljava/nio/file/Path;)Ljava/lang/String;
+      63: invokespecial #42                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+      66: athrow
+      67: aload         4
+      69: invokestatic  #59                 // Method java/nio/file/Files.size:(Ljava/nio/file/Path;)J
+      72: lstore        5
+      74: aload_3
+      75: aload         4
+      77: lload         5
+      79: aload_0
+      80: invokeinterface #140,  1          // InterfaceMethod com/android/ddmlib/IDevice.getSerialNumber:()Ljava/lang/String;
+      85: invokedynamic #246,  0            // InvokeDynamic #26:makeConcatWithConstants:(Ljava/nio/file/Path;JLjava/lang/String;)Ljava/lang/String;
+      90: invokestatic  #106                // Method line:(Lcom/example/fxproject/ext/RestoreFlow$Context;Ljava/lang/String;)V
+      93: aload_2
+      94: bipush        47
+      96: invokevirtual #247                // Method java/lang/String.lastIndexOf:(I)I
+      99: istore        7
+     101: iload         7
+     103: ifgt          116
+     106: new           #22                 // class java/io/IOException
+     109: dup
+     110: ldc           #248                // String Đường dẫn nhận backup không hợp lệ.
+     112: invokespecial #42                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+     115: athrow
+     116: aload_0
+     117: aconst_null
+     118: aload_2
+     119: iconst_0
+     120: iload         7
+     122: invokevirtual #174                // Method java/lang/String.substring:(II)Ljava/lang/String;
+     125: invokestatic  #222                // Method com/example/fxproject/ext/DeviceWifi.quote:(Ljava/lang/String;)Ljava/lang/String;
+     128: invokedynamic #249,  0            // InvokeDynamic #27:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     133: invokestatic  #200                // Method shell:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+     136: pop
+     137: aload_3
+     138: aload_2
+     139: invokedynamic #244,  0            // InvokeDynamic #24:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     144: putfield      #30                 // Field com/example/fxproject/ext/RestoreFlow$Context.phase:Ljava/lang/String;
+     147: aload_0
+     148: aload         4
+     150: invokeinterface #122,  1          // InterfaceMethod java/nio/file/Path.toString:()Ljava/lang/String;
+     155: aload_2
+     156: invokeinterface #250,  3          // InterfaceMethod com/android/ddmlib/IDevice.pushFile:(Ljava/lang/String;Ljava/lang/String;)V
+     161: aload_2
+     162: invokestatic  #222                // Method com/example/fxproject/ext/DeviceWifi.quote:(Ljava/lang/String;)Ljava/lang/String;
+     165: aload_2
+     166: invokestatic  #222                // Method com/example/fxproject/ext/DeviceWifi.quote:(Ljava/lang/String;)Ljava/lang/String;
+     169: lload         5
+     171: invokedynamic #251,  0            // InvokeDynamic #28:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;J)Ljava/lang/String;
+     176: astore        8
+     178: aload_0
+     179: aconst_null
+     180: aload         8
+     182: invokestatic  #200                // Method shell:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+     185: pop
+     186: return
+
+  public static com.android.ddmlib.IDevice boot(java.lang.Object, java.lang.String) throws java.lang.Exception;
+    Code:
+       0: getstatic     #2                  // Field current:Ljava/lang/ThreadLocal;
+       3: invokevirtual #3                  // Method java/lang/ThreadLocal.get:()Ljava/lang/Object;
+       6: checkcast     #89                 // class com/example/fxproject/ext/RestoreFlow$Context
+       9: astore_2
+      10: aload_2
+      11: ldc           #252                // String wait-restored-android
+      13: putfield      #30                 // Field com/example/fxproject/ext/RestoreFlow$Context.phase:Ljava/lang/String;
+      16: aload_2
+      17: aload_1
+      18: aload_2
+      19: getfield      #98                 // Field com/example/fxproject/ext/RestoreFlow$Context.key:Ljava/lang/String;
+      22: invokedynamic #253,  0            // InvokeDynamic #29:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      27: invokestatic  #106                // Method line:(Lcom/example/fxproject/ext/RestoreFlow$Context;Ljava/lang/String;)V
+      30: invokestatic  #158                // Method java/lang/System.nanoTime:()J
+      33: getstatic     #131                // Field java/util/concurrent/TimeUnit.SECONDS:Ljava/util/concurrent/TimeUnit;
+      36: ldc2_w        #254                // long 240l
+      39: invokevirtual #161                // Method java/util/concurrent/TimeUnit.toNanos:(J)J
+      42: ladd
+      43: lstore_3
+      44: aconst_null
+      45: astore        5
+      47: ldc           #176                // String
+      49: astore        6
+      51: aconst_null
+      52: astore        7
+      54: invokestatic  #158                // Method java/lang/System.nanoTime:()J
+      57: lload_3
+      58: lcmp
+      59: ifge          230
+      62: aload_2
+      63: getfield      #98                 // Field com/example/fxproject/ext/RestoreFlow$Context.key:Ljava/lang/String;
+      66: invokestatic  #152                // Method mapped:(Ljava/lang/String;)Lcom/android/ddmlib/IDevice;
+      69: astore        8
+      71: new           #181                // class com/android/ddmlib/CollectingOutputReceiver
+      74: dup
+      75: invokespecial #182                // Method com/android/ddmlib/CollectingOutputReceiver."<init>":()V
+      78: astore        9
+      80: aload         8
+      82: ldc_w         #256                // String getprop sys.boot_completed
+      85: aload         9
+      87: sipush        15000
+      90: invokeinterface #185,  4          // InterfaceMethod com/android/ddmlib/IDevice.executeShellCommand:(Ljava/lang/String;Lcom/android/ddmlib/IShellOutputReceiver;I)V
+      95: aload         8
+      97: invokeinterface #140,  1          // InterfaceMethod com/android/ddmlib/IDevice.getSerialNumber:()Ljava/lang/String;
+     102: aload         9
+     104: invokevirtual #187                // Method com/android/ddmlib/CollectingOutputReceiver.getOutput:()Ljava/lang/String;
+     107: invokevirtual #39                 // Method java/lang/String.trim:()Ljava/lang/String;
+     110: invokedynamic #257,  0            // InvokeDynamic #30:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+     115: astore        10
+     117: aload         10
+     119: aload         6
+     121: invokevirtual #15                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     124: ifne          137
+     127: aload_2
+     128: aload         10
+     130: invokestatic  #106                // Method line:(Lcom/example/fxproject/ext/RestoreFlow$Context;Ljava/lang/String;)V
+     133: aload         10
+     135: astore        6
+     137: aload         9
+     139: invokevirtual #187                // Method com/android/ddmlib/CollectingOutputReceiver.getOutput:()Ljava/lang/String;
+     142: invokevirtual #39                 // Method java/lang/String.trim:()Ljava/lang/String;
+     145: ldc_w         #258                // String 1
+     148: invokevirtual #15                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     151: ifeq          161
+     154: aload         8
+     156: astore        7
+     158: goto          230
+     161: goto          221
+     164: astore        8
+     166: aload         8
+     168: astore        5
+     170: aload         8
+     172: invokevirtual #260                // Method java/lang/Exception.getMessage:()Ljava/lang/String;
+     175: ifnonnull     189
+     178: aload         8
+     180: invokevirtual #10                 // Method java/lang/Object.getClass:()Ljava/lang/Class;
+     183: invokevirtual #261                // Method java/lang/Class.getSimpleName:()Ljava/lang/String;
+     186: goto          194
+     189: aload         8
+     191: invokevirtual #260                // Method java/lang/Exception.getMessage:()Ljava/lang/String;
+     194: invokedynamic #262,  0            // InvokeDynamic #31:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     199: astore        9
+     201: aload         9
+     203: aload         6
+     205: invokevirtual #15                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     208: ifne          221
+     211: aload_2
+     212: aload         9
+     214: invokestatic  #106                // Method line:(Lcom/example/fxproject/ext/RestoreFlow$Context;Ljava/lang/String;)V
+     217: aload         9
+     219: astore        6
+     221: ldc2_w        #263                // long 2000l
+     224: invokestatic  #165                // Method java/lang/Thread.sleep:(J)V
+     227: goto          54
+     230: aload         7
+     232: ifnonnull     248
+     235: new           #22                 // class java/io/IOException
+     238: dup
+     239: ldc_w         #265                // String Backup đã được áp dụng nhưng chưa xác nhận Android khởi động/ADB trong 240 giây. Không chạy lại Restore tự động.
+     242: aload         5
+     244: invokespecial #25                 // Method java/io/IOException."<init>":(Ljava/lang/String;Ljava/lang/Throwable;)V
+     247: athrow
+     248: aload_2
+     249: ldc_w         #266                // String post-boot-setup
+     252: putfield      #30                 // Field com/example/fxproject/ext/RestoreFlow$Context.phase:Ljava/lang/String;
+     255: aload_2
+     256: aload         7
+     258: invokeinterface #140,  1          // InterfaceMethod com/android/ddmlib/IDevice.getSerialNumber:()Ljava/lang/String;
+     263: invokedynamic #267,  0            // InvokeDynamic #32:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     268: invokestatic  #106                // Method line:(Lcom/example/fxproject/ext/RestoreFlow$Context;Ljava/lang/String;)V
+     271: aload_0
+     272: ldc           #93                 // String anyValidIdentifierName
+     274: ldc_w         #268                // class com/android/ddmlib/IDevice
+     277: iconst_1
+     278: anewarray     #114                // class java/lang/Object
+     281: dup
+     282: iconst_0
+     283: aload         7
+     285: invokeinterface #140,  1          // InterfaceMethod com/android/ddmlib/IDevice.getSerialNumber:()Ljava/lang/String;
+     290: aastore
+     291: invokestatic  #115                // Method call:(Ljava/lang/Object;Ljava/lang/String;Ljava/lang/Class;[Ljava/lang/Object;)Ljava/lang/Object;
+     294: checkcast     #268                // class com/android/ddmlib/IDevice
+     297: astore        8
+     299: aload         8
+     301: ifnonnull     315
+     304: new           #22                 // class java/io/IOException
+     307: dup
+     308: ldc_w         #269                // String Máy ngắt ADB trong bước hoàn tất sau boot.
+     311: invokespecial #42                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+     314: athrow
+     315: aload_2
+     316: getfield      #270                // Field com/example/fxproject/ext/RestoreFlow$Context.pendingBackup:Ljava/lang/Object;
+     319: ifnull        339
+     322: aload_2
+     323: getfield      #270                // Field com/example/fxproject/ext/RestoreFlow$Context.pendingBackup:Ljava/lang/Object;
+     326: ldc           #93                 // String anyValidIdentifierName
+     328: getstatic     #271                // Field java/lang/Void.TYPE:Ljava/lang/Class;
+     331: iconst_0
+     332: anewarray     #114                // class java/lang/Object
+     335: invokestatic  #115                // Method call:(Ljava/lang/Object;Ljava/lang/String;Ljava/lang/Class;[Ljava/lang/Object;)Ljava/lang/Object;
+     338: pop
+     339: aload_2
+     340: iconst_1
+     341: putfield      #272                // Field com/example/fxproject/ext/RestoreFlow$Context.completed:Z
+     344: aload_2
+     345: ldc_w         #273                // String android-ready
+     348: putfield      #30                 // Field com/example/fxproject/ext/RestoreFlow$Context.phase:Ljava/lang/String;
+     351: aload_2
+     352: aload         8
+     354: invokeinterface #140,  1          // InterfaceMethod com/android/ddmlib/IDevice.getSerialNumber:()Ljava/lang/String;
+     359: invokedynamic #274,  0            // InvokeDynamic #33:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     364: invokestatic  #106                // Method line:(Lcom/example/fxproject/ext/RestoreFlow$Context;Ljava/lang/String;)V
+     367: aload         8
+     369: areturn
+    Exception table:
+       from    to  target type
+          62   158   164   Class java/lang/Exception
+
+  public static java.lang.String errorMessage(java.lang.Throwable);
+    Code:
+       0: aload_0
+       1: invokestatic  #275                // Method fail:(Ljava/lang/Throwable;)V
+       4: aload_0
+       5: invokevirtual #276                // Method java/lang/Throwable.getMessage:()Ljava/lang/String;
+       8: ifnonnull     21
+      11: aload_0
+      12: invokevirtual #10                 // Method java/lang/Object.getClass:()Ljava/lang/Class;
+      15: invokevirtual #261                // Method java/lang/Class.getSimpleName:()Ljava/lang/String;
+      18: goto          25
+      21: aload_0
+      22: invokevirtual #276                // Method java/lang/Throwable.getMessage:()Ljava/lang/String;
+      25: areturn
+
+  public static void legacyLog(java.lang.String);
+    Code:
+       0: getstatic     #2                  // Field current:Ljava/lang/ThreadLocal;
+       3: invokevirtual #3                  // Method java/lang/ThreadLocal.get:()Ljava/lang/Object;
+       6: checkcast     #89                 // class com/example/fxproject/ext/RestoreFlow$Context
+       9: aload_0
+      10: invokedynamic #277,  0            // InvokeDynamic #34:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      15: invokestatic  #106                // Method line:(Lcom/example/fxproject/ext/RestoreFlow$Context;Ljava/lang/String;)V
+      18: return
+
+  public static void deferBackupSuccess(java.lang.Object);
+    Code:
+       0: getstatic     #2                  // Field current:Ljava/lang/ThreadLocal;
+       3: invokevirtual #3                  // Method java/lang/ThreadLocal.get:()Ljava/lang/Object;
+       6: checkcast     #89                 // class com/example/fxproject/ext/RestoreFlow$Context
+       9: aload_0
+      10: putfield      #270                // Field com/example/fxproject/ext/RestoreFlow$Context.pendingBackup:Ljava/lang/Object;
+      13: return
+
+  public static void fail(java.lang.Throwable);
+    Code:
+       0: getstatic     #2                  // Field current:Ljava/lang/ThreadLocal;
+       3: invokevirtual #3                  // Method java/lang/ThreadLocal.get:()Ljava/lang/Object;
+       6: checkcast     #89                 // class com/example/fxproject/ext/RestoreFlow$Context
+       9: astore_1
+      10: aload_1
+      11: ifnonnull     15
+      14: return
+      15: new           #278                // class java/io/StringWriter
+      18: dup
+      19: invokespecial #279                // Method java/io/StringWriter."<init>":()V
+      22: astore_2
+      23: aload_0
+      24: new           #280                // class java/io/PrintWriter
+      27: dup
+      28: aload_2
+      29: invokespecial #281                // Method java/io/PrintWriter."<init>":(Ljava/io/Writer;)V
+      32: invokevirtual #282                // Method java/lang/Throwable.printStackTrace:(Ljava/io/PrintWriter;)V
+      35: aload_1
+      36: getfield      #283                // Field com/example/fxproject/ext/RestoreFlow$Context.firstFailure:Ljava/lang/Throwable;
+      39: ifnull        53
+      42: aload_1
+      43: aload_2
+      44: invokedynamic #284,  0            // InvokeDynamic #35:makeConcatWithConstants:(Ljava/io/StringWriter;)Ljava/lang/String;
+      49: invokestatic  #106                // Method line:(Lcom/example/fxproject/ext/RestoreFlow$Context;Ljava/lang/String;)V
+      52: return
+      53: aload_1
+      54: aload_0
+      55: putfield      #283                // Field com/example/fxproject/ext/RestoreFlow$Context.firstFailure:Ljava/lang/Throwable;
+      58: aload_1
+      59: iconst_1
+      60: putfield      #285                // Field com/example/fxproject/ext/RestoreFlow$Context.failed:Z
+      63: aload_1
+      64: aload_2
+      65: invokedynamic #286,  0            // InvokeDynamic #36:makeConcatWithConstants:(Ljava/io/StringWriter;)Ljava/lang/String;
+      70: invokestatic  #106                // Method line:(Lcom/example/fxproject/ext/RestoreFlow$Context;Ljava/lang/String;)V
+      73: aload_0
+      74: invokevirtual #276                // Method java/lang/Throwable.getMessage:()Ljava/lang/String;
+      77: ifnonnull     90
+      80: aload_0
+      81: invokevirtual #10                 // Method java/lang/Object.getClass:()Ljava/lang/Class;
+      84: invokevirtual #261                // Method java/lang/Class.getSimpleName:()Ljava/lang/String;
+      87: goto          94
+      90: aload_0
+      91: invokevirtual #276                // Method java/lang/Throwable.getMessage:()Ljava/lang/String;
+      94: astore_3
+      95: aload_1
+      96: aload_1
+      97: getfield      #30                 // Field com/example/fxproject/ext/RestoreFlow$Context.phase:Ljava/lang/String;
+     100: aload_3
+     101: aload_1
+     102: getfield      #28                 // Field com/example/fxproject/ext/RestoreFlow$Context.log:Ljava/nio/file/Path;
+     105: invokedynamic #287,  0            // InvokeDynamic #37:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;Ljava/nio/file/Path;)Ljava/lang/String;
+     110: invokestatic  #288                // Method status:(Lcom/example/fxproject/ext/RestoreFlow$Context;Ljava/lang/String;)V
+     113: return
+
+  public static void end();
+    Code:
+       0: getstatic     #2                  // Field current:Ljava/lang/ThreadLocal;
+       3: invokevirtual #3                  // Method java/lang/ThreadLocal.get:()Ljava/lang/Object;
+       6: checkcast     #89                 // class com/example/fxproject/ext/RestoreFlow$Context
+       9: astore_0
+      10: aload_0
+      11: ifnonnull     15
+      14: return
+      15: aload_0
+      16: getfield      #285                // Field com/example/fxproject/ext/RestoreFlow$Context.failed:Z
+      19: ifne          41
+      22: aload_0
+      23: getfield      #272                // Field com/example/fxproject/ext/RestoreFlow$Context.completed:Z
+      26: ifne          41
+      29: aload_0
+      30: iconst_1
+      31: putfield      #285                // Field com/example/fxproject/ext/RestoreFlow$Context.failed:Z
+      34: aload_0
+      35: ldc_w         #289                // String STOP: original flow returned before verified Android boot
+      38: invokestatic  #106                // Method line:(Lcom/example/fxproject/ext/RestoreFlow$Context;Ljava/lang/String;)V
+      41: aload_0
+      42: aload_0
+      43: getfield      #285                // Field com/example/fxproject/ext/RestoreFlow$Context.failed:Z
+      46: ifeq          55
+      49: ldc_w         #290                // String END FAILED; no automatic replay
+      52: goto          58
+      55: ldc_w         #291                // String END SUCCESS
+      58: invokestatic  #106                // Method line:(Lcom/example/fxproject/ext/RestoreFlow$Context;Ljava/lang/String;)V
+      61: aload_0
+      62: getfield      #109                // Field com/example/fxproject/ext/RestoreFlow$Context.locked:Z
+      65: ifeq          90
+      68: getstatic     #107                // Field running:Ljava/util/Set;
+      71: aload_0
+      72: getfield      #98                 // Field com/example/fxproject/ext/RestoreFlow$Context.key:Ljava/lang/String;
+      75: invokeinterface #292,  2          // InterfaceMethod java/util/Set.remove:(Ljava/lang/Object;)Z
+      80: pop
+      81: aload_0
+      82: invokedynamic #293,  0            // InvokeDynamic #38:run:(Lcom/example/fxproject/ext/RestoreFlow$Context;)Ljava/lang/Runnable;
+      87: invokestatic  #38                 // Method javafx/application/Platform.runLater:(Ljava/lang/Runnable;)V
+      90: getstatic     #2                  // Field current:Ljava/lang/ThreadLocal;
+      93: invokevirtual #294                // Method java/lang/ThreadLocal.remove:()V
+      96: return
+
+  public static void abort(java.lang.Throwable);
+    Code:
+       0: getstatic     #2                  // Field current:Ljava/lang/ThreadLocal;
+       3: invokevirtual #3                  // Method java/lang/ThreadLocal.get:()Ljava/lang/Object;
+       6: checkcast     #89                 // class com/example/fxproject/ext/RestoreFlow$Context
+       9: astore_1
+      10: aload_0
+      11: invokestatic  #275                // Method fail:(Ljava/lang/Throwable;)V
+      14: aload_1
+      15: ifnull        80
+      18: aload_1
+      19: getfield      #109                // Field com/example/fxproject/ext/RestoreFlow$Context.locked:Z
+      22: ifeq          80
+      25: aload_1
+      26: getfield      #36                 // Field com/example/fxproject/ext/RestoreFlow$Context.ui:Ljava/lang/Object;
+      29: ifnull        80
+      32: aload_1
+      33: getfield      #36                 // Field com/example/fxproject/ext/RestoreFlow$Context.ui:Ljava/lang/Object;
+      36: ldc           #93                 // String anyValidIdentifierName
+      38: getstatic     #271                // Field java/lang/Void.TYPE:Ljava/lang/Class;
+      41: iconst_2
+      42: anewarray     #114                // class java/lang/Object
+      45: dup
+      46: iconst_0
+      47: aload_1
+      48: getfield      #96                 // Field com/example/fxproject/ext/RestoreFlow$Context.record:Ljava/lang/Object;
+      51: aastore
+      52: dup
+      53: iconst_1
+      54: new           #181                // class com/android/ddmlib/CollectingOutputReceiver
+      57: dup
+      58: invokespecial #182                // Method com/android/ddmlib/CollectingOutputReceiver."<init>":()V
+      61: aastore
+      62: invokestatic  #115                // Method call:(Ljava/lang/Object;Ljava/lang/String;Ljava/lang/Class;[Ljava/lang/Object;)Ljava/lang/Object;
+      65: pop
+      66: goto          80
+      69: astore_2
+      70: aload_1
+      71: aload_2
+      72: invokedynamic #295,  0            // InvokeDynamic #39:makeConcatWithConstants:(Ljava/lang/Exception;)Ljava/lang/String;
+      77: invokestatic  #106                // Method line:(Lcom/example/fxproject/ext/RestoreFlow$Context;Ljava/lang/String;)V
+      80: invokestatic  #296                // Method end:()V
+      83: return
+    Exception table:
+       from    to  target type
+          32    66    69   Class java/lang/Exception
+
+  private static void lambda$end$4(com.example.fxproject.ext.RestoreFlow$Context);
+    Code:
+       0: aload_0
+       1: getfield      #36                 // Field com/example/fxproject/ext/RestoreFlow$Context.ui:Ljava/lang/Object;
+       4: ldc_w         #297                // String H
+       7: invokestatic  #94                 // Method field:(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+      10: checkcast     #298                // class javafx/scene/Node
+      13: iconst_0
+      14: invokevirtual #299                // Method javafx/scene/Node.setDisable:(Z)V
+      17: goto          21
+      20: astore_1
+      21: return
+    Exception table:
+       from    to  target type
+           0    17    20   Class java/lang/Exception
+
+  private static void lambda$begin$3(com.example.fxproject.ext.RestoreFlow$Context);
+    Code:
+       0: aload_0
+       1: getfield      #36                 // Field com/example/fxproject/ext/RestoreFlow$Context.ui:Ljava/lang/Object;
+       4: ldc_w         #297                // String H
+       7: invokestatic  #94                 // Method field:(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+      10: checkcast     #298                // class javafx/scene/Node
+      13: iconst_1
+      14: invokevirtual #299                // Method javafx/scene/Node.setDisable:(Z)V
+      17: goto          21
+      20: astore_1
+      21: return
+    Exception table:
+       from    to  target type
+           0    17    20   Class java/lang/Exception
+
+  private static void lambda$begin$2(java.lang.Object, com.example.fxproject.ext.RestoreFlow$Context, java.util.concurrent.CompletableFuture);
+    Code:
+       0: aload_0
+       1: checkcast     #124                // class javafx/beans/property/ObjectProperty
+       4: aload_1
+       5: getfield      #120                // Field com/example/fxproject/ext/RestoreFlow$Context.folder:Ljava/nio/file/Path;
+       8: invokevirtual #300                // Method javafx/beans/property/ObjectProperty.set:(Ljava/lang/Object;)V
+      11: aload_2
+      12: aconst_null
+      13: invokevirtual #301                // Method java/util/concurrent/CompletableFuture.complete:(Ljava/lang/Object;)Z
+      16: pop
+      17: goto          27
+      20: astore_3
+      21: aload_2
+      22: aload_3
+      23: invokevirtual #302                // Method java/util/concurrent/CompletableFuture.completeExceptionally:(Ljava/lang/Throwable;)Z
+      26: pop
+      27: return
+    Exception table:
+       from    to  target type
+           0    17    20   Class java/lang/Throwable
+
+  private static void lambda$status$1(com.example.fxproject.ext.RestoreFlow$Context, java.lang.String);
+    Code:
+       0: aload_0
+       1: getfield      #36                 // Field com/example/fxproject/ext/RestoreFlow$Context.ui:Ljava/lang/Object;
+       4: invokevirtual #10                 // Method java/lang/Object.getClass:()Ljava/lang/Class;
+       7: ldc           #93                 // String anyValidIdentifierName
+       9: iconst_2
+      10: anewarray     #303                // class java/lang/Class
+      13: dup
+      14: iconst_0
+      15: getstatic     #304                // Field java/lang/Boolean.TYPE:Ljava/lang/Class;
+      18: aastore
+      19: dup
+      20: iconst_1
+      21: ldc           #8                  // class java/lang/String
+      23: aastore
+      24: invokevirtual #305                // Method java/lang/Class.getMethod:(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+      27: aload_0
+      28: getfield      #36                 // Field com/example/fxproject/ext/RestoreFlow$Context.ui:Ljava/lang/Object;
+      31: iconst_2
+      32: anewarray     #114                // class java/lang/Object
+      35: dup
+      36: iconst_0
+      37: iconst_1
+      38: invokestatic  #306                // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      41: aastore
+      42: dup
+      43: iconst_1
+      44: aload_1
+      45: aastore
+      46: invokevirtual #20                 // Method java/lang/reflect/Method.invoke:(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+      49: pop
+      50: goto          54
+      53: astore_2
+      54: return
+    Exception table:
+       from    to  target type
+           0    50    53   Class java/lang/Exception
+
+  private static com.android.ddmlib.IDevice[] lambda$static$0();
+    Code:
+       0: invokestatic  #307                // Method com/android/ddmlib/AndroidDebugBridge.getBridge:()Lcom/android/ddmlib/AndroidDebugBridge;
+       3: astore_0
+       4: aload_0
+       5: ifnonnull     15
+       8: iconst_0
+       9: anewarray     #268                // class com/android/ddmlib/IDevice
+      12: goto          19
+      15: aload_0
+      16: invokevirtual #308                // Method com/android/ddmlib/AndroidDebugBridge.getDevices:()[Lcom/android/ddmlib/IDevice;
+      19: areturn
+
+  static {};
+    Code:
+       0: new           #309                // class java/lang/ThreadLocal
+       3: dup
+       4: invokespecial #310                // Method java/lang/ThreadLocal."<init>":()V
+       7: putstatic     #2                  // Field current:Ljava/lang/ThreadLocal;
+      10: invokestatic  #311                // Method java/util/concurrent/ConcurrentHashMap.newKeySet:()Ljava/util/concurrent/ConcurrentHashMap$KeySetView;
+      13: putstatic     #107                // Field running:Ljava/util/Set;
+      16: invokedynamic #312,  0            // InvokeDynamic #40:currentAdb:()Lcom/example/fxproject/ext/AdbWifiConnection$KeyResolver;
+      21: putstatic     #135                // Field resolver:Lcom/example/fxproject/ext/AdbWifiConnection$KeyResolver;
+      24: invokedynamic #313,  0            // InvokeDynamic #41:get:()Ljava/util/function/Supplier;
+      29: putstatic     #137                // Field transports:Ljava/util/function/Supplier;
+      32: return
+}

@@ -1,0 +1,4 @@
+Compiled from "AdbWifiConnection.java"
+public interface com.example.fxproject.ext.AdbWifiConnection$KeyResolver {
+  public abstract java.lang.String currentAdb(java.lang.String) throws java.lang.Exception;
+}

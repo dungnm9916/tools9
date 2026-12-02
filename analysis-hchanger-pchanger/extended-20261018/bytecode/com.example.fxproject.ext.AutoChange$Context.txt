@@ -1,0 +1,23 @@
+Compiled from "AutoChange.java"
+final class com.example.fxproject.ext.AutoChange$Context {
+  final java.lang.Object selected;
+
+  final java.util.Map<java.lang.String, java.lang.String> original;
+
+  final java.util.Properties profile;
+
+  com.example.fxproject.ext.AutoChange$Context(java.lang.Object, java.util.Map<java.lang.String, java.lang.String>, java.util.Properties);
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: aload_1
+       6: putfield      #2                  // Field selected:Ljava/lang/Object;
+       9: aload_0
+      10: aload_2
+      11: putfield      #3                  // Field original:Ljava/util/Map;
+      14: aload_0
+      15: aload_3
+      16: putfield      #4                  // Field profile:Ljava/util/Properties;
+      19: return
+}

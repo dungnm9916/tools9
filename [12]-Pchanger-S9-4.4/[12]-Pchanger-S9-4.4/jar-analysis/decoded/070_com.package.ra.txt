@@ -1,0 +1,296 @@
+Compiled from "nb"
+public class com.package.ra {
+  public static final int e = 16;
+
+  public java.lang.String d;
+
+  public static final char[] b;
+
+  public java.lang.String A;
+
+  public java.lang.String C;
+
+  public static java.lang.String m;
+
+  public static java.lang.String anyValidIdentifierName;
+
+  public java.lang.String anyValidIdentifierName();
+    Code:
+       0: aload_0
+       1: getfield      #19                 // Field d:Ljava/lang/String;
+       4: areturn
+
+  public static {};
+    Code:
+       0: ldc           #25                 // DECODED "0123456789ABCDEF"
+       2: invokestatic  #30                 // Method com/package/a.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       5: invokevirtual #36                 // Method java/lang/String.toCharArray:()[C
+       8: putstatic     #38                 // Field b:[C
+      11: ldc           #40                 // DECODED "TrOng<3Uyen29798"
+      13: invokestatic  #43                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      16: invokestatic  #49                 // Method com/package/Ha.L:(Ljava/lang/String;)Ljava/lang/String;
+      19: putstatic     #51                 // Field anyValidIdentifierName:Ljava/lang/String;
+      22: ldc           #53                 // DECODED "TrOng<3Uyen<>213"
+      24: invokestatic  #30                 // Method com/package/a.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      27: invokestatic  #49                 // Method com/package/Ha.L:(Ljava/lang/String;)Ljava/lang/String;
+      30: putstatic     #55                 // Field m:Ljava/lang/String;
+      33: return
+
+  public com.package.ra(java.lang.String, java.lang.String, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_3
+       2: astore_0
+       3: astore_3
+       4: aload_0
+       5: aload_3
+       6: dup_x1
+       7: aload_2
+       8: aload_1
+       9: aload_3
+      10: dup_x1
+      11: invokespecial #60                 // Method java/lang/Object."<init>":()V
+      14: putfield      #62                 // Field C:Ljava/lang/String;
+      17: putfield      #19                 // Field d:Ljava/lang/String;
+      20: putfield      #64                 // Field A:Ljava/lang/String;
+      23: return
+
+  public static boolean anyValidIdentifierName(java.lang.String);
+    Code:
+       0: aload_0
+       1: invokevirtual #72                 // Method java/lang/String.length:()I
+       4: bipush        57
+       6: bipush        86
+       8: iand
+       9: iconst_1
+      10: dup
+      11: pop2
+      12: if_icmpeq     52
+      15: aload_0
+      16: invokevirtual #72                 // Method java/lang/String.length:()I
+      19: bipush        90
+      21: bipush        61
+      23: iand
+      24: iconst_1
+      25: dup
+      26: pop2
+      27: if_icmpeq     52
+      30: aload_0
+      31: invokevirtual #72                 // Method java/lang/String.length:()I
+      34: bipush        45
+      36: bipush        114
+      38: iand
+      39: iconst_1
+      40: dup
+      41: pop2
+      42: if_icmpeq     52
+      45: iconst_5
+      46: iconst_2
+      47: ishr
+      48: dup
+      49: dup
+      50: pop2
+      51: ireturn
+      52: iconst_0
+      53: iconst_1
+      54: dup
+      55: pop2
+      56: ireturn
+
+  public static com.package.ra anyValidIdentifierName(java.lang.String, java.lang.String);
+    Code:
+       0: aload_0
+       1: astore_2
+       2: aload_1
+       3: invokestatic  #77                 // Method anyValidIdentifierName:(Ljava/lang/String;)Z
+       6: ifeq          22
+       9: new           #79                 // class java/lang/Exception
+      12: dup
+      13: ldc           #81                 // DECODED "Secret key's length must be 128, 192 or 256 bits"
+      15: invokestatic  #43                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      18: invokespecial #84                 // Method java/lang/Exception."<init>":(Ljava/lang/String;)V
+      21: athrow
+      22: aload_2
+      23: invokestatic  #90                 // Method org/apache/commons/codec/binary/Base64.decodeBase64:(Ljava/lang/String;)[B
+      26: astore_0
+      27: new           #92                 // class javax/crypto/spec/IvParameterSpec
+      30: dup
+      31: aload_0
+      32: iconst_3
+      33: iconst_4
+      34: iand
+      35: iconst_1
+      36: dup
+      37: pop2
+      38: bipush        94
+      40: bipush        49
+      42: iand
+      43: iconst_1
+      44: dup
+      45: pop2
+      46: invokespecial #95                 // Method javax/crypto/spec/IvParameterSpec."<init>":([BII)V
+      49: astore_3
+      50: new           #97                 // class javax/crypto/spec/SecretKeySpec
+      53: dup
+      54: aload_1
+      55: getstatic     #103                // Field java/nio/charset/StandardCharsets.UTF_8:Ljava/nio/charset/Charset;
+      58: invokevirtual #107                // Method java/lang/String.getBytes:(Ljava/nio/charset/Charset;)[B
+      61: ldc           #109                // DECODED "AES"
+      63: invokestatic  #30                 // Method com/package/a.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      66: invokespecial #112                // Method javax/crypto/spec/SecretKeySpec."<init>":([BLjava/lang/String;)V
+      69: astore_1
+      70: ldc           #114                // DECODED "AES/CBC/PKCS5Padding"
+      72: invokestatic  #43                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      75: invokestatic  #120                // Method javax/crypto/Cipher.getInstance:(Ljava/lang/String;)Ljavax/crypto/Cipher;
+      78: dup
+      79: astore        4
+      81: iconst_5
+      82: iconst_1
+      83: ishr
+      84: iconst_1
+      85: dup
+      86: pop2
+      87: aload_1
+      88: aload_3
+      89: invokevirtual #124                // Method javax/crypto/Cipher.init:(ILjava/security/Key;Ljava/security/spec/AlgorithmParameterSpec;)V
+      92: new           #32                 // class java/lang/String
+      95: dup
+      96: aload         4
+      98: bipush        94
+     100: bipush        49
+     102: iand
+     103: iconst_1
+     104: dup
+     105: pop2
+     106: aload_0
+     107: dup_x1
+     108: arraylength
+     109: bipush        88
+     111: bipush        55
+     113: iand
+     114: iconst_1
+     115: dup
+     116: pop2
+     117: isub
+     118: invokevirtual #128                // Method javax/crypto/Cipher.doFinal:([BII)[B
+     121: invokespecial #131                // Method java/lang/String."<init>":([B)V
+     124: astore_1
+     125: new           #2                  // class com/package/ra
+     128: dup
+     129: aload_3
+     130: invokevirtual #135                // Method javax/crypto/spec/IvParameterSpec.getIV:()[B
+     133: invokestatic  #138                // Method anyValidIdentifierName:([B)Ljava/lang/String;
+     136: aload_1
+     137: aconst_null
+     138: invokespecial #140                // Method "<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+     141: areturn
+     142: astore_0
+     143: aload_0
+     144: invokevirtual #143                // Method java/lang/Throwable.printStackTrace:()V
+     147: new           #2                  // class com/package/ra
+     150: dup
+     151: aconst_null
+     152: dup
+     153: aload_0
+     154: invokevirtual #146                // Method java/lang/Throwable.getMessage:()Ljava/lang/String;
+     157: invokespecial #140                // Method "<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+     160: areturn
+    Exception table:
+       from    to  target type
+           2   141   142   Class java/lang/Throwable
+
+  public static java.lang.String anyValidIdentifierName(byte[]);
+    Code:
+       0: aload_0
+       1: astore_2
+       2: aload_2
+       3: arraylength
+       4: iconst_1
+       5: iconst_3
+       6: ixor
+       7: iconst_1
+       8: dup
+       9: pop2
+      10: imul
+      11: newarray       char
+      13: iconst_1
+      14: dup
+      15: pop2
+      16: astore_1
+      17: iconst_5
+      18: iconst_3
+      19: ishr
+      20: iconst_1
+      21: dup
+      22: pop2
+      23: dup
+      24: istore_0
+      25: aload_2
+      26: arraylength
+      27: if_icmpge     105
+      30: aload_2
+      31: iload_0
+      32: baload
+      33: sipush        9215
+      36: sipush        23807
+      39: iand
+      40: iconst_1
+      41: dup
+      42: pop2
+      43: iand
+      44: istore_3
+      45: iload_0
+      46: aload_1
+      47: dup_x1
+      48: iload_0
+      49: iconst_5
+      50: iconst_1
+      51: ishr
+      52: iconst_1
+      53: dup
+      54: pop2
+      55: imul
+      56: getstatic     #38                 // Field b:[C
+      59: iload_3
+      60: bipush        -4
+      62: ineg
+      63: iconst_1
+      64: dup
+      65: pop2
+      66: iushr
+      67: caload
+      68: castore
+      69: iconst_1
+      70: iconst_3
+      71: ixor
+      72: iconst_1
+      73: dup
+      74: pop2
+      75: imul
+      76: iconst_3
+      77: iconst_1
+      78: ishr
+      79: dup
+      80: dup
+      81: pop2
+      82: iadd
+      83: getstatic     #38                 // Field b:[C
+      86: iload_3
+      87: bipush        95
+      89: bipush        47
+      91: iand
+      92: iconst_1
+      93: dup
+      94: pop2
+      95: iand
+      96: caload
+      97: iinc          0, 1
+     100: castore
+     101: iload_0
+     102: goto          25
+     105: new           #32                 // class java/lang/String
+     108: dup
+     109: aload_1
+     110: invokespecial #149                // Method java/lang/String."<init>":([C)V
+     113: areturn
+}

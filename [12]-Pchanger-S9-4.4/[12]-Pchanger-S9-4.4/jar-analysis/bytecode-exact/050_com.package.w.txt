@@ -1,0 +1,355 @@
+Compiled from "d"
+public class com.package.w {
+  public com.package.t d;
+
+  public javafx.scene.Parent b;
+
+  public java.util.Map A;
+
+  public javafx.scene.Parent C;
+
+  public javafx.scene.layout.StackPane m;
+
+  public com.package.y anyValidIdentifierName;
+
+  public void c();
+    Code:
+       0: aload_0
+       1: getfield      #19                 // Field C:Ljavafx/scene/Parent;
+       4: ifnull        33
+       7: aload_0
+       8: dup
+       9: getfield      #19                 // Field C:Ljavafx/scene/Parent;
+      12: iconst_3
+      13: iconst_5
+      14: iand
+      15: dup
+      16: dup
+      17: pop2
+      18: invokevirtual #25                 // Method javafx/scene/Parent.setVisible:(Z)V
+      21: getfield      #19                 // Field C:Ljavafx/scene/Parent;
+      24: iconst_3
+      25: iconst_5
+      26: iand
+      27: dup
+      28: dup
+      29: pop2
+      30: invokevirtual #28                 // Method javafx/scene/Parent.setManaged:(Z)V
+      33: aload_0
+      34: getfield      #30                 // Field b:Ljavafx/scene/Parent;
+      37: ifnull        66
+      40: aload_0
+      41: dup
+      42: getfield      #30                 // Field b:Ljavafx/scene/Parent;
+      45: iconst_5
+      46: iconst_3
+      47: ishr
+      48: iconst_1
+      49: dup
+      50: pop2
+      51: invokevirtual #25                 // Method javafx/scene/Parent.setVisible:(Z)V
+      54: getfield      #30                 // Field b:Ljavafx/scene/Parent;
+      57: iconst_2
+      58: iconst_5
+      59: iand
+      60: iconst_1
+      61: dup
+      62: pop2
+      63: invokevirtual #28                 // Method javafx/scene/Parent.setManaged:(Z)V
+      66: return
+
+  public javafx.scene.Node D();
+    Code:
+       0: aload_0
+       1: invokevirtual #36                 // Method anyValidIdentifierName:()Ljavafx/scene/Node;
+       4: areturn
+
+  public com.package.w();
+    Code:
+       0: aload_0
+       1: invokespecial #39                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public void L();
+    Code:
+       0: aload_0
+       1: getfield      #30                 // Field b:Ljavafx/scene/Parent;
+       4: ifnull        33
+       7: aload_0
+       8: dup
+       9: getfield      #30                 // Field b:Ljavafx/scene/Parent;
+      12: iconst_4
+      13: iconst_5
+      14: ixor
+      15: dup
+      16: dup
+      17: pop2
+      18: invokevirtual #25                 // Method javafx/scene/Parent.setVisible:(Z)V
+      21: getfield      #30                 // Field b:Ljavafx/scene/Parent;
+      24: iconst_3
+      25: iconst_1
+      26: ishr
+      27: dup
+      28: dup
+      29: pop2
+      30: invokevirtual #28                 // Method javafx/scene/Parent.setManaged:(Z)V
+      33: aload_0
+      34: getfield      #19                 // Field C:Ljavafx/scene/Parent;
+      37: ifnull        66
+      40: aload_0
+      41: dup
+      42: getfield      #19                 // Field C:Ljavafx/scene/Parent;
+      45: iconst_3
+      46: iconst_2
+      47: ishr
+      48: iconst_1
+      49: dup
+      50: pop2
+      51: invokevirtual #25                 // Method javafx/scene/Parent.setVisible:(Z)V
+      54: getfield      #19                 // Field C:Ljavafx/scene/Parent;
+      57: iconst_5
+      58: iconst_3
+      59: ishr
+      60: iconst_1
+      61: dup
+      62: pop2
+      63: invokevirtual #28                 // Method javafx/scene/Parent.setManaged:(Z)V
+      66: return
+
+  public static void anyValidIdentifierName(java.lang.Integer, javafx.scene.Node);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: return
+
+  public javafx.scene.Node anyValidIdentifierName();
+    Code:
+       0: aload_0
+       1: invokedynamic #58,  0             // InvokeDynamic #0:run:(Lcom/package/w;)Ljava/lang/Runnable;
+       6: invokestatic  #64                 // Method javafx/application/Platform.runLater:(Ljava/lang/Runnable;)V
+       9: aload_0
+      10: getfield      #66                 // Field m:Ljavafx/scene/layout/StackPane;
+      13: areturn
+
+  public java.lang.Object anyValidIdentifierName(java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: aload_1
+       5: getfield      #69                 // Field A:Ljava/util/Map;
+       8: aload_0
+       9: invokeinterface #75,  2           // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      14: areturn
+
+  public void D();
+    Code:
+       0: aload_0
+       1: getfield      #80                 // Field anyValidIdentifierName:Lcom/package/y;
+       4: ifnull        22
+       7: aload_0
+       8: getfield      #80                 // Field anyValidIdentifierName:Lcom/package/y;
+      11: iconst_3
+      12: iconst_5
+      13: iand
+      14: dup
+      15: dup
+      16: pop2
+      17: invokevirtual #84                 // Method com/package/y.anyValidIdentifierName:(Z)V
+      20: return
+      21: pop
+      22: return
+    Exception table:
+       from    to  target type
+           7    20    21   Class java/lang/Throwable
+
+  public void anyValidIdentifierName();
+    Code:
+       0: aload_0
+       1: astore_2
+       2: aload_2
+       3: dup
+       4: ldc           #88                 // String }GShxB~wm
+       6: invokestatic  #93                 // Method com/package/h.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       9: invokevirtual #95                 // Method anyValidIdentifierName:(Ljava/lang/String;)Ljava/lang/Object;
+      12: checkcast     #97                 // class javafx/scene/layout/StackPane
+      15: putfield      #66                 // Field m:Ljavafx/scene/layout/StackPane;
+      18: ldc           #2                  // class com/package/w
+      20: ldc           #99                 // String SIX\fA]\u0000O\u001aQ\fS`\u007f\u0000^\u0007L\u001aC\u001e_\u007f`\u0005F\u0010\u0005\u001eU\bV4C\t@\u0013C2E.E>r\f\u0000\u0012Z\u0011F
+      22: invokestatic  #102                // Method com/package/a.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      25: invokevirtual #108                // Method java/lang/Class.getResource:(Ljava/lang/String;)Ljava/net/URL;
+      28: astore_1
+      29: new           #110                // class javafx/fxml/FXMLLoader
+      32: dup
+      33: aload_1
+      34: invokespecial #113                // Method javafx/fxml/FXMLLoader."<init>":(Ljava/net/URL;)V
+      37: dup
+      38: astore_0
+      39: dup
+      40: aload_2
+      41: dup_x2
+      42: new           #115                // class com/package/t
+      45: aload_2
+      46: dup
+      47: pop2
+      48: dup
+      49: invokespecial #116                // Method com/package/t."<init>":()V
+      52: putfield      #118                // Field d:Lcom/package/t;
+      55: aload_2
+      56: getfield      #118                // Field d:Lcom/package/t;
+      59: invokevirtual #122                // Method javafx/fxml/FXMLLoader.setController:(Ljava/lang/Object;)V
+      62: invokevirtual #126                // Method javafx/fxml/FXMLLoader.load:()Ljava/lang/Object;
+      65: checkcast     #21                 // class javafx/scene/Parent
+      68: putfield      #19                 // Field C:Ljavafx/scene/Parent;
+      71: ldc           #2                  // class com/package/w
+      73: aload_2
+      74: dup_x1
+      75: dup_x2
+      76: aload_2
+      77: getfield      #118                // Field d:Lcom/package/t;
+      80: aload_0
+      81: invokevirtual #130                // Method javafx/fxml/FXMLLoader.getNamespace:()Ljavafx/collections/ObservableMap;
+      84: invokevirtual #133                // Method com/package/t.anyValidIdentifierName:(Ljava/util/Map;)V
+      87: getfield      #118                // Field d:Lcom/package/t;
+      90: invokevirtual #135                // Method com/package/t.anyValidIdentifierName:()V
+      93: ldc           #137                // String |1ef3xksiuGO3{i`fzs}WA6~`t\u007f=`|qx_\u007fb|{|JvZAh3viuu
+      95: invokestatic  #93                 // Method com/package/h.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      98: invokevirtual #108                // Method java/lang/Class.getResource:(Ljava/lang/String;)Ljava/net/URL;
+     101: astore_0
+     102: new           #82                 // class com/package/y
+     105: aload_2
+     106: dup
+     107: pop2
+     108: dup
+     109: invokespecial #138                // Method com/package/y."<init>":()V
+     112: putfield      #80                 // Field anyValidIdentifierName:Lcom/package/y;
+     115: new           #110                // class javafx/fxml/FXMLLoader
+     118: dup
+     119: aload_0
+     120: invokespecial #113                // Method javafx/fxml/FXMLLoader."<init>":(Ljava/net/URL;)V
+     123: dup
+     124: astore_0
+     125: dup
+     126: aload_2
+     127: getfield      #80                 // Field anyValidIdentifierName:Lcom/package/y;
+     130: invokevirtual #122                // Method javafx/fxml/FXMLLoader.setController:(Ljava/lang/Object;)V
+     133: invokevirtual #126                // Method javafx/fxml/FXMLLoader.load:()Ljava/lang/Object;
+     136: checkcast     #21                 // class javafx/scene/Parent
+     139: putfield      #30                 // Field b:Ljavafx/scene/Parent;
+     142: aload_2
+     143: dup
+     144: dup_x1
+     145: getfield      #80                 // Field anyValidIdentifierName:Lcom/package/y;
+     148: aload_0
+     149: invokevirtual #130                // Method javafx/fxml/FXMLLoader.getNamespace:()Ljavafx/collections/ObservableMap;
+     152: invokevirtual #140                // Method com/package/y.L:(Ljava/util/Map;)V
+     155: getfield      #80                 // Field anyValidIdentifierName:Lcom/package/y;
+     158: invokevirtual #142                // Method com/package/y.c:()V
+     161: getfield      #66                 // Field m:Ljavafx/scene/layout/StackPane;
+     164: invokevirtual #146                // Method javafx/scene/layout/StackPane.getChildren:()Ljavafx/collections/ObservableList;
+     167: iconst_1
+     168: iconst_3
+     169: ixor
+     170: iconst_1
+     171: dup
+     172: pop2
+     173: anewarray     #148                // class javafx/scene/Node
+     176: iconst_1
+     177: dup
+     178: pop2
+     179: dup
+     180: iconst_3
+     181: iconst_3
+     182: ixor
+     183: iconst_1
+     184: dup
+     185: pop2
+     186: aload_2
+     187: getfield      #19                 // Field C:Ljavafx/scene/Parent;
+     190: aastore
+     191: dup
+     192: iconst_3
+     193: iconst_5
+     194: iand
+     195: dup
+     196: dup
+     197: pop2
+     198: aload_2
+     199: getfield      #30                 // Field b:Ljavafx/scene/Parent;
+     202: aastore
+     203: invokeinterface #154,  2          // InterfaceMethod javafx/collections/ObservableList.addAll:([Ljava/lang/Object;)Z
+     208: pop
+     209: aload_2
+     210: invokevirtual #155                // Method c:()V
+     213: return
+     214: astore_1
+     215: getstatic     #161                // Field java/lang/System.err:Ljava/io/PrintStream;
+     218: aload_1
+     219: invokevirtual #165                // Method java/io/IOException.getMessage:()Ljava/lang/String;
+     222: invokedynamic #177,  0            // InvokeDynamic #1:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     227: invokevirtual #183                // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+     230: return
+    Exception table:
+       from    to  target type
+          18   213   214   Class java/io/IOException
+
+  public void anyValidIdentifierName(java.util.Map);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: aload_1
+       5: aload_0
+       6: putfield      #69                 // Field A:Ljava/util/Map;
+       9: return
+
+  public void anyValidIdentifierName(com.package.Oa, com.package.D, com.example.fxproject.module.NativeCap);
+    Code:
+       0: aload_0
+       1: aload_3
+       2: astore_0
+       3: astore_3
+       4: aload_0
+       5: ifnull        68
+       8: aload_0
+       9: ldc           #186                // String \u001c[\u0015G\bO/X!h\u001bK:M\u0018O
+      11: invokestatic  #102                // Method com/package/a.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      14: invokestatic  #192                // Method com/example/fxproject/CryptoUtils.n_c:(Lcom/example/fxproject/module/NativeCap;Ljava/lang/String;)Z
+      17: ifeq          68
+      20: aload_3
+      21: dup
+      22: invokevirtual #194                // Method L:()V
+      25: getfield      #80                 // Field anyValidIdentifierName:Lcom/package/y;
+      28: ifnull        41
+      31: aload_3
+      32: getfield      #80                 // Field anyValidIdentifierName:Lcom/package/y;
+      35: aload_1
+      36: aload_2
+      37: aload_0
+      38: invokevirtual #196                // Method com/package/y.anyValidIdentifierName:(Lcom/package/Oa;Lcom/package/D;Lcom/example/fxproject/module/NativeCap;)V
+      41: new           #198                // class com/package/Q
+      44: dup
+      45: invokespecial #199                // Method com/package/Q."<init>":()V
+      48: aload_3
+      49: getfield      #80                 // Field anyValidIdentifierName:Lcom/package/y;
+      52: invokedynamic #209,  0            // InvokeDynamic #2:accept:()Ljava/util/function/BiConsumer;
+      57: aload_3
+      58: invokedynamic #217,  0            // InvokeDynamic #3:get:(Lcom/package/w;)Ljava/util/function/Supplier;
+      63: invokevirtual #220                // Method com/package/Q.anyValidIdentifierName:(Lcom/package/y;Ljava/util/function/BiConsumer;Ljava/util/function/Supplier;)Ljava/util/concurrent/ScheduledFuture;
+      66: pop
+      67: return
+      68: aload_3
+      69: dup
+      70: invokevirtual #155                // Method c:()V
+      73: getfield      #118                // Field d:Lcom/package/t;
+      76: ifnull        87
+      79: aload_3
+      80: getfield      #118                // Field d:Lcom/package/t;
+      83: aload_2
+      84: invokevirtual #223                // Method com/package/t.anyValidIdentifierName:(Lcom/package/D;)V
+      87: return
+}

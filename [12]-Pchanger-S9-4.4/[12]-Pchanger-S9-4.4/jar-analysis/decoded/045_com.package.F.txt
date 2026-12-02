@@ -1,0 +1,56 @@
+Compiled from "a"
+public class com.package.F {
+  public java.lang.String m;
+
+  public java.lang.String anyValidIdentifierName;
+
+  public java.lang.String D();
+    Code:
+       0: aload_0
+       1: getfield      #12                 // Field anyValidIdentifierName:Ljava/lang/String;
+       4: areturn
+
+  public void D(java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: aload_1
+       5: aload_0
+       6: putfield      #12                 // Field anyValidIdentifierName:Ljava/lang/String;
+       9: return
+
+  public java.lang.String anyValidIdentifierName();
+    Code:
+       0: aload_0
+       1: getfield      #16                 // Field m:Ljava/lang/String;
+       4: areturn
+
+  public void anyValidIdentifierName(java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: aload_1
+       5: aload_0
+       6: putfield      #16                 // Field m:Ljava/lang/String;
+       9: return
+
+  public com.package.F(java.lang.String, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_2
+       2: astore_0
+       3: astore_2
+       4: aload_0
+       5: aload_2
+       6: dup_x1
+       7: aload_1
+       8: aload_2
+       9: invokespecial #21                 // Method java/lang/Object."<init>":()V
+      12: putfield      #16                 // Field m:Ljava/lang/String;
+      15: putfield      #12                 // Field anyValidIdentifierName:Ljava/lang/String;
+      18: return
+}

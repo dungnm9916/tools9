@@ -1,0 +1,838 @@
+Compiled from "ra"
+public final class com.package.ea {
+  public static final java.lang.String m = "/sdcard/Android/obb";
+
+  public static final java.lang.String anyValidIdentifierName = "/data/local/tmp/xapk_install";
+
+  public static java.lang.String anyValidIdentifierName(com.android.ddmlib.IDevice, java.lang.String);
+    Code:
+       0: aload_0
+       1: astore_2
+       2: new           #17                 // class com/android/ddmlib/CollectingOutputReceiver
+       5: dup
+       6: invokespecial #21                 // Method com/android/ddmlib/CollectingOutputReceiver."<init>":()V
+       9: astore_0
+      10: aload_2
+      11: aload_1
+      12: aload_0
+      13: dup_x2
+      14: dup_x2
+      15: ldc           #22                 // int 120000
+      17: invokeinterface #28,  4           // InterfaceMethod com/android/ddmlib/IDevice.executeShellCommand:(Ljava/lang/String;Lcom/android/ddmlib/IShellOutputReceiver;I)V
+      22: invokevirtual #31                 // Method com/android/ddmlib/CollectingOutputReceiver.cancel:()V
+      25: invokevirtual #35                 // Method com/android/ddmlib/CollectingOutputReceiver.getOutput:()Ljava/lang/String;
+      28: invokevirtual #40                 // Method java/lang/String.trim:()Ljava/lang/String;
+      31: areturn
+
+  public static java.lang.String D(java.lang.String);
+    Code:
+       0: aload_0
+       1: astore_1
+       2: aload_1
+       3: bipush        127
+       5: bipush        47
+       7: iand
+       8: iconst_1
+       9: dup
+      10: pop2
+      11: invokevirtual #48                 // Method java/lang/String.lastIndexOf:(I)I
+      14: dup
+      15: istore_0
+      16: iflt          31
+      19: aload_1
+      20: iload_0
+      21: iconst_m1
+      22: ineg
+      23: dup
+      24: dup
+      25: pop2
+      26: iadd
+      27: invokevirtual #52                 // Method java/lang/String.substring:(I)Ljava/lang/String;
+      30: areturn
+      31: aload_1
+      32: areturn
+
+  public static java.lang.String anyValidIdentifierName(java.lang.Object);
+    Code:
+       0: aload_0
+       1: astore_2
+       2: new           #55                 // class java/lang/StringBuffer
+       5: dup
+       6: new           #57                 // class java/lang/LinkageError
+       9: dup
+      10: invokespecial #58                 // Method java/lang/LinkageError."<init>":()V
+      13: invokevirtual #62                 // Method java/lang/LinkageError.getStackTrace:()[Ljava/lang/StackTraceElement;
+      16: iconst_3
+      17: iconst_5
+      18: iand
+      19: aaload
+      20: dup_x2
+      21: invokevirtual #67                 // Method java/lang/StackTraceElement.getClassName:()Ljava/lang/String;
+      24: invokespecial #70                 // Method java/lang/StringBuffer."<init>":(Ljava/lang/String;)V
+      27: swap
+      28: invokevirtual #73                 // Method java/lang/StackTraceElement.getMethodName:()Ljava/lang/String;
+      31: iconst_3
+      32: iconst_4
+      33: iand
+      34: swap
+      35: invokevirtual #77                 // Method java/lang/StringBuffer.insert:(ILjava/lang/String;)Ljava/lang/StringBuffer;
+      38: invokevirtual #80                 // Method java/lang/StringBuffer.toString:()Ljava/lang/String;
+      41: dup
+      42: invokevirtual #84                 // Method java/lang/String.length:()I
+      45: iconst_2
+      46: iconst_3
+      47: ixor
+      48: isub
+      49: fconst_2
+      50: fconst_1
+      51: pop
+      52: iconst_1
+      53: iconst_3
+      54: ixor
+      55: bipush        -5
+      57: ineg
+      58: ixor
+      59: bipush        -3
+      61: ineg
+      62: ishl
+      63: bipush        -2
+      65: ineg
+      66: ixor
+      67: bipush        -4
+      69: ineg
+      70: dup
+      71: ishl
+      72: iconst_1
+      73: iconst_3
+      74: ixor
+      75: dup
+      76: ishl
+      77: bipush        -3
+      79: ineg
+      80: ixor
+      81: ixor
+      82: bipush        -3
+      84: ineg
+      85: bipush        -5
+      87: ineg
+      88: ixor
+      89: bipush        -4
+      91: ineg
+      92: ishl
+      93: bipush        -5
+      95: ineg
+      96: ixor
+      97: aload_2
+      98: checkcast     #37                 // class java/lang/String
+     101: dup
+     102: astore_2
+     103: invokevirtual #84                 // Method java/lang/String.length:()I
+     106: dup
+     107: newarray       char
+     109: iconst_1
+     110: dup
+     111: pop2
+     112: swap
+     113: iconst_3
+     114: iconst_1
+     115: ishr
+     116: isub
+     117: dup_x2
+     118: istore_1
+     119: astore_3
+     120: istore        7
+     122: dup_x2
+     123: pop
+     124: istore        4
+     126: pop
+     127: swap
+     128: pop
+     129: swap
+     130: dup
+     131: istore_0
+     132: istore        5
+     134: swap
+     135: astore        6
+     137: goto          202
+     140: aload_3
+     141: iload         4
+     143: aload_2
+     144: iload_1
+     145: iinc          1, -1
+     148: dup_x2
+     149: invokevirtual #88                 // Method java/lang/String.charAt:(I)C
+     152: aload         6
+     154: iload_0
+     155: invokevirtual #88                 // Method java/lang/String.charAt:(I)C
+     158: ixor
+     159: ixor
+     160: i2c
+     161: castore
+     162: iload_1
+     163: ifge          169
+     166: goto          205
+     169: aload_3
+     170: iload         7
+     172: aload_2
+     173: iload_1
+     174: dup_x2
+     175: invokevirtual #88                 // Method java/lang/String.charAt:(I)C
+     178: aload         6
+     180: iload_0
+     181: invokevirtual #88                 // Method java/lang/String.charAt:(I)C
+     184: ixor
+     185: ixor
+     186: i2c
+     187: iinc          1, -1
+     190: iinc          0, -1
+     193: castore
+     194: iload_0
+     195: ifge          201
+     198: iload         5
+     200: istore_0
+     201: iload_1
+     202: ifge          140
+     205: new           #37                 // class java/lang/String
+     208: dup
+     209: aload_3
+     210: invokespecial #91                 // Method java/lang/String."<init>":([C)V
+     213: areturn
+
+  public static void F(java.nio.file.Path);
+    Code:
+       0: aload_0
+       1: invokestatic  #99                 // Method L:(Ljava/nio/file/Path;)V
+       4: return
+
+  public static void c(java.nio.file.Path);
+    Code:
+       0: aload_0
+       1: invokestatic  #99                 // Method L:(Ljava/nio/file/Path;)V
+       4: return
+
+  public static void L(java.nio.file.Path);
+    Code:
+       0: aload_0
+       1: invokestatic  #109                // Method java/nio/file/Files.deleteIfExists:(Ljava/nio/file/Path;)Z
+       4: pop
+       5: return
+       6: pop
+       7: return
+    Exception table:
+       from    to  target type
+           0     5     6   Class java/io/IOException
+
+  public com.package.ea();
+    Code:
+       0: aload_0
+       1: invokespecial #110                // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void D(java.nio.file.Path);
+    Code:
+       0: aload_0
+       1: invokestatic  #99                 // Method L:(Ljava/nio/file/Path;)V
+       4: return
+
+  public static java.lang.String anyValidIdentifierName(com.android.ddmlib.IDevice, java.nio.file.Path);
+    Code:
+       0: aload_0
+       1: astore_2
+       2: aload_2
+       3: ldc           #118                // String Xg\u0002/Vb\b\'Nk\u001d(\u0018{IeEh\u0003xKv\u000fxCr\u0002\u0016KlUrGjE)\u001881\\MbBy\u000e#S#!JBwC-EfPrB!Ul^!ZcE~V@Hu^kNn
+       5: invokestatic  #122                // Method com/package/Q.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       8: invokestatic  #124                // Method anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Ljava/lang/String;
+      11: new           #126                // class java/util/ArrayList
+      14: dup
+      15: invokespecial #127                // Method java/util/ArrayList."<init>":()V
+      18: astore        14
+      20: new           #126                // class java/util/ArrayList
+      23: dup
+      24: invokespecial #127                // Method java/util/ArrayList."<init>":()V
+      27: astore        15
+      29: new           #126                // class java/util/ArrayList
+      32: dup
+      33: invokespecial #127                // Method java/util/ArrayList."<init>":()V
+      36: astore        4
+      38: new           #126                // class java/util/ArrayList
+      41: dup
+      42: invokespecial #127                // Method java/util/ArrayList."<init>":()V
+      45: astore        5
+      47: aconst_null
+      48: astore        6
+      50: pop
+      51: new           #129                // class org/apache/commons/compress/archivers/zip/ZipFile
+      54: dup
+      55: aload_1
+      56: invokeinterface #135,  1          // InterfaceMethod java/nio/file/Path.toFile:()Ljava/io/File;
+      61: getstatic     #141                // Field java/nio/charset/StandardCharsets.UTF_8:Ljava/nio/charset/Charset;
+      64: invokevirtual #146                // Method java/nio/charset/Charset.name:()Ljava/lang/String;
+      67: iconst_2
+      68: iconst_3
+      69: ixor
+      70: dup
+      71: dup
+      72: pop2
+      73: invokespecial #149                // Method org/apache/commons/compress/archivers/zip/ZipFile."<init>":(Ljava/io/File;Ljava/lang/String;Z)V
+      76: astore        7
+      78: aload_2
+      79: invokeinterface #153,  1          // InterfaceMethod com/android/ddmlib/IDevice.getSyncService:()Lcom/android/ddmlib/SyncService;
+      84: dup
+      85: astore_1
+      86: ifnonnull     102
+      89: new           #155                // class java/lang/IllegalStateException
+      92: dup
+      93: ldc           #157                // String EOeZWSyLnNu1EM#\\zVk
+      95: invokestatic  #160                // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      98: invokespecial #161                // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;)V
+     101: athrow
+     102: ldc           #162                // int 65536
+     104: newarray       byte
+     106: iconst_1
+     107: dup
+     108: pop2
+     109: astore        8
+     111: aload         7
+     113: invokevirtual #166                // Method org/apache/commons/compress/archivers/zip/ZipFile.getEntries:()Ljava/util/Enumeration;
+     116: astore        9
+     118: aload         9
+     120: invokeinterface #172,  1          // InterfaceMethod java/util/Enumeration.hasMoreElements:()Z
+     125: ifeq          649
+     128: aload         9
+     130: invokeinterface #176,  1          // InterfaceMethod java/util/Enumeration.nextElement:()Ljava/lang/Object;
+     135: checkcast     #178                // class org/apache/commons/compress/archivers/zip/ZipArchiveEntry
+     138: dup
+     139: astore        10
+     141: invokevirtual #181                // Method org/apache/commons/compress/archivers/zip/ZipArchiveEntry.isDirectory:()Z
+     144: ifeq          152
+     147: aload         9
+     149: goto          120
+     152: aload         10
+     154: invokevirtual #184                // Method org/apache/commons/compress/archivers/zip/ZipArchiveEntry.getName:()Ljava/lang/String;
+     157: getstatic     #190                // Field java/util/Locale.ROOT:Ljava/util/Locale;
+     160: invokevirtual #194                // Method java/lang/String.toLowerCase:(Ljava/util/Locale;)Ljava/lang/String;
+     163: dup
+     164: astore        11
+     166: ldc           #196                // String cCl\\slZR(@yMl
+     168: invokestatic  #122                // Method com/package/Q.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     171: invokevirtual #200                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     174: ifeq          345
+     177: aload         7
+     179: aload         10
+     181: invokevirtual #204                // Method org/apache/commons/compress/archivers/zip/ZipFile.getInputStream:(Lorg/apache/commons/compress/archivers/zip/ZipArchiveEntry;)Ljava/io/InputStream;
+     184: astore        12
+     186: new           #206                // class java/io/ByteArrayOutputStream
+     189: dup
+     190: invokespecial #207                // Method java/io/ByteArrayOutputStream."<init>":()V
+     193: astore        13
+     195: aload         12
+     197: aload         8
+     199: invokevirtual #213                // Method java/io/InputStream.read:([B)I
+     202: dup
+     203: istore_0
+     204: bipush        -4
+     206: iconst_2
+     207: ishr
+     208: iconst_1
+     209: dup
+     210: pop2
+     211: if_icmpeq     233
+     214: aload         12
+     216: aload         13
+     218: aload         8
+     220: iconst_3
+     221: iconst_3
+     222: ixor
+     223: iconst_1
+     224: dup
+     225: pop2
+     226: iload_0
+     227: invokevirtual #217                // Method java/io/ByteArrayOutputStream.write:([BII)V
+     230: goto          197
+     233: new           #219                // class org/json/JSONObject
+     236: dup
+     237: aload         13
+     239: ldc           #221                // String VfI\u0017?
+     241: invokestatic  #160                // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     244: invokevirtual #223                // Method java/io/ByteArrayOutputStream.toString:(Ljava/lang/String;)Ljava/lang/String;
+     247: invokespecial #224                // Method org/json/JSONObject."<init>":(Ljava/lang/String;)V
+     250: dup
+     251: astore_3
+     252: ldc           #226                // String RcV~hNCYDkOg
+     254: invokestatic  #122                // Method com/package/Q.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     257: invokevirtual #230                // Method org/json/JSONObject.has:(Ljava/lang/String;)Z
+     260: ifeq          274
+     263: aload_3
+     264: ldc           #232                // String JfN{pK[\\\\nWb
+     266: invokestatic  #160                // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     269: invokevirtual #235                // Method org/json/JSONObject.getString:(Ljava/lang/String;)Ljava/lang/String;
+     272: astore        6
+     274: aload         13
+     276: invokevirtual #238                // Method java/io/ByteArrayOutputStream.close:()V
+     279: aload         12
+     281: goto          304
+     284: astore_0
+     285: aload         13
+     287: invokevirtual #238                // Method java/io/ByteArrayOutputStream.close:()V
+     290: aload_0
+     291: goto          301
+     294: astore_3
+     295: aload_0
+     296: dup
+     297: aload_3
+     298: invokevirtual #242                // Method java/lang/Throwable.addSuppressed:(Ljava/lang/Throwable;)V
+     301: athrow
+     302: nop
+     303: athrow
+     304: ifnull        118
+     307: aload         12
+     309: invokevirtual #243                // Method java/io/InputStream.close:()V
+     312: goto          118
+     315: astore        13
+     317: aload         12
+     319: ifnull        339
+     322: aload         12
+     324: invokevirtual #243                // Method java/io/InputStream.close:()V
+     327: aload         13
+     329: goto          341
+     332: astore_0
+     333: aload         13
+     335: aload_0
+     336: invokevirtual #242                // Method java/lang/Throwable.addSuppressed:(Ljava/lang/Throwable;)V
+     339: aload         13
+     341: athrow
+     342: nop
+     343: nop
+     344: athrow
+     345: aload         11
+     347: ldc           #245                // String \u0004kRi
+     349: invokestatic  #122                // Method com/package/Q.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     352: invokevirtual #248                // Method java/lang/String.endsWith:(Ljava/lang/String;)Z
+     355: ifne          371
+     358: aload         11
+     360: ldc           #250                // String \u001c`Xe
+     362: invokestatic  #160                // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     365: invokevirtual #248                // Method java/lang/String.endsWith:(Ljava/lang/String;)Z
+     368: ifeq          118
+     371: aload         10
+     373: invokevirtual #184                // Method org/apache/commons/compress/archivers/zip/ZipArchiveEntry.getName:()Ljava/lang/String;
+     376: invokestatic  #252                // Method D:(Ljava/lang/String;)Ljava/lang/String;
+     379: astore        12
+     381: ldc           #254                // String ~KzI]
+     383: invokestatic  #122                // Method com/package/Q.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     386: aload         12
+     388: invokedynamic #265,  0            // InvokeDynamic #0:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     393: iconst_2
+     394: iconst_5
+     395: iand
+     396: iconst_1
+     397: dup
+     398: pop2
+     399: anewarray     #267                // class java/nio/file/attribute/FileAttribute
+     402: iconst_1
+     403: dup
+     404: pop2
+     405: invokestatic  #271                // Method java/nio/file/Files.createTempFile:(Ljava/lang/String;Ljava/lang/String;[Ljava/nio/file/attribute/FileAttribute;)Ljava/nio/file/Path;
+     408: astore        13
+     410: aload         7
+     412: aload         10
+     414: invokevirtual #204                // Method org/apache/commons/compress/archivers/zip/ZipFile.getInputStream:(Lorg/apache/commons/compress/archivers/zip/ZipArchiveEntry;)Ljava/io/InputStream;
+     417: astore_0
+     418: aload         13
+     420: iconst_3
+     421: iconst_1
+     422: ishr
+     423: dup
+     424: dup
+     425: pop2
+     426: anewarray     #273                // class java/nio/file/OpenOption
+     429: iconst_1
+     430: dup
+     431: pop2
+     432: dup
+     433: iconst_5
+     434: iconst_3
+     435: ishr
+     436: iconst_1
+     437: dup
+     438: pop2
+     439: getstatic     #279                // Field java/nio/file/StandardOpenOption.TRUNCATE_EXISTING:Ljava/nio/file/StandardOpenOption;
+     442: aastore
+     443: invokestatic  #283                // Method java/nio/file/Files.newOutputStream:(Ljava/nio/file/Path;[Ljava/nio/file/OpenOption;)Ljava/io/OutputStream;
+     446: astore_3
+     447: aload_0
+     448: aload         8
+     450: invokevirtual #213                // Method java/io/InputStream.read:([B)I
+     453: dup
+     454: istore        16
+     456: bipush        -4
+     458: iconst_2
+     459: ishr
+     460: iconst_1
+     461: dup
+     462: pop2
+     463: if_icmpeq     483
+     466: aload_3
+     467: aload         8
+     469: iconst_3
+     470: iconst_3
+     471: ixor
+     472: iconst_1
+     473: dup
+     474: pop2
+     475: iload         16
+     477: invokevirtual #286                // Method java/io/OutputStream.write:([BII)V
+     480: goto          447
+     483: aload_3
+     484: ifnull        522
+     487: aload_0
+     488: aload_3
+     489: invokevirtual #287                // Method java/io/OutputStream.close:()V
+     492: goto          523
+     495: astore        16
+     497: aload_3
+     498: ifnull        519
+     501: aload_3
+     502: invokevirtual #287                // Method java/io/OutputStream.close:()V
+     505: aload         16
+     507: goto          521
+     510: astore        17
+     512: aload         16
+     514: aload         17
+     516: invokevirtual #242                // Method java/lang/Throwable.addSuppressed:(Ljava/lang/Throwable;)V
+     519: aload         16
+     521: athrow
+     522: aload_0
+     523: ifnull        558
+     526: aload         12
+     528: aload_0
+     529: invokevirtual #243                // Method java/io/InputStream.close:()V
+     532: goto          560
+     535: astore_3
+     536: aload_0
+     537: ifnull        556
+     540: aload_0
+     541: invokevirtual #243                // Method java/io/InputStream.close:()V
+     544: aload_3
+     545: goto          557
+     548: astore        16
+     550: aload_3
+     551: aload         16
+     553: invokevirtual #242                // Method java/lang/Throwable.addSuppressed:(Ljava/lang/Throwable;)V
+     556: aload_3
+     557: athrow
+     558: aload         12
+     560: invokedynamic #290,  0            // InvokeDynamic #1:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     565: astore_0
+     566: aload         11
+     568: ldc_w         #292                // String \u001cnJl
+     571: aload_2
+     572: invokeinterface #153,  1          // InterfaceMethod com/android/ddmlib/IDevice.getSyncService:()Lcom/android/ddmlib/SyncService;
+     577: aload         13
+     579: invokeinterface #293,  1          // InterfaceMethod java/nio/file/Path.toString:()Ljava/lang/String;
+     584: new           #7                  // class com/package/ja
+     587: aload_0
+     588: dup_x1
+     589: dup
+     590: pop2
+     591: dup
+     592: invokespecial #294                // Method com/package/ja."<init>":()V
+     595: invokevirtual #300                // Method com/android/ddmlib/SyncService.pushFile:(Ljava/lang/String;Ljava/lang/String;Lcom/android/ddmlib/SyncService$ISyncProgressMonitor;)V
+     598: invokestatic  #160                // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     601: invokevirtual #248                // Method java/lang/String.endsWith:(Ljava/lang/String;)Z
+     604: ifeq          628
+     607: aload         14
+     609: aload         13
+     611: invokeinterface #305,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     616: aload         4
+     618: aload_0
+     619: invokeinterface #305,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     624: pop2
+     625: goto          118
+     628: aload         15
+     630: aload         13
+     632: invokeinterface #305,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     637: aload         5
+     639: aload_0
+     640: invokeinterface #305,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     645: pop2
+     646: goto          118
+     649: aload         7
+     651: invokevirtual #306                // Method org/apache/commons/compress/archivers/zip/ZipFile.close:()V
+     654: goto          709
+     657: astore_1
+     658: aload         7
+     660: invokevirtual #306                // Method org/apache/commons/compress/archivers/zip/ZipFile.close:()V
+     663: aload_1
+     664: goto          676
+     667: astore        8
+     669: aload_1
+     670: dup
+     671: aload         8
+     673: invokevirtual #242                // Method java/lang/Throwable.addSuppressed:(Ljava/lang/Throwable;)V
+     676: athrow
+     677: nop
+     678: nop
+     679: athrow
+     680: astore        7
+     682: aload         14
+     684: invokedynamic #323,  0            // InvokeDynamic #2:accept:()Ljava/util/function/Consumer;
+     689: invokeinterface #327,  2          // InterfaceMethod java/util/List.forEach:(Ljava/util/function/Consumer;)V
+     694: aload         15
+     696: invokedynamic #331,  0            // InvokeDynamic #3:accept:()Ljava/util/function/Consumer;
+     701: invokeinterface #327,  2          // InterfaceMethod java/util/List.forEach:(Ljava/util/function/Consumer;)V
+     706: aload         7
+     708: athrow
+     709: aload         4
+     711: invokeinterface #334,  1          // InterfaceMethod java/util/List.isEmpty:()Z
+     716: ifeq          757
+     719: aload         14
+     721: invokedynamic #338,  0            // InvokeDynamic #4:accept:()Ljava/util/function/Consumer;
+     726: invokeinterface #327,  2          // InterfaceMethod java/util/List.forEach:(Ljava/util/function/Consumer;)V
+     731: aload         15
+     733: invokedynamic #342,  0            // InvokeDynamic #5:accept:()Ljava/util/function/Consumer;
+     738: invokeinterface #327,  2          // InterfaceMethod java/util/List.forEach:(Ljava/util/function/Consumer;)V
+     743: new           #344                // class java/lang/IllegalArgumentException
+     746: dup
+     747: ldc_w         #346                // String kR~E\u0001jFúLe\u0015vaỀG&\u0004kRi
+     750: invokestatic  #122                // Method com/package/Q.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     753: invokespecial #347                // Method java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+     756: athrow
+     757: aload_2
+     758: ldc_w         #349                // String [{\u0016bWwBjVk\u0000scI_wW/\u0017u
+     761: invokestatic  #160                // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     764: invokestatic  #124                // Method anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Ljava/lang/String;
+     767: dup
+     768: astore        7
+     770: invokestatic  #351                // Method anyValidIdentifierName:(Ljava/lang/String;)Ljava/lang/String;
+     773: dup
+     774: astore_1
+     775: ifnonnull     793
+     778: new           #155                // class java/lang/IllegalStateException
+     781: dup
+     782: aload         7
+     784: invokedynamic #354,  0            // InvokeDynamic #6:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     789: invokespecial #161                // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;)V
+     792: athrow
+     793: aload         4
+     795: invokeinterface #358,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+     800: dup
+     801: astore        8
+     803: invokeinterface #363,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     808: ifeq          868
+     811: aload         8
+     813: invokeinterface #366,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     818: checkcast     #37                 // class java/lang/String
+     821: dup
+     822: astore        9
+     824: dup
+     825: bipush        127
+     827: bipush        47
+     829: iand
+     830: iconst_1
+     831: dup
+     832: pop2
+     833: invokevirtual #48                 // Method java/lang/String.lastIndexOf:(I)I
+     836: iconst_m1
+     837: ineg
+     838: dup
+     839: dup
+     840: pop2
+     841: iadd
+     842: invokevirtual #52                 // Method java/lang/String.substring:(I)Ljava/lang/String;
+     845: astore        10
+     847: aload_2
+     848: aload_1
+     849: aload         10
+     851: aload         9
+     853: invokedynamic #371,  0            // InvokeDynamic #7:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+     858: invokestatic  #124                // Method anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Ljava/lang/String;
+     861: astore        11
+     863: aload         8
+     865: goto          803
+     868: aload_2
+     869: aload_1
+     870: invokedynamic #374,  0            // InvokeDynamic #8:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     875: invokestatic  #124                // Method anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Ljava/lang/String;
+     878: dup
+     879: astore        8
+     881: getstatic     #190                // Field java/util/Locale.ROOT:Ljava/util/Locale;
+     884: invokevirtual #194                // Method java/lang/String.toLowerCase:(Ljava/util/Locale;)Ljava/lang/String;
+     887: ldc_w         #376                // String ZSeIoQq
+     890: invokestatic  #122                // Method com/package/Q.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     893: invokevirtual #380                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     896: ifne          938
+     899: aload         14
+     901: invokedynamic #382,  0            // InvokeDynamic #9:accept:()Ljava/util/function/Consumer;
+     906: invokeinterface #327,  2          // InterfaceMethod java/util/List.forEach:(Ljava/util/function/Consumer;)V
+     911: aload         15
+     913: invokedynamic #382,  0            // InvokeDynamic #9:accept:()Ljava/util/function/Consumer;
+     918: invokeinterface #327,  2          // InterfaceMethod java/util/List.forEach:(Ljava/util/function/Consumer;)V
+     923: new           #155                // class java/lang/IllegalStateException
+     926: dup
+     927: aload         8
+     929: invokedynamic #385,  0            // InvokeDynamic #10:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     934: invokespecial #161                // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;)V
+     937: athrow
+     938: aload         5
+     940: invokeinterface #334,  1          // InterfaceMethod java/util/List.isEmpty:()Z
+     945: ifne          1045
+     948: aload         6
+     950: dup
+     951: astore        9
+     953: ifnull        1045
+     956: aload_2
+     957: aload         9
+     959: invokedynamic #388,  0            // InvokeDynamic #11:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     964: invokestatic  #124                // Method anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Ljava/lang/String;
+     967: aload         5
+     969: invokeinterface #358,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+     974: astore        10
+     976: pop
+     977: aload         10
+     979: invokeinterface #363,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     984: ifeq          1045
+     987: aload         10
+     989: invokeinterface #366,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     994: checkcast     #37                 // class java/lang/String
+     997: dup
+     998: astore        11
+    1000: dup
+    1001: bipush        47
+    1003: bipush        127
+    1005: iand
+    1006: iconst_1
+    1007: dup
+    1008: pop2
+    1009: invokevirtual #48                 // Method java/lang/String.lastIndexOf:(I)I
+    1012: iconst_5
+    1013: iconst_2
+    1014: ishr
+    1015: dup
+    1016: dup
+    1017: pop2
+    1018: iadd
+    1019: invokevirtual #52                 // Method java/lang/String.substring:(I)Ljava/lang/String;
+    1022: astore        12
+    1024: aload_2
+    1025: aload         11
+    1027: aload         9
+    1029: aload         12
+    1031: invokedynamic #391,  0            // InvokeDynamic #12:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    1036: invokestatic  #124                // Method anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Ljava/lang/String;
+    1039: pop
+    1040: aload         10
+    1042: goto          979
+    1045: aload_2
+    1046: ldc_w         #393                // String q^.\u001by]&9OZr[(]cHwZ$MiF$Bf]{NEPpFnVk
+    1049: invokestatic  #160                // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1052: invokestatic  #124                // Method anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Ljava/lang/String;
+    1055: pop
+    1056: aload         14
+    1058: invokedynamic #382,  0            // InvokeDynamic #9:accept:()Ljava/util/function/Consumer;
+    1063: invokeinterface #327,  2          // InterfaceMethod java/util/List.forEach:(Ljava/util/function/Consumer;)V
+    1068: aload         15
+    1070: invokedynamic #382,  0            // InvokeDynamic #9:accept:()Ljava/util/function/Consumer;
+    1075: invokeinterface #327,  2          // InterfaceMethod java/util/List.forEach:(Ljava/util/function/Consumer;)V
+    1080: ldc_w         #395                // String zSeIoQq
+    1083: invokestatic  #122                // Method com/package/Q.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1086: areturn
+    Exception table:
+       from    to  target type
+         195   274   284   Class java/lang/Throwable
+         285   290   294   Class java/lang/Throwable
+         186   302   315   Class java/lang/Throwable
+         322   327   332   Class java/lang/Throwable
+         447   483   495   Class java/lang/Throwable
+         501   505   510   Class java/lang/Throwable
+         418   522   535   Class java/lang/Throwable
+         540   544   548   Class java/lang/Throwable
+          78   302   657   Class java/lang/Throwable
+         304   342   657   Class java/lang/Throwable
+         345   649   657   Class java/lang/Throwable
+         658   663   667   Class java/lang/Throwable
+          51   302   680   Class java/lang/Exception
+         304   342   680   Class java/lang/Exception
+         345   677   680   Class java/lang/Exception
+
+  public static java.lang.String anyValidIdentifierName(java.lang.String);
+    Code:
+       0: aload_0
+       1: astore_1
+       2: aload_1
+       3: dup
+       4: bipush        123
+       6: bipush        95
+       8: iand
+       9: iconst_1
+      10: dup
+      11: pop2
+      12: invokevirtual #400                // Method java/lang/String.indexOf:(I)I
+      15: istore_0
+      16: bipush        93
+      18: bipush        127
+      20: iand
+      21: iconst_1
+      22: dup
+      23: pop2
+      24: invokevirtual #400                // Method java/lang/String.indexOf:(I)I
+      27: istore_2
+      28: iload_0
+      29: iflt          54
+      32: iload_2
+      33: iload_0
+      34: if_icmple     54
+      37: aload_1
+      38: iload_0
+      39: iconst_3
+      40: iconst_5
+      41: iand
+      42: dup
+      43: dup
+      44: pop2
+      45: iadd
+      46: iload_2
+      47: invokevirtual #403                // Method java/lang/String.substring:(II)Ljava/lang/String;
+      50: invokevirtual #40                 // Method java/lang/String.trim:()Ljava/lang/String;
+      53: areturn
+      54: aload_1
+      55: ldc_w         #405                // String SI,
+      58: invokestatic  #160                // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      61: invokevirtual #409                // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+      64: dup
+      65: astore_0
+      66: arraylength
+      67: istore_2
+      68: iconst_3
+      69: iconst_4
+      70: iand
+      71: iconst_1
+      72: dup
+      73: pop2
+      74: dup
+      75: istore_3
+      76: iload_2
+      77: if_icmpge     108
+      80: aload_0
+      81: iload_3
+      82: aaload
+      83: dup
+      84: astore        4
+      86: ldc_w         #411                // String VF)
+      89: invokestatic  #122                // Method com/package/Q.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      92: invokevirtual #414                // Method java/lang/String.matches:(Ljava/lang/String;)Z
+      95: ifeq          101
+      98: aload         4
+     100: areturn
+     101: iinc          3, 1
+     104: iload_3
+     105: goto          76
+     108: aconst_null
+     109: areturn
+
+  public static void anyValidIdentifierName(java.nio.file.Path);
+    Code:
+       0: aload_0
+       1: invokestatic  #99                 // Method L:(Ljava/nio/file/Path;)V
+       4: return
+}

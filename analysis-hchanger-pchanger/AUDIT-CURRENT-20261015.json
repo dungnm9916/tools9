@@ -1,0 +1,180 @@
+{
+  "date": "2026-10-15",
+  "offline_only": true,
+  "device_commands_executed": false,
+  "pchanger_jar_sha256": "44aaf6b3ec44b624482268ac3dca45437132d120c9b906dca5104aa76b2b769f",
+  "contract_hash_matches_jar": true,
+  "pchanger_contract_keys": [
+    "jar_sha256",
+    "build_prop_main_matchers",
+    "build_prop_vendor_matchers",
+    "direct_files",
+    "native_path_writes",
+    "commands",
+    "config_packageWipe",
+    "config_packageUninstall"
+  ],
+  "main_matchers": 38,
+  "hchanger_build_schema": [
+    "board",
+    "brand",
+    "device",
+    "fingerprint",
+    "hardware",
+    "manufacturer",
+    "model",
+    "product"
+  ],
+  "hchanger_identity_schema": [
+    "gpu.renderer",
+    "gpu.vendor",
+    "gpu.version",
+    "model",
+    "operator.name",
+    "operator.numeric",
+    "platform",
+    "sensor.samsungMetadata"
+  ],
+  "hchanger_extended_schema": [
+    "cpu.coreCount",
+    "cpu.enabled",
+    "cpu.frequencyAvailable",
+    "cpu.identities",
+    "cpu.maxFrequenciesKHz",
+    "cpu.procAvailable",
+    "cpu.referenceStatus",
+    "cpu.source",
+    "cpu.sourceSha256",
+    "createdMillis",
+    "display.dpi",
+    "display.enabled",
+    "display.height",
+    "display.width",
+    "gps.accuracy",
+    "gps.altitude",
+    "gps.bearing",
+    "gps.bearingAccuracy",
+    "gps.enabled",
+    "gps.latitude",
+    "gps.longitude",
+    "gps.speed",
+    "gps.speedAccuracy",
+    "gps.verticalAccuracy",
+    "hardware.bound",
+    "hardware.brand",
+    "hardware.gpu.renderer",
+    "hardware.gpu.vendor",
+    "hardware.gpu.version",
+    "hardware.model",
+    "hardware.preview",
+    "hardware.product",
+    "install.enabled",
+    "install.firstMillis",
+    "install.maxDays",
+    "install.minDays",
+    "install.perPackage",
+    "install.updateMillis",
+    "kernel.builder",
+    "kernel.enabled",
+    "kernel.release",
+    "kernel.releaseOnly",
+    "kernel.uptimeBaseMillis",
+    "kernel.version",
+    "memory.enabled",
+    "memory.reference",
+    "memory.totalBytes",
+    "revision",
+    "step.base",
+    "step.enabled",
+    "step.perSecond",
+    "step.shared"
+  ],
+  "hchanger_targets": [
+    "Utils/PchangerExtra.properties",
+    "etc/PchangerExtra.properties",
+    "etc/PchangerIdentity.properties",
+    "build.prop",
+    "system_ext/etc/build.prop"
+  ],
+  "rom_component_hashes": {
+    "framework/framework.jar": "df30e51c7d3142e20c60b024497401a58c928066adaebade3b2c0131b677a91e",
+    "framework/services.jar": "50189effb34bdb24200b79e5782967c1b3e9b407c653fb53e66118ec59864328",
+    "apex/com.android.wifi/javalib/framework-wifi.jar": "f6e321e02a85d1d2729de4ab3691c5b1a1481656a7f3d59e97cafbd8772455a3",
+    "lib/libandroid_runtime.so": "da780ca2e88d302c06f03c596a00f4b336f328b20b463691759b270e0e11d503",
+    "lib64/libandroid_runtime.so": "15f71d704ed9dcb9b6f5644dacd1445613cabe3b4ca1d85efdd0d33206363ecb",
+    "lib/libpchanger_rt.so": "c2cbffbde45e2db6368e65ee42e3ca0be49447d2280602a2ae543eb2835ee157",
+    "lib64/libpchanger_rt.so": "5dee4f01c3810a8279a59cf84d717cc77bb03908fc0a74fd6263253c977b8e1d"
+  },
+  "catalog": {
+    "bundled": 14,
+    "bundled_changeable": 12,
+    "imported": 1135,
+    "imported_changeable": 0
+  },
+  "source_sha256": {
+    "s9tool\\s9tool\\src\\s9tool\\__init__.py": "3ffa770413e1b868b33326f352351be615f9ec9a3f8eb3425b5dcda8384eadb6",
+    "s9tool\\s9tool\\src\\s9tool\\adb.py": "92c4de8132d859012c76d3cf05256f7a906f127792841fe1948fe5e50f746b4e",
+    "s9tool\\s9tool\\src\\s9tool\\apk.py": "b6e8e5231454acb3bbc477ed86caa44bc6f5c2710e1671c47939a09c7d695223",
+    "s9tool\\s9tool\\src\\s9tool\\app_restore.py": "0039ee7ebcfaf560bf916e127c9597b5bfe7f4658b383556cc0326a13770e7a2",
+    "s9tool\\s9tool\\src\\s9tool\\apps.py": "6c6f28b4129c49ce6958901bcb47e9b980b73bc8e509211353ffb90ebdc140f4",
+    "s9tool\\s9tool\\src\\s9tool\\catalog.py": "25fce11f6e3162c619e11941e1df9b0631596907fd5f373f8d6feb5916974df4",
+    "s9tool\\s9tool\\src\\s9tool\\cli.py": "ff72117daf453d51c22f81442481cd49b4cefb6beae201987d9557e0bfb13b19",
+    "s9tool\\s9tool\\src\\s9tool\\gui.py": "9be8e550e93837912ac7814b67a8971bb98f0875453fb52fdb74c01bf2f1841c",
+    "s9tool\\s9tool\\src\\s9tool\\gui_design.py": "f2493dbc9188d9ef68387787fbda970f91e19d2703799b95a4347deed00360ed",
+    "s9tool\\s9tool\\src\\s9tool\\installer.py": "d1329fe2f8c64ba0f82074c3cd85968e44948816a63aef16aea4d30fac7573dc",
+    "s9tool\\s9tool\\src\\s9tool\\locking.py": "f1fb4f7d64279167d922d22b8a00e09251337e0c1483abb35564acfdeb65e765",
+    "s9tool\\s9tool\\src\\s9tool\\mirror.py": "488bdd2b421f284554ee25ba132267f44620c2bf75fd0b50f3e3853b37ecd9db",
+    "s9tool\\s9tool\\src\\s9tool\\partitions.py": "e6853ca4e05b3722338704d836dd454f7abfec15a2e96bf7d89078316483d64c",
+    "s9tool\\s9tool\\src\\s9tool\\probe.py": "32231ba1c91cce224d041415cb45722f6ce7b2abc4b96c08c95b408650d93127",
+    "s9tool\\s9tool\\src\\s9tool\\profile.py": "ca137661008168140c7373aaf9b7422173bb89df3f013e47dd91d564aa11a054",
+    "s9tool\\s9tool\\src\\s9tool\\queue.py": "ad1ab261b83ff8d72698f9874dddb615ec3ee787cc0cf94a08cc1cbd81810011",
+    "s9tool\\s9tool\\src\\s9tool\\reports.py": "24b344ecbd67a14d8080870570073a60221fb8041c1506af3fdbbf66dee4faa5",
+    "s9tool\\s9tool\\src\\s9tool\\rom.py": "0273215fa0c798c659cec7d03611fe0881db7f268ee8ae68c80cc57b769bb1c3",
+    "s9tool\\s9tool\\src\\s9tool\\selection.py": "90279b9b2abaded8aa73090cbd95dfce2e6066fc709db0d579b7a41c2188e0d8",
+    "s9tool\\s9tool\\src\\s9tool\\service.py": "f7893f9cbbe914a5869f631c76bafcd2c056218200a283f98cd12a5c24328052",
+    "s9tool\\s9tool\\src\\s9tool\\storage.py": "aa2a82cbcb03f29fc50d2f7495e178b4d67ad436cf1ccd91baf37a48299f2386"
+  },
+  "reproductions": [
+    {
+      "id": "F01",
+      "title": "Build writer has narrower coverage",
+      "observed": "ro.build.fingerprint=NEW\nro.system.build.fingerprint=OLD\nro.build.id=OLD\nro.product.vendor.model=OLD\nro.product.system.model=NEW\nro.product.model=NEW\n",
+      "confirmed": true
+    },
+    {
+      "id": "F02",
+      "title": "board rejected only after configuration writes",
+      "confirmed": true,
+      "schema_accepts": true,
+      "error": "Build board/hardware chưa có writer đã xác minh",
+      "written_before_error": [
+        "Utils/PchangerExtra.properties",
+        "etc/PchangerExtra.properties",
+        "etc/PchangerIdentity.properties"
+      ],
+      "rollback_requested": true
+    },
+    {
+      "id": "F03",
+      "title": "empty identity does not clear previous identity file",
+      "confirmed": true,
+      "writes": [
+        "Utils/PchangerExtra.properties",
+        "etc/PchangerExtra.properties"
+      ],
+      "meaning": "Old Identity file remains if it existed; runtime effect depends on ROM precedence."
+    },
+    {
+      "id": "F04",
+      "title": "Service accepts unverified checks and does not gate probe component differences",
+      "confirmed": true,
+      "scope": "Mock report isolates gate logic. Rom.mount independently checks seven hashes before writing."
+    },
+    {
+      "id": "F05",
+      "title": "seed does not reproduce UUID revision",
+      "confirmed": true,
+      "scope": "Random seed controls RNG choices; revision UUID and createdMillis/time are independent."
+    }
+  ]
+}

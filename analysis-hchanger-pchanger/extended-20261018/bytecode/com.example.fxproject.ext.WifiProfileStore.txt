@@ -1,0 +1,725 @@
+Compiled from "WifiProfileStore.java"
+public final class com.example.fxproject.ext.WifiProfileStore {
+  private static final byte[] MAGIC;
+
+  private static final byte[] LEGACY;
+
+  private static final java.security.SecureRandom RANDOM;
+
+  private com.example.fxproject.ext.WifiProfileStore();
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  private static boolean starts(byte[], byte[]);
+    Code:
+       0: aload_0
+       1: arraylength
+       2: aload_1
+       3: arraylength
+       4: if_icmpge     9
+       7: iconst_0
+       8: ireturn
+       9: iconst_0
+      10: istore_2
+      11: iload_2
+      12: aload_1
+      13: arraylength
+      14: if_icmpge     34
+      17: aload_0
+      18: iload_2
+      19: baload
+      20: aload_1
+      21: iload_2
+      22: baload
+      23: if_icmpeq     28
+      26: iconst_0
+      27: ireturn
+      28: iinc          2, 1
+      31: goto          11
+      34: iconst_1
+      35: ireturn
+
+  public static boolean isPortable(java.nio.file.Path) throws java.io.IOException;
+    Code:
+       0: aload_0
+       1: iconst_0
+       2: anewarray     #2                  // class java/nio/file/LinkOption
+       5: invokestatic  #3                  // Method java/nio/file/Files.isRegularFile:(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+       8: ifne          13
+      11: iconst_0
+      12: ireturn
+      13: aload_0
+      14: iconst_0
+      15: anewarray     #4                  // class java/nio/file/OpenOption
+      18: invokestatic  #5                  // Method java/nio/file/Files.newInputStream:(Ljava/nio/file/Path;[Ljava/nio/file/OpenOption;)Ljava/io/InputStream;
+      21: astore_1
+      22: aload_1
+      23: getstatic     #6                  // Field MAGIC:[B
+      26: arraylength
+      27: invokevirtual #7                  // Method java/io/InputStream.readNBytes:(I)[B
+      30: getstatic     #6                  // Field MAGIC:[B
+      33: invokestatic  #8                  // Method starts:([B[B)Z
+      36: istore_2
+      37: aload_1
+      38: ifnull        45
+      41: aload_1
+      42: invokevirtual #9                  // Method java/io/InputStream.close:()V
+      45: iload_2
+      46: ireturn
+      47: astore_2
+      48: aload_1
+      49: ifnull        65
+      52: aload_1
+      53: invokevirtual #9                  // Method java/io/InputStream.close:()V
+      56: goto          65
+      59: astore_3
+      60: aload_2
+      61: aload_3
+      62: invokevirtual #11                 // Method java/lang/Throwable.addSuppressed:(Ljava/lang/Throwable;)V
+      65: aload_2
+      66: athrow
+    Exception table:
+       from    to  target type
+          22    37    47   Class java/lang/Throwable
+          52    56    59   Class java/lang/Throwable
+
+  private static byte[] key(java.nio.file.Path, boolean) throws java.io.IOException;
+    Code:
+       0: aload_0
+       1: ldc           #12                 // String portable.key
+       3: invokeinterface #13,  2           // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+       8: astore_2
+       9: aload_2
+      10: iconst_0
+      11: anewarray     #2                  // class java/nio/file/LinkOption
+      14: invokestatic  #3                  // Method java/nio/file/Files.isRegularFile:(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+      17: ifne          215
+      20: iload_1
+      21: ifne          34
+      24: new           #14                 // class java/io/IOException
+      27: dup
+      28: ldc           #15                 // String Thiếu data/extended/wifi/portable.key. Hãy chép cả thư mục data cùng tool từ máy gốc.
+      30: invokespecial #16                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+      33: athrow
+      34: aload_0
+      35: ldc           #17                 // String *.dpapi
+      37: invokestatic  #18                 // Method java/nio/file/Files.newDirectoryStream:(Ljava/nio/file/Path;Ljava/lang/String;)Ljava/nio/file/DirectoryStream;
+      40: astore_3
+      41: aload_3
+      42: invokeinterface #19,  1           // InterfaceMethod java/nio/file/DirectoryStream.iterator:()Ljava/util/Iterator;
+      47: astore        4
+      49: aload         4
+      51: invokeinterface #20,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+      56: ifeq          92
+      59: aload         4
+      61: invokeinterface #21,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      66: checkcast     #22                 // class java/nio/file/Path
+      69: astore        5
+      71: aload         5
+      73: invokestatic  #23                 // Method isPortable:(Ljava/nio/file/Path;)Z
+      76: ifeq          89
+      79: new           #14                 // class java/io/IOException
+      82: dup
+      83: ldc           #24                 // String Thiếu portable.key của cấu hình đã lưu. Không tự tạo khóa khác; hãy chép lại khóa từ bộ tool gốc.
+      85: invokespecial #16                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+      88: athrow
+      89: goto          49
+      92: aload_3
+      93: ifnull        132
+      96: aload_3
+      97: invokeinterface #25,  1           // InterfaceMethod java/nio/file/DirectoryStream.close:()V
+     102: goto          132
+     105: astore        4
+     107: aload_3
+     108: ifnull        129
+     111: aload_3
+     112: invokeinterface #25,  1           // InterfaceMethod java/nio/file/DirectoryStream.close:()V
+     117: goto          129
+     120: astore        5
+     122: aload         4
+     124: aload         5
+     126: invokevirtual #11                 // Method java/lang/Throwable.addSuppressed:(Ljava/lang/Throwable;)V
+     129: aload         4
+     131: athrow
+     132: bipush        32
+     134: newarray       byte
+     136: astore_3
+     137: getstatic     #26                 // Field RANDOM:Ljava/security/SecureRandom;
+     140: aload_3
+     141: invokevirtual #27                 // Method java/security/SecureRandom.nextBytes:([B)V
+     144: aload_0
+     145: ldc           #28                 // String wifi-key-
+     147: ldc           #29                 // String .tmp
+     149: iconst_0
+     150: anewarray     #30                 // class java/nio/file/attribute/FileAttribute
+     153: invokestatic  #31                 // Method java/nio/file/Files.createTempFile:(Ljava/nio/file/Path;Ljava/lang/String;Ljava/lang/String;[Ljava/nio/file/attribute/FileAttribute;)Ljava/nio/file/Path;
+     156: astore        4
+     158: aload         4
+     160: aload_3
+     161: iconst_0
+     162: anewarray     #4                  // class java/nio/file/OpenOption
+     165: invokestatic  #32                 // Method java/nio/file/Files.write:(Ljava/nio/file/Path;[B[Ljava/nio/file/OpenOption;)Ljava/nio/file/Path;
+     168: pop
+     169: aload         4
+     171: aload_2
+     172: iconst_0
+     173: anewarray     #33                 // class java/nio/file/CopyOption
+     176: invokestatic  #34                 // Method java/nio/file/Files.move:(Ljava/nio/file/Path;Ljava/nio/file/Path;[Ljava/nio/file/CopyOption;)Ljava/nio/file/Path;
+     179: pop
+     180: goto          185
+     183: astore        5
+     185: aload_3
+     186: iconst_0
+     187: invokestatic  #36                 // Method java/util/Arrays.fill:([BB)V
+     190: aload         4
+     192: invokestatic  #37                 // Method java/nio/file/Files.deleteIfExists:(Ljava/nio/file/Path;)Z
+     195: pop
+     196: goto          215
+     199: astore        6
+     201: aload_3
+     202: iconst_0
+     203: invokestatic  #36                 // Method java/util/Arrays.fill:([BB)V
+     206: aload         4
+     208: invokestatic  #37                 // Method java/nio/file/Files.deleteIfExists:(Ljava/nio/file/Path;)Z
+     211: pop
+     212: aload         6
+     214: athrow
+     215: aload_2
+     216: invokestatic  #38                 // Method java/nio/file/Files.readAllBytes:(Ljava/nio/file/Path;)[B
+     219: astore_3
+     220: aload_3
+     221: arraylength
+     222: bipush        32
+     224: if_icmpeq     242
+     227: aload_3
+     228: iconst_0
+     229: invokestatic  #36                 // Method java/util/Arrays.fill:([BB)V
+     232: new           #14                 // class java/io/IOException
+     235: dup
+     236: ldc           #39                 // String portable.key không hợp lệ. Hãy chép lại khóa từ bộ tool gốc.
+     238: invokespecial #16                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+     241: athrow
+     242: aload_3
+     243: areturn
+    Exception table:
+       from    to  target type
+          41    92   105   Class java/lang/Throwable
+         111   117   120   Class java/lang/Throwable
+         169   180   183   Class java/nio/file/FileAlreadyExistsException
+         158   185   199   any
+         199   201   199   any
+
+  public static synchronized void save(java.nio.file.Path, byte[]) throws java.lang.Exception;
+    Code:
+       0: aload_0
+       1: invokeinterface #40,  1           // InterfaceMethod java/nio/file/Path.getParent:()Ljava/nio/file/Path;
+       6: iconst_0
+       7: anewarray     #30                 // class java/nio/file/attribute/FileAttribute
+      10: invokestatic  #41                 // Method java/nio/file/Files.createDirectories:(Ljava/nio/file/Path;[Ljava/nio/file/attribute/FileAttribute;)Ljava/nio/file/Path;
+      13: pop
+      14: aload_0
+      15: invokeinterface #40,  1           // InterfaceMethod java/nio/file/Path.getParent:()Ljava/nio/file/Path;
+      20: iconst_1
+      21: invokestatic  #42                 // Method key:(Ljava/nio/file/Path;Z)[B
+      24: astore_2
+      25: bipush        12
+      27: newarray       byte
+      29: astore_3
+      30: getstatic     #26                 // Field RANDOM:Ljava/security/SecureRandom;
+      33: aload_3
+      34: invokevirtual #27                 // Method java/security/SecureRandom.nextBytes:([B)V
+      37: ldc           #43                 // String AES/GCM/NoPadding
+      39: invokestatic  #44                 // Method javax/crypto/Cipher.getInstance:(Ljava/lang/String;)Ljavax/crypto/Cipher;
+      42: astore        5
+      44: aload         5
+      46: iconst_1
+      47: new           #46                 // class javax/crypto/spec/SecretKeySpec
+      50: dup
+      51: aload_2
+      52: ldc           #47                 // String AES
+      54: invokespecial #48                 // Method javax/crypto/spec/SecretKeySpec."<init>":([BLjava/lang/String;)V
+      57: new           #49                 // class javax/crypto/spec/GCMParameterSpec
+      60: dup
+      61: sipush        128
+      64: aload_3
+      65: invokespecial #50                 // Method javax/crypto/spec/GCMParameterSpec."<init>":(I[B)V
+      68: invokevirtual #51                 // Method javax/crypto/Cipher.init:(ILjava/security/Key;Ljava/security/spec/AlgorithmParameterSpec;)V
+      71: aload         5
+      73: getstatic     #6                  // Field MAGIC:[B
+      76: invokevirtual #52                 // Method javax/crypto/Cipher.updateAAD:([B)V
+      79: aload         5
+      81: aload_1
+      82: invokevirtual #53                 // Method javax/crypto/Cipher.doFinal:([B)[B
+      85: astore        6
+      87: getstatic     #6                  // Field MAGIC:[B
+      90: arraylength
+      91: aload_3
+      92: arraylength
+      93: iadd
+      94: aload         6
+      96: arraylength
+      97: iadd
+      98: newarray       byte
+     100: astore        4
+     102: getstatic     #6                  // Field MAGIC:[B
+     105: iconst_0
+     106: aload         4
+     108: iconst_0
+     109: getstatic     #6                  // Field MAGIC:[B
+     112: arraylength
+     113: invokestatic  #54                 // Method java/lang/System.arraycopy:(Ljava/lang/Object;ILjava/lang/Object;II)V
+     116: aload_3
+     117: iconst_0
+     118: aload         4
+     120: getstatic     #6                  // Field MAGIC:[B
+     123: arraylength
+     124: aload_3
+     125: arraylength
+     126: invokestatic  #54                 // Method java/lang/System.arraycopy:(Ljava/lang/Object;ILjava/lang/Object;II)V
+     129: aload         6
+     131: iconst_0
+     132: aload         4
+     134: getstatic     #6                  // Field MAGIC:[B
+     137: arraylength
+     138: aload_3
+     139: arraylength
+     140: iadd
+     141: aload         6
+     143: arraylength
+     144: invokestatic  #54                 // Method java/lang/System.arraycopy:(Ljava/lang/Object;ILjava/lang/Object;II)V
+     147: aload_2
+     148: iconst_0
+     149: invokestatic  #36                 // Method java/util/Arrays.fill:([BB)V
+     152: goto          165
+     155: astore        7
+     157: aload_2
+     158: iconst_0
+     159: invokestatic  #36                 // Method java/util/Arrays.fill:([BB)V
+     162: aload         7
+     164: athrow
+     165: aload_0
+     166: invokeinterface #40,  1           // InterfaceMethod java/nio/file/Path.getParent:()Ljava/nio/file/Path;
+     171: ldc           #55                 // String wifi-
+     173: ldc           #29                 // String .tmp
+     175: iconst_0
+     176: anewarray     #30                 // class java/nio/file/attribute/FileAttribute
+     179: invokestatic  #31                 // Method java/nio/file/Files.createTempFile:(Ljava/nio/file/Path;Ljava/lang/String;Ljava/lang/String;[Ljava/nio/file/attribute/FileAttribute;)Ljava/nio/file/Path;
+     182: astore        5
+     184: aload         5
+     186: aload         4
+     188: iconst_0
+     189: anewarray     #4                  // class java/nio/file/OpenOption
+     192: invokestatic  #32                 // Method java/nio/file/Files.write:(Ljava/nio/file/Path;[B[Ljava/nio/file/OpenOption;)Ljava/nio/file/Path;
+     195: pop
+     196: aload_0
+     197: iconst_0
+     198: anewarray     #2                  // class java/nio/file/LinkOption
+     201: invokestatic  #3                  // Method java/nio/file/Files.isRegularFile:(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+     204: ifeq          239
+     207: aload_0
+     208: aload_0
+     209: aload_0
+     210: invokeinterface #56,  1           // InterfaceMethod java/nio/file/Path.getFileName:()Ljava/nio/file/Path;
+     215: invokedynamic #57,  0             // InvokeDynamic #0:makeConcatWithConstants:(Ljava/nio/file/Path;)Ljava/lang/String;
+     220: invokeinterface #58,  2           // InterfaceMethod java/nio/file/Path.resolveSibling:(Ljava/lang/String;)Ljava/nio/file/Path;
+     225: iconst_1
+     226: anewarray     #33                 // class java/nio/file/CopyOption
+     229: dup
+     230: iconst_0
+     231: getstatic     #59                 // Field java/nio/file/StandardCopyOption.REPLACE_EXISTING:Ljava/nio/file/StandardCopyOption;
+     234: aastore
+     235: invokestatic  #60                 // Method java/nio/file/Files.copy:(Ljava/nio/file/Path;Ljava/nio/file/Path;[Ljava/nio/file/CopyOption;)Ljava/nio/file/Path;
+     238: pop
+     239: aload         5
+     241: aload_0
+     242: iconst_2
+     243: anewarray     #33                 // class java/nio/file/CopyOption
+     246: dup
+     247: iconst_0
+     248: getstatic     #61                 // Field java/nio/file/StandardCopyOption.ATOMIC_MOVE:Ljava/nio/file/StandardCopyOption;
+     251: aastore
+     252: dup
+     253: iconst_1
+     254: getstatic     #59                 // Field java/nio/file/StandardCopyOption.REPLACE_EXISTING:Ljava/nio/file/StandardCopyOption;
+     257: aastore
+     258: invokestatic  #34                 // Method java/nio/file/Files.move:(Ljava/nio/file/Path;Ljava/nio/file/Path;[Ljava/nio/file/CopyOption;)Ljava/nio/file/Path;
+     261: pop
+     262: goto          284
+     265: astore        6
+     267: aload         5
+     269: aload_0
+     270: iconst_1
+     271: anewarray     #33                 // class java/nio/file/CopyOption
+     274: dup
+     275: iconst_0
+     276: getstatic     #59                 // Field java/nio/file/StandardCopyOption.REPLACE_EXISTING:Ljava/nio/file/StandardCopyOption;
+     279: aastore
+     280: invokestatic  #34                 // Method java/nio/file/Files.move:(Ljava/nio/file/Path;Ljava/nio/file/Path;[Ljava/nio/file/CopyOption;)Ljava/nio/file/Path;
+     283: pop
+     284: aload         5
+     286: invokestatic  #37                 // Method java/nio/file/Files.deleteIfExists:(Ljava/nio/file/Path;)Z
+     289: pop
+     290: goto          304
+     293: astore        8
+     295: aload         5
+     297: invokestatic  #37                 // Method java/nio/file/Files.deleteIfExists:(Ljava/nio/file/Path;)Z
+     300: pop
+     301: aload         8
+     303: athrow
+     304: return
+    Exception table:
+       from    to  target type
+          37   147   155   any
+         155   157   155   any
+         239   262   265   Class java/nio/file/AtomicMoveNotSupportedException
+         184   284   293   any
+         293   295   293   any
+
+  public static synchronized com.example.fxproject.ext.WifiProfileStore$Decoded read(java.nio.file.Path) throws java.lang.Exception;
+    Code:
+       0: aload_0
+       1: invokestatic  #38                 // Method java/nio/file/Files.readAllBytes:(Ljava/nio/file/Path;)[B
+       4: astore_1
+       5: aload_1
+       6: getstatic     #6                  // Field MAGIC:[B
+       9: invokestatic  #8                  // Method starts:([B[B)Z
+      12: ifeq          157
+      15: aload_1
+      16: arraylength
+      17: getstatic     #6                  // Field MAGIC:[B
+      20: arraylength
+      21: bipush        12
+      23: iadd
+      24: bipush        16
+      26: iadd
+      27: if_icmpge     40
+      30: new           #14                 // class java/io/IOException
+      33: dup
+      34: ldc           #63                 // String File cấu hình Wi-Fi portable bị thiếu dữ liệu.
+      36: invokespecial #16                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+      39: athrow
+      40: aload_0
+      41: invokeinterface #40,  1           // InterfaceMethod java/nio/file/Path.getParent:()Ljava/nio/file/Path;
+      46: iconst_0
+      47: invokestatic  #42                 // Method key:(Ljava/nio/file/Path;Z)[B
+      50: astore_2
+      51: ldc           #43                 // String AES/GCM/NoPadding
+      53: invokestatic  #44                 // Method javax/crypto/Cipher.getInstance:(Ljava/lang/String;)Ljavax/crypto/Cipher;
+      56: astore_3
+      57: aload_3
+      58: iconst_2
+      59: new           #46                 // class javax/crypto/spec/SecretKeySpec
+      62: dup
+      63: aload_2
+      64: ldc           #47                 // String AES
+      66: invokespecial #48                 // Method javax/crypto/spec/SecretKeySpec."<init>":([BLjava/lang/String;)V
+      69: new           #49                 // class javax/crypto/spec/GCMParameterSpec
+      72: dup
+      73: sipush        128
+      76: aload_1
+      77: getstatic     #6                  // Field MAGIC:[B
+      80: arraylength
+      81: bipush        12
+      83: invokespecial #64                 // Method javax/crypto/spec/GCMParameterSpec."<init>":(I[BII)V
+      86: invokevirtual #51                 // Method javax/crypto/Cipher.init:(ILjava/security/Key;Ljava/security/spec/AlgorithmParameterSpec;)V
+      89: aload_3
+      90: getstatic     #6                  // Field MAGIC:[B
+      93: invokevirtual #52                 // Method javax/crypto/Cipher.updateAAD:([B)V
+      96: new           #65                 // class com/example/fxproject/ext/WifiProfileStore$Decoded
+      99: dup
+     100: aload_3
+     101: aload_1
+     102: getstatic     #6                  // Field MAGIC:[B
+     105: arraylength
+     106: bipush        12
+     108: iadd
+     109: aload_1
+     110: arraylength
+     111: getstatic     #6                  // Field MAGIC:[B
+     114: arraylength
+     115: isub
+     116: bipush        12
+     118: isub
+     119: invokevirtual #66                 // Method javax/crypto/Cipher.doFinal:([BII)[B
+     122: iconst_0
+     123: invokespecial #67                 // Method com/example/fxproject/ext/WifiProfileStore$Decoded."<init>":([BZ)V
+     126: astore        4
+     128: aload_2
+     129: iconst_0
+     130: invokestatic  #36                 // Method java/util/Arrays.fill:([BB)V
+     133: aload         4
+     135: areturn
+     136: astore_3
+     137: new           #14                 // class java/io/IOException
+     140: dup
+     141: ldc           #69                 // String Cấu hình Wi-Fi và portable.key không khớp, hoặc file bị hỏng. Hãy chép lại cả thư mục data từ cùng một bộ tool.
+     143: invokespecial #16                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+     146: athrow
+     147: astore        5
+     149: aload_2
+     150: iconst_0
+     151: invokestatic  #36                 // Method java/util/Arrays.fill:([BB)V
+     154: aload         5
+     156: athrow
+     157: aload_1
+     158: getstatic     #70                 // Field LEGACY:[B
+     161: invokestatic  #8                  // Method starts:([B[B)Z
+     164: ifeq          180
+     167: new           #65                 // class com/example/fxproject/ext/WifiProfileStore$Decoded
+     170: dup
+     171: aload_1
+     172: invokestatic  #71                 // Method readLegacy:([B)[B
+     175: iconst_1
+     176: invokespecial #67                 // Method com/example/fxproject/ext/WifiProfileStore$Decoded."<init>":([BZ)V
+     179: areturn
+     180: new           #14                 // class java/io/IOException
+     183: dup
+     184: ldc           #72                 // String File cấu hình Wi-Fi không đúng định dạng. Bạn có thể nhập mạng mới và lưu lại.
+     186: invokespecial #16                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+     189: athrow
+    Exception table:
+       from    to  target type
+          51   128   136   Class javax/crypto/AEADBadTagException
+          51   128   147   any
+         136   149   147   any
+
+  private static byte[] readLegacy(byte[]) throws java.lang.Exception;
+    Code:
+       0: ldc           #73                 // String $ErrorActionPreference=\'Stop\'; try { Add-Type -AssemblyName System.Security; $b=[Convert]::FromBase64String([Console]::In.ReadToEnd()); $p=[Security.Cryptography.ProtectedData]::Unprotect($b,$null,[Security.Cryptography.DataProtectionScope]::CurrentUser); [Console]::Out.Write([Convert]::ToBase64String($p)) } catch { exit 17 }
+       2: astore_1
+       3: invokestatic  #74                 // Method java/lang/System.getenv:()Ljava/util/Map;
+       6: ldc           #75                 // String SystemRoot
+       8: ldc           #76                 // String C:\\Windows
+      10: invokeinterface #77,  3           // InterfaceMethod java/util/Map.getOrDefault:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      15: checkcast     #78                 // class java/lang/String
+      18: iconst_1
+      19: anewarray     #78                 // class java/lang/String
+      22: dup
+      23: iconst_0
+      24: ldc           #79                 // String System32/WindowsPowerShell/v1.0/powershell.exe
+      26: aastore
+      27: invokestatic  #80                 // Method java/nio/file/Paths.get:(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;
+      30: astore_2
+      31: new           #81                 // class java/lang/ProcessBuilder
+      34: dup
+      35: iconst_5
+      36: anewarray     #78                 // class java/lang/String
+      39: dup
+      40: iconst_0
+      41: aload_2
+      42: invokeinterface #82,  1           // InterfaceMethod java/nio/file/Path.toString:()Ljava/lang/String;
+      47: aastore
+      48: dup
+      49: iconst_1
+      50: ldc           #83                 // String -NoProfile
+      52: aastore
+      53: dup
+      54: iconst_2
+      55: ldc           #84                 // String -NonInteractive
+      57: aastore
+      58: dup
+      59: iconst_3
+      60: ldc           #85                 // String -Command
+      62: aastore
+      63: dup
+      64: iconst_4
+      65: aload_1
+      66: aastore
+      67: invokespecial #86                 // Method java/lang/ProcessBuilder."<init>":([Ljava/lang/String;)V
+      70: getstatic     #87                 // Field java/lang/ProcessBuilder$Redirect.DISCARD:Ljava/lang/ProcessBuilder$Redirect;
+      73: invokevirtual #88                 // Method java/lang/ProcessBuilder.redirectError:(Ljava/lang/ProcessBuilder$Redirect;)Ljava/lang/ProcessBuilder;
+      76: invokevirtual #89                 // Method java/lang/ProcessBuilder.start:()Ljava/lang/Process;
+      79: astore_3
+      80: goto          89
+      83: astore        4
+      85: invokestatic  #90                 // Method legacyFailure:()Ljava/io/IOException;
+      88: athrow
+      89: aload_3
+      90: invokevirtual #91                 // Method java/lang/Process.getOutputStream:()Ljava/io/OutputStream;
+      93: astore        4
+      95: aload         4
+      97: invokestatic  #92                 // Method java/util/Base64.getEncoder:()Ljava/util/Base64$Encoder;
+     100: aload_0
+     101: invokevirtual #93                 // Method java/util/Base64$Encoder.encode:([B)[B
+     104: invokevirtual #94                 // Method java/io/OutputStream.write:([B)V
+     107: aload         4
+     109: ifnull        147
+     112: aload         4
+     114: invokevirtual #95                 // Method java/io/OutputStream.close:()V
+     117: goto          147
+     120: astore        5
+     122: aload         4
+     124: ifnull        144
+     127: aload         4
+     129: invokevirtual #95                 // Method java/io/OutputStream.close:()V
+     132: goto          144
+     135: astore        6
+     137: aload         5
+     139: aload         6
+     141: invokevirtual #11                 // Method java/lang/Throwable.addSuppressed:(Ljava/lang/Throwable;)V
+     144: aload         5
+     146: athrow
+     147: aload_3
+     148: ldc2_w        #96                 // long 15l
+     151: getstatic     #98                 // Field java/util/concurrent/TimeUnit.SECONDS:Ljava/util/concurrent/TimeUnit;
+     154: invokevirtual #99                 // Method java/lang/Process.waitFor:(JLjava/util/concurrent/TimeUnit;)Z
+     157: ifeq          167
+     160: aload_3
+     161: invokevirtual #100                // Method java/lang/Process.exitValue:()I
+     164: ifeq          171
+     167: invokestatic  #90                 // Method legacyFailure:()Ljava/io/IOException;
+     170: athrow
+     171: aload_3
+     172: invokevirtual #101                // Method java/lang/Process.getInputStream:()Ljava/io/InputStream;
+     175: invokevirtual #102                // Method java/io/InputStream.readAllBytes:()[B
+     178: astore        4
+     180: invokestatic  #103                // Method java/util/Base64.getDecoder:()Ljava/util/Base64$Decoder;
+     183: new           #78                 // class java/lang/String
+     186: dup
+     187: aload         4
+     189: getstatic     #104                // Field java/nio/charset/StandardCharsets.US_ASCII:Ljava/nio/charset/Charset;
+     192: invokespecial #105                // Method java/lang/String."<init>":([BLjava/nio/charset/Charset;)V
+     195: invokevirtual #106                // Method java/lang/String.trim:()Ljava/lang/String;
+     198: invokevirtual #107                // Method java/util/Base64$Decoder.decode:(Ljava/lang/String;)[B
+     201: astore        5
+     203: aload         4
+     205: iconst_0
+     206: invokestatic  #36                 // Method java/util/Arrays.fill:([BB)V
+     209: aload_3
+     210: invokevirtual #108                // Method java/lang/Process.isAlive:()Z
+     213: ifeq          221
+     216: aload_3
+     217: invokevirtual #109                // Method java/lang/Process.destroyForcibly:()Ljava/lang/Process;
+     220: pop
+     221: aload         5
+     223: areturn
+     224: astore        7
+     226: aload         4
+     228: iconst_0
+     229: invokestatic  #36                 // Method java/util/Arrays.fill:([BB)V
+     232: aload         7
+     234: athrow
+     235: astore        8
+     237: aload_3
+     238: invokevirtual #108                // Method java/lang/Process.isAlive:()Z
+     241: ifeq          249
+     244: aload_3
+     245: invokevirtual #109                // Method java/lang/Process.destroyForcibly:()Ljava/lang/Process;
+     248: pop
+     249: aload         8
+     251: athrow
+    Exception table:
+       from    to  target type
+          31    80    83   Class java/io/IOException
+          95   107   120   Class java/lang/Throwable
+         127   132   135   Class java/lang/Throwable
+         180   203   224   any
+         224   226   224   any
+          89   209   235   any
+         224   237   235   any
+
+  private static java.io.IOException legacyFailure();
+    Code:
+       0: new           #14                 // class java/io/IOException
+       3: dup
+       4: ldc           #110                // String Cấu hình DPAPI cũ chưa chuyển đổi trên máy gốc. Hãy mở bản tool mới trên máy Windows đã lưu Wi-Fi để chuyển đổi, rồi chép cả thư mục tool; hoặc nhập Wi-Fi mới và lưu lại trên máy này.
+       6: invokespecial #16                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+       9: areturn
+
+  static {};
+    Code:
+       0: ldc           #111                // String PCHWIFI2
+       2: getstatic     #104                // Field java/nio/charset/StandardCharsets.US_ASCII:Ljava/nio/charset/Charset;
+       5: invokevirtual #112                // Method java/lang/String.getBytes:(Ljava/nio/charset/Charset;)[B
+       8: putstatic     #6                  // Field MAGIC:[B
+      11: bipush        20
+      13: newarray       byte
+      15: dup
+      16: iconst_0
+      17: iconst_1
+      18: bastore
+      19: dup
+      20: iconst_1
+      21: iconst_0
+      22: bastore
+      23: dup
+      24: iconst_2
+      25: iconst_0
+      26: bastore
+      27: dup
+      28: iconst_3
+      29: iconst_0
+      30: bastore
+      31: dup
+      32: iconst_4
+      33: bipush        -48
+      35: bastore
+      36: dup
+      37: iconst_5
+      38: bipush        -116
+      40: bastore
+      41: dup
+      42: bipush        6
+      44: bipush        -99
+      46: bastore
+      47: dup
+      48: bipush        7
+      50: bipush        -33
+      52: bastore
+      53: dup
+      54: bipush        8
+      56: iconst_1
+      57: bastore
+      58: dup
+      59: bipush        9
+      61: bipush        21
+      63: bastore
+      64: dup
+      65: bipush        10
+      67: bipush        -47
+      69: bastore
+      70: dup
+      71: bipush        11
+      73: bipush        17
+      75: bastore
+      76: dup
+      77: bipush        12
+      79: bipush        -116
+      81: bastore
+      82: dup
+      83: bipush        13
+      85: bipush        122
+      87: bastore
+      88: dup
+      89: bipush        14
+      91: iconst_0
+      92: bastore
+      93: dup
+      94: bipush        15
+      96: bipush        -64
+      98: bastore
+      99: dup
+     100: bipush        16
+     102: bipush        79
+     104: bastore
+     105: dup
+     106: bipush        17
+     108: bipush        -62
+     110: bastore
+     111: dup
+     112: bipush        18
+     114: bipush        -105
+     116: bastore
+     117: dup
+     118: bipush        19
+     120: bipush        -21
+     122: bastore
+     123: putstatic     #70                 // Field LEGACY:[B
+     126: new           #113                // class java/security/SecureRandom
+     129: dup
+     130: invokespecial #114                // Method java/security/SecureRandom."<init>":()V
+     133: putstatic     #26                 // Field RANDOM:Ljava/security/SecureRandom;
+     136: return
+}

@@ -1,0 +1,309 @@
+Compiled from "pa"
+public final class com.package.ga {
+  public final java.lang.String i;
+
+  public final java.lang.String J;
+
+  public final int K;
+
+  public final java.lang.String B;
+
+  public final java.lang.String I;
+
+  public final java.lang.String e;
+
+  public final java.util.TimeZone d;
+
+  public final int b;
+
+  public final long A;
+
+  public final java.lang.String C;
+
+  public final java.lang.String m;
+
+  public final java.lang.String anyValidIdentifierName;
+
+  public java.lang.String c();
+    Code:
+       0: aload_0
+       1: astore_2
+       2: aload_2
+       3: getfield      #25                 // Field d:Ljava/util/TimeZone;
+       6: getstatic     #31                 // Field java/util/Locale.US:Ljava/util/Locale;
+       9: invokestatic  #37                 // Method java/util/Calendar.getInstance:(Ljava/util/TimeZone;Ljava/util/Locale;)Ljava/util/Calendar;
+      12: dup
+      13: astore_1
+      14: dup
+      15: aload_2
+      16: dup_x2
+      17: getfield      #39                 // Field A:J
+      20: invokevirtual #43                 // Method java/util/Calendar.setTimeInMillis:(J)V
+      23: new           #45                 // class java/text/SimpleDateFormat
+      26: dup
+      27: ldc           #47                 // DECODED "EEE MMM dd HH:mm:ss"
+      29: invokestatic  #52                 // Method com/package/a.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      32: getstatic     #31                 // Field java/util/Locale.US:Ljava/util/Locale;
+      35: invokespecial #56                 // Method java/text/SimpleDateFormat."<init>":(Ljava/lang/String;Ljava/util/Locale;)V
+      38: astore_0
+      39: aload_1
+      40: aload_0
+      41: dup_x1
+      42: aload_2
+      43: getfield      #25                 // Field d:Ljava/util/TimeZone;
+      46: invokevirtual #60                 // Method java/text/SimpleDateFormat.setTimeZone:(Ljava/util/TimeZone;)V
+      49: invokevirtual #64                 // Method java/util/Calendar.getTime:()Ljava/util/Date;
+      52: invokevirtual #68                 // Method java/text/SimpleDateFormat.format:(Ljava/util/Date;)Ljava/lang/String;
+      55: astore_1
+      56: iconst_m1
+      57: ineg
+      58: dup
+      59: dup
+      60: pop2
+      61: invokevirtual #72                 // Method java/util/Calendar.get:(I)I
+      64: istore_0
+      65: getfield      #25                 // Field d:Ljava/util/TimeZone;
+      68: invokevirtual #77                 // Method java/util/TimeZone.getID:()Ljava/lang/String;
+      71: ldc           #79                 // DECODED "UTC"
+      73: invokestatic  #82                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      76: invokevirtual #88                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      79: ifeq          90
+      82: ldc           #90                 // DECODED "UTC"
+      84: invokestatic  #52                 // Method com/package/a.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      87: goto          112
+      90: aload_2
+      91: getfield      #25                 // Field d:Ljava/util/TimeZone;
+      94: iconst_3
+      95: iconst_4
+      96: iand
+      97: iconst_1
+      98: dup
+      99: pop2
+     100: iconst_5
+     101: iconst_3
+     102: ishr
+     103: iconst_1
+     104: dup
+     105: pop2
+     106: getstatic     #31                 // Field java/util/Locale.US:Ljava/util/Locale;
+     109: invokevirtual #94                 // Method java/util/TimeZone.getDisplayName:(ZILjava/util/Locale;)Ljava/lang/String;
+     112: astore_3
+     113: getstatic     #31                 // Field java/util/Locale.US:Ljava/util/Locale;
+     116: ldc           #96                 // DECODED "#%d %s %s %s %d"
+     118: invokestatic  #82                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     121: bipush        -5
+     123: ineg
+     124: iconst_1
+     125: dup
+     126: pop2
+     127: anewarray     #4                  // class java/lang/Object
+     130: iconst_1
+     131: dup
+     132: pop2
+     133: dup
+     134: iconst_3
+     135: iconst_4
+     136: iand
+     137: iconst_1
+     138: dup
+     139: pop2
+     140: aload_2
+     141: getfield      #98                 // Field b:I
+     144: invokestatic  #104                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     147: aastore
+     148: dup
+     149: iconst_m1
+     150: ineg
+     151: dup
+     152: dup
+     153: pop2
+     154: aload_2
+     155: getfield      #106                // Field anyValidIdentifierName:Ljava/lang/String;
+     158: aastore
+     159: dup
+     160: bipush        -2
+     162: ineg
+     163: iconst_1
+     164: dup
+     165: pop2
+     166: aload_1
+     167: aastore
+     168: dup
+     169: bipush        -3
+     171: ineg
+     172: iconst_1
+     173: dup
+     174: pop2
+     175: aload_3
+     176: aastore
+     177: dup
+     178: bipush        -4
+     180: ineg
+     181: iconst_1
+     182: dup
+     183: pop2
+     184: iload_0
+     185: invokestatic  #104                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     188: aastore
+     189: invokestatic  #109                // Method java/lang/String.format:(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+     192: areturn
+
+  public java.lang.String L();
+    Code:
+       0: aload_0
+       1: invokevirtual #114                // Method anyValidIdentifierName:()Ljava/lang/String;
+       4: aload_0
+       5: invokevirtual #116                // Method c:()Ljava/lang/String;
+       8: invokedynamic #128,  0            // InvokeDynamic #0:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      13: areturn
+
+  public java.lang.String D();
+    Code:
+       0: getstatic     #31                 // Field java/util/Locale.US:Ljava/util/Locale;
+       3: ldc           #131                // DECODED "Linux %s %s %s %s"
+       5: invokestatic  #52                 // Method com/package/a.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       8: bipush        -4
+      10: ineg
+      11: iconst_1
+      12: dup
+      13: pop2
+      14: anewarray     #4                  // class java/lang/Object
+      17: iconst_1
+      18: dup
+      19: pop2
+      20: dup
+      21: iconst_3
+      22: iconst_2
+      23: ishr
+      24: iconst_1
+      25: dup
+      26: pop2
+      27: aload_0
+      28: getfield      #133                // Field e:Ljava/lang/String;
+      31: aastore
+      32: dup
+      33: iconst_5
+      34: iconst_2
+      35: ishr
+      36: dup
+      37: dup
+      38: pop2
+      39: aload_0
+      40: invokevirtual #114                // Method anyValidIdentifierName:()Ljava/lang/String;
+      43: aastore
+      44: dup
+      45: iconst_1
+      46: iconst_3
+      47: ixor
+      48: iconst_1
+      49: dup
+      50: pop2
+      51: aload_0
+      52: invokevirtual #116                // Method c:()Ljava/lang/String;
+      55: aastore
+      56: dup
+      57: bipush        -3
+      59: ineg
+      60: iconst_1
+      61: dup
+      62: pop2
+      63: aload_0
+      64: getfield      #135                // Field i:Ljava/lang/String;
+      67: aastore
+      68: invokestatic  #109                // Method java/lang/String.format:(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      71: areturn
+
+  public com.package.ga(java.lang.String, int, java.lang.String, java.lang.String, java.lang.String, java.lang.String, int, java.lang.String, long, java.util.TimeZone, java.lang.String, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload         13
+       3: astore_0
+       4: astore        13
+       6: aload_0
+       7: aload         13
+       9: dup_x1
+      10: aload         12
+      12: aload         11
+      14: aload         13
+      16: dup_x1
+      17: lload         9
+      19: aload         8
+      21: aload         13
+      23: dup_x1
+      24: iload         7
+      26: aload         6
+      28: aload         13
+      30: dup_x1
+      31: aload         5
+      33: aload         4
+      35: aload         13
+      37: dup_x1
+      38: aload_3
+      39: iload_2
+      40: aload         13
+      42: dup_x1
+      43: aload_1
+      44: aload         13
+      46: invokespecial #139                // Method java/lang/Object."<init>":()V
+      49: putfield      #141                // Field B:Ljava/lang/String;
+      52: putfield      #143                // Field K:I
+      55: putfield      #145                // Field C:Ljava/lang/String;
+      58: putfield      #147                // Field I:Ljava/lang/String;
+      61: putfield      #149                // Field m:Ljava/lang/String;
+      64: putfield      #151                // Field J:Ljava/lang/String;
+      67: putfield      #98                 // Field b:I
+      70: putfield      #106                // Field anyValidIdentifierName:Ljava/lang/String;
+      73: putfield      #39                 // Field A:J
+      76: putfield      #25                 // Field d:Ljava/util/TimeZone;
+      79: putfield      #133                // Field e:Ljava/lang/String;
+      82: putfield      #135                // Field i:Ljava/lang/String;
+      85: return
+
+  public java.lang.String anyValidIdentifierName();
+    Code:
+       0: aload_0
+       1: astore_2
+       2: aload_2
+       3: dup
+       4: getfield      #141                // Field B:Ljava/lang/String;
+       7: swap
+       8: getfield      #143                // Field K:I
+      11: invokedynamic #156,  0            // InvokeDynamic #1:makeConcatWithConstants:(Ljava/lang/String;I)Ljava/lang/String;
+      16: astore_1
+      17: aload_2
+      18: getfield      #145                // Field C:Ljava/lang/String;
+      21: aload_2
+      22: swap
+      23: ifnull        43
+      26: getfield      #145                // Field C:Ljava/lang/String;
+      29: aload_2
+      30: getfield      #151                // Field J:Ljava/lang/String;
+      33: invokedynamic #159,  0            // InvokeDynamic #2:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      38: astore_0
+      39: aload_1
+      40: goto          90
+      43: getfield      #147                // Field I:Ljava/lang/String;
+      46: ifnull        79
+      49: aload_2
+      50: getfield      #149                // Field m:Ljava/lang/String;
+      53: ifnull        79
+      56: aload_2
+      57: dup
+      58: getfield      #147                // Field I:Ljava/lang/String;
+      61: swap
+      62: getfield      #149                // Field m:Ljava/lang/String;
+      65: aload_2
+      66: getfield      #151                // Field J:Ljava/lang/String;
+      69: invokedynamic #164,  0            // InvokeDynamic #3:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      74: astore_0
+      75: aload_1
+      76: goto          90
+      79: aload_2
+      80: getfield      #151                // Field J:Ljava/lang/String;
+      83: invokedynamic #169,  0            // InvokeDynamic #4:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      88: astore_0
+      89: aload_1
+      90: aload_0
+      91: invokedynamic #172,  0            // InvokeDynamic #5:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      96: areturn
+}

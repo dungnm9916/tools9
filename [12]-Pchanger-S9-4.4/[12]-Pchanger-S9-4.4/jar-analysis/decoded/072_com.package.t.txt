@@ -1,0 +1,146 @@
+Compiled from "wa"
+public class com.package.t {
+  public javafx.scene.control.Label b;
+
+  public javafx.scene.control.Button A;
+
+  public javafx.scene.control.Button C;
+
+  public javafx.scene.control.Label m;
+
+  public java.util.Map anyValidIdentifierName;
+
+  public void anyValidIdentifierName(java.util.Map);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: aload_1
+       5: aload_0
+       6: putfield      #16                 // Field anyValidIdentifierName:Ljava/util/Map;
+       9: return
+
+  public static java.lang.String anyValidIdentifierName(java.lang.String);
+    Code:
+       0: aload_0
+       1: areturn
+
+  public void anyValidIdentifierName(java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: aload_1
+       5: getfield      #23                 // Field b:Ljavafx/scene/control/Label;
+       8: aload_0
+       9: invokevirtual #28                 // Method javafx/scene/control/Label.setText:(Ljava/lang/String;)V
+      12: return
+
+  public void anyValidIdentifierName(com.package.D);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: aload_1
+       5: dup
+       6: dup_x1
+       7: getfield      #31                 // Field m:Ljavafx/scene/control/Label;
+      10: aload_0
+      11: invokevirtual #37                 // Method com/package/D.L:()Ljava/lang/String;
+      14: invokevirtual #28                 // Method javafx/scene/control/Label.setText:(Ljava/lang/String;)V
+      17: getfield      #23                 // Field b:Ljavafx/scene/control/Label;
+      20: aload_0
+      21: invokevirtual #39                 // Method com/package/D.anyValidIdentifierName:()Ljava/lang/String;
+      24: invokevirtual #28                 // Method javafx/scene/control/Label.setText:(Ljava/lang/String;)V
+      27: getfield      #41                 // Field A:Ljavafx/scene/control/Button;
+      30: aload_1
+      31: aload_0
+      32: invokedynamic #60,  0             // InvokeDynamic #0:handle:(Lcom/package/t;Lcom/package/D;)Ljavafx/event/EventHandler;
+      37: invokevirtual #66                 // Method javafx/scene/control/Button.setOnAction:(Ljavafx/event/EventHandler;)V
+      40: aload_1
+      41: getfield      #68                 // Field C:Ljavafx/scene/control/Button;
+      44: invokedynamic #74,  0             // InvokeDynamic #1:handle:()Ljavafx/event/EventHandler;
+      49: invokevirtual #66                 // Method javafx/scene/control/Button.setOnAction:(Ljavafx/event/EventHandler;)V
+      52: return
+
+  public java.lang.Object anyValidIdentifierName(java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: aload_1
+       5: getfield      #16                 // Field anyValidIdentifierName:Ljava/util/Map;
+       8: aload_0
+       9: invokeinterface #82,  2           // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      14: areturn
+
+  public void anyValidIdentifierName();
+    Code:
+       0: aload_0
+       1: dup
+       2: ldc           #85                 // DECODED "itemBtnCopyKey"
+       4: invokestatic  #90                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       7: invokevirtual #92                 // Method anyValidIdentifierName:(Ljava/lang/String;)Ljava/lang/Object;
+      10: checkcast     #62                 // class javafx/scene/control/Button
+      13: putfield      #41                 // Field A:Ljavafx/scene/control/Button;
+      16: aload_0
+      17: dup
+      18: ldc           #94                 // DECODED "itemBtnContactAdmin"
+      20: invokestatic  #90                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      23: invokevirtual #92                 // Method anyValidIdentifierName:(Ljava/lang/String;)Ljava/lang/Object;
+      26: checkcast     #62                 // class javafx/scene/control/Button
+      29: putfield      #68                 // Field C:Ljavafx/scene/control/Button;
+      32: aload_0
+      33: dup
+      34: ldc           #96                 // DECODED "itemStatus"
+      36: invokestatic  #90                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      39: invokevirtual #92                 // Method anyValidIdentifierName:(Ljava/lang/String;)Ljava/lang/Object;
+      42: checkcast     #25                 // class javafx/scene/control/Label
+      45: putfield      #23                 // Field b:Ljavafx/scene/control/Label;
+      48: aload_0
+      49: dup
+      50: ldc           #98                 // DECODED "itemSerial"
+      52: invokestatic  #90                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      55: invokevirtual #92                 // Method anyValidIdentifierName:(Ljava/lang/String;)Ljava/lang/Object;
+      58: checkcast     #25                 // class javafx/scene/control/Label
+      61: putfield      #31                 // Field m:Ljavafx/scene/control/Label;
+      64: return
+
+  public static void anyValidIdentifierName(javafx.event.ActionEvent);
+    Code:
+       0: ldc           #100                // DECODED "https://t.me/nct070797"
+       2: invokestatic  #90                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       5: invokestatic  #104                // Method com/package/Ha.anyValidIdentifierName:(Ljava/lang/String;)V
+       8: return
+
+  public com.package.t();
+    Code:
+       0: aload_0
+       1: invokespecial #108                // Method java/lang/Object."<init>":()V
+       4: return
+
+  public void anyValidIdentifierName(com.package.D, javafx.event.ActionEvent);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: aload_1
+       5: dup
+       6: aload_0
+       7: invokevirtual #37                 // Method com/package/D.L:()Ljava/lang/String;
+      10: invokestatic  #111                // Method com/package/Ha.c:(Ljava/lang/String;)V
+      13: getfield      #41                 // Field A:Ljavafx/scene/control/Button;
+      16: ldc           #113                // DECODED "Copied!"
+      18: invokestatic  #90                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      21: invokevirtual #114                // Method javafx/scene/control/Button.setText:(Ljava/lang/String;)V
+      24: getfield      #41                 // Field A:Ljavafx/scene/control/Button;
+      27: ldc           #116                // DECODED "-fx-background-color: #288c55"
+      29: invokestatic  #90                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      32: invokevirtual #119                // Method javafx/scene/control/Button.setStyle:(Ljava/lang/String;)V
+      35: return
+}

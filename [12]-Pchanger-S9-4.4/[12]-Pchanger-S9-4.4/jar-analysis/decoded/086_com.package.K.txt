@@ -1,0 +1,4 @@
+Compiled from "j"
+public interface com.package.K {
+  public abstract void anyValidIdentifierName(boolean, java.lang.String);
+}

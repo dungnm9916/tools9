@@ -1,0 +1,1270 @@
+[
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::<init>()->V",
+    "strings": [],
+    "static_invocations": []
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::IccSerialNumber()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "IccSerialNumber"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x2b4a",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      },
+      {
+        "unit": 6,
+        "target": "Landroid/util/PchangerExtra;::simOverride(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x2b4a",
+          "0x1071",
+          "0x6667",
+          "0x0",
+          "0xc",
+          "0x1071",
+          "0x69ce",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::androidid()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "androidID"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x8b52",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::board()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "board"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 1,
+        "target": "Landroid/service/euicc/ISwitchToSubscriptionCallback$Stub$Proxy;::<init>(Landroid/os/IBinder;)->V",
+        "nearby_units": [
+          "0x1a",
+          "0x8d71",
+          "0x1071",
+          "0x6667"
+        ]
+      },
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x8d71",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::bootdevice()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "bootdevice"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x8d79",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::bootloader()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "BOOTLOADER"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 1,
+        "target": "Landroid/service/euicc/ISwitchToSubscriptionCallback$Stub$Proxy;::<init>(Landroid/os/IBinder;)->V",
+        "nearby_units": [
+          "0x1a",
+          "0x1071",
+          "0x1071",
+          "0x6667"
+        ]
+      },
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x1071",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::brand()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "brand"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x8d8a",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::bssid()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "BSSID"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x1090",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::btags()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "btags"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x8da1",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::btype()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "btype"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x8da2",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::builddate()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "BuildDate"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x112c",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::buser()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "buser"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x8de4",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::countrycode()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "CountryCode"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x17f3",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      },
+      {
+        "unit": 6,
+        "target": "Landroid/util/PchangerExtra;::simOverride(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x17f3",
+          "0x1071",
+          "0x6667",
+          "0x0",
+          "0xc",
+          "0x1071",
+          "0x69ce",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::dateutc()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "DateUTC"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x1b54",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::description()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "description"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x962e",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::deviceuser()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "deviceuser"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x966f",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::displayId()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "displayId"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x977a",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::fingerprint()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "fingerprint"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x9b6a",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::getEsn()->Ljava/lang/String;",
+    "strings": [],
+    "static_invocations": [
+      {
+        "unit": 10,
+        "target": "Landroid/util/Constants;::imei()->Ljava/lang/String;",
+        "nearby_units": [
+          "0x22",
+          "0x1f38",
+          "0x1070",
+          "0xfde2",
+          "0x0",
+          "0x122",
+          "0x1e8c",
+          "0x1070",
+          "0xfb09",
+          "0x1",
+          "0x71",
+          "0x665c",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::glrenderer()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "GLRender"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x2603",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::glvendor()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "GLVendor"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x2604",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::gsmBaseband()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "gsmBaseband"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0xb0ff",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::host()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "host"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0xb2fb",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::id()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "id"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0xb336",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::imei()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "IMEI"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x28ee",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::incremantal()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "incremantal"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0xb3b6",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::ipAddress()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "ipAddress"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0xb4fa",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::isocountry()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "isocountry"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0xb98e",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::lat()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "lat"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0xbcf9",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::locale()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "locale"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0xbde3",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::lon()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "lon"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0xbe1d",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::manufacturer()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "MANUFACTURER"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x54be",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::meid()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "Meid"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x58c4",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::model()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "model"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0xd868",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::modem()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "MODEM"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x56d0",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::packageDisable()->Ljava/util/List;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "packageDisable"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfoList(Ljava/lang/String;)->Ljava/util/List;",
+        "nearby_units": [
+          "0x1a",
+          "0xe217",
+          "0x1071",
+          "0x6668",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::phonenumber()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "PhoneNumber"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x60c2",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      },
+      {
+        "unit": 6,
+        "target": "Landroid/util/PchangerExtra;::simOverride(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x60c2",
+          "0x1071",
+          "0x6667",
+          "0x0",
+          "0xc",
+          "0x1071",
+          "0x69ce",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::phonenumberMsisdn()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "PhoneNumberMsisdn"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x60c4",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      },
+      {
+        "unit": 6,
+        "target": "Landroid/util/PchangerExtra;::simOverride(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x60c4",
+          "0x1071",
+          "0x6667",
+          "0x0",
+          "0xc",
+          "0x1071",
+          "0x69ce",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::platform()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "platform"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0xe331",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::realtime()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "realtime"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0xe5bc",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::security_patch()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "security_patch"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0xeb8a",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::serialno()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "serial"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0xec2f",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::simoperator()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "SimOperator"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x6cba",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      },
+      {
+        "unit": 6,
+        "target": "Landroid/util/PchangerExtra;::simOverride(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x6cba",
+          "0x1071",
+          "0x6667",
+          "0x0",
+          "0xc",
+          "0x1071",
+          "0x69ce",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::simoperatorname()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "SimOperatorName"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x6cbb",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      },
+      {
+        "unit": 6,
+        "target": "Landroid/util/PchangerExtra;::simOverride(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x6cbb",
+          "0x1071",
+          "0x6667",
+          "0x0",
+          "0xc",
+          "0x1071",
+          "0x69ce",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::simserial()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "SimSerial"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x6cbd",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      },
+      {
+        "unit": 6,
+        "target": "Landroid/util/PchangerExtra;::simOverride(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x6cbd",
+          "0x1071",
+          "0x6667",
+          "0x0",
+          "0xc",
+          "0x1071",
+          "0x69ce",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::subscriberid()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "SubscriberId"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x6db8",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      },
+      {
+        "unit": 6,
+        "target": "Landroid/util/PchangerExtra;::simOverride(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0x6db8",
+          "0x1071",
+          "0x6667",
+          "0x0",
+          "0xc",
+          "0x1071",
+          "0x69ce",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::timezone()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "timezone"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0xfc10",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::versionandroid()->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "release"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 2,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1a",
+          "0xe696",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::wifiMac()->Ljava/lang/String;",
+    "strings": [],
+    "static_invocations": [
+      {
+        "unit": 3,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1b",
+          "0x185",
+          "0x1",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes3.dex",
+    "method": "Landroid/util/Constants;::wifiName()->Ljava/lang/String;",
+    "strings": [],
+    "static_invocations": [
+      {
+        "unit": 3,
+        "target": "Landroid/util/Constants;::nativeGetInfo(Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x1b",
+          "0x186",
+          "0x1",
+          "0x1071",
+          "0x6667",
+          "0x0"
+        ]
+      }
+    ]
+  }
+]

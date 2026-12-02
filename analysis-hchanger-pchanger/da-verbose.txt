@@ -1,0 +1,2348 @@
+Classfile jar:file:///C:/Users/dungl/OneDrive/Desktop/Development/tools2/[12]-Pchanger-S9-4.4/[12]-Pchanger-S9-4.4/Pchanger-4.4.jar!/com/package/da.class
+  Last modified Jun 4, 2026; size 12793 bytes
+  SHA-256 checksum e6e2242e4243ea2bb89f1208457bc9eb3940d3b9f35c7c96fe67dea5fd6930a5
+  Compiled from "xa"
+public final class com.package.da
+  minor version: 0
+  major version: 55
+  flags: (0x0031) ACC_PUBLIC, ACC_FINAL, ACC_SUPER
+  this_class: #2                          // com/package/da
+  super_class: #4                         // java/lang/Object
+  interfaces: 0, fields: 0, methods: 20, attributes: 3
+Constant pool:
+    #1 = Utf8               com/package/da
+    #2 = Class              #1            // com/package/da
+    #3 = Utf8               java/lang/Object
+    #4 = Class              #3            // java/lang/Object
+    #5 = Utf8               xa
+    #6 = Utf8               com/package/ba
+    #7 = Class              #6            // com/package/ba
+    #8 = Utf8               D
+    #9 = Utf8               (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+   #10 = Utf8               java/lang/String
+   #11 = Class              #10           // java/lang/String
+   #12 = Utf8               java/nio/file/Paths
+   #13 = Class              #12           // java/nio/file/Paths
+   #14 = Utf8               get
+   #15 = Utf8               (Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;
+   #16 = NameAndType        #14:#15       // get:(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;
+   #17 = Methodref          #13.#16       // java/nio/file/Paths.get:(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;
+   #18 = Utf8               anyValidIdentifierName
+   #19 = Utf8               (Ljava/nio/file/Path;)V
+   #20 = NameAndType        #18:#19       // anyValidIdentifierName:(Ljava/nio/file/Path;)V
+   #21 = Methodref          #2.#20        // com/package/da.anyValidIdentifierName:(Ljava/nio/file/Path;)V
+   #22 = Utf8               (Ljava/nio/file/Path;)Ljava/util/List;
+   #23 = NameAndType        #18:#22       // anyValidIdentifierName:(Ljava/nio/file/Path;)Ljava/util/List;
+   #24 = Methodref          #2.#23        // com/package/da.anyValidIdentifierName:(Ljava/nio/file/Path;)Ljava/util/List;
+   #25 = Utf8               (Ljava/lang/Object;)Z
+   #26 = MethodType         #25           //  (Ljava/lang/Object;)Z
+   #27 = Utf8               (Ljava/lang/String;Lcom/package/ba;)Z
+   #28 = NameAndType        #18:#27       // anyValidIdentifierName:(Ljava/lang/String;Lcom/package/ba;)Z
+   #29 = Methodref          #2.#28        // com/package/da.anyValidIdentifierName:(Ljava/lang/String;Lcom/package/ba;)Z
+   #30 = MethodHandle       6:#29         // REF_invokeStatic com/package/da.anyValidIdentifierName:(Ljava/lang/String;Lcom/package/ba;)Z
+   #31 = Utf8               (Lcom/package/ba;)Z
+   #32 = MethodType         #31           //  (Lcom/package/ba;)Z
+   #33 = Utf8               java/lang/invoke/LambdaMetafactory
+   #34 = Class              #33           // java/lang/invoke/LambdaMetafactory
+   #35 = Utf8               metafactory
+   #36 = Utf8               (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+   #37 = NameAndType        #35:#36       // metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+   #38 = Methodref          #34.#37       // java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+   #39 = MethodHandle       6:#38         // REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+   #40 = Utf8               test
+   #41 = Utf8               (Ljava/lang/String;)Ljava/util/function/Predicate;
+   #42 = NameAndType        #40:#41       // test:(Ljava/lang/String;)Ljava/util/function/Predicate;
+   #43 = InvokeDynamic      #0:#42        // #0:test:(Ljava/lang/String;)Ljava/util/function/Predicate;
+   #44 = Utf8               java/util/List
+   #45 = Class              #44           // java/util/List
+   #46 = Utf8               removeIf
+   #47 = Utf8               (Ljava/util/function/Predicate;)Z
+   #48 = NameAndType        #46:#47       // removeIf:(Ljava/util/function/Predicate;)Z
+   #49 = InterfaceMethodref #45.#48       // java/util/List.removeIf:(Ljava/util/function/Predicate;)Z
+   #50 = Utf8               java/time/Instant
+   #51 = Class              #50           // java/time/Instant
+   #52 = Utf8               now
+   #53 = Utf8               ()Ljava/time/Instant;
+   #54 = NameAndType        #52:#53       // now:()Ljava/time/Instant;
+   #55 = Methodref          #51.#54       // java/time/Instant.now:()Ljava/time/Instant;
+   #56 = Utf8               toString
+   #57 = Utf8               ()Ljava/lang/String;
+   #58 = NameAndType        #56:#57       // toString:()Ljava/lang/String;
+   #59 = Methodref          #51.#58       // java/time/Instant.toString:()Ljava/lang/String;
+   #60 = Utf8               <init>
+   #61 = NameAndType        #60:#9        // "<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+   #62 = Methodref          #7.#61        // com/package/ba."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+   #63 = Utf8               add
+   #64 = NameAndType        #63:#25       // add:(Ljava/lang/Object;)Z
+   #65 = InterfaceMethodref #45.#64       // java/util/List.add:(Ljava/lang/Object;)Z
+   #66 = Utf8               (Ljava/nio/file/Path;Ljava/util/List;)V
+   #67 = NameAndType        #18:#66       // anyValidIdentifierName:(Ljava/nio/file/Path;Ljava/util/List;)V
+   #68 = Methodref          #2.#67        // com/package/da.anyValidIdentifierName:(Ljava/nio/file/Path;Ljava/util/List;)V
+   #69 = Utf8               a
+   #70 = Utf8               Ljava/lang/String;
+   #71 = Utf8               (Lorg/json/JSONObject;)Lcom/package/ba;
+   #72 = Utf8               ()V
+   #73 = NameAndType        #60:#72       // "<init>":()V
+   #74 = Methodref          #7.#73        // com/package/ba."<init>":()V
+   #75 = Utf8               1\f\u001c!#\n?<2\u001f
+   #76 = String             #75           // 1\f\u001c!#\n?<2\u001f
+   #77 = Utf8               \u0019wD\u000bQ%
+   #78 = String             #77           // \u0019wD\u000bQ%
+   #79 = Utf8               \u001c+\u0000\f\r
+   #80 = String             #79           // \u001c+\u0000\f\r
+   #81 = Utf8               \u0019nC\u000bV%
+   #82 = String             #81           // \u0019nC\u000bV%
+   #83 = Utf8               \r32\u001d5\u0002>\u000e
+   #84 = String             #83           // \r32\u001d5\u0002>\u000e
+   #85 = Utf8               9@8\u000fAF=I4
+   #86 = String             #85           // 9@8\u000fAF=I4
+   #87 = Utf8               com/package/b
+   #88 = Class              #87           // com/package/b
+   #89 = Utf8               (Ljava/lang/Object;)Ljava/lang/String;
+   #90 = NameAndType        #18:#89       // anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+   #91 = Methodref          #88.#90       // com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+   #92 = Utf8               org/json/JSONObject
+   #93 = Class              #92           // org/json/JSONObject
+   #94 = Utf8               optString
+   #95 = Utf8               (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+   #96 = NameAndType        #94:#95       // optString:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+   #97 = Methodref          #93.#96       // org/json/JSONObject.optString:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+   #98 = Utf8               b
+   #99 = NameAndType        #98:#70       // b:Ljava/lang/String;
+  #100 = Fieldref           #7.#99        // com/package/ba.b:Ljava/lang/String;
+  #101 = Utf8               com/package/Da
+  #102 = Class              #101          // com/package/Da
+  #103 = Methodref          #102.#90      // com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+  #104 = Utf8               m
+  #105 = NameAndType        #104:#70      // m:Ljava/lang/String;
+  #106 = Fieldref           #7.#105       // com/package/ba.m:Ljava/lang/String;
+  #107 = Utf8               A
+  #108 = NameAndType        #107:#70      // A:Ljava/lang/String;
+  #109 = Fieldref           #7.#108       // com/package/ba.A:Ljava/lang/String;
+  #110 = Utf8               d
+  #111 = NameAndType        #110:#70      // d:Ljava/lang/String;
+  #112 = Fieldref           #7.#111       // com/package/ba.d:Ljava/lang/String;
+  #113 = NameAndType        #18:#70       // anyValidIdentifierName:Ljava/lang/String;
+  #114 = Fieldref           #7.#113       // com/package/ba.anyValidIdentifierName:Ljava/lang/String;
+  #115 = Utf8               C
+  #116 = NameAndType        #115:#70      // C:Ljava/lang/String;
+  #117 = Fieldref           #7.#116       // com/package/ba.C:Ljava/lang/String;
+  #118 = Utf8               Lorg/json/JSONObject;
+  #119 = Utf8               (Ljava/lang/String;)Ljava/util/List;
+  #120 = Utf8               java/util/Objects
+  #121 = Class              #120          // java/util/Objects
+  #122 = Utf8               equals
+  #123 = Utf8               (Ljava/lang/Object;Ljava/lang/Object;)Z
+  #124 = NameAndType        #122:#123     // equals:(Ljava/lang/Object;Ljava/lang/Object;)Z
+  #125 = Methodref          #121.#124     // java/util/Objects.equals:(Ljava/lang/Object;Ljava/lang/Object;)Z
+  #126 = Utf8               Lcom/package/ba;
+  #127 = Utf8               (Lcom/android/ddmlib/IDevice;Ljava/lang/String;)V
+  #128 = Utf8               (Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Z
+  #129 = NameAndType        #8:#128       // D:(Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Z
+  #130 = Methodref          #2.#129       // com/package/da.D:(Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Z
+  #131 = NameAndType        #18:#128      // anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Z
+  #132 = Methodref          #2.#131       // com/package/da.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Z
+  #133 = Utf8               Lcom/android/ddmlib/IDevice;
+  #134 = Utf8               (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+  #135 = NameAndType        #8:#27        // D:(Ljava/lang/String;Lcom/package/ba;)Z
+  #136 = Methodref          #2.#135       // com/package/da.D:(Ljava/lang/String;Lcom/package/ba;)Z
+  #137 = MethodHandle       6:#136        // REF_invokeStatic com/package/da.D:(Ljava/lang/String;Lcom/package/ba;)Z
+  #138 = InvokeDynamic      #1:#42        // #1:test:(Ljava/lang/String;)Ljava/util/function/Predicate;
+  #139 = Utf8               (Lcom/package/ba;)Lorg/json/JSONObject;
+  #140 = Methodref          #93.#73       // org/json/JSONObject."<init>":()V
+  #141 = Utf8               put
+  #142 = Utf8               (Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
+  #143 = NameAndType        #141:#142     // put:(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
+  #144 = Methodref          #93.#143      // org/json/JSONObject.put:(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
+  #145 = Utf8               (Ljava/nio/file/Path;)Ljava/sql/Connection;
+  #146 = Utf8               java/nio/file/Path
+  #147 = Class              #146          // java/nio/file/Path
+  #148 = Utf8               toAbsolutePath
+  #149 = Utf8               ()Ljava/nio/file/Path;
+  #150 = NameAndType        #148:#149     // toAbsolutePath:()Ljava/nio/file/Path;
+  #151 = InterfaceMethodref #147.#150     // java/nio/file/Path.toAbsolutePath:()Ljava/nio/file/Path;
+  #152 = InterfaceMethodref #147.#58      // java/nio/file/Path.toString:()Ljava/lang/String;
+  #153 = Utf8               replace
+  #154 = Utf8               (CC)Ljava/lang/String;
+  #155 = NameAndType        #153:#154     // replace:(CC)Ljava/lang/String;
+  #156 = Methodref          #11.#155      // java/lang/String.replace:(CC)Ljava/lang/String;
+  #157 = Utf8               jdbc:sqlite:\u0001
+  #158 = String             #157          // jdbc:sqlite:\u0001
+  #159 = Utf8               java/lang/invoke/StringConcatFactory
+  #160 = Class              #159          // java/lang/invoke/StringConcatFactory
+  #161 = Utf8               makeConcatWithConstants
+  #162 = Utf8               (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+  #163 = NameAndType        #161:#162     // makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+  #164 = Methodref          #160.#163     // java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+  #165 = MethodHandle       6:#164        // REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+  #166 = Utf8               (Ljava/lang/String;)Ljava/lang/String;
+  #167 = NameAndType        #161:#166     // makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+  #168 = InvokeDynamic      #2:#167       // #2:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+  #169 = Utf8               java/sql/DriverManager
+  #170 = Class              #169          // java/sql/DriverManager
+  #171 = Utf8               getConnection
+  #172 = Utf8               (Ljava/lang/String;)Ljava/sql/Connection;
+  #173 = NameAndType        #171:#172     // getConnection:(Ljava/lang/String;)Ljava/sql/Connection;
+  #174 = Methodref          #170.#173     // java/sql/DriverManager.getConnection:(Ljava/lang/String;)Ljava/sql/Connection;
+  #175 = Utf8               Ljava/nio/file/Path;
+  #176 = Utf8               java/lang/Exception
+  #177 = Class              #176          // java/lang/Exception
+  #178 = Utf8               \u0007k\u0000}\u000e6\u001b\u0013e1\f-\u0000t\u0000wMh\r?\u0000%\b8K!\u0001~\b#\u001bGW7\b!\u0006\u0017=\n\u000e6\fu\u0010pO6\u001b2A#\u0003r!2\t0\u001c?\u001f7c=\u0005<\u0006\u00179
+  #179 = String             #178          // \u0007k\u0000}\u000e6\u001b\u0013e1\f-\u0000t\u0000wMh\r?\u0000%\b8K!\u0001~\b#\u001bGW7\b!\u0006\u0017=\n\u000e6\fu\u0010pO6\u001b2A#\u0003r!2\t0\u001c?\u001f7c=\u0005<\u0006\u00179
+  #180 = Utf8               com/package/Ha
+  #181 = Class              #180          // com/package/Ha
+  #182 = Utf8               (Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Ljava/lang/String;
+  #183 = NameAndType        #18:#182      // anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Ljava/lang/String;
+  #184 = Methodref          #181.#183     // com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Ljava/lang/String;
+  #185 = Utf8               k>\u0003$T6\u0002>F=I4
+  #186 = String             #185          // k>\u0003$T6\u0002>F=I4
+  #187 = Utf8               contains
+  #188 = Utf8               (Ljava/lang/CharSequence;)Z
+  #189 = NameAndType        #187:#188     // contains:(Ljava/lang/CharSequence;)Z
+  #190 = Methodref          #11.#189      // java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+  #191 = Utf8               F
+  #192 = Utf8               Ljava/io/File;
+  #193 = NameAndType        #191:#192     // F:Ljava/io/File;
+  #194 = Fieldref           #181.#193     // com/package/Ha.F:Ljava/io/File;
+  #195 = Utf8               java/io/File
+  #196 = Class              #195          // java/io/File
+  #197 = Utf8               getPath
+  #198 = NameAndType        #197:#57      // getPath:()Ljava/lang/String;
+  #199 = Methodref          #196.#198     // java/io/File.getPath:()Ljava/lang/String;
+  #200 = Utf8               separator
+  #201 = NameAndType        #200:#70      // separator:Ljava/lang/String;
+  #202 = Fieldref           #196.#201     // java/io/File.separator:Ljava/lang/String;
+  #203 = Utf8               com/android/ddmlib/IDevice
+  #204 = Class              #203          // com/android/ddmlib/IDevice
+  #205 = Utf8               getSerialNumber
+  #206 = NameAndType        #205:#57      // getSerialNumber:()Ljava/lang/String;
+  #207 = InterfaceMethodref #204.#206     // com/android/ddmlib/IDevice.getSerialNumber:()Ljava/lang/String;
+  #208 = Utf8               \u0001\u0001\u0001
+  #209 = String             #208          // \u0001\u0001\u0001
+  #210 = Utf8               (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+  #211 = NameAndType        #161:#210     // makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+  #212 = InvokeDynamic      #3:#211       // #3:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+  #213 = Utf8               exists
+  #214 = Utf8               ()Z
+  #215 = NameAndType        #213:#214     // exists:()Z
+  #216 = Methodref          #196.#215     // java/io/File.exists:()Z
+  #217 = Utf8               mkdirs
+  #218 = NameAndType        #217:#214     // mkdirs:()Z
+  #219 = Methodref          #196.#218     // java/io/File.mkdirs:()Z
+  #220 = Utf8               }\u000e6\u001b\u0013e1\f-\u0000t\u0000wMh\r?\u0000%\b8K!\u0001~\b#\u001bGW7\b!\u0006\u0017=\n\u000e6\fu\u0010pO6\u001b2A#\u0003r!2\t0\u001c?\u001f7c=\u0005<\u0006\u00179
+  #221 = String             #220          // }\u000e6\u001b\u0013e1\f-\u0000t\u0000wMh\r?\u0000%\b8K!\u0001~\b#\u001bGW7\b!\u0006\u0017=\n\u000e6\fu\u0010pO6\u001b2A#\u0003r!2\t0\u001c?\u001f7c=\u0005<\u0006\u00179
+  #222 = Utf8               pullFile
+  #223 = Utf8               (Ljava/lang/String;Ljava/lang/String;)V
+  #224 = NameAndType        #222:#223     // pullFile:(Ljava/lang/String;Ljava/lang/String;)V
+  #225 = InterfaceMethodref #204.#224     // com/android/ddmlib/IDevice.pullFile:(Ljava/lang/String;Ljava/lang/String;)V
+  #226 = Utf8               (Ljava/lang/String;)Ljava/nio/file/Path;
+  #227 = NameAndType        #18:#226      // anyValidIdentifierName:(Ljava/lang/String;)Ljava/nio/file/Path;
+  #228 = Methodref          #2.#227       // com/package/da.anyValidIdentifierName:(Ljava/lang/String;)Ljava/nio/file/Path;
+  #229 = Utf8               t\r$I:\u001a{EzS?
+  #230 = String             #229          // t\r$I:\u001a{EzS?
+  #231 = Utf8               9\u0007,-\f
+  #232 = String             #231          // 9\u0007,-\f
+  #233 = Utf8               (Ljava/nio/file/Path;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+  #234 = NameAndType        #18:#233      // anyValidIdentifierName:(Ljava/nio/file/Path;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+  #235 = Methodref          #2.#234       // com/package/da.anyValidIdentifierName:(Ljava/nio/file/Path;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+  #236 = Utf8               \u0001:\u00140!\u001e
+  #237 = String             #236          // \u0001:\u00140!\u001e
+  #238 = Utf8               mS7\u00189\u000e\u001f/
+  #239 = String             #238          // mS7\u00189\u000e\u001f/
+  #240 = Utf8               (Ljava/lang/String;)V
+  #241 = NameAndType        #60:#240      // "<init>":(Ljava/lang/String;)V
+  #242 = Methodref          #196.#241     // java/io/File."<init>":(Ljava/lang/String;)V
+  #243 = Utf8               delete
+  #244 = NameAndType        #243:#214     // delete:()Z
+  #245 = Methodref          #196.#244     // java/io/File.delete:()Z
+  #246 = NameAndType        #8:#192       // D:Ljava/io/File;
+  #247 = Fieldref           #181.#246     // com/package/Ha.D:Ljava/io/File;
+  #248 = NameAndType        #18:#9        // anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+  #249 = Methodref          #2.#248       // com/package/da.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+  #250 = Utf8               <clinit>
+  #251 = Utf8               java/lang/ClassNotFoundException
+  #252 = Class              #251          // java/lang/ClassNotFoundException
+  #253 = Utf8               <]<\u000b\"R;H!\u000f0j\u0010g\u0012
+  #254 = String             #253          // <]<\u000b\"R;H!\u000f0j\u0010g\u0012
+  #255 = Utf8               java/lang/Class
+  #256 = Class              #255          // java/lang/Class
+  #257 = Utf8               forName
+  #258 = Utf8               (Ljava/lang/String;)Ljava/lang/Class;
+  #259 = NameAndType        #257:#258     // forName:(Ljava/lang/String;)Ljava/lang/Class;
+  #260 = Methodref          #256.#259     // java/lang/Class.forName:(Ljava/lang/String;)Ljava/lang/Class;
+  #261 = Utf8               java/lang/IllegalStateException
+  #262 = Class              #261          // java/lang/IllegalStateException
+  #263 = Utf8               \u0019&\u0003cF0@0\u0006=\u0004x\r6\u00141\u0013fW
+  #264 = String             #263          // \u0019&\u0003cF0@0\u0006=\u0004x\r6\u00141\u0013fW
+  #265 = Utf8               (Ljava/lang/String;Ljava/lang/Throwable;)V
+  #266 = NameAndType        #60:#265      // "<init>":(Ljava/lang/String;Ljava/lang/Throwable;)V
+  #267 = Methodref          #262.#266     // java/lang/IllegalStateException."<init>":(Ljava/lang/String;Ljava/lang/Throwable;)V
+  #268 = Utf8               java/lang/Throwable
+  #269 = Class              #268          // java/lang/Throwable
+  #270 = Utf8               java/util/ArrayList
+  #271 = Class              #270          // java/util/ArrayList
+  #272 = Methodref          #271.#73      // java/util/ArrayList."<init>":()V
+  #273 = Utf8               java/nio/file/LinkOption
+  #274 = Class              #273          // java/nio/file/LinkOption
+  #275 = Utf8               java/nio/file/Files
+  #276 = Class              #275          // java/nio/file/Files
+  #277 = Utf8               isRegularFile
+  #278 = Utf8               (Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+  #279 = NameAndType        #277:#278     // isRegularFile:(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+  #280 = Methodref          #276.#279     // java/nio/file/Files.isRegularFile:(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+  #281 = Utf8               java/nio/charset/StandardCharsets
+  #282 = Class              #281          // java/nio/charset/StandardCharsets
+  #283 = Utf8               UTF_8
+  #284 = Utf8               Ljava/nio/charset/Charset;
+  #285 = NameAndType        #283:#284     // UTF_8:Ljava/nio/charset/Charset;
+  #286 = Fieldref           #282.#285     // java/nio/charset/StandardCharsets.UTF_8:Ljava/nio/charset/Charset;
+  #287 = Utf8               readString
+  #288 = Utf8               (Ljava/nio/file/Path;Ljava/nio/charset/Charset;)Ljava/lang/String;
+  #289 = NameAndType        #287:#288     // readString:(Ljava/nio/file/Path;Ljava/nio/charset/Charset;)Ljava/lang/String;
+  #290 = Methodref          #276.#289     // java/nio/file/Files.readString:(Ljava/nio/file/Path;Ljava/nio/charset/Charset;)Ljava/lang/String;
+  #291 = Utf8               trim
+  #292 = NameAndType        #291:#57      // trim:()Ljava/lang/String;
+  #293 = Methodref          #11.#292      // java/lang/String.trim:()Ljava/lang/String;
+  #294 = Utf8               isEmpty
+  #295 = NameAndType        #294:#214     // isEmpty:()Z
+  #296 = Methodref          #11.#295      // java/lang/String.isEmpty:()Z
+  #297 = Utf8               \n
+  #298 = String             #297          // \n
+  #299 = Utf8               startsWith
+  #300 = Utf8               (Ljava/lang/String;)Z
+  #301 = NameAndType        #299:#300     // startsWith:(Ljava/lang/String;)Z
+  #302 = Methodref          #11.#301      // java/lang/String.startsWith:(Ljava/lang/String;)Z
+  #303 = Utf8               org/json/JSONArray
+  #304 = Class              #303          // org/json/JSONArray
+  #305 = Methodref          #304.#241     // org/json/JSONArray."<init>":(Ljava/lang/String;)V
+  #306 = Utf8               length
+  #307 = Utf8               ()I
+  #308 = NameAndType        #306:#307     // length:()I
+  #309 = Methodref          #304.#308     // org/json/JSONArray.length:()I
+  #310 = Utf8               optJSONObject
+  #311 = Utf8               (I)Lorg/json/JSONObject;
+  #312 = NameAndType        #310:#311     // optJSONObject:(I)Lorg/json/JSONObject;
+  #313 = Methodref          #304.#312     // org/json/JSONArray.optJSONObject:(I)Lorg/json/JSONObject;
+  #314 = NameAndType        #18:#71       // anyValidIdentifierName:(Lorg/json/JSONObject;)Lcom/package/ba;
+  #315 = Methodref          #2.#314       // com/package/da.anyValidIdentifierName:(Lorg/json/JSONObject;)Lcom/package/ba;
+  #316 = Utf8               \u0010
+  #317 = String             #316          // \u0010
+  #318 = Methodref          #93.#241      // org/json/JSONObject."<init>":(Ljava/lang/String;)V
+  #319 = Utf8               keySet
+  #320 = Utf8               ()Ljava/util/Set;
+  #321 = NameAndType        #319:#320     // keySet:()Ljava/util/Set;
+  #322 = Methodref          #93.#321      // org/json/JSONObject.keySet:()Ljava/util/Set;
+  #323 = Utf8               java/util/Set
+  #324 = Class              #323          // java/util/Set
+  #325 = Utf8               iterator
+  #326 = Utf8               ()Ljava/util/Iterator;
+  #327 = NameAndType        #325:#326     // iterator:()Ljava/util/Iterator;
+  #328 = InterfaceMethodref #324.#327     // java/util/Set.iterator:()Ljava/util/Iterator;
+  #329 = Utf8               java/util/Iterator
+  #330 = Class              #329          // java/util/Iterator
+  #331 = Utf8               hasNext
+  #332 = NameAndType        #331:#214     // hasNext:()Z
+  #333 = InterfaceMethodref #330.#332     // java/util/Iterator.hasNext:()Z
+  #334 = Utf8               next
+  #335 = Utf8               ()Ljava/lang/Object;
+  #336 = NameAndType        #334:#335     // next:()Ljava/lang/Object;
+  #337 = InterfaceMethodref #330.#336     // java/util/Iterator.next:()Ljava/lang/Object;
+  #338 = Utf8               (Ljava/lang/String;)Lorg/json/JSONObject;
+  #339 = NameAndType        #310:#338     // optJSONObject:(Ljava/lang/String;)Lorg/json/JSONObject;
+  #340 = Methodref          #93.#339      // org/json/JSONObject.optJSONObject:(Ljava/lang/String;)Lorg/json/JSONObject;
+  #341 = Utf8               T&\u000flN5H4
+  #342 = String             #341          // T&\u000flN5H4
+  #343 = Utf8               has
+  #344 = NameAndType        #343:#300     // has:(Ljava/lang/String;)Z
+  #345 = Methodref          #93.#344      // org/json/JSONObject.has:(Ljava/lang/String;)Z
+  #346 = Utf8               isNull
+  #347 = NameAndType        #346:#300     // isNull:(Ljava/lang/String;)Z
+  #348 = Methodref          #93.#347      // org/json/JSONObject.isNull:(Ljava/lang/String;)Z
+  #349 = Utf8               readAllLines
+  #350 = Utf8               (Ljava/nio/file/Path;Ljava/nio/charset/Charset;)Ljava/util/List;
+  #351 = NameAndType        #349:#350     // readAllLines:(Ljava/nio/file/Path;Ljava/nio/charset/Charset;)Ljava/util/List;
+  #352 = Methodref          #276.#351     // java/nio/file/Files.readAllLines:(Ljava/nio/file/Path;Ljava/nio/charset/Charset;)Ljava/util/List;
+  #353 = InterfaceMethodref #45.#327      // java/util/List.iterator:()Ljava/util/Iterator;
+  #354 = Utf8               getParent
+  #355 = NameAndType        #354:#149     // getParent:()Ljava/nio/file/Path;
+  #356 = InterfaceMethodref #147.#355     // java/nio/file/Path.getParent:()Ljava/nio/file/Path;
+  #357 = Utf8               java/nio/file/attribute/FileAttribute
+  #358 = Class              #357          // java/nio/file/attribute/FileAttribute
+  #359 = Utf8               createDirectories
+  #360 = Utf8               (Ljava/nio/file/Path;[Ljava/nio/file/attribute/FileAttribute;)Ljava/nio/file/Path;
+  #361 = NameAndType        #359:#360     // createDirectories:(Ljava/nio/file/Path;[Ljava/nio/file/attribute/FileAttribute;)Ljava/nio/file/Path;
+  #362 = Methodref          #276.#361     // java/nio/file/Files.createDirectories:(Ljava/nio/file/Path;[Ljava/nio/file/attribute/FileAttribute;)Ljava/nio/file/Path;
+  #363 = Utf8               java/nio/file/AtomicMoveNotSupportedException
+  #364 = Class              #363          // java/nio/file/AtomicMoveNotSupportedException
+  #365 = Methodref          #304.#73      // org/json/JSONArray."<init>":()V
+  #366 = NameAndType        #18:#139      // anyValidIdentifierName:(Lcom/package/ba;)Lorg/json/JSONObject;
+  #367 = Methodref          #2.#366       // com/package/da.anyValidIdentifierName:(Lcom/package/ba;)Lorg/json/JSONObject;
+  #368 = Utf8               (Ljava/lang/Object;)Lorg/json/JSONArray;
+  #369 = NameAndType        #141:#368     // put:(Ljava/lang/Object;)Lorg/json/JSONArray;
+  #370 = Methodref          #304.#369     // org/json/JSONArray.put:(Ljava/lang/Object;)Lorg/json/JSONArray;
+  #371 = Utf8               getFileName
+  #372 = NameAndType        #371:#149     // getFileName:()Ljava/nio/file/Path;
+  #373 = InterfaceMethodref #147.#372     // java/nio/file/Path.getFileName:()Ljava/nio/file/Path;
+  #374 = Utf8               u\u0017>\u001b
+  #375 = String             #374          // u\u0017>\u001b
+  #376 = Utf8               createTempFile
+  #377 = Utf8               (Ljava/nio/file/Path;Ljava/lang/String;Ljava/lang/String;[Ljava/nio/file/attribute/FileAttribute;)Ljava/nio/file/Path;
+  #378 = NameAndType        #376:#377     // createTempFile:(Ljava/nio/file/Path;Ljava/lang/String;Ljava/lang/String;[Ljava/nio/file/attribute/FileAttribute;)Ljava/nio/file/Path;
+  #379 = Methodref          #276.#378     // java/nio/file/Files.createTempFile:(Ljava/nio/file/Path;Ljava/lang/String;Ljava/lang/String;[Ljava/nio/file/attribute/FileAttribute;)Ljava/nio/file/Path;
+  #380 = Utf8               (I)Ljava/lang/String;
+  #381 = NameAndType        #56:#380      // toString:(I)Ljava/lang/String;
+  #382 = Methodref          #304.#381     // org/json/JSONArray.toString:(I)Ljava/lang/String;
+  #383 = Utf8               java/nio/file/OpenOption
+  #384 = Class              #383          // java/nio/file/OpenOption
+  #385 = Utf8               java/nio/file/StandardOpenOption
+  #386 = Class              #385          // java/nio/file/StandardOpenOption
+  #387 = Utf8               TRUNCATE_EXISTING
+  #388 = Utf8               Ljava/nio/file/StandardOpenOption;
+  #389 = NameAndType        #387:#388     // TRUNCATE_EXISTING:Ljava/nio/file/StandardOpenOption;
+  #390 = Fieldref           #386.#389     // java/nio/file/StandardOpenOption.TRUNCATE_EXISTING:Ljava/nio/file/StandardOpenOption;
+  #391 = Utf8               writeString
+  #392 = Utf8               (Ljava/nio/file/Path;Ljava/lang/CharSequence;Ljava/nio/charset/Charset;[Ljava/nio/file/OpenOption;)Ljava/nio/file/Path;
+  #393 = NameAndType        #391:#392     // writeString:(Ljava/nio/file/Path;Ljava/lang/CharSequence;Ljava/nio/charset/Charset;[Ljava/nio/file/OpenOption;)Ljava/nio/file/Path;
+  #394 = Methodref          #276.#393     // java/nio/file/Files.writeString:(Ljava/nio/file/Path;Ljava/lang/CharSequence;Ljava/nio/charset/Charset;[Ljava/nio/file/OpenOption;)Ljava/nio/file/Path;
+  #395 = Utf8               java/nio/file/CopyOption
+  #396 = Class              #395          // java/nio/file/CopyOption
+  #397 = Utf8               java/nio/file/StandardCopyOption
+  #398 = Class              #397          // java/nio/file/StandardCopyOption
+  #399 = Utf8               REPLACE_EXISTING
+  #400 = Utf8               Ljava/nio/file/StandardCopyOption;
+  #401 = NameAndType        #399:#400     // REPLACE_EXISTING:Ljava/nio/file/StandardCopyOption;
+  #402 = Fieldref           #398.#401     // java/nio/file/StandardCopyOption.REPLACE_EXISTING:Ljava/nio/file/StandardCopyOption;
+  #403 = Utf8               ATOMIC_MOVE
+  #404 = NameAndType        #403:#400     // ATOMIC_MOVE:Ljava/nio/file/StandardCopyOption;
+  #405 = Fieldref           #398.#404     // java/nio/file/StandardCopyOption.ATOMIC_MOVE:Ljava/nio/file/StandardCopyOption;
+  #406 = Utf8               move
+  #407 = Utf8               (Ljava/nio/file/Path;Ljava/nio/file/Path;[Ljava/nio/file/CopyOption;)Ljava/nio/file/Path;
+  #408 = NameAndType        #406:#407     // move:(Ljava/nio/file/Path;Ljava/nio/file/Path;[Ljava/nio/file/CopyOption;)Ljava/nio/file/Path;
+  #409 = Methodref          #276.#408     // java/nio/file/Files.move:(Ljava/nio/file/Path;Ljava/nio/file/Path;[Ljava/nio/file/CopyOption;)Ljava/nio/file/Path;
+  #410 = Utf8               Ljava/util/List;
+  #411 = NameAndType        #18:#145      // anyValidIdentifierName:(Ljava/nio/file/Path;)Ljava/sql/Connection;
+  #412 = Methodref          #2.#411       // com/package/da.anyValidIdentifierName:(Ljava/nio/file/Path;)Ljava/sql/Connection;
+  #413 = Utf8               <\u0010!\u0018&\u0003O?\b>\u000e4\u0000$\u000b;\u001a2Cx\u0005!\u0014\u0012!\'\u001b?\u0006\u0000\u00113\u0006\n\"r,\u0001$\u0015@!\u00150\f9\r,G\u0004#\u0001.=`?\u0000(\u0017\f\u00000\u0014y-\u0012(]\u0000y^\u0016!\u0011M\u0011*\u0000*\u0003A=\nuE{W\u001b \u0000*\nHp^@\u0017\u0005+\u001f0\u007f%\u000bJ\u0013&!\u001e\f\n;\u0003\'\t,8%\u001c<G\u0017.\u0017?X\f\u001e\"\u00127sZ
+  #414 = String             #413          // <\u0010!\u0018&\u0003O?\b>\u000e4\u0000$\u000b;\u001a2Cx\u0005!\u0014\u0012!\'\u001b?\u0006\u0000\u00113\u0006\n\"r,\u0001$\u0015@!\u00150\f9\r,G\u0004#\u0001.=`?\u0000(\u0017\f\u00000\u0014y-\u0012(]\u0000y^\u0016!\u0011M\u0011*\u0000*\u0003A=\nuE{W\u001b \u0000*\nHp^@\u0017\u0005+\u001f0\u007f%\u000bJ\u0013&!\u001e\f\n;\u0003\'\t,8%\u001c<G\u0017.\u0017?X\f\u001e\"\u00127sZ
+  #415 = Utf8               java/sql/Connection
+  #416 = Class              #415          // java/sql/Connection
+  #417 = Utf8               prepareStatement
+  #418 = Utf8               (Ljava/lang/String;)Ljava/sql/PreparedStatement;
+  #419 = NameAndType        #417:#418     // prepareStatement:(Ljava/lang/String;)Ljava/sql/PreparedStatement;
+  #420 = InterfaceMethodref #416.#419     // java/sql/Connection.prepareStatement:(Ljava/lang/String;)Ljava/sql/PreparedStatement;
+  #421 = Utf8               java/sql/PreparedStatement
+  #422 = Class              #421          // java/sql/PreparedStatement
+  #423 = Utf8               setString
+  #424 = Utf8               (ILjava/lang/String;)V
+  #425 = NameAndType        #423:#424     // setString:(ILjava/lang/String;)V
+  #426 = InterfaceMethodref #422.#425     // java/sql/PreparedStatement.setString:(ILjava/lang/String;)V
+  #427 = Utf8               executeQuery
+  #428 = Utf8               ()Ljava/sql/ResultSet;
+  #429 = NameAndType        #427:#428     // executeQuery:()Ljava/sql/ResultSet;
+  #430 = InterfaceMethodref #422.#429     // java/sql/PreparedStatement.executeQuery:()Ljava/sql/ResultSet;
+  #431 = Utf8               java/sql/ResultSet
+  #432 = Class              #431          // java/sql/ResultSet
+  #433 = NameAndType        #334:#214     // next:()Z
+  #434 = InterfaceMethodref #432.#433     // java/sql/ResultSet.next:()Z
+  #435 = Utf8               close
+  #436 = NameAndType        #435:#72      // close:()V
+  #437 = InterfaceMethodref #432.#436     // java/sql/ResultSet.close:()V
+  #438 = InterfaceMethodref #422.#436     // java/sql/PreparedStatement.close:()V
+  #439 = InterfaceMethodref #416.#436     // java/sql/Connection.close:()V
+  #440 = Utf8               hA8P4
+  #441 = String             #440          // hA8P4
+  #442 = Utf8               getString
+  #443 = NameAndType        #442:#166     // getString:(Ljava/lang/String;)Ljava/lang/String;
+  #444 = InterfaceMethodref #432.#443     // java/sql/ResultSet.getString:(Ljava/lang/String;)Ljava/lang/String;
+  #445 = Utf8               \r1\u0004!\u00124\b\u001d$\b\u0019:\u000f&\u000e
+  #446 = String             #445          // \r1\u0004!\u00124\b\u001d$\b\u0019:\u000f&\u000e
+  #447 = Utf8               getBytes
+  #448 = Utf8               (Ljava/lang/String;)[B
+  #449 = NameAndType        #447:#448     // getBytes:(Ljava/lang/String;)[B
+  #450 = InterfaceMethodref #432.#449     // java/sql/ResultSet.getBytes:(Ljava/lang/String;)[B
+  #451 = Utf8               java/util/Base64
+  #452 = Class              #451          // java/util/Base64
+  #453 = Utf8               getEncoder
+  #454 = Utf8               ()Ljava/util/Base64$Encoder;
+  #455 = NameAndType        #453:#454     // getEncoder:()Ljava/util/Base64$Encoder;
+  #456 = Methodref          #452.#455     // java/util/Base64.getEncoder:()Ljava/util/Base64$Encoder;
+  #457 = Utf8               java/util/Base64$Encoder
+  #458 = Class              #457          // java/util/Base64$Encoder
+  #459 = Utf8               encodeToString
+  #460 = Utf8               ([B)Ljava/lang/String;
+  #461 = NameAndType        #459:#460     // encodeToString:([B)Ljava/lang/String;
+  #462 = Methodref          #458.#461     // java/util/Base64$Encoder.encodeToString:([B)Ljava/lang/String;
+  #463 = Utf8               ENC[\u0001]
+  #464 = String             #463          // ENC[\u0001]
+  #465 = InvokeDynamic      #4:#167       // #4:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+  #466 = Utf8               addSuppressed
+  #467 = Utf8               (Ljava/lang/Throwable;)V
+  #468 = NameAndType        #466:#467     // addSuppressed:(Ljava/lang/Throwable;)V
+  #469 = Methodref          #269.#468     // java/lang/Throwable.addSuppressed:(Ljava/lang/Throwable;)V
+  #470 = Utf8               [B
+  #471 = Class              #470          // "[B"
+  #472 = Utf8               ~\u0015\u0005~L=Y8\u000f0l\rA{B:GpC7\u00038L2_6H1\u00187m\u001d\u000b%[4M9\b2[/v*\u000f|B)@&\b\u0017J=D$O#\u000e\u0016\u0005qK=@\"
+  #473 = String             #472          // ~\u0015\u0005~L=Y8\u000f0l\rA{B:GpC7\u00038L2_6H1\u00187m\u001d\u000b%[4M9\b2[/v*\u000f|B)@&\b\u0017J=D$O#\u000e\u0016\u0005qK=@\"
+  #474 = Utf8               \u001d\u0004d\u000f\r#?O=\n?\u000e
+  #475 = String             #474          // \u001d\u0004d\u000f\r#?O=\n?\u000e
+  #476 = Utf8               W/*\u0018J#J8\f&S<[\u007fJ2\u00070G3\u000b0I7]4L5\r\"F6DjR=I=
+  #477 = String             #476          // W/*\u0018J#J8\f&S<[\u007fJ2\u00070G3\u000b0I7]4L5\r\"F6DjR=I=
+  #478 = Utf8               \u0001\u0001\u0001_tt
+  #479 = String             #478          // \u0001\u0001\u0001_tt
+  #480 = InvokeDynamic      #5:#211       // #5:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+  #481 = Utf8               Q3\u000e!\fr\u00016\u001b0F0\u0004u\u000e!\u0019y\u000e9\u000b*\u000f&\u0013N-0\ft\u0016-\u000e>\u0006P&\"\u001a\f\u001c=\u00024\u0013:\u0010\u007f,:\u00012\u001e(\bW\u00038\u00000\n6\u0018
+  #482 = String             #481          // Q3\u000e!\fr\u00016\u001b0F0\u0004u\u000e!\u0019y\u000e9\u000b*\u000f&\u0013N-0\ft\u0016-\u000e>\u0006P&\"\u001a\f\u001c=\u00024\u0013:\u0010\u007f,:\u00012\u001e(\bW\u00038\u00000\n6\u0018
+  #483 = Utf8               \u0000\u007fW>J!\u0005u\u000e7J<
+  #484 = String             #483          // \u0000\u007fW>J!\u0005u\u000e7J<
+  #485 = Utf8               $\u0006?<\'\u001f
+  #486 = String             #485          // $\u0006?<\'\u001f
+  #487 = Utf8               ~\u000b%J<U:\u0001h\u000e7J<
+  #488 = String             #487          // ~\u000b%J<U:\u0001h\u000e7J<
+  #489 = Utf8               t\t1V/@>U2S&\u000f\u007f\u000e7J<
+  #490 = String             #489          // t\t1V/@>U2S&\u000f\u007f\u000e7J<
+  #491 = Utf8               e
+  #492 = NameAndType        #491:#192     // e:Ljava/io/File;
+  #493 = Fieldref           #181.#492     // com/package/Ha.e:Ljava/io/File;
+  #494 = NameAndType        #18:#134      // anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+  #495 = Methodref          #2.#494       // com/package/da.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+  #496 = Methodref          #4.#73        // java/lang/Object."<init>":()V
+  #497 = Utf8               Lcom/package/da;
+  #498 = Utf8               isDirectory
+  #499 = NameAndType        #498:#278     // isDirectory:(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+  #500 = Methodref          #276.#499     // java/nio/file/Files.isDirectory:(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+  #501 = Utf8               \u0016\u0005qK=@\"
+  #502 = String             #501          // \u0016\u0005qK=@\"
+  #503 = Utf8               resolve
+  #504 = NameAndType        #503:#226     // resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+  #505 = InterfaceMethodref #147.#504     // java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+  #506 = Utf8               java/io/IOException
+  #507 = Class              #506          // java/io/IOException
+  #508 = Utf8               Không tìm th?y file Cookies trong th? m?c: \u0001
+  #509 = String             #508          // Không tìm th?y file Cookies trong th? m?c: \u0001
+  #510 = Utf8               (Ljava/nio/file/Path;)Ljava/lang/String;
+  #511 = NameAndType        #161:#510     // makeConcatWithConstants:(Ljava/nio/file/Path;)Ljava/lang/String;
+  #512 = InvokeDynamic      #6:#511       // #6:makeConcatWithConstants:(Ljava/nio/file/Path;)Ljava/lang/String;
+  #513 = Methodref          #507.#241     // java/io/IOException."<init>":(Ljava/lang/String;)V
+  #514 = Utf8               Không tìm th?y file: \u0001
+  #515 = String             #514          // Không tìm th?y file: \u0001
+  #516 = InvokeDynamic      #7:#511       // #7:makeConcatWithConstants:(Ljava/nio/file/Path;)Ljava/lang/String;
+  #517 = Utf8               Code
+  #518 = Utf8               LineNumberTable
+  #519 = Utf8               LocalVariableTable
+  #520 = Utf8               StackMapTable
+  #521 = Utf8               SourceFile
+  #522 = Utf8               BootstrapMethods
+  #523 = Utf8               NestMembers
+{
+  public static void D(java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    flags: (0x1009) ACC_PUBLIC, ACC_STATIC, ACC_SYNTHETIC
+    Code:
+      stack=9, locals=7, args_size=5
+         0: aload_0
+         1: astore        6
+         3: aload         6
+         5: iconst_5
+         6: iconst_3
+         7: ishr
+         8: iconst_1
+         9: dup
+        10: pop2
+        11: anewarray     #11                 // class java/lang/String
+        14: iconst_1
+        15: dup
+        16: pop2
+        17: invokestatic  #17                 // Method java/nio/file/Paths.get:(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;
+        20: dup
+        21: astore        5
+        23: dup
+        24: invokestatic  #21                 // Method anyValidIdentifierName:(Ljava/nio/file/Path;)V
+        27: invokestatic  #24                 // Method anyValidIdentifierName:(Ljava/nio/file/Path;)Ljava/util/List;
+        30: dup
+        31: astore_0
+        32: aload_2
+        33: invokedynamic #43,  0             // InvokeDynamic #0:test:(Ljava/lang/String;)Ljava/util/function/Predicate;
+        38: invokeinterface #49,  2           // InterfaceMethod java/util/List.removeIf:(Ljava/util/function/Predicate;)Z
+        43: new           #7                  // class com/package/ba
+        46: aload_0
+        47: dup_x1
+        48: dup
+        49: pop2
+        50: dup
+        51: aload_1
+        52: aload_2
+        53: aload_3
+        54: aload         4
+        56: invokestatic  #55                 // Method java/time/Instant.now:()Ljava/time/Instant;
+        59: invokevirtual #59                 // Method java/time/Instant.toString:()Ljava/lang/String;
+        62: invokespecial #62                 // Method com/package/ba."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+        65: invokeinterface #65,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+        70: aload         5
+        72: aload_0
+        73: invokestatic  #68                 // Method anyValidIdentifierName:(Ljava/nio/file/Path;Ljava/util/List;)V
+        76: pop2
+        77: return
+      LineNumberTable:
+        line 135: 3
+        line 132: 23
+        line 47: 27
+        line 209: 32
+        line 219: 43
+        line 157: 70
+        line 166: 77
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            3      75     0     a   Ljava/lang/String;
+            3      75     1     a   Ljava/lang/String;
+            3      75     2     a   Ljava/lang/String;
+            3      75     3     a   Ljava/lang/String;
+            3      75     4     a   Ljava/lang/String;
+
+  public static com.package.ba anyValidIdentifierName(org.json.JSONObject);
+    descriptor: (Lorg/json/JSONObject;)Lcom/package/ba;
+    flags: (0x1009) ACC_PUBLIC, ACC_STATIC, ACC_SYNTHETIC
+    Code:
+      stack=20, locals=2, args_size=1
+         0: aload_0
+         1: astore_1
+         2: new           #7                  // class com/package/ba
+         5: dup
+         6: invokespecial #74                 // Method com/package/ba."<init>":()V
+         9: astore_0
+        10: aload_1
+        11: ldc           #76                 // String 1\f\u001c!#\n?<2\u001f
+        13: aload_0
+        14: dup_x2
+        15: dup_x2
+        16: ldc           #78                 // String \u0019wD\u000bQ%
+        18: aload_0
+        19: aload_1
+        20: dup_x2
+        21: ldc           #80                 // String \u001c+\u0000\f\r
+        23: aload_1
+        24: ldc           #82                 // String \u0019nC\u000bV%
+        26: aload_0
+        27: dup_x2
+        28: ldc           #84                 // String \r32\u001d5\u0002>\u000e
+        30: aload_0
+        31: aload_1
+        32: dup_x2
+        33: ldc           #86                 // String 9@8\u000fAF=I4
+        35: invokestatic  #91                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+        38: aconst_null
+        39: invokevirtual #97                 // Method org/json/JSONObject.optString:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+        42: putfield      #100                // Field com/package/ba.b:Ljava/lang/String;
+        45: invokestatic  #103                // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+        48: aconst_null
+        49: invokevirtual #97                 // Method org/json/JSONObject.optString:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+        52: putfield      #106                // Field com/package/ba.m:Ljava/lang/String;
+        55: invokestatic  #91                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+        58: aconst_null
+        59: invokevirtual #97                 // Method org/json/JSONObject.optString:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+        62: putfield      #109                // Field com/package/ba.A:Ljava/lang/String;
+        65: invokestatic  #103                // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+        68: aconst_null
+        69: invokevirtual #97                 // Method org/json/JSONObject.optString:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+        72: putfield      #112                // Field com/package/ba.d:Ljava/lang/String;
+        75: invokestatic  #91                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+        78: aconst_null
+        79: invokevirtual #97                 // Method org/json/JSONObject.optString:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+        82: putfield      #114                // Field com/package/ba.anyValidIdentifierName:Ljava/lang/String;
+        85: invokestatic  #103                // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+        88: aconst_null
+        89: invokevirtual #97                 // Method org/json/JSONObject.optString:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+        92: putfield      #117                // Field com/package/ba.C:Ljava/lang/String;
+        95: areturn
+      LineNumberTable:
+        line 228: 2
+        line 357: 10
+        line 446: 45
+        line 445: 55
+        line 241: 65
+        line 410: 75
+        line 381: 85
+        line 281: 95
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            2      94     0     a   Lorg/json/JSONObject;
+
+  public static java.util.List anyValidIdentifierName(java.lang.String);
+    descriptor: (Ljava/lang/String;)Ljava/util/List;
+    flags: (0x1009) ACC_PUBLIC, ACC_STATIC, ACC_SYNTHETIC
+    Code:
+      stack=4, locals=1, args_size=1
+         0: aload_0
+         1: iconst_2
+         2: iconst_5
+         3: iand
+         4: iconst_1
+         5: dup
+         6: pop2
+         7: anewarray     #11                 // class java/lang/String
+        10: iconst_1
+        11: dup
+        12: pop2
+        13: invokestatic  #17                 // Method java/nio/file/Paths.get:(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;
+        16: invokestatic  #24                 // Method anyValidIdentifierName:(Ljava/nio/file/Path;)Ljava/util/List;
+        19: areturn
+      LineNumberTable:
+        line 455: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      20     0     a   Ljava/lang/String;
+
+  public static boolean D(java.lang.String, com.package.ba);
+    descriptor: (Ljava/lang/String;Lcom/package/ba;)Z
+    flags: (0x1009) ACC_PUBLIC, ACC_STATIC, ACC_SYNTHETIC
+    Code:
+      stack=3, locals=2, args_size=2
+         0: aload_0
+         1: aload_1
+         2: astore_0
+         3: astore_1
+         4: aload_0
+         5: ifnull        25
+         8: aload_0
+         9: getfield      #100                // Field com/package/ba.b:Ljava/lang/String;
+        12: aload_1
+        13: invokestatic  #125                // Method java/util/Objects.equals:(Ljava/lang/Object;Ljava/lang/Object;)Z
+        16: ifeq          25
+        19: iconst_m1
+        20: ineg
+        21: dup
+        22: dup
+        23: pop2
+        24: ireturn
+        25: iconst_0
+        26: iconst_1
+        27: dup
+        28: pop2
+        29: ireturn
+      StackMapTable: number_of_entries = 1
+        frame_type = 255 /* full_frame */
+          offset_delta = 25
+          locals = [ class com/package/ba, class java/lang/String ]
+          stack = []
+      LineNumberTable:
+        line 106: 4
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            4      26     0     a   Ljava/lang/String;
+            4      26     1     a   Lcom/package/ba;
+
+  public static void anyValidIdentifierName(com.android.ddmlib.IDevice, java.lang.String);
+    descriptor: (Lcom/android/ddmlib/IDevice;Ljava/lang/String;)V
+    flags: (0x1009) ACC_PUBLIC, ACC_STATIC, ACC_SYNTHETIC
+    Code:
+      stack=3, locals=2, args_size=2
+         0: aload_0
+         1: aload_1
+         2: astore_0
+         3: astore_1
+         4: aload_1
+         5: aload_0
+         6: invokestatic  #130                // Method D:(Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Z
+         9: aload_1
+        10: aload_0
+        11: invokestatic  #132                // Method anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Z
+        14: pop2
+        15: return
+      LineNumberTable:
+        line 160: 4
+        line 98: 9
+        line 141: 15
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            4      12     0     a   Lcom/android/ddmlib/IDevice;
+            4      12     1     a   Ljava/lang/String;
+
+  public static void D(java.lang.String, java.lang.String, java.lang.String);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    flags: (0x1009) ACC_PUBLIC, ACC_STATIC, ACC_SYNTHETIC
+    Code:
+      stack=8, locals=5, args_size=3
+         0: aload_0
+         1: aload_1
+         2: astore_0
+         3: astore_1
+         4: aload_1
+         5: iconst_5
+         6: iconst_3
+         7: ishr
+         8: iconst_1
+         9: dup
+        10: pop2
+        11: anewarray     #11                 // class java/lang/String
+        14: iconst_1
+        15: dup
+        16: pop2
+        17: invokestatic  #17                 // Method java/nio/file/Paths.get:(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;
+        20: dup
+        21: astore        4
+        23: dup
+        24: invokestatic  #21                 // Method anyValidIdentifierName:(Ljava/nio/file/Path;)V
+        27: invokestatic  #24                 // Method anyValidIdentifierName:(Ljava/nio/file/Path;)Ljava/util/List;
+        30: dup
+        31: astore_3
+        32: aload_0
+        33: invokedynamic #138,  0            // InvokeDynamic #1:test:(Ljava/lang/String;)Ljava/util/function/Predicate;
+        38: invokeinterface #49,  2           // InterfaceMethod java/util/List.removeIf:(Ljava/util/function/Predicate;)Z
+        43: new           #7                  // class com/package/ba
+        46: dup
+        47: aload_0
+        48: aconst_null
+        49: dup
+        50: dup_x1
+        51: invokestatic  #55                 // Method java/time/Instant.now:()Ljava/time/Instant;
+        54: invokevirtual #59                 // Method java/time/Instant.toString:()Ljava/lang/String;
+        57: invokespecial #62                 // Method com/package/ba."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+        60: astore_0
+        61: aload_3
+        62: aload_0
+        63: dup
+        64: aload_2
+        65: putfield      #114                // Field com/package/ba.anyValidIdentifierName:Ljava/lang/String;
+        68: invokeinterface #65,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+        73: aload         4
+        75: aload_3
+        76: invokestatic  #68                 // Method anyValidIdentifierName:(Ljava/nio/file/Path;Ljava/util/List;)V
+        79: pop2
+        80: return
+      LineNumberTable:
+        line 76: 4
+        line 51: 23
+        line 34: 27
+        line 106: 32
+        line 25: 43
+        line 179: 57
+        line 197: 68
+        line 321: 73
+        line 287: 80
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            4      77     0     a   Ljava/lang/String;
+            4      77     1     a   Ljava/lang/String;
+            4      77     2     a   Ljava/lang/String;
+
+  public static boolean anyValidIdentifierName(java.lang.String, com.package.ba);
+    descriptor: (Ljava/lang/String;Lcom/package/ba;)Z
+    flags: (0x1009) ACC_PUBLIC, ACC_STATIC, ACC_SYNTHETIC
+    Code:
+      stack=3, locals=2, args_size=2
+         0: aload_0
+         1: aload_1
+         2: astore_0
+         3: astore_1
+         4: aload_0
+         5: ifnull        26
+         8: aload_0
+         9: getfield      #106                // Field com/package/ba.m:Ljava/lang/String;
+        12: aload_1
+        13: invokestatic  #125                // Method java/util/Objects.equals:(Ljava/lang/Object;Ljava/lang/Object;)Z
+        16: ifeq          26
+        19: iconst_2
+        20: iconst_3
+        21: ixor
+        22: dup
+        23: dup
+        24: pop2
+        25: ireturn
+        26: iconst_0
+        27: iconst_1
+        28: dup
+        29: pop2
+        30: ireturn
+      StackMapTable: number_of_entries = 1
+        frame_type = 255 /* full_frame */
+          offset_delta = 26
+          locals = [ class com/package/ba, class java/lang/String ]
+          stack = []
+      LineNumberTable:
+        line 209: 4
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            4      27     0     a   Ljava/lang/String;
+            4      27     1     a   Lcom/package/ba;
+
+  public static org.json.JSONObject anyValidIdentifierName(com.package.ba);
+    descriptor: (Lcom/package/ba;)Lorg/json/JSONObject;
+    flags: (0x1009) ACC_PUBLIC, ACC_STATIC, ACC_SYNTHETIC
+    Code:
+      stack=3, locals=2, args_size=1
+         0: aload_0
+         1: astore_1
+         2: new           #93                 // class org/json/JSONObject
+         5: dup
+         6: invokespecial #140                // Method org/json/JSONObject."<init>":()V
+         9: astore_0
+        10: aload_1
+        11: getfield      #100                // Field com/package/ba.b:Ljava/lang/String;
+        14: ifnull        31
+        17: aload_0
+        18: ldc           #86                 // String 9@8\u000fAF=I4
+        20: invokestatic  #91                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+        23: aload_1
+        24: getfield      #100                // Field com/package/ba.b:Ljava/lang/String;
+        27: invokevirtual #144                // Method org/json/JSONObject.put:(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
+        30: pop
+        31: aload_1
+        32: getfield      #106                // Field com/package/ba.m:Ljava/lang/String;
+        35: ifnull        52
+        38: aload_0
+        39: ldc           #84                 // String \r32\u001d5\u0002>\u000e
+        41: invokestatic  #103                // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+        44: aload_1
+        45: getfield      #106                // Field com/package/ba.m:Ljava/lang/String;
+        48: invokevirtual #144                // Method org/json/JSONObject.put:(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
+        51: pop
+        52: aload_1
+        53: getfield      #109                // Field com/package/ba.A:Ljava/lang/String;
+        56: ifnull        73
+        59: aload_0
+        60: ldc           #82                 // String \u0019nC\u000bV%
+        62: invokestatic  #91                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+        65: aload_1
+        66: getfield      #109                // Field com/package/ba.A:Ljava/lang/String;
+        69: invokevirtual #144                // Method org/json/JSONObject.put:(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
+        72: pop
+        73: aload_1
+        74: getfield      #112                // Field com/package/ba.d:Ljava/lang/String;
+        77: ifnull        94
+        80: aload_0
+        81: ldc           #80                 // String \u001c+\u0000\f\r
+        83: invokestatic  #103                // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+        86: aload_1
+        87: getfield      #112                // Field com/package/ba.d:Ljava/lang/String;
+        90: invokevirtual #144                // Method org/json/JSONObject.put:(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
+        93: pop
+        94: aload_1
+        95: getfield      #114                // Field com/package/ba.anyValidIdentifierName:Ljava/lang/String;
+        98: ifnull        115
+       101: aload_0
+       102: ldc           #78                 // String \u0019wD\u000bQ%
+       104: invokestatic  #91                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       107: aload_1
+       108: getfield      #114                // Field com/package/ba.anyValidIdentifierName:Ljava/lang/String;
+       111: invokevirtual #144                // Method org/json/JSONObject.put:(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
+       114: pop
+       115: aload_1
+       116: getfield      #117                // Field com/package/ba.C:Ljava/lang/String;
+       119: ifnull        136
+       122: aload_0
+       123: ldc           #76                 // String 1\f\u001c!#\n?<2\u001f
+       125: invokestatic  #103                // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       128: aload_1
+       129: getfield      #117                // Field com/package/ba.C:Ljava/lang/String;
+       132: invokevirtual #144                // Method org/json/JSONObject.put:(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
+       135: pop
+       136: aload_0
+       137: areturn
+      StackMapTable: number_of_entries = 6
+        frame_type = 255 /* full_frame */
+          offset_delta = 31
+          locals = [ class org/json/JSONObject, class com/package/ba ]
+          stack = []
+        frame_type = 20 /* same */
+        frame_type = 20 /* same */
+        frame_type = 20 /* same */
+        frame_type = 20 /* same */
+        frame_type = 20 /* same */
+      LineNumberTable:
+        line 286: 2
+        line 277: 10
+        line 461: 31
+        line 250: 52
+        line 234: 73
+        line 246: 94
+        line 284: 115
+        line 324: 136
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            2     136     0     a   Lcom/package/ba;
+
+  public static java.sql.Connection anyValidIdentifierName(java.nio.file.Path);
+    descriptor: (Ljava/nio/file/Path;)Ljava/sql/Connection;
+    flags: (0x1009) ACC_PUBLIC, ACC_STATIC, ACC_SYNTHETIC
+    Code:
+      stack=5, locals=1, args_size=1
+         0: aload_0
+         1: invokeinterface #151,  1          // InterfaceMethod java/nio/file/Path.toAbsolutePath:()Ljava/nio/file/Path;
+         6: invokeinterface #152,  1          // InterfaceMethod java/nio/file/Path.toString:()Ljava/lang/String;
+        11: bipush        127
+        13: bipush        92
+        15: iand
+        16: iconst_1
+        17: dup
+        18: pop2
+        19: bipush        47
+        21: bipush        127
+        23: iand
+        24: iconst_1
+        25: dup
+        26: pop2
+        27: invokevirtual #156                // Method java/lang/String.replace:(CC)Ljava/lang/String;
+        30: invokedynamic #168,  0            // InvokeDynamic #2:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+        35: invokestatic  #174                // Method java/sql/DriverManager.getConnection:(Ljava/lang/String;)Ljava/sql/Connection;
+        38: areturn
+      LineNumberTable:
+        line 60: 0
+        line 113: 35
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      39     0     a   Ljava/nio/file/Path;
+
+  public static boolean D(com.android.ddmlib.IDevice, java.lang.String);
+    descriptor: (Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Z
+    flags: (0x1009) ACC_PUBLIC, ACC_STATIC, ACC_SYNTHETIC
+    Code:
+      stack=5, locals=6, args_size=2
+         0: aload_0
+         1: astore_2
+         2: aload_2
+         3: ldc           #179                // String \u0007k\u0000}\u000e6\u001b\u0013e1\f-\u0000t\u0000wMh\r?\u0000%\b8K!\u0001~\b#\u001bGW7\b!\u0006\u0017=\n\u000e6\fu\u0010pO6\u001b2A#\u0003r!2\t0\u001c?\u001f7c=\u0005<\u0006\u00179
+         5: invokestatic  #103                // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+         8: invokestatic  #184                // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Ljava/lang/String;
+        11: ldc           #186                // String k>\u0003$T6\u0002>F=I4
+        13: invokestatic  #91                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+        16: invokevirtual #190                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+        19: ifeq          27
+        22: iconst_0
+        23: iconst_1
+        24: dup
+        25: pop2
+        26: ireturn
+        27: getstatic     #194                // Field com/package/Ha.F:Ljava/io/File;
+        30: invokevirtual #199                // Method java/io/File.getPath:()Ljava/lang/String;
+        33: getstatic     #202                // Field java/io/File.separator:Ljava/lang/String;
+        36: aload_2
+        37: invokeinterface #207,  1          // InterfaceMethod com/android/ddmlib/IDevice.getSerialNumber:()Ljava/lang/String;
+        42: invokedynamic #212,  0            // InvokeDynamic #3:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+        47: astore_0
+        48: getstatic     #194                // Field com/package/Ha.F:Ljava/io/File;
+        51: invokevirtual #216                // Method java/io/File.exists:()Z
+        54: ifne          64
+        57: getstatic     #194                // Field com/package/Ha.F:Ljava/io/File;
+        60: invokevirtual #219                // Method java/io/File.mkdirs:()Z
+        63: pop
+        64: aload_2
+        65: ldc           #221                // String }\u000e6\u001b\u0013e1\f-\u0000t\u0000wMh\r?\u0000%\b8K!\u0001~\b#\u001bGW7\b!\u0006\u0017=\n\u000e6\fu\u0010pO6\u001b2A#\u0003r!2\t0\u001c?\u001f7c=\u0005<\u0006\u00179
+        67: invokestatic  #103                // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+        70: aload_0
+        71: invokeinterface #225,  3          // InterfaceMethod com/android/ddmlib/IDevice.pullFile:(Ljava/lang/String;Ljava/lang/String;)V
+        76: aload_0
+        77: invokestatic  #228                // Method anyValidIdentifierName:(Ljava/lang/String;)Ljava/nio/file/Path;
+        80: dup
+        81: dup_x1
+        82: ldc           #230                // String t\r$I:\u001a{EzS?
+        84: invokestatic  #91                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+        87: ldc           #232                // String 9\u0007,-\f
+        89: invokestatic  #103                // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+        92: invokestatic  #235                // Method anyValidIdentifierName:(Ljava/nio/file/Path;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+        95: astore_3
+        96: ldc           #230                // String t\r$I:\u001a{EzS?
+        98: invokestatic  #91                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       101: ldc           #237                // String \u0001:\u00140!\u001e
+       103: invokestatic  #103                // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       106: invokestatic  #235                // Method anyValidIdentifierName:(Ljava/nio/file/Path;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       109: astore        4
+       111: ldc           #230                // String t\r$I:\u001a{EzS?
+       113: invokestatic  #91                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       116: ldc           #239                // String mS7\u00189\u000e\u001f/
+       118: invokestatic  #103                // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       121: invokestatic  #235                // Method anyValidIdentifierName:(Ljava/nio/file/Path;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       124: astore        5
+       126: new           #196                // class java/io/File
+       129: dup
+       130: aload_0
+       131: invokespecial #242                // Method java/io/File."<init>":(Ljava/lang/String;)V
+       134: invokevirtual #245                // Method java/io/File.delete:()Z
+       137: pop
+       138: goto          142
+       141: pop
+       142: getstatic     #247                // Field com/package/Ha.D:Ljava/io/File;
+       145: invokevirtual #199                // Method java/io/File.getPath:()Ljava/lang/String;
+       148: aload_1
+       149: aload         5
+       151: aload         4
+       153: aload_3
+       154: invokestatic  #249                // Method anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+       157: iconst_1
+       158: dup
+       159: dup
+       160: pop2
+       161: ireturn
+       162: astore_0
+       163: iconst_5
+       164: iconst_3
+       165: ishr
+       166: iconst_1
+       167: dup
+       168: pop2
+       169: ireturn
+      Exception table:
+         from    to  target type
+           126   138   141   Class java/lang/Exception
+             2    23   162   Class java/lang/Exception
+            27   158   162   Class java/lang/Exception
+      StackMapTable: number_of_entries = 5
+        frame_type = 252 /* append */
+          offset_delta = 27
+          locals = [ class com/android/ddmlib/IDevice ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 36
+          locals = [ class java/lang/String, class java/lang/String, class com/android/ddmlib/IDevice ]
+          stack = []
+        frame_type = 255 /* full_frame */
+          offset_delta = 76
+          locals = [ class java/lang/String, class java/lang/String, class com/android/ddmlib/IDevice, class java/lang/String, class java/lang/String, class java/lang/String ]
+          stack = [ class java/lang/Exception ]
+        frame_type = 0 /* same */
+        frame_type = 255 /* full_frame */
+          offset_delta = 19
+          locals = [ class java/lang/Object, class java/lang/String, class com/android/ddmlib/IDevice ]
+          stack = [ class java/lang/Exception ]
+      LineNumberTable:
+        line 224: 2
+        line 16: 16
+        line 159: 22
+        line 169: 27
+        line 158: 48
+        line 207: 57
+        line 193: 64
+        line 9: 76
+        line 71: 80
+        line 24: 96
+        line 27: 111
+        line 45: 126
+        line 147: 142
+        line 65: 157
+        line 83: 162
+        line 198: 163
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            2     168     0     a   Lcom/android/ddmlib/IDevice;
+            2     168     1     a   Ljava/lang/String;
+
+  public static {};
+    descriptor: ()V
+    flags: (0x1009) ACC_PUBLIC, ACC_STATIC, ACC_SYNTHETIC
+    Code:
+      stack=4, locals=1, args_size=0
+         0: ldc           #254                // String <]<\u000b\"R;H!\u000f0j\u0010g\u0012
+         2: invokestatic  #91                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+         5: invokestatic  #260                // Method java/lang/Class.forName:(Ljava/lang/String;)Ljava/lang/Class;
+         8: pop
+         9: return
+        10: astore_0
+        11: new           #262                // class java/lang/IllegalStateException
+        14: dup
+        15: ldc_w         #264                // String \u0019&\u0003cF0@0\u0006=\u0004x\r6\u00141\u0013fW
+        18: invokestatic  #103                // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+        21: aload_0
+        22: invokespecial #267                // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;Ljava/lang/Throwable;)V
+        25: athrow
+        26: athrow
+      Exception table:
+         from    to  target type
+             0     9    10   Class java/lang/ClassNotFoundException
+      StackMapTable: number_of_entries = 2
+        frame_type = 74 /* same_locals_1_stack_item */
+          stack = [ class java/lang/ClassNotFoundException ]
+        frame_type = 79 /* same_locals_1_stack_item */
+          stack = [ class java/lang/Throwable ]
+      LineNumberTable:
+        line 216: 0
+        line 79: 9
+        line 200: 10
+        line 167: 11
+        line 70: 26
+
+  public static java.util.List anyValidIdentifierName(java.nio.file.Path);
+    descriptor: (Ljava/nio/file/Path;)Ljava/util/List;
+    flags: (0x1009) ACC_PUBLIC, ACC_STATIC, ACC_SYNTHETIC
+    Code:
+      stack=4, locals=7, args_size=1
+         0: aload_0
+         1: astore_3
+         2: new           #271                // class java/util/ArrayList
+         5: dup
+         6: invokespecial #272                // Method java/util/ArrayList."<init>":()V
+         9: astore_1
+        10: aload_3
+        11: iconst_3
+        12: iconst_3
+        13: ixor
+        14: iconst_1
+        15: dup
+        16: pop2
+        17: anewarray     #274                // class java/nio/file/LinkOption
+        20: iconst_1
+        21: dup
+        22: pop2
+        23: invokestatic  #280                // Method java/nio/file/Files.isRegularFile:(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+        26: ifne          31
+        29: aload_1
+        30: areturn
+        31: aload_3
+        32: getstatic     #286                // Field java/nio/charset/StandardCharsets.UTF_8:Ljava/nio/charset/Charset;
+        35: invokestatic  #290                // Method java/nio/file/Files.readString:(Ljava/nio/file/Path;Ljava/nio/charset/Charset;)Ljava/lang/String;
+        38: invokevirtual #293                // Method java/lang/String.trim:()Ljava/lang/String;
+        41: dup
+        42: astore        6
+        44: invokevirtual #296                // Method java/lang/String.isEmpty:()Z
+        47: ifeq          52
+        50: aload_1
+        51: areturn
+        52: aload         6
+        54: ldc_w         #298                // String \n
+        57: invokestatic  #91                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+        60: invokevirtual #302                // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+        63: ifeq          129
+        66: new           #304                // class org/json/JSONArray
+        69: dup
+        70: aload         6
+        72: invokespecial #305                // Method org/json/JSONArray."<init>":(Ljava/lang/String;)V
+        75: astore_0
+        76: iconst_3
+        77: iconst_2
+        78: ishr
+        79: iconst_1
+        80: dup
+        81: pop2
+        82: dup
+        83: istore        4
+        85: aload_0
+        86: invokevirtual #309                // Method org/json/JSONArray.length:()I
+        89: if_icmpge     127
+        92: aload_0
+        93: iload         4
+        95: invokevirtual #313                // Method org/json/JSONArray.optJSONObject:(I)Lorg/json/JSONObject;
+        98: dup
+        99: astore        5
+       101: ifnonnull     107
+       104: goto          119
+       107: aload_1
+       108: aload         5
+       110: invokestatic  #315                // Method anyValidIdentifierName:(Lorg/json/JSONObject;)Lcom/package/ba;
+       113: invokeinterface #65,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+       118: pop
+       119: iinc          4, 1
+       122: iload         4
+       124: goto          85
+       127: aload_1
+       128: areturn
+       129: aload         6
+       131: ldc_w         #317                // String \u0010
+       134: invokestatic  #103                // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       137: invokevirtual #302                // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+       140: ifeq          257
+       143: new           #93                 // class org/json/JSONObject
+       146: dup
+       147: aload         6
+       149: invokespecial #318                // Method org/json/JSONObject."<init>":(Ljava/lang/String;)V
+       152: dup
+       153: astore_0
+       154: invokevirtual #322                // Method org/json/JSONObject.keySet:()Ljava/util/Set;
+       157: invokeinterface #328,  1          // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+       162: dup
+       163: astore        4
+       165: invokeinterface #333,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+       170: ifeq          255
+       173: aload         4
+       175: invokeinterface #337,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+       180: checkcast     #11                 // class java/lang/String
+       183: astore        5
+       185: aload_0
+       186: aload         5
+       188: invokevirtual #340                // Method org/json/JSONObject.optJSONObject:(Ljava/lang/String;)Lorg/json/JSONObject;
+       191: dup
+       192: astore_2
+       193: ifnonnull     201
+       196: aload         4
+       198: goto          165
+       201: aload_2
+       202: ldc_w         #342                // String T&\u000flN5H4
+       205: invokestatic  #91                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       208: invokevirtual #345                // Method org/json/JSONObject.has:(Ljava/lang/String;)Z
+       211: ifeq          226
+       214: aload_2
+       215: ldc           #84                 // String \r32\u001d5\u0002>\u000e
+       217: invokestatic  #103                // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       220: invokevirtual #348                // Method org/json/JSONObject.isNull:(Ljava/lang/String;)Z
+       223: ifeq          239
+       226: aload_2
+       227: ldc_w         #342                // String T&\u000flN5H4
+       230: invokestatic  #91                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       233: aload         5
+       235: invokevirtual #144                // Method org/json/JSONObject.put:(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
+       238: pop
+       239: aload_1
+       240: aload_2
+       241: invokestatic  #315                // Method anyValidIdentifierName:(Lorg/json/JSONObject;)Lcom/package/ba;
+       244: invokeinterface #65,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+       249: pop
+       250: aload         4
+       252: goto          165
+       255: aload_1
+       256: areturn
+       257: aload_3
+       258: getstatic     #286                // Field java/nio/charset/StandardCharsets.UTF_8:Ljava/nio/charset/Charset;
+       261: invokestatic  #352                // Method java/nio/file/Files.readAllLines:(Ljava/nio/file/Path;Ljava/nio/charset/Charset;)Ljava/util/List;
+       264: invokeinterface #353,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+       269: astore_0
+       270: aload_0
+       271: invokeinterface #333,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+       276: ifeq          335
+       279: aload_0
+       280: invokeinterface #337,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+       285: checkcast     #11                 // class java/lang/String
+       288: dup
+       289: astore        4
+       291: invokevirtual #293                // Method java/lang/String.trim:()Ljava/lang/String;
+       294: dup
+       295: astore        5
+       297: invokevirtual #296                // Method java/lang/String.isEmpty:()Z
+       300: ifeq          307
+       303: aload_0
+       304: goto          271
+       307: new           #93                 // class org/json/JSONObject
+       310: dup
+       311: aload         5
+       313: invokespecial #318                // Method org/json/JSONObject."<init>":(Ljava/lang/String;)V
+       316: astore_2
+       317: aload_1
+       318: aload_2
+       319: invokestatic  #315                // Method anyValidIdentifierName:(Lorg/json/JSONObject;)Lcom/package/ba;
+       322: invokeinterface #65,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+       327: pop
+       328: goto          270
+       331: astore_2
+       332: goto          270
+       335: aload_1
+       336: areturn
+      Exception table:
+         from    to  target type
+           307   328   331   Class java/lang/Exception
+      StackMapTable: number_of_entries = 18
+        frame_type = 254 /* append */
+          offset_delta = 31
+          locals = [ class java/util/ArrayList, top, class java/nio/file/Path ]
+        frame_type = 254 /* append */
+          offset_delta = 20
+          locals = [ top, top, class java/lang/String ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 32
+          locals = [ class org/json/JSONArray, class java/util/ArrayList, top, class java/nio/file/Path, int, top, class java/lang/String ]
+          stack = [ int ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 21
+          locals = [ class org/json/JSONArray, class java/util/ArrayList, top, class java/nio/file/Path, int, class org/json/JSONObject, class java/lang/String ]
+          stack = []
+        frame_type = 11 /* same */
+        frame_type = 255 /* full_frame */
+          offset_delta = 7
+          locals = [ class org/json/JSONArray, class java/util/ArrayList, top, class java/nio/file/Path, int, top, class java/lang/String ]
+          stack = []
+        frame_type = 255 /* full_frame */
+          offset_delta = 1
+          locals = [ class java/nio/file/Path, class java/util/ArrayList, top, class java/nio/file/Path, top, top, class java/lang/String ]
+          stack = []
+        frame_type = 255 /* full_frame */
+          offset_delta = 35
+          locals = [ class org/json/JSONObject, class java/util/ArrayList, top, class java/nio/file/Path, class java/util/Iterator, top, class java/lang/String ]
+          stack = [ class java/util/Iterator ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 35
+          locals = [ class org/json/JSONObject, class java/util/ArrayList, class org/json/JSONObject, class java/nio/file/Path, class java/util/Iterator, class java/lang/String, class java/lang/String ]
+          stack = []
+        frame_type = 24 /* same */
+        frame_type = 12 /* same */
+        frame_type = 255 /* full_frame */
+          offset_delta = 15
+          locals = [ class org/json/JSONObject, class java/util/ArrayList, top, class java/nio/file/Path, class java/util/Iterator, top, class java/lang/String ]
+          stack = []
+        frame_type = 255 /* full_frame */
+          offset_delta = 1
+          locals = [ class java/nio/file/Path, class java/util/ArrayList, top, class java/nio/file/Path, top, top, class java/lang/String ]
+          stack = []
+        frame_type = 255 /* full_frame */
+          offset_delta = 12
+          locals = [ class java/util/Iterator, class java/util/ArrayList, top, class java/nio/file/Path, top, top, class java/lang/String ]
+          stack = []
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ class java/util/Iterator ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 35
+          locals = [ class java/util/Iterator, class java/util/ArrayList, top, class java/nio/file/Path, class java/lang/String, class java/lang/String, class java/lang/String ]
+          stack = []
+        frame_type = 87 /* same_locals_1_stack_item */
+          stack = [ class java/lang/Exception ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 3
+          locals = [ class java/util/Iterator, class java/util/ArrayList, top, class java/nio/file/Path, top, top, class java/lang/String ]
+          stack = []
+      LineNumberTable:
+        line 492: 2
+        line 488: 10
+        line 342: 31
+        line 417: 44
+        line 366: 52
+        line 329: 66
+        line 412: 76
+        line 380: 92
+        line 283: 101
+        line 420: 107
+        line 412: 119
+        line 390: 127
+        line 365: 129
+        line 263: 143
+        line 359: 154
+        line 469: 185
+        line 407: 193
+        line 265: 201
+        line 267: 226
+        line 400: 239
+        line 332: 252
+        line 454: 255
+        line 266: 257
+        line 327: 291
+        line 393: 297
+        line 262: 307
+        line 421: 317
+        line 483: 328
+        line 408: 331
+        line 242: 332
+        line 345: 335
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            2     335     0     a   Ljava/nio/file/Path;
+
+  public static void anyValidIdentifierName(java.nio.file.Path);
+    descriptor: (Ljava/nio/file/Path;)V
+    flags: (0x1009) ACC_PUBLIC, ACC_STATIC, ACC_SYNTHETIC
+    Code:
+      stack=4, locals=2, args_size=1
+         0: aload_0
+         1: astore_1
+         2: aload_1
+         3: invokeinterface #151,  1          // InterfaceMethod java/nio/file/Path.toAbsolutePath:()Ljava/nio/file/Path;
+         8: invokeinterface #356,  1          // InterfaceMethod java/nio/file/Path.getParent:()Ljava/nio/file/Path;
+        13: dup
+        14: astore_0
+        15: ifnull        35
+        18: aload_0
+        19: iconst_3
+        20: iconst_3
+        21: ixor
+        22: iconst_1
+        23: dup
+        24: pop2
+        25: anewarray     #358                // class java/nio/file/attribute/FileAttribute
+        28: iconst_1
+        29: dup
+        30: pop2
+        31: invokestatic  #362                // Method java/nio/file/Files.createDirectories:(Ljava/nio/file/Path;[Ljava/nio/file/attribute/FileAttribute;)Ljava/nio/file/Path;
+        34: pop
+        35: return
+      StackMapTable: number_of_entries = 1
+        frame_type = 252 /* append */
+          offset_delta = 35
+          locals = [ class java/nio/file/Path ]
+      LineNumberTable:
+        line 229: 2
+        line 256: 15
+        line 450: 35
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            2      34     0     a   Ljava/nio/file/Path;
+
+  public static void anyValidIdentifierName(java.nio.file.Path, java.util.List);
+    descriptor: (Ljava/nio/file/Path;Ljava/util/List;)V
+    flags: (0x1009) ACC_PUBLIC, ACC_STATIC, ACC_SYNTHETIC
+    Code:
+      stack=8, locals=4, args_size=2
+         0: aload_0
+         1: aload_1
+         2: astore_0
+         3: astore_1
+         4: new           #304                // class org/json/JSONArray
+         7: dup
+         8: invokespecial #365                // Method org/json/JSONArray."<init>":()V
+        11: astore_2
+        12: aload_0
+        13: invokeinterface #353,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+        18: dup
+        19: astore_0
+        20: invokeinterface #333,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+        25: ifeq          59
+        28: aload_0
+        29: invokeinterface #337,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+        34: checkcast     #7                  // class com/package/ba
+        37: dup
+        38: astore_3
+        39: ifnonnull     46
+        42: aload_0
+        43: goto          20
+        46: aload_2
+        47: aload_3
+        48: invokestatic  #367                // Method anyValidIdentifierName:(Lcom/package/ba;)Lorg/json/JSONObject;
+        51: invokevirtual #370                // Method org/json/JSONArray.put:(Ljava/lang/Object;)Lorg/json/JSONArray;
+        54: pop
+        55: aload_0
+        56: goto          20
+        59: aload_1
+        60: invokeinterface #356,  1          // InterfaceMethod java/nio/file/Path.getParent:()Ljava/nio/file/Path;
+        65: dup
+        66: astore_0
+        67: ifnull        87
+        70: aload_0
+        71: iconst_3
+        72: iconst_3
+        73: ixor
+        74: iconst_1
+        75: dup
+        76: pop2
+        77: anewarray     #358                // class java/nio/file/attribute/FileAttribute
+        80: iconst_1
+        81: dup
+        82: pop2
+        83: invokestatic  #362                // Method java/nio/file/Files.createDirectories:(Ljava/nio/file/Path;[Ljava/nio/file/attribute/FileAttribute;)Ljava/nio/file/Path;
+        86: pop
+        87: aload_0
+        88: aload_1
+        89: invokeinterface #373,  1          // InterfaceMethod java/nio/file/Path.getFileName:()Ljava/nio/file/Path;
+        94: invokeinterface #152,  1          // InterfaceMethod java/nio/file/Path.toString:()Ljava/lang/String;
+        99: ldc_w         #375                // String u\u0017>\u001b
+       102: invokestatic  #103                // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       105: iconst_3
+       106: iconst_2
+       107: ishr
+       108: iconst_1
+       109: dup
+       110: pop2
+       111: anewarray     #358                // class java/nio/file/attribute/FileAttribute
+       114: iconst_1
+       115: dup
+       116: pop2
+       117: invokestatic  #379                // Method java/nio/file/Files.createTempFile:(Ljava/nio/file/Path;Ljava/lang/String;Ljava/lang/String;[Ljava/nio/file/attribute/FileAttribute;)Ljava/nio/file/Path;
+       120: dup
+       121: astore_3
+       122: aload_2
+       123: bipush        -2
+       125: ineg
+       126: iconst_1
+       127: dup
+       128: pop2
+       129: invokevirtual #382                // Method org/json/JSONArray.toString:(I)Ljava/lang/String;
+       132: getstatic     #286                // Field java/nio/charset/StandardCharsets.UTF_8:Ljava/nio/charset/Charset;
+       135: iconst_3
+       136: iconst_5
+       137: iand
+       138: dup
+       139: dup
+       140: pop2
+       141: anewarray     #384                // class java/nio/file/OpenOption
+       144: iconst_1
+       145: dup
+       146: pop2
+       147: dup
+       148: iconst_2
+       149: iconst_5
+       150: iand
+       151: iconst_1
+       152: dup
+       153: pop2
+       154: getstatic     #390                // Field java/nio/file/StandardOpenOption.TRUNCATE_EXISTING:Ljava/nio/file/StandardOpenOption;
+       157: aastore
+       158: invokestatic  #394                // Method java/nio/file/Files.writeString:(Ljava/nio/file/Path;Ljava/lang/CharSequence;Ljava/nio/charset/Charset;[Ljava/nio/file/OpenOption;)Ljava/nio/file/Path;
+       161: pop
+       162: aload_3
+       163: aload_1
+       164: bipush        -2
+       166: ineg
+       167: iconst_1
+       168: dup
+       169: pop2
+       170: anewarray     #396                // class java/nio/file/CopyOption
+       173: iconst_1
+       174: dup
+       175: pop2
+       176: dup
+       177: iconst_3
+       178: iconst_2
+       179: ishr
+       180: iconst_1
+       181: dup
+       182: pop2
+       183: getstatic     #402                // Field java/nio/file/StandardCopyOption.REPLACE_EXISTING:Ljava/nio/file/StandardCopyOption;
+       186: aastore
+       187: dup
+       188: iconst_m1
+       189: ineg
+       190: dup
+       191: dup
+       192: pop2
+       193: getstatic     #405                // Field java/nio/file/StandardCopyOption.ATOMIC_MOVE:Ljava/nio/file/StandardCopyOption;
+       196: aastore
+       197: invokestatic  #409                // Method java/nio/file/Files.move:(Ljava/nio/file/Path;Ljava/nio/file/Path;[Ljava/nio/file/CopyOption;)Ljava/nio/file/Path;
+       200: pop
+       201: return
+       202: pop
+       203: aload_3
+       204: aload_1
+       205: iconst_5
+       206: iconst_2
+       207: ishr
+       208: dup
+       209: dup
+       210: pop2
+       211: anewarray     #396                // class java/nio/file/CopyOption
+       214: iconst_1
+       215: dup
+       216: pop2
+       217: dup
+       218: iconst_3
+       219: iconst_3
+       220: ixor
+       221: iconst_1
+       222: dup
+       223: pop2
+       224: getstatic     #402                // Field java/nio/file/StandardCopyOption.REPLACE_EXISTING:Ljava/nio/file/StandardCopyOption;
+       227: aastore
+       228: invokestatic  #409                // Method java/nio/file/Files.move:(Ljava/nio/file/Path;Ljava/nio/file/Path;[Ljava/nio/file/CopyOption;)Ljava/nio/file/Path;
+       231: pop
+       232: return
+      Exception table:
+         from    to  target type
+           162   201   202   Class java/nio/file/AtomicMoveNotSupportedException
+      StackMapTable: number_of_entries = 5
+        frame_type = 255 /* full_frame */
+          offset_delta = 20
+          locals = [ class java/util/Iterator, class java/nio/file/Path, class org/json/JSONArray ]
+          stack = [ class java/util/Iterator ]
+        frame_type = 252 /* append */
+          offset_delta = 25
+          locals = [ class com/package/ba ]
+        frame_type = 250 /* chop */
+          offset_delta = 12
+        frame_type = 255 /* full_frame */
+          offset_delta = 27
+          locals = [ class java/nio/file/Path, class java/nio/file/Path, class org/json/JSONArray ]
+          stack = []
+        frame_type = 255 /* full_frame */
+          offset_delta = 114
+          locals = [ class java/nio/file/Path, class java/nio/file/Path, class org/json/JSONArray, class java/nio/file/Path ]
+          stack = [ class java/nio/file/AtomicMoveNotSupportedException ]
+      LineNumberTable:
+        line 296: 4
+        line 403: 12
+        line 394: 39
+        line 305: 46
+        line 318: 56
+        line 319: 59
+        line 487: 67
+        line 255: 87
+        line 464: 122
+        line 419: 162
+        line 290: 201
+        line 405: 202
+        line 355: 203
+        line 436: 232
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            4     229     0     a   Ljava/nio/file/Path;
+            4     229     1     a   Ljava/util/List;
+
+  public static java.lang.String anyValidIdentifierName(java.nio.file.Path, java.lang.String, java.lang.String);
+    descriptor: (Ljava/nio/file/Path;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    flags: (0x1009) ACC_PUBLIC, ACC_STATIC, ACC_SYNTHETIC
+    Code:
+      stack=7, locals=8, args_size=3
+         0: aload_0
+         1: astore_3
+         2: aload_3
+         3: invokestatic  #412                // Method anyValidIdentifierName:(Ljava/nio/file/Path;)Ljava/sql/Connection;
+         6: astore        6
+         8: ldc_w         #414                // String <\u0010!\u0018&\u0003O?\b>\u000e4\u0000$\u000b;\u001a2Cx\u0005!\u0014\u0012!\'\u001b?\u0006\u0000\u00113\u0006\n\"r,\u0001$\u0015@!\u00150\f9\r,G\u0004#\u0001.=`?\u0000(\u0017\f\u00000\u0014y-\u0012(]\u0000y^\u0016!\u0011M\u0011*\u0000*\u0003A=\nuE{W\u001b \u0000*\nHp^@\u0017\u0005+\u001f0\u007f%\u000bJ\u0013&!\u001e\f\n;\u0003\'\t,8%\u001c<G\u0017.\u0017?X\f\u001e\"\u00127sZ
+        11: invokestatic  #103                // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+        14: astore        4
+        16: aload         6
+        18: aload         4
+        20: invokeinterface #420,  2          // InterfaceMethod java/sql/Connection.prepareStatement:(Ljava/lang/String;)Ljava/sql/PreparedStatement;
+        25: astore        5
+        27: aload         5
+        29: bipush        -2
+        31: ineg
+        32: aload         5
+        34: dup_x1
+        35: iconst_4
+        36: iconst_5
+        37: ixor
+        38: dup
+        39: dup
+        40: pop2
+        41: aload_1
+        42: invokeinterface #426,  3          // InterfaceMethod java/sql/PreparedStatement.setString:(ILjava/lang/String;)V
+        47: iconst_1
+        48: dup
+        49: pop2
+        50: aload_2
+        51: invokeinterface #426,  3          // InterfaceMethod java/sql/PreparedStatement.setString:(ILjava/lang/String;)V
+        56: invokeinterface #430,  1          // InterfaceMethod java/sql/PreparedStatement.executeQuery:()Ljava/sql/ResultSet;
+        61: astore_0
+        62: aload_0
+        63: invokeinterface #434,  1          // InterfaceMethod java/sql/ResultSet.next:()Z
+        68: ifne          111
+        71: aconst_null
+        72: astore        7
+        74: aload_0
+        75: ifnull        84
+        78: aload_0
+        79: invokeinterface #437,  1          // InterfaceMethod java/sql/ResultSet.close:()V
+        84: aload         5
+        86: ifnull        96
+        89: aload         5
+        91: invokeinterface #438,  1          // InterfaceMethod java/sql/PreparedStatement.close:()V
+        96: aload         6
+        98: ifnull        108
+       101: aload         6
+       103: invokeinterface #439,  1          // InterfaceMethod java/sql/Connection.close:()V
+       108: aload         7
+       110: areturn
+       111: aload_0
+       112: ldc_w         #441                // String hA8P4
+       115: invokestatic  #91                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       118: invokeinterface #444,  2          // InterfaceMethod java/sql/ResultSet.getString:(Ljava/lang/String;)Ljava/lang/String;
+       123: dup
+       124: astore        7
+       126: ifnull        176
+       129: aload         7
+       131: invokevirtual #296                // Method java/lang/String.isEmpty:()Z
+       134: ifne          176
+       137: aload         7
+       139: astore_1
+       140: aload_0
+       141: ifnull        150
+       144: aload_0
+       145: invokeinterface #437,  1          // InterfaceMethod java/sql/ResultSet.close:()V
+       150: aload         5
+       152: ifnull        162
+       155: aload         5
+       157: invokeinterface #438,  1          // InterfaceMethod java/sql/PreparedStatement.close:()V
+       162: aload         6
+       164: ifnull        174
+       167: aload         6
+       169: invokeinterface #439,  1          // InterfaceMethod java/sql/Connection.close:()V
+       174: aload_1
+       175: areturn
+       176: aload_0
+       177: ldc_w         #446                // String \r1\u0004!\u00124\b\u001d$\b\u0019:\u000f&\u000e
+       180: invokestatic  #103                // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       183: invokeinterface #450,  2          // InterfaceMethod java/sql/ResultSet.getBytes:(Ljava/lang/String;)[B
+       188: dup
+       189: astore_1
+       190: ifnull        213
+       193: aload_1
+       194: arraylength
+       195: ifle          213
+       198: invokestatic  #456                // Method java/util/Base64.getEncoder:()Ljava/util/Base64$Encoder;
+       201: aload_1
+       202: invokevirtual #462                // Method java/util/Base64$Encoder.encodeToString:([B)Ljava/lang/String;
+       205: invokedynamic #465,  0            // InvokeDynamic #4:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+       210: goto          214
+       213: aconst_null
+       214: astore_2
+       215: aload_0
+       216: ifnull        225
+       219: aload_0
+       220: invokeinterface #437,  1          // InterfaceMethod java/sql/ResultSet.close:()V
+       225: aload         5
+       227: ifnull        237
+       230: aload         5
+       232: invokeinterface #438,  1          // InterfaceMethod java/sql/PreparedStatement.close:()V
+       237: aload         6
+       239: ifnull        249
+       242: aload         6
+       244: invokeinterface #439,  1          // InterfaceMethod java/sql/Connection.close:()V
+       249: aload_2
+       250: areturn
+       251: astore        7
+       253: aload_0
+       254: ifnull        275
+       257: aload_0
+       258: invokeinterface #437,  1          // InterfaceMethod java/sql/ResultSet.close:()V
+       263: aload         7
+       265: goto          277
+       268: astore_1
+       269: aload         7
+       271: aload_1
+       272: invokevirtual #469                // Method java/lang/Throwable.addSuppressed:(Ljava/lang/Throwable;)V
+       275: aload         7
+       277: athrow
+       278: astore_0
+       279: aload         5
+       281: ifnull        303
+       284: aload         5
+       286: invokeinterface #438,  1          // InterfaceMethod java/sql/PreparedStatement.close:()V
+       291: aload_0
+       292: goto          304
+       295: astore        7
+       297: aload_0
+       298: aload         7
+       300: invokevirtual #469                // Method java/lang/Throwable.addSuppressed:(Ljava/lang/Throwable;)V
+       303: aload_0
+       304: athrow
+       305: astore        4
+       307: aload         6
+       309: ifnull        333
+       312: aload         6
+       314: invokeinterface #439,  1          // InterfaceMethod java/sql/Connection.close:()V
+       319: aload         4
+       321: goto          335
+       324: astore        5
+       326: aload         4
+       328: aload         5
+       330: invokevirtual #469                // Method java/lang/Throwable.addSuppressed:(Ljava/lang/Throwable;)V
+       333: aload         4
+       335: athrow
+      Exception table:
+         from    to  target type
+            62    74   251   Class java/lang/Throwable
+           111   140   251   Class java/lang/Throwable
+           176   215   251   Class java/lang/Throwable
+           257   263   268   Class java/lang/Throwable
+            27    84   278   Class java/lang/Throwable
+           111   150   278   Class java/lang/Throwable
+           176   225   278   Class java/lang/Throwable
+           251   278   278   Class java/lang/Throwable
+           284   291   295   Class java/lang/Throwable
+             8    96   305   Class java/lang/Throwable
+           111   162   305   Class java/lang/Throwable
+           176   237   305   Class java/lang/Throwable
+           251   305   305   Class java/lang/Throwable
+           312   319   324   Class java/lang/Throwable
+      StackMapTable: number_of_entries = 25
+        frame_type = 255 /* full_frame */
+          offset_delta = 84
+          locals = [ class java/sql/ResultSet, class java/lang/String, class java/lang/String, class java/nio/file/Path, class java/lang/String, class java/sql/PreparedStatement, class java/sql/Connection, null ]
+          stack = []
+        frame_type = 11 /* same */
+        frame_type = 11 /* same */
+        frame_type = 250 /* chop */
+          offset_delta = 2
+        frame_type = 252 /* append */
+          offset_delta = 38
+          locals = [ class java/lang/String ]
+        frame_type = 11 /* same */
+        frame_type = 11 /* same */
+        frame_type = 1 /* same */
+        frame_type = 255 /* full_frame */
+          offset_delta = 36
+          locals = [ class java/sql/ResultSet, class "[B", class java/lang/String, class java/nio/file/Path, class java/lang/String, class java/sql/PreparedStatement, class java/sql/Connection, class java/lang/String ]
+          stack = []
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ class java/lang/String ]
+        frame_type = 10 /* same */
+        frame_type = 11 /* same */
+        frame_type = 11 /* same */
+        frame_type = 255 /* full_frame */
+          offset_delta = 1
+          locals = [ class java/sql/ResultSet, class java/lang/Object, class java/lang/String, class java/nio/file/Path, class java/lang/String, class java/sql/PreparedStatement, class java/sql/Connection ]
+          stack = [ class java/lang/Throwable ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 16
+          locals = [ class java/sql/ResultSet, class java/lang/Object, class java/lang/String, class java/nio/file/Path, class java/lang/String, class java/sql/PreparedStatement, class java/sql/Connection, class java/lang/Throwable ]
+          stack = [ class java/lang/Throwable ]
+        frame_type = 6 /* same */
+        frame_type = 65 /* same_locals_1_stack_item */
+          stack = [ class java/lang/Throwable ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 0
+          locals = [ class java/lang/Object, class java/lang/Object, class java/lang/String, class java/nio/file/Path, class java/lang/String, class java/sql/PreparedStatement, class java/sql/Connection ]
+          stack = [ class java/lang/Throwable ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 16
+          locals = [ class java/lang/Throwable, class java/lang/Object, class java/lang/String, class java/nio/file/Path, class java/lang/String, class java/sql/PreparedStatement, class java/sql/Connection ]
+          stack = [ class java/lang/Throwable ]
+        frame_type = 7 /* same */
+        frame_type = 64 /* same_locals_1_stack_item */
+          stack = [ class java/lang/Throwable ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 0
+          locals = [ class java/lang/Object, class java/lang/Object, class java/lang/String, class java/nio/file/Path, top, top, class java/sql/Connection ]
+          stack = [ class java/lang/Throwable ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 18
+          locals = [ class java/lang/Object, class java/lang/Object, class java/lang/String, class java/nio/file/Path, class java/lang/Throwable, top, class java/sql/Connection ]
+          stack = [ class java/lang/Throwable ]
+        frame_type = 8 /* same */
+        frame_type = 65 /* same_locals_1_stack_item */
+          stack = [ class java/lang/Throwable ]
+      LineNumberTable:
+        line 11: 2
+        line 140: 8
+        line 182: 16
+        line 213: 27
+        line 55: 47
+        line 92: 56
+        line 50: 62
+        line 212: 74
+        line 77: 84
+        line 154: 96
+        line 50: 108
+        line 139: 111
+        line 223: 126
+        line 212: 140
+        line 77: 150
+        line 154: 162
+        line 223: 174
+        line 89: 176
+        line 161: 190
+        line 171: 198
+        line 18: 213
+        line 212: 215
+        line 77: 225
+        line 154: 237
+        line 161: 249
+        line 92: 251
+        line 182: 278
+        line 11: 305
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            2     334     0     a   Ljava/nio/file/Path;
+            2     334     1     a   Ljava/lang/String;
+            2     334     2     a   Ljava/lang/String;
+
+  public static boolean anyValidIdentifierName(com.android.ddmlib.IDevice, java.lang.String);
+    descriptor: (Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Z
+    flags: (0x1009) ACC_PUBLIC, ACC_STATIC, ACC_SYNTHETIC
+    Code:
+      stack=3, locals=5, args_size=2
+         0: aload_0
+         1: astore_2
+         2: aload_2
+         3: ldc_w         #473                // String ~\u0015\u0005~L=Y8\u000f0l\rA{B:GpC7\u00038L2_6H1\u00187m\u001d\u000b%[4M9\b2[/v*\u000f|B)@&\b\u0017J=D$O#\u000e\u0016\u0005qK=@\"
+         6: invokestatic  #91                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+         9: invokestatic  #184                // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Ljava/lang/String;
+        12: ldc_w         #475                // String \u001d\u0004d\u000f\r#?O=\n?\u000e
+        15: invokestatic  #103                // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+        18: invokevirtual #190                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+        21: ifeq          29
+        24: iconst_0
+        25: iconst_1
+        26: dup
+        27: pop2
+        28: ireturn
+        29: aload_2
+        30: ldc_w         #477                // String W/*\u0018J#J8\f&S<[\u007fJ2\u00070G3\u000b0I7]4L5\r\"F6DjR=I=
+        33: invokestatic  #91                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+        36: invokestatic  #184                // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Ljava/lang/String;
+        39: pop
+        40: goto          45
+        43: astore        4
+        45: getstatic     #194                // Field com/package/Ha.F:Ljava/io/File;
+        48: invokevirtual #199                // Method java/io/File.getPath:()Ljava/lang/String;
+        51: getstatic     #202                // Field java/io/File.separator:Ljava/lang/String;
+        54: aload_2
+        55: invokeinterface #207,  1          // InterfaceMethod com/android/ddmlib/IDevice.getSerialNumber:()Ljava/lang/String;
+        60: invokedynamic #480,  0            // InvokeDynamic #5:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+        65: astore        4
+        67: getstatic     #194                // Field com/package/Ha.F:Ljava/io/File;
+        70: invokevirtual #216                // Method java/io/File.exists:()Z
+        73: ifne          83
+        76: getstatic     #194                // Field com/package/Ha.F:Ljava/io/File;
+        79: invokevirtual #219                // Method java/io/File.mkdirs:()Z
+        82: pop
+        83: aload_2
+        84: ldc_w         #482                // String Q3\u000e!\fr\u00016\u001b0F0\u0004u\u000e!\u0019y\u000e9\u000b*\u000f&\u0013N-0\ft\u0016-\u000e>\u0006P&\"\u001a\f\u001c=\u00024\u0013:\u0010\u007f,:\u00012\u001e(\bW\u00038\u00000\n6\u0018
+        87: invokestatic  #103                // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+        90: aload         4
+        92: invokeinterface #225,  3          // InterfaceMethod com/android/ddmlib/IDevice.pullFile:(Ljava/lang/String;Ljava/lang/String;)V
+        97: aload         4
+        99: invokestatic  #228                // Method anyValidIdentifierName:(Ljava/lang/String;)Ljava/nio/file/Path;
+       102: dup
+       103: astore_3
+       104: ldc_w         #484                // String \u0000\u007fW>J!\u0005u\u000e7J<
+       107: invokestatic  #91                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       110: ldc_w         #486                // String $\u0006?<\'\u001f
+       113: invokestatic  #103                // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       116: invokestatic  #235                // Method anyValidIdentifierName:(Ljava/nio/file/Path;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       119: dup
+       120: astore_0
+       121: ifnonnull     141
+       124: aload_3
+       125: ldc_w         #488                // String ~\u000b%J<U:\u0001h\u000e7J<
+       128: invokestatic  #91                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       131: ldc_w         #486                // String $\u0006?<\'\u001f
+       134: invokestatic  #103                // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       137: invokestatic  #235                // Method anyValidIdentifierName:(Ljava/nio/file/Path;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       140: astore_0
+       141: aload_0
+       142: ifnonnull     162
+       145: aload_3
+       146: ldc_w         #490                // String t\t1V/@>U2S&\u000f\u007f\u000e7J<
+       149: invokestatic  #91                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       152: ldc_w         #486                // String $\u0006?<\'\u001f
+       155: invokestatic  #103                // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       158: invokestatic  #235                // Method anyValidIdentifierName:(Ljava/nio/file/Path;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       161: astore_0
+       162: new           #196                // class java/io/File
+       165: dup
+       166: aload         4
+       168: invokespecial #242                // Method java/io/File."<init>":(Ljava/lang/String;)V
+       171: invokevirtual #245                // Method java/io/File.delete:()Z
+       174: pop
+       175: aload_0
+       176: goto          181
+       179: pop
+       180: aload_0
+       181: ifnull        191
+       184: aload_0
+       185: invokevirtual #296                // Method java/lang/String.isEmpty:()Z
+       188: ifeq          196
+       191: iconst_0
+       192: iconst_1
+       193: dup
+       194: pop2
+       195: ireturn
+       196: getstatic     #493                // Field com/package/Ha.e:Ljava/io/File;
+       199: invokevirtual #199                // Method java/io/File.getPath:()Ljava/lang/String;
+       202: aload_1
+       203: aload_0
+       204: invokestatic  #495                // Method anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+       207: iconst_1
+       208: dup
+       209: dup
+       210: pop2
+       211: ireturn
+       212: astore        4
+       214: iconst_3
+       215: iconst_3
+       216: ixor
+       217: iconst_1
+       218: dup
+       219: pop2
+       220: ireturn
+      Exception table:
+         from    to  target type
+            29    40    43   Class java/lang/Exception
+           162   175   179   Class java/lang/Exception
+             2    25   212   Class java/lang/Exception
+            29   192   212   Class java/lang/Exception
+           196   208   212   Class java/lang/Exception
+      StackMapTable: number_of_entries = 11
+        frame_type = 252 /* append */
+          offset_delta = 29
+          locals = [ class com/android/ddmlib/IDevice ]
+        frame_type = 77 /* same_locals_1_stack_item */
+          stack = [ class java/lang/Exception ]
+        frame_type = 1 /* same */
+        frame_type = 253 /* append */
+          offset_delta = 37
+          locals = [ top, class java/lang/String ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 57
+          locals = [ class java/lang/String, class java/lang/String, class com/android/ddmlib/IDevice, class java/nio/file/Path, class java/lang/String ]
+          stack = []
+        frame_type = 20 /* same */
+        frame_type = 80 /* same_locals_1_stack_item */
+          stack = [ class java/lang/Exception ]
+        frame_type = 65 /* same_locals_1_stack_item */
+          stack = [ class java/lang/String ]
+        frame_type = 9 /* same */
+        frame_type = 4 /* same */
+        frame_type = 255 /* full_frame */
+          offset_delta = 15
+          locals = [ class java/lang/Object, class java/lang/String, class com/android/ddmlib/IDevice ]
+          stack = [ class java/lang/Exception ]
+      LineNumberTable:
+        line 64: 2
+        line 145: 18
+        line 162: 24
+        line 103: 29
+        line 19: 45
+        line 191: 67
+        line 68: 83
+        line 173: 97
+        line 195: 104
+        line 204: 121
+        line 181: 141
+        line 190: 162
+        line 101: 180
+        line 185: 191
+        line 143: 196
+        line 151: 207
+        line 4: 212
+        line 58: 214
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            2     219     0     a   Lcom/android/ddmlib/IDevice;
+            2     219     1     a   Ljava/lang/String;
+
+  public static void anyValidIdentifierName(java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    flags: (0x1009) ACC_PUBLIC, ACC_STATIC, ACC_SYNTHETIC
+    Code:
+      stack=8, locals=7, args_size=5
+         0: aload_0
+         1: astore        6
+         3: aload         6
+         5: iconst_3
+         6: iconst_2
+         7: ishr
+         8: iconst_1
+         9: dup
+        10: pop2
+        11: anewarray     #11                 // class java/lang/String
+        14: iconst_1
+        15: dup
+        16: pop2
+        17: invokestatic  #17                 // Method java/nio/file/Paths.get:(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;
+        20: dup
+        21: astore        5
+        23: dup
+        24: invokestatic  #21                 // Method anyValidIdentifierName:(Ljava/nio/file/Path;)V
+        27: invokestatic  #24                 // Method anyValidIdentifierName:(Ljava/nio/file/Path;)Ljava/util/List;
+        30: astore_0
+        31: new           #7                  // class com/package/ba
+        34: aload_0
+        35: dup_x1
+        36: dup
+        37: pop2
+        38: dup
+        39: aload_1
+        40: aload_2
+        41: aload_3
+        42: aload         4
+        44: invokestatic  #55                 // Method java/time/Instant.now:()Ljava/time/Instant;
+        47: invokevirtual #59                 // Method java/time/Instant.toString:()Ljava/lang/String;
+        50: invokespecial #62                 // Method com/package/ba."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+        53: invokeinterface #65,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+        58: aload         5
+        60: aload_0
+        61: invokestatic  #68                 // Method anyValidIdentifierName:(Ljava/nio/file/Path;Ljava/util/List;)V
+        64: pop
+        65: return
+      LineNumberTable:
+        line 54: 3
+        line 95: 23
+        line 73: 27
+        line 90: 31
+        line 125: 58
+        line 39: 65
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            3      63     0     a   Ljava/lang/String;
+            3      63     1     a   Ljava/lang/String;
+            3      63     2     a   Ljava/lang/String;
+            3      63     3     a   Ljava/lang/String;
+            3      63     4     a   Ljava/lang/String;
+
+  public com.package.da();
+    descriptor: ()V
+    flags: (0x1001) ACC_PUBLIC, ACC_SYNTHETIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #496                // Method java/lang/Object."<init>":()V
+         4: return
+      LineNumberTable:
+        line 104: 0
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0       5     0     a   Lcom/package/da;
+
+  public static java.nio.file.Path anyValidIdentifierName(java.lang.String);
+    descriptor: (Ljava/lang/String;)Ljava/nio/file/Path;
+    flags: (0x1009) ACC_PUBLIC, ACC_STATIC, ACC_SYNTHETIC
+    Code:
+      stack=4, locals=3, args_size=1
+         0: aload_0
+         1: astore_1
+         2: aload_1
+         3: iconst_3
+         4: iconst_2
+         5: ishr
+         6: iconst_1
+         7: dup
+         8: pop2
+         9: anewarray     #11                 // class java/lang/String
+        12: iconst_1
+        13: dup
+        14: pop2
+        15: invokestatic  #17                 // Method java/nio/file/Paths.get:(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;
+        18: dup
+        19: astore_0
+        20: iconst_3
+        21: iconst_4
+        22: iand
+        23: iconst_1
+        24: dup
+        25: pop2
+        26: anewarray     #274                // class java/nio/file/LinkOption
+        29: iconst_1
+        30: dup
+        31: pop2
+        32: invokestatic  #500                // Method java/nio/file/Files.isDirectory:(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+        35: ifeq          86
+        38: aload_0
+        39: ldc_w         #502                // String \u0016\u0005qK=@\"
+        42: invokestatic  #91                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+        45: invokeinterface #505,  2          // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+        50: dup
+        51: astore_2
+        52: iconst_3
+        53: iconst_4
+        54: iand
+        55: iconst_1
+        56: dup
+        57: pop2
+        58: anewarray     #274                // class java/nio/file/LinkOption
+        61: iconst_1
+        62: dup
+        63: pop2
+        64: invokestatic  #280                // Method java/nio/file/Files.isRegularFile:(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+        67: ifne          84
+        70: new           #507                // class java/io/IOException
+        73: dup
+        74: aload_0
+        75: invokedynamic #512,  0            // InvokeDynamic #6:makeConcatWithConstants:(Ljava/nio/file/Path;)Ljava/lang/String;
+        80: invokespecial #513                // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+        83: athrow
+        84: aload_2
+        85: areturn
+        86: aload_0
+        87: iconst_5
+        88: iconst_3
+        89: ishr
+        90: iconst_1
+        91: dup
+        92: pop2
+        93: anewarray     #274                // class java/nio/file/LinkOption
+        96: iconst_1
+        97: dup
+        98: pop2
+        99: invokestatic  #280                // Method java/nio/file/Files.isRegularFile:(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+       102: ifne          119
+       105: new           #507                // class java/io/IOException
+       108: dup
+       109: aload_0
+       110: invokedynamic #516,  0            // InvokeDynamic #7:makeConcatWithConstants:(Ljava/nio/file/Path;)Ljava/lang/String;
+       115: invokespecial #513                // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+       118: athrow
+       119: aload_0
+       120: areturn
+      StackMapTable: number_of_entries = 3
+        frame_type = 255 /* full_frame */
+          offset_delta = 84
+          locals = [ class java/nio/file/Path, class java/lang/String, class java/nio/file/Path ]
+          stack = []
+        frame_type = 250 /* chop */
+          offset_delta = 1
+        frame_type = 32 /* same */
+      LineNumberTable:
+        line 49: 2
+        line 175: 20
+        line 96: 38
+        line 163: 52
+        line 14: 70
+        line 192: 84
+        line 177: 86
+        line 211: 105
+        line 133: 119
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            2     119     0     a   Ljava/lang/String;
+
+  public static void anyValidIdentifierName(java.lang.String, java.lang.String, java.lang.String);
+    descriptor: (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    flags: (0x1009) ACC_PUBLIC, ACC_STATIC, ACC_SYNTHETIC
+    Code:
+      stack=7, locals=5, args_size=3
+         0: aload_0
+         1: astore_3
+         2: aload_3
+         3: iconst_2
+         4: iconst_5
+         5: iand
+         6: iconst_1
+         7: dup
+         8: pop2
+         9: anewarray     #11                 // class java/lang/String
+        12: iconst_1
+        13: dup
+        14: pop2
+        15: invokestatic  #17                 // Method java/nio/file/Paths.get:(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;
+        18: dup
+        19: astore        4
+        21: dup
+        22: invokestatic  #21                 // Method anyValidIdentifierName:(Ljava/nio/file/Path;)V
+        25: invokestatic  #24                 // Method anyValidIdentifierName:(Ljava/nio/file/Path;)Ljava/util/List;
+        28: astore_0
+        29: new           #7                  // class com/package/ba
+        32: dup
+        33: aload_1
+        34: aconst_null
+        35: dup
+        36: dup_x1
+        37: invokestatic  #55                 // Method java/time/Instant.now:()Ljava/time/Instant;
+        40: invokevirtual #59                 // Method java/time/Instant.toString:()Ljava/lang/String;
+        43: invokespecial #62                 // Method com/package/ba."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+        46: astore_1
+        47: aload_0
+        48: aload_1
+        49: dup
+        50: aload_2
+        51: putfield      #114                // Field com/package/ba.anyValidIdentifierName:Ljava/lang/String;
+        54: invokeinterface #65,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+        59: aload         4
+        61: aload_0
+        62: invokestatic  #68                 // Method anyValidIdentifierName:(Ljava/nio/file/Path;Ljava/util/List;)V
+        65: pop
+        66: return
+      LineNumberTable:
+        line 15: 2
+        line 111: 21
+        line 183: 25
+        line 128: 29
+        line 53: 54
+        line 142: 59
+        line 93: 66
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            2      65     0     a   Ljava/lang/String;
+            2      65     1     a   Ljava/lang/String;
+            2      65     2     a   Ljava/lang/String;
+}
+SourceFile: "xa"
+BootstrapMethods:
+  0: #39 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #26 (Ljava/lang/Object;)Z
+      #30 REF_invokeStatic com/package/da.anyValidIdentifierName:(Ljava/lang/String;Lcom/package/ba;)Z
+      #32 (Lcom/package/ba;)Z
+  1: #39 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #26 (Ljava/lang/Object;)Z
+      #137 REF_invokeStatic com/package/da.D:(Ljava/lang/String;Lcom/package/ba;)Z
+      #32 (Lcom/package/ba;)Z
+  2: #165 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #158 jdbc:sqlite:\u0001
+  3: #165 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #209 \u0001\u0001\u0001
+  4: #165 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #464 ENC[\u0001]
+  5: #165 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #479 \u0001\u0001\u0001_tt
+  6: #165 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #509 Không tìm th?y file Cookies trong th? m?c: \u0001
+  7: #165 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #515 Không tìm th?y file: \u0001
+NestMembers:
+  com/package/ba

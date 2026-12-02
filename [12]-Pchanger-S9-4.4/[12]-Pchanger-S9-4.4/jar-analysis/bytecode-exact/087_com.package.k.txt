@@ -1,0 +1,4 @@
+Compiled from "j"
+public interface com.package.k {
+  public abstract void anyValidIdentifierName(com.package.D, com.android.ddmlib.CollectingOutputReceiver);
+}

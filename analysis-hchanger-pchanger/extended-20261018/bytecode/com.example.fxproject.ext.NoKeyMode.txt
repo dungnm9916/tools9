@@ -1,0 +1,277 @@
+Compiled from "NoKeyMode.java"
+public final class com.example.fxproject.ext.NoKeyMode {
+  private com.example.fxproject.ext.NoKeyMode();
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static boolean capability(com.example.fxproject.module.NativeCap, java.lang.String);
+    Code:
+       0: aload_0
+       1: ifnull        8
+       4: iconst_1
+       5: goto          9
+       8: iconst_0
+       9: ireturn
+
+  public static java.lang.Object device(com.android.ddmlib.IDevice, int);
+    Code:
+       0: ldc           #2                  // String
+       2: astore_2
+       3: ldc           #2                  // String
+       5: astore_3
+       6: ldc           #3                  // String Không yêu cầu key
+       8: astore        4
+      10: iconst_0
+      11: istore        5
+      13: aload_0
+      14: ifnonnull     27
+      17: new           #4                  // class java/lang/IllegalStateException
+      20: dup
+      21: ldc           #5                  // String Chưa kết nối thiết bị
+      23: invokespecial #6                  // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;)V
+      26: athrow
+      27: ldc           #7                  // String com.example.fxproject.CryptoUtils
+      29: invokestatic  #8                  // Method java/lang/Class.forName:(Ljava/lang/String;)Ljava/lang/Class;
+      32: astore        6
+      34: aload         6
+      36: ldc           #9                  // String p_r
+      38: iconst_0
+      39: anewarray     #10                 // class java/lang/Class
+      42: invokevirtual #11                 // Method java/lang/Class.getMethod:(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+      45: aconst_null
+      46: iconst_0
+      47: anewarray     #12                 // class java/lang/Object
+      50: invokevirtual #13                 // Method java/lang/reflect/Method.invoke:(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+      53: checkcast     #14                 // class java/lang/String
+      56: astore        7
+      58: aload         7
+      60: ifnull        73
+      63: aload         7
+      65: ldc           #15                 // String [a-zA-Z0-9_.-]+
+      67: invokevirtual #16                 // Method java/lang/String.matches:(Ljava/lang/String;)Z
+      70: ifne          83
+      73: new           #4                  // class java/lang/IllegalStateException
+      76: dup
+      77: ldc           #17                 // String Không đọc được tên property nhận diện ROM
+      79: invokespecial #6                  // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;)V
+      82: athrow
+      83: new           #18                 // class com/android/ddmlib/CollectingOutputReceiver
+      86: dup
+      87: invokespecial #19                 // Method com/android/ddmlib/CollectingOutputReceiver."<init>":()V
+      90: astore        8
+      92: aload_0
+      93: aload         7
+      95: invokedynamic #20,  0             // InvokeDynamic #0:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     100: aload         8
+     102: sipush        15000
+     105: invokeinterface #21,  4           // InterfaceMethod com/android/ddmlib/IDevice.executeShellCommand:(Ljava/lang/String;Lcom/android/ddmlib/IShellOutputReceiver;I)V
+     110: aload         8
+     112: invokevirtual #22                 // Method com/android/ddmlib/CollectingOutputReceiver.getOutput:()Ljava/lang/String;
+     115: invokevirtual #23                 // Method java/lang/String.trim:()Ljava/lang/String;
+     118: astore_2
+     119: aload         6
+     121: ldc           #24                 // String g
+     123: iconst_1
+     124: anewarray     #10                 // class java/lang/Class
+     127: dup
+     128: iconst_0
+     129: ldc           #14                 // class java/lang/String
+     131: aastore
+     132: invokevirtual #11                 // Method java/lang/Class.getMethod:(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+     135: aconst_null
+     136: iconst_1
+     137: anewarray     #12                 // class java/lang/Object
+     140: dup
+     141: iconst_0
+     142: aload_2
+     143: aastore
+     144: invokevirtual #13                 // Method java/lang/reflect/Method.invoke:(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+     147: checkcast     #14                 // class java/lang/String
+     150: astore_3
+     151: aload_3
+     152: ifnull        165
+     155: aload_3
+     156: invokevirtual #23                 // Method java/lang/String.trim:()Ljava/lang/String;
+     159: invokevirtual #25                 // Method java/lang/String.isEmpty:()Z
+     162: ifeq          175
+     165: new           #4                  // class java/lang/IllegalStateException
+     168: dup
+     169: ldc           #26                 // String Chưa nhận diện được ROM Pchanger
+     171: invokespecial #6                  // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;)V
+     174: athrow
+     175: aload_3
+     176: ldc           #27                 // String 4144b12e835613f
+     178: invokevirtual #28                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     181: ifeq          194
+     184: new           #4                  // class java/lang/IllegalStateException
+     187: dup
+     188: ldc           #29                 // String Kiểm tra dây cắm
+     190: invokespecial #6                  // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;)V
+     193: athrow
+     194: aload_3
+     195: ldc           #30                 // String fde73860568c49f
+     197: invokevirtual #28                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     200: ifeq          213
+     203: new           #4                  // class java/lang/IllegalStateException
+     206: dup
+     207: ldc           #31                 // String Lỗi trùng serial
+     209: invokespecial #6                  // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;)V
+     212: athrow
+     213: iconst_1
+     214: istore        5
+     216: goto          263
+     219: astore        6
+     221: aload         6
+     223: invokevirtual #34                 // Method java/lang/Throwable.getMessage:()Ljava/lang/String;
+     226: ifnonnull     240
+     229: aload         6
+     231: invokevirtual #35                 // Method java/lang/Object.getClass:()Ljava/lang/Class;
+     234: invokevirtual #36                 // Method java/lang/Class.getSimpleName:()Ljava/lang/String;
+     237: goto          245
+     240: aload         6
+     242: invokevirtual #34                 // Method java/lang/Throwable.getMessage:()Ljava/lang/String;
+     245: astore        4
+     247: aload_0
+     248: ifnonnull     256
+     251: ldc           #37                 // String Chưa kết nối
+     253: goto          262
+     256: aload_0
+     257: invokeinterface #38,  1           // InterfaceMethod com/android/ddmlib/IDevice.getSerialNumber:()Ljava/lang/String;
+     262: astore_3
+     263: ldc           #39                 // String com.package.D
+     265: invokestatic  #8                  // Method java/lang/Class.forName:(Ljava/lang/String;)Ljava/lang/Class;
+     268: astore        6
+     270: aload         6
+     272: bipush        7
+     274: anewarray     #10                 // class java/lang/Class
+     277: dup
+     278: iconst_0
+     279: getstatic     #40                 // Field java/lang/Integer.TYPE:Ljava/lang/Class;
+     282: aastore
+     283: dup
+     284: iconst_1
+     285: ldc           #41                 // class com/android/ddmlib/IDevice
+     287: aastore
+     288: dup
+     289: iconst_2
+     290: ldc           #14                 // class java/lang/String
+     292: aastore
+     293: dup
+     294: iconst_3
+     295: ldc           #14                 // class java/lang/String
+     297: aastore
+     298: dup
+     299: iconst_4
+     300: ldc           #42                 // class java/lang/Boolean
+     302: aastore
+     303: dup
+     304: iconst_5
+     305: getstatic     #43                 // Field java/lang/Boolean.TYPE:Ljava/lang/Class;
+     308: aastore
+     309: dup
+     310: bipush        6
+     312: ldc           #14                 // class java/lang/String
+     314: aastore
+     315: invokevirtual #44                 // Method java/lang/Class.getConstructor:([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+     318: bipush        7
+     320: anewarray     #12                 // class java/lang/Object
+     323: dup
+     324: iconst_0
+     325: iload_1
+     326: invokestatic  #45                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     329: aastore
+     330: dup
+     331: iconst_1
+     332: aload_0
+     333: aastore
+     334: dup
+     335: iconst_2
+     336: aload_3
+     337: aastore
+     338: dup
+     339: iconst_3
+     340: aload         4
+     342: aastore
+     343: dup
+     344: iconst_4
+     345: iload         5
+     347: invokestatic  #46                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+     350: aastore
+     351: dup
+     352: iconst_5
+     353: iconst_0
+     354: invokestatic  #46                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+     357: aastore
+     358: dup
+     359: bipush        6
+     361: aload_2
+     362: aastore
+     363: invokevirtual #47                 // Method java/lang/reflect/Constructor.newInstance:([Ljava/lang/Object;)Ljava/lang/Object;
+     366: astore        7
+     368: ldc           #48                 // String com.package.v
+     370: invokestatic  #8                  // Method java/lang/Class.forName:(Ljava/lang/String;)Ljava/lang/Class;
+     373: iconst_4
+     374: anewarray     #10                 // class java/lang/Class
+     377: dup
+     378: iconst_0
+     379: aload         6
+     381: aastore
+     382: dup
+     383: iconst_1
+     384: ldc           #49                 // class com/example/fxproject/module/NativeCap
+     386: aastore
+     387: dup
+     388: iconst_2
+     389: getstatic     #43                 // Field java/lang/Boolean.TYPE:Ljava/lang/Class;
+     392: aastore
+     393: dup
+     394: iconst_3
+     395: ldc           #14                 // class java/lang/String
+     397: aastore
+     398: invokevirtual #44                 // Method java/lang/Class.getConstructor:([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+     401: iconst_4
+     402: anewarray     #12                 // class java/lang/Object
+     405: dup
+     406: iconst_0
+     407: aload         7
+     409: aastore
+     410: dup
+     411: iconst_1
+     412: iload         5
+     414: ifeq          436
+     417: ldc           #49                 // class com/example/fxproject/module/NativeCap
+     419: iconst_0
+     420: anewarray     #10                 // class java/lang/Class
+     423: invokevirtual #44                 // Method java/lang/Class.getConstructor:([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+     426: iconst_0
+     427: anewarray     #12                 // class java/lang/Object
+     430: invokevirtual #47                 // Method java/lang/reflect/Constructor.newInstance:([Ljava/lang/Object;)Ljava/lang/Object;
+     433: goto          437
+     436: aconst_null
+     437: aastore
+     438: dup
+     439: iconst_2
+     440: iload         5
+     442: invokestatic  #46                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+     445: aastore
+     446: dup
+     447: iconst_3
+     448: aload         4
+     450: aastore
+     451: invokevirtual #47                 // Method java/lang/reflect/Constructor.newInstance:([Ljava/lang/Object;)Ljava/lang/Object;
+     454: areturn
+     455: astore        6
+     457: new           #4                  // class java/lang/IllegalStateException
+     460: dup
+     461: ldc           #51                 // String Không tạo được thông tin thiết bị cục bộ
+     463: aload         6
+     465: invokespecial #52                 // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;Ljava/lang/Throwable;)V
+     468: athrow
+    Exception table:
+       from    to  target type
+          13   216   219   Class java/lang/Exception
+          13   216   219   Class java/lang/LinkageError
+         263   454   455   Class java/lang/ReflectiveOperationException
+}

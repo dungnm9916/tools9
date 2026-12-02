@@ -1,0 +1,367 @@
+Compiled from "za"
+public class com.package.oa {
+  public static java.util.List A;
+
+  public static java.util.List C;
+
+  public static java.lang.String m;
+
+  public static java.util.List anyValidIdentifierName;
+
+  public com.package.oa();
+    Code:
+       0: aload_0
+       1: invokespecial #15                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static {};
+    Code:
+       0: new           #20                 // class java/util/ArrayList
+       3: dup
+       4: invokespecial #21                 // Method java/util/ArrayList."<init>":()V
+       7: putstatic     #23                 // Field anyValidIdentifierName:Ljava/util/List;
+      10: new           #20                 // class java/util/ArrayList
+      13: dup
+      14: invokespecial #21                 // Method java/util/ArrayList."<init>":()V
+      17: putstatic     #25                 // Field C:Ljava/util/List;
+      20: new           #20                 // class java/util/ArrayList
+      23: dup
+      24: invokespecial #21                 // Method java/util/ArrayList."<init>":()V
+      27: putstatic     #27                 // Field A:Ljava/util/List;
+      30: return
+
+  public void anyValidIdentifierName();
+    Code:
+       0: aload_0
+       1: astore_3
+       2: getstatic     #27                 // Field A:Ljava/util/List;
+       5: invokeinterface #32,  1           // InterfaceMethod java/util/List.clear:()V
+      10: new           #34                 // class java/net/URL
+      13: dup
+      14: ldc           #36                 // DECODED "https://skctool.xyz/s9_2023/php/getinfonetwork.php"
+      16: invokestatic  #41                 // Method com/package/Q.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      19: invokespecial #44                 // Method java/net/URL."<init>":(Ljava/lang/String;)V
+      22: getstatic     #50                 // Field java/nio/charset/StandardCharsets.UTF_8:Ljava/nio/charset/Charset;
+      25: astore        30
+      27: astore        31
+      29: aload         31
+      31: invokevirtual #54                 // Method java/net/URL.getHost:()Ljava/lang/String;
+      34: ldc           #56                 // String pchanger
+      36: invokevirtual #62                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      39: ifeq          98
+      42: ldc           #66                 // String java.class.path
+      44: invokestatic  #72                 // Method java/lang/System.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+      47: astore        32
+      49: new           #74                 // class java/io/File
+      52: dup
+      53: aload         32
+      55: invokespecial #75                 // Method java/io/File."<init>":(Ljava/lang/String;)V
+      58: invokevirtual #79                 // Method java/io/File.length:()J
+      61: invokestatic  #83                 // Method $computeV:(J)Ljava/lang/String;
+      64: astore        33
+      66: aload         31
+      68: invokevirtual #86                 // Method java/net/URL.toExternalForm:()Ljava/lang/String;
+      71: ldc           #88                 // String ?v=
+      73: invokevirtual #91                 // Method java/lang/String.concat:(Ljava/lang/String;)Ljava/lang/String;
+      76: aload         33
+      78: invokevirtual #91                 // Method java/lang/String.concat:(Ljava/lang/String;)Ljava/lang/String;
+      81: astore        34
+      83: new           #34                 // class java/net/URL
+      86: dup
+      87: aload         34
+      89: invokespecial #44                 // Method java/net/URL."<init>":(Ljava/lang/String;)V
+      92: astore        31
+      94: goto          98
+      97: pop
+      98: aload         31
+     100: aload         30
+     102: invokestatic  #97                 // Method org/apache/commons/io/IOUtils.toString:(Ljava/net/URL;Ljava/nio/charset/Charset;)Ljava/lang/String;
+     105: getstatic     #101                // Field com/package/ra.m:Ljava/lang/String;
+     108: invokestatic  #104                // Method com/package/ra.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;)Lcom/package/ra;
+     111: astore_1
+     112: new           #106                // class org/json/JSONArray
+     115: dup
+     116: aload_1
+     117: invokevirtual #108                // Method com/package/ra.anyValidIdentifierName:()Ljava/lang/String;
+     120: invokespecial #109                // Method org/json/JSONArray."<init>":(Ljava/lang/String;)V
+     123: astore_1
+     124: iconst_3
+     125: iconst_4
+     126: iand
+     127: iconst_1
+     128: dup
+     129: pop2
+     130: dup
+     131: istore_2
+     132: aload_1
+     133: invokevirtual #112                // Method org/json/JSONArray.length:()I
+     136: if_icmpge     197
+     139: aload_1
+     140: iload_2
+     141: invokevirtual #116                // Method org/json/JSONArray.getJSONObject:(I)Lorg/json/JSONObject;
+     144: astore_0
+     145: new           #118                // class com/package/z
+     148: dup
+     149: aload_0
+     150: ldc           #120                // DECODED "name"
+     152: invokestatic  #123                // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     155: invokevirtual #128                // Method org/json/JSONObject.getString:(Ljava/lang/String;)Ljava/lang/String;
+     158: aload_0
+     159: ldc           #130                // DECODED "carrier"
+     161: invokestatic  #41                 // Method com/package/Q.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     164: invokevirtual #128                // Method org/json/JSONObject.getString:(Ljava/lang/String;)Ljava/lang/String;
+     167: aload_0
+     168: ldc           #132                // DECODED "phone"
+     170: invokestatic  #123                // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     173: invokevirtual #128                // Method org/json/JSONObject.getString:(Ljava/lang/String;)Ljava/lang/String;
+     176: invokespecial #135                // Method com/package/z."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+     179: astore_0
+     180: iinc          2, 1
+     183: getstatic     #27                 // Field A:Ljava/util/List;
+     186: aload_0
+     187: invokeinterface #139,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     192: pop
+     193: iload_2
+     194: goto          132
+     197: return
+    Exception table:
+       from    to  target type
+          42    94    97   Class java/lang/Throwable
+
+  public boolean anyValidIdentifierName();
+    Code:
+       0: aload_0
+       1: astore_1
+       2: new           #34                 // class java/net/URL
+       5: dup
+       6: ldc           #144                // DECODED "https://pchanger.9router.net/private/get_data_devices.php"
+       8: invokestatic  #41                 // Method com/package/Q.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      11: invokespecial #44                 // Method java/net/URL."<init>":(Ljava/lang/String;)V
+      14: getstatic     #50                 // Field java/nio/charset/StandardCharsets.UTF_8:Ljava/nio/charset/Charset;
+      17: astore        30
+      19: astore        31
+      21: aload         31
+      23: invokevirtual #54                 // Method java/net/URL.getHost:()Ljava/lang/String;
+      26: ldc           #56                 // String pchanger
+      28: invokevirtual #62                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      31: ifeq          90
+      34: ldc           #66                 // String java.class.path
+      36: invokestatic  #72                 // Method java/lang/System.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+      39: astore        32
+      41: new           #74                 // class java/io/File
+      44: dup
+      45: aload         32
+      47: invokespecial #75                 // Method java/io/File."<init>":(Ljava/lang/String;)V
+      50: invokevirtual #79                 // Method java/io/File.length:()J
+      53: invokestatic  #83                 // Method $computeV:(J)Ljava/lang/String;
+      56: astore        33
+      58: aload         31
+      60: invokevirtual #86                 // Method java/net/URL.toExternalForm:()Ljava/lang/String;
+      63: ldc           #88                 // String ?v=
+      65: invokevirtual #91                 // Method java/lang/String.concat:(Ljava/lang/String;)Ljava/lang/String;
+      68: aload         33
+      70: invokevirtual #91                 // Method java/lang/String.concat:(Ljava/lang/String;)Ljava/lang/String;
+      73: astore        34
+      75: new           #34                 // class java/net/URL
+      78: dup
+      79: aload         34
+      81: invokespecial #44                 // Method java/net/URL."<init>":(Ljava/lang/String;)V
+      84: astore        31
+      86: goto          90
+      89: pop
+      90: aload         31
+      92: aload         30
+      94: invokestatic  #97                 // Method org/apache/commons/io/IOUtils.toString:(Ljava/net/URL;Ljava/nio/charset/Charset;)Ljava/lang/String;
+      97: getstatic     #146                // Field com/package/ra.anyValidIdentifierName:Ljava/lang/String;
+     100: invokestatic  #104                // Method com/package/ra.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;)Lcom/package/ra;
+     103: astore        7
+     105: new           #106                // class org/json/JSONArray
+     108: dup
+     109: aload         7
+     111: invokevirtual #108                // Method com/package/ra.anyValidIdentifierName:()Ljava/lang/String;
+     114: invokespecial #109                // Method org/json/JSONArray."<init>":(Ljava/lang/String;)V
+     117: astore        7
+     119: iconst_3
+     120: iconst_4
+     121: iand
+     122: iconst_1
+     123: dup
+     124: pop2
+     125: dup
+     126: istore_2
+     127: aload         7
+     129: invokevirtual #112                // Method org/json/JSONArray.length:()I
+     132: if_icmpge     362
+     135: aload         7
+     137: iload_2
+     138: invokevirtual #116                // Method org/json/JSONArray.getJSONObject:(I)Lorg/json/JSONObject;
+     141: invokevirtual #150                // Method org/json/JSONObject.keys:()Ljava/util/Iterator;
+     144: astore_3
+     145: new           #20                 // class java/util/ArrayList
+     148: dup
+     149: invokespecial #21                 // Method java/util/ArrayList."<init>":()V
+     152: astore        4
+     154: aload_3
+     155: invokeinterface #155,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     160: ifeq          355
+     163: aload_3
+     164: invokeinterface #159,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     169: checkcast     #58                 // class java/lang/String
+     172: astore_3
+     173: new           #106                // class org/json/JSONArray
+     176: dup
+     177: aload         7
+     179: iload_2
+     180: invokevirtual #116                // Method org/json/JSONArray.getJSONObject:(I)Lorg/json/JSONObject;
+     183: aload_3
+     184: invokevirtual #163                // Method org/json/JSONObject.get:(Ljava/lang/String;)Ljava/lang/Object;
+     187: invokevirtual #165                // Method java/lang/Object.toString:()Ljava/lang/String;
+     190: invokespecial #109                // Method org/json/JSONArray."<init>":(Ljava/lang/String;)V
+     193: astore        5
+     195: iconst_3
+     196: iconst_3
+     197: ixor
+     198: iconst_1
+     199: dup
+     200: pop2
+     201: dup
+     202: istore        6
+     204: aload         5
+     206: invokevirtual #112                // Method org/json/JSONArray.length:()I
+     209: if_icmpge     323
+     212: aload         5
+     214: iload         6
+     216: invokevirtual #116                // Method org/json/JSONArray.getJSONObject:(I)Lorg/json/JSONObject;
+     219: dup
+     220: astore_0
+     221: ldc           #167                // DECODED "model_name"
+     223: invokestatic  #123                // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     226: ldc           #169                // String
+     228: invokevirtual #173                // Method org/json/JSONObject.optString:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+     231: astore        8
+     233: new           #175                // class com/package/a
+     236: dup
+     237: aload_0
+     238: ldc           #177                // DECODED "brand"
+     240: invokestatic  #41                 // Method com/package/Q.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     243: invokevirtual #128                // Method org/json/JSONObject.getString:(Ljava/lang/String;)Ljava/lang/String;
+     246: aload_0
+     247: ldc           #179                // DECODED "model"
+     249: invokestatic  #123                // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     252: invokevirtual #128                // Method org/json/JSONObject.getString:(Ljava/lang/String;)Ljava/lang/String;
+     255: aload         8
+     257: aload_0
+     258: ldc           #181                // DECODED "manufacturer"
+     260: invokestatic  #41                 // Method com/package/Q.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     263: invokevirtual #128                // Method org/json/JSONObject.getString:(Ljava/lang/String;)Ljava/lang/String;
+     266: aload_0
+     267: ldc           #183                // DECODED "product"
+     269: invokestatic  #123                // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     272: invokevirtual #128                // Method org/json/JSONObject.getString:(Ljava/lang/String;)Ljava/lang/String;
+     275: aload_0
+     276: ldc           #185                // DECODED "cpu"
+     278: invokestatic  #41                 // Method com/package/Q.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     281: invokevirtual #128                // Method org/json/JSONObject.getString:(Ljava/lang/String;)Ljava/lang/String;
+     284: aload_0
+     285: ldc           #187                // DECODED "gpu_vendor"
+     287: invokestatic  #123                // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     290: invokevirtual #128                // Method org/json/JSONObject.getString:(Ljava/lang/String;)Ljava/lang/String;
+     293: aload_0
+     294: ldc           #189                // DECODED "gpu_model"
+     296: invokestatic  #41                 // Method com/package/Q.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     299: invokevirtual #128                // Method org/json/JSONObject.getString:(Ljava/lang/String;)Ljava/lang/String;
+     302: invokespecial #192                // Method com/package/a."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+     305: astore_0
+     306: iinc          6, 1
+     309: aload         4
+     311: aload_0
+     312: invokeinterface #139,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     317: pop
+     318: iload         6
+     320: goto          204
+     323: aload         4
+     325: invokedynamic #209,  0            // InvokeDynamic #0:apply:()Ljava/util/function/Function;
+     330: invokestatic  #215                // InterfaceMethod java/util/Comparator.comparing:(Ljava/util/function/Function;)Ljava/util/Comparator;
+     333: invokestatic  #221                // Method java/util/Collections.sort:(Ljava/util/List;Ljava/util/Comparator;)V
+     336: getstatic     #23                 // Field anyValidIdentifierName:Ljava/util/List;
+     339: new           #223                // class com/package/G
+     342: dup
+     343: aload_3
+     344: aload         4
+     346: invokespecial #226                // Method com/package/G."<init>":(Ljava/lang/String;Ljava/util/List;)V
+     349: invokeinterface #139,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     354: pop
+     355: iinc          2, 1
+     358: iload_2
+     359: goto          127
+     362: aload_1
+     363: invokevirtual #228                // Method anyValidIdentifierName:()V
+     366: iconst_2
+     367: iconst_3
+     368: ixor
+     369: dup
+     370: dup
+     371: pop2
+     372: ireturn
+    Exception table:
+       from    to  target type
+          34    86    89   Class java/lang/Throwable
+
+  private static java.lang.String $computeV(long);
+    Code:
+       0: lload_0
+       1: invokestatic  #235                // Method java/lang/Long.toHexString:(J)Ljava/lang/String;
+       4: astore_2
+       5: ldc           #237                // String HmacSHA256
+       7: invokestatic  #243                // Method javax/crypto/Mac.getInstance:(Ljava/lang/String;)Ljavax/crypto/Mac;
+      10: astore_3
+      11: aload_3
+      12: new           #245                // class javax/crypto/spec/SecretKeySpec
+      15: dup
+      16: ldc           #247                // String 7a3Kp9nX2qR8mZ4cW6vL
+      18: getstatic     #50                 // Field java/nio/charset/StandardCharsets.UTF_8:Ljava/nio/charset/Charset;
+      21: invokevirtual #251                // Method java/lang/String.getBytes:(Ljava/nio/charset/Charset;)[B
+      24: ldc           #237                // String HmacSHA256
+      26: invokespecial #254                // Method javax/crypto/spec/SecretKeySpec."<init>":([BLjava/lang/String;)V
+      29: invokevirtual #258                // Method javax/crypto/Mac.init:(Ljava/security/Key;)V
+      32: aload_3
+      33: aload_2
+      34: getstatic     #50                 // Field java/nio/charset/StandardCharsets.UTF_8:Ljava/nio/charset/Charset;
+      37: invokevirtual #251                // Method java/lang/String.getBytes:(Ljava/nio/charset/Charset;)[B
+      40: invokevirtual #262                // Method javax/crypto/Mac.doFinal:([B)[B
+      43: astore        4
+      45: new           #264                // class java/lang/StringBuilder
+      48: dup
+      49: bipush        8
+      51: invokespecial #267                // Method java/lang/StringBuilder."<init>":(I)V
+      54: astore        5
+      56: iconst_0
+      57: istore        6
+      59: iload         6
+      61: bipush        4
+      63: if_icmpge     98
+      66: aload         5
+      68: aload         4
+      70: iload         6
+      72: baload
+      73: sipush        255
+      76: iand
+      77: sipush        256
+      80: ior
+      81: invokestatic  #272                // Method java/lang/Integer.toHexString:(I)Ljava/lang/String;
+      84: iconst_1
+      85: invokevirtual #275                // Method java/lang/String.substring:(I)Ljava/lang/String;
+      88: invokevirtual #279                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      91: pop
+      92: iinc          6, 1
+      95: goto          59
+      98: aload         5
+     100: invokevirtual #280                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     103: areturn
+     104: pop
+     105: ldc_w         #282                // String 00000000
+     108: areturn
+    Exception table:
+       from    to  target type
+           0   103   104   Class java/lang/Exception
+}

@@ -1,0 +1,16 @@
+Compiled from "e"
+public final class com.example.fxproject.module.NativeCap {
+  public long h;
+
+  public long anyValidIdentifierName();
+    Code:
+       0: aload_0
+       1: getfield      #11                 // Field h:J
+       4: lreturn
+
+  public com.example.fxproject.module.NativeCap();
+    Code:
+       0: aload_0
+       1: invokespecial #17                 // Method java/lang/Object."<init>":()V
+       4: return
+}

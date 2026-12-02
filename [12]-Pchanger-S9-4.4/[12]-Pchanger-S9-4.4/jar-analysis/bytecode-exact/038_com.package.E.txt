@@ -1,0 +1,37 @@
+Compiled from "r"
+public final class com.package.E {
+  public final java.lang.String b;
+
+  public final int A;
+
+  public final java.lang.Process C;
+
+  public final boolean m;
+
+  public final com.package.J anyValidIdentifierName;
+
+  public com.package.E(com.package.J, java.lang.Process, boolean, int, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload         5
+       3: astore_0
+       4: astore        5
+       6: aload_0
+       7: aload         5
+       9: dup_x1
+      10: iload         4
+      12: iload_3
+      13: aload         5
+      15: dup_x1
+      16: aload_2
+      17: aload         5
+      19: dup
+      20: aload_1
+      21: putfield      #21                 // Field anyValidIdentifierName:Lcom/package/J;
+      24: invokespecial #24                 // Method java/lang/Object."<init>":()V
+      27: putfield      #26                 // Field C:Ljava/lang/Process;
+      30: putfield      #28                 // Field m:Z
+      33: putfield      #30                 // Field A:I
+      36: putfield      #32                 // Field b:Ljava/lang/String;
+      39: return
+}

@@ -1,0 +1,718 @@
+Compiled from "q"
+public final class com.package.u {
+  public static final java.util.Map anyValidIdentifierName;
+
+  public static com.package.Y anyValidIdentifierName();
+    Code:
+       0: ldc           #12                 // DECODED "ProvincesVN"
+       2: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       5: invokestatic  #22                 // Method com/package/Ha.anyValidIdentifierName:(Ljava/lang/String;)Ljava/lang/String;
+       8: ldc           #24                 // DECODED "All"
+      10: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      13: invokevirtual #33                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      16: ifne          33
+      19: ldc           #12                 // DECODED "ProvincesVN"
+      21: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      24: invokestatic  #22                 // Method com/package/Ha.anyValidIdentifierName:(Ljava/lang/String;)Ljava/lang/String;
+      27: invokevirtual #37                 // Method java/lang/String.isEmpty:()Z
+      30: ifeq          50
+      33: invokestatic  #40                 // Method anyValidIdentifierName:()Ljava/lang/String;
+      36: astore_0
+      37: getstatic     #42                 // Field anyValidIdentifierName:Ljava/util/Map;
+      40: aload_0
+      41: invokeinterface #48,  2           // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      46: checkcast     #7                  // class com/package/Y
+      49: areturn
+      50: getstatic     #42                 // Field anyValidIdentifierName:Ljava/util/Map;
+      53: ldc           #50                 // DECODED "ProvincesVN"
+      55: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      58: invokestatic  #22                 // Method com/package/Ha.anyValidIdentifierName:(Ljava/lang/String;)Ljava/lang/String;
+      61: invokeinterface #48,  2           // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      66: checkcast     #7                  // class com/package/Y
+      69: areturn
+
+  public com.package.u();
+    Code:
+       0: aload_0
+       1: invokespecial #54                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static com.package.Y anyValidIdentifierName(java.lang.String);
+    Code:
+       0: getstatic     #42                 // Field anyValidIdentifierName:Ljava/util/Map;
+       3: aload_0
+       4: invokeinterface #48,  2           // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+       9: checkcast     #7                  // class com/package/Y
+      12: areturn
+
+  public static java.lang.String anyValidIdentifierName();
+    Code:
+       0: new           #60                 // class java/util/Random
+       3: dup
+       4: invokespecial #61                 // Method java/util/Random."<init>":()V
+       7: astore_0
+       8: new           #63                 // class java/util/ArrayList
+      11: dup
+      12: invokespecial #64                 // Method java/util/ArrayList."<init>":()V
+      15: astore_1
+      16: ldc           #66                 // DECODED "All"
+      18: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      21: astore_2
+      22: getstatic     #42                 // Field anyValidIdentifierName:Ljava/util/Map;
+      25: invokeinterface #70,  1           // InterfaceMethod java/util/Map.keySet:()Ljava/util/Set;
+      30: invokeinterface #76,  1           // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+      35: astore_3
+      36: aload_3
+      37: invokeinterface #81,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+      42: ifeq          77
+      45: aload_3
+      46: invokeinterface #85,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      51: checkcast     #29                 // class java/lang/String
+      54: astore        4
+      56: aload_2
+      57: aload         4
+      59: invokevirtual #33                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      62: ifne          36
+      65: aload_1
+      66: aload         4
+      68: invokeinterface #91,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      73: pop
+      74: goto          36
+      77: aload_1
+      78: invokeinterface #92,  1           // InterfaceMethod java/util/List.isEmpty:()Z
+      83: ifeq          88
+      86: aconst_null
+      87: areturn
+      88: aload_1
+      89: aload_0
+      90: aload_1
+      91: invokeinterface #96,  1           // InterfaceMethod java/util/List.size:()I
+      96: invokevirtual #100                // Method java/util/Random.nextInt:(I)I
+      99: invokeinterface #103,  2          // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+     104: checkcast     #29                 // class java/lang/String
+     107: areturn
+
+  public static {};
+    Code:
+       0: new           #106                // class java/util/LinkedHashMap
+       3: dup
+       4: invokespecial #107                // Method java/util/LinkedHashMap."<init>":()V
+       7: dup
+       8: astore_0
+       9: ldc           #24                 // DECODED "All"
+      11: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      14: new           #7                  // class com/package/Y
+      17: dup
+      18: dconst_0
+      19: dup2
+      20: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+      23: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      28: aload_0
+      29: ldc           #116                // DECODED "An Giang"
+      31: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      34: new           #7                  // class com/package/Y
+      37: dup
+      38: ldc2_w        #117                // double 10.3864d
+      41: ldc2_w        #119                // double 105.4352d
+      44: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+      47: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      52: aload_0
+      53: ldc           #122                // DECODED "Bà Rịa - Vũng Tàu"
+      55: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      58: new           #7                  // class com/package/Y
+      61: dup
+      62: ldc2_w        #123                // double 10.535d
+      65: ldc2_w        #125                // double 107.242d
+      68: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+      71: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      76: aload_0
+      77: ldc           #128                // DECODED "Bắc Giang"
+      79: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      82: new           #7                  // class com/package/Y
+      85: dup
+      86: ldc2_w        #129                // double 21.273d
+      89: ldc2_w        #131                // double 106.194d
+      92: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+      95: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     100: aload_0
+     101: ldc           #134                // DECODED "Bắc Kạn"
+     103: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     106: new           #7                  // class com/package/Y
+     109: dup
+     110: ldc2_w        #135                // double 22.147d
+     113: ldc2_w        #137                // double 105.834d
+     116: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     119: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     124: aload_0
+     125: ldc           #140                // DECODED "Bạc Liêu"
+     127: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     130: new           #7                  // class com/package/Y
+     133: dup
+     134: ldc2_w        #141                // double 9.288d
+     137: ldc2_w        #143                // double 105.722d
+     140: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     143: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     148: aload_0
+     149: ldc           #146                // DECODED "Bắc Ninh"
+     151: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     154: new           #7                  // class com/package/Y
+     157: dup
+     158: ldc2_w        #147                // double 21.1861d
+     161: ldc2_w        #149                // double 106.0763d
+     164: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     167: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     172: aload_0
+     173: ldc           #152                // DECODED "Bến Tre"
+     175: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     178: new           #7                  // class com/package/Y
+     181: dup
+     182: ldc2_w        #153                // double 10.236d
+     185: ldc2_w        #155                // double 106.375d
+     188: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     191: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     196: aload_0
+     197: ldc           #158                // DECODED "Bình Định"
+     199: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     202: new           #7                  // class com/package/Y
+     205: dup
+     206: ldc2_w        #159                // double 13.771d
+     209: ldc2_w        #161                // double 109.238d
+     212: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     215: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     220: aload_0
+     221: ldc           #164                // DECODED "Bình Dương"
+     223: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     226: new           #7                  // class com/package/Y
+     229: dup
+     230: ldc2_w        #165                // double 10.98d
+     233: ldc2_w        #167                // double 106.651d
+     236: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     239: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     244: aload_0
+     245: ldc           #170                // DECODED "Bình Phước"
+     247: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     250: new           #7                  // class com/package/Y
+     253: dup
+     254: ldc2_w        #171                // double 11.534d
+     257: ldc2_w        #173                // double 106.883d
+     260: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     263: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     268: aload_0
+     269: ldc           #176                // DECODED "Bình Thuận"
+     271: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     274: new           #7                  // class com/package/Y
+     277: dup
+     278: ldc2_w        #165                // double 10.98d
+     281: ldc2_w        #177                // double 108.262d
+     284: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     287: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     292: aload_0
+     293: ldc           #180                // DECODED "Cà Mau"
+     295: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     298: new           #7                  // class com/package/Y
+     301: dup
+     302: ldc2_w        #181                // double 9.176d
+     305: ldc2_w        #183                // double 105.152d
+     308: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     311: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     316: aload_0
+     317: ldc           #186                // DECODED "Cần Thơ"
+     319: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     322: new           #7                  // class com/package/Y
+     325: dup
+     326: ldc2_w        #187                // double 10.0452d
+     329: ldc2_w        #189                // double 105.7469d
+     332: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     335: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     340: aload_0
+     341: ldc           #192                // DECODED "Cao Bằng"
+     343: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     346: new           #7                  // class com/package/Y
+     349: dup
+     350: ldc2_w        #193                // double 22.672d
+     353: ldc2_w        #195                // double 106.257d
+     356: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     359: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     364: aload_0
+     365: ldc           #198                // DECODED "Đà Nẵng"
+     367: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     370: new           #7                  // class com/package/Y
+     373: dup
+     374: ldc2_w        #199                // double 16.0471d
+     377: ldc2_w        #201                // double 108.206d
+     380: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     383: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     388: aload_0
+     389: ldc           #204                // DECODED "Đắk Lắk"
+     391: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     394: new           #7                  // class com/package/Y
+     397: dup
+     398: ldc2_w        #205                // double 12.679d
+     401: ldc2_w        #207                // double 108.044d
+     404: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     407: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     412: aload_0
+     413: ldc           #210                // DECODED "Đắk Nông"
+     415: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     418: new           #7                  // class com/package/Y
+     421: dup
+     422: ldc2_w        #211                // double 12.002d
+     425: ldc2_w        #213                // double 107.69d
+     428: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     431: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     436: aload_0
+     437: ldc           #216                // DECODED "Điện Biên"
+     439: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     442: new           #7                  // class com/package/Y
+     445: dup
+     446: ldc2_w        #217                // double 21.386d
+     449: ldc2_w        #219                // double 103.019d
+     452: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     455: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     460: aload_0
+     461: ldc           #222                // DECODED "Đồng Nai"
+     463: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     466: new           #7                  // class com/package/Y
+     469: dup
+     470: ldc2_w        #223                // double 10.957d
+     473: ldc2_w        #225                // double 106.842d
+     476: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     479: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     484: aload_0
+     485: ldc           #228                // DECODED "Đồng Tháp"
+     487: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     490: new           #7                  // class com/package/Y
+     493: dup
+     494: ldc2_w        #229                // double 10.454d
+     497: ldc2_w        #231                // double 105.632d
+     500: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     503: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     508: aload_0
+     509: ldc           #234                // DECODED "Gia Lai"
+     511: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     514: new           #7                  // class com/package/Y
+     517: dup
+     518: ldc2_w        #235                // double 13.982d
+     521: ldc2_w        #237                // double 108.002d
+     524: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     527: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     532: aload_0
+     533: ldc           #240                // DECODED "Hà Giang"
+     535: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     538: new           #7                  // class com/package/Y
+     541: dup
+     542: ldc2_w        #241                // double 22.833d
+     545: ldc2_w        #243                // double 104.983d
+     548: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     551: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     556: aload_0
+     557: ldc           #246                // DECODED "Hà Nam"
+     559: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     562: new           #7                  // class com/package/Y
+     565: dup
+     566: ldc2_w        #247                // double 20.541d
+     569: ldc2_w        #249                // double 105.917d
+     572: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     575: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     580: aload_0
+     581: ldc           #252                // DECODED "Hà Nội"
+     583: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     586: new           #7                  // class com/package/Y
+     589: dup
+     590: ldc2_w        #253                // double 21.0278d
+     593: ldc2_w        #255                // double 105.8342d
+     596: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     599: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     604: aload_0
+     605: ldc_w         #258                // DECODED "Hà Tĩnh"
+     608: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     611: new           #7                  // class com/package/Y
+     614: dup
+     615: ldc2_w        #259                // double 18.339d
+     618: ldc2_w        #261                // double 105.905d
+     621: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     624: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     629: aload_0
+     630: ldc_w         #264                // DECODED "Hải Dương"
+     633: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     636: new           #7                  // class com/package/Y
+     639: dup
+     640: ldc2_w        #265                // double 20.938d
+     643: ldc2_w        #267                // double 106.315d
+     646: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     649: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     654: aload_0
+     655: ldc_w         #270                // DECODED "Hải Phòng"
+     658: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     661: new           #7                  // class com/package/Y
+     664: dup
+     665: ldc2_w        #271                // double 20.8449d
+     668: ldc2_w        #273                // double 106.6881d
+     671: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     674: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     679: aload_0
+     680: ldc_w         #276                // DECODED "Hậu Giang"
+     683: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     686: new           #7                  // class com/package/Y
+     689: dup
+     690: ldc2_w        #277                // double 9.784d
+     693: ldc2_w        #279                // double 105.47d
+     696: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     699: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     704: aload_0
+     705: ldc_w         #282                // DECODED "Hòa Bình"
+     708: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     711: new           #7                  // class com/package/Y
+     714: dup
+     715: ldc2_w        #283                // double 20.817d
+     718: ldc2_w        #285                // double 105.337d
+     721: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     724: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     729: aload_0
+     730: ldc_w         #288                // DECODED "Hưng Yên"
+     733: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     736: new           #7                  // class com/package/Y
+     739: dup
+     740: ldc2_w        #289                // double 20.6464d
+     743: ldc2_w        #291                // double 106.0511d
+     746: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     749: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     754: aload_0
+     755: ldc_w         #294                // DECODED "Khánh Hòa"
+     758: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     761: new           #7                  // class com/package/Y
+     764: dup
+     765: ldc2_w        #295                // double 12.238d
+     768: ldc2_w        #297                // double 109.196d
+     771: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     774: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     779: aload_0
+     780: ldc_w         #300                // DECODED "Kiên Giang"
+     783: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     786: new           #7                  // class com/package/Y
+     789: dup
+     790: ldc2_w        #301                // double 10.012d
+     793: ldc2_w        #303                // double 105.08d
+     796: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     799: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     804: aload_0
+     805: ldc_w         #306                // DECODED "Kon Tum"
+     808: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     811: new           #7                  // class com/package/Y
+     814: dup
+     815: ldc2_w        #307                // double 14.353d
+     818: ldc2_w        #309                // double 108.007d
+     821: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     824: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     829: aload_0
+     830: ldc_w         #312                // DECODED "Lai Châu"
+     833: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     836: new           #7                  // class com/package/Y
+     839: dup
+     840: ldc2_w        #313                // double 22.384d
+     843: ldc2_w        #315                // double 103.46d
+     846: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     849: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     854: aload_0
+     855: ldc_w         #318                // DECODED "Lâm Đồng"
+     858: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     861: new           #7                  // class com/package/Y
+     864: dup
+     865: ldc2_w        #319                // double 11.9404d
+     868: ldc2_w        #321                // double 108.4583d
+     871: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     874: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     879: aload_0
+     880: ldc_w         #324                // DECODED "Lạng Sơn"
+     883: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     886: new           #7                  // class com/package/Y
+     889: dup
+     890: ldc2_w        #325                // double 21.846d
+     893: ldc2_w        #327                // double 106.757d
+     896: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     899: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     904: aload_0
+     905: ldc_w         #330                // DECODED "Lào Cai"
+     908: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     911: new           #7                  // class com/package/Y
+     914: dup
+     915: ldc2_w        #331                // double 22.485d
+     918: ldc2_w        #333                // double 103.97d
+     921: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     924: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     929: aload_0
+     930: ldc_w         #336                // DECODED "Long An"
+     933: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     936: new           #7                  // class com/package/Y
+     939: dup
+     940: ldc2_w        #123                // double 10.535d
+     943: ldc2_w        #337                // double 106.413d
+     946: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     949: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     954: aload_0
+     955: ldc_w         #340                // DECODED "Nam Định"
+     958: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     961: new           #7                  // class com/package/Y
+     964: dup
+     965: ldc2_w        #341                // double 20.42d
+     968: ldc2_w        #343                // double 106.168d
+     971: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     974: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     979: aload_0
+     980: ldc_w         #346                // DECODED "Nghệ An"
+     983: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     986: new           #7                  // class com/package/Y
+     989: dup
+     990: ldc2_w        #347                // double 18.673d
+     993: ldc2_w        #349                // double 105.692d
+     996: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+     999: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    1004: aload_0
+    1005: ldc_w         #352                // DECODED "Ninh Bình"
+    1008: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1011: new           #7                  // class com/package/Y
+    1014: dup
+    1015: ldc2_w        #353                // double 20.254d
+    1018: ldc2_w        #355                // double 105.974d
+    1021: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+    1024: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    1029: aload_0
+    1030: ldc_w         #358                // DECODED "Ninh Thuận"
+    1033: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1036: new           #7                  // class com/package/Y
+    1039: dup
+    1040: ldc2_w        #359                // double 11.567d
+    1043: ldc2_w        #361                // double 108.983d
+    1046: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+    1049: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    1054: aload_0
+    1055: ldc_w         #364                // DECODED "Phú Thọ"
+    1058: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1061: new           #7                  // class com/package/Y
+    1064: dup
+    1065: ldc2_w        #365                // double 21.322d
+    1068: ldc2_w        #367                // double 105.402d
+    1071: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+    1074: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    1079: aload_0
+    1080: ldc_w         #370                // DECODED "Phú Yên"
+    1083: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1086: new           #7                  // class com/package/Y
+    1089: dup
+    1090: ldc2_w        #371                // double 13.089d
+    1093: ldc2_w        #373                // double 109.091d
+    1096: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+    1099: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    1104: aload_0
+    1105: ldc_w         #376                // DECODED "Quảng Bình"
+    1108: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1111: new           #7                  // class com/package/Y
+    1114: dup
+    1115: ldc2_w        #377                // double 17.468d
+    1118: ldc2_w        #379                // double 106.622d
+    1121: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+    1124: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    1129: aload_0
+    1130: ldc_w         #382                // DECODED "Quảng Nam"
+    1133: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1136: new           #7                  // class com/package/Y
+    1139: dup
+    1140: ldc2_w        #383                // double 15.573d
+    1143: ldc2_w        #385                // double 108.483d
+    1146: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+    1149: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    1154: aload_0
+    1155: ldc_w         #388                // DECODED "Quảng Ngãi"
+    1158: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1161: new           #7                  // class com/package/Y
+    1164: dup
+    1165: ldc2_w        #389                // double 15.12d
+    1168: ldc2_w        #391                // double 108.81d
+    1171: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+    1174: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    1179: aload_0
+    1180: ldc_w         #394                // DECODED "Quảng Ninh"
+    1183: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1186: new           #7                  // class com/package/Y
+    1189: dup
+    1190: ldc2_w        #395                // double 20.971d
+    1193: ldc2_w        #397                // double 107.044d
+    1196: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+    1199: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    1204: aload_0
+    1205: ldc_w         #400                // DECODED "Quảng Trị"
+    1208: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1211: new           #7                  // class com/package/Y
+    1214: dup
+    1215: ldc2_w        #401                // double 16.816d
+    1218: ldc2_w        #403                // double 107.1d
+    1221: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+    1224: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    1229: aload_0
+    1230: ldc_w         #406                // DECODED "Sóc Trăng"
+    1233: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1236: new           #7                  // class com/package/Y
+    1239: dup
+    1240: ldc2_w        #407                // double 9.603d
+    1243: ldc2_w        #409                // double 105.973d
+    1246: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+    1249: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    1254: aload_0
+    1255: ldc_w         #412                // DECODED "Sơn La"
+    1258: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1261: new           #7                  // class com/package/Y
+    1264: dup
+    1265: ldc2_w        #413                // double 21.327d
+    1268: ldc2_w        #415                // double 103.914d
+    1271: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+    1274: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    1279: aload_0
+    1280: ldc_w         #418                // DECODED "Tây Ninh"
+    1283: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1286: new           #7                  // class com/package/Y
+    1289: dup
+    1290: ldc2_w        #419                // double 11.311d
+    1293: ldc2_w        #421                // double 106.098d
+    1296: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+    1299: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    1304: aload_0
+    1305: ldc_w         #424                // DECODED "Thái Bình"
+    1308: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1311: new           #7                  // class com/package/Y
+    1314: dup
+    1315: ldc2_w        #425                // double 20.451d
+    1318: ldc2_w        #427                // double 106.34d
+    1321: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+    1324: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    1329: aload_0
+    1330: ldc_w         #430                // DECODED "Thái Nguyên"
+    1333: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1336: new           #7                  // class com/package/Y
+    1339: dup
+    1340: ldc2_w        #431                // double 21.593d
+    1343: ldc2_w        #433                // double 105.848d
+    1346: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+    1349: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    1354: aload_0
+    1355: ldc_w         #436                // DECODED "Thanh Hóa"
+    1358: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1361: new           #7                  // class com/package/Y
+    1364: dup
+    1365: ldc2_w        #437                // double 19.807d
+    1368: ldc2_w        #439                // double 105.776d
+    1371: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+    1374: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    1379: aload_0
+    1380: ldc_w         #442                // DECODED "Thừa Thiên - Huế"
+    1383: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1386: new           #7                  // class com/package/Y
+    1389: dup
+    1390: ldc2_w        #443                // double 16.463d
+    1393: ldc2_w        #445                // double 107.59d
+    1396: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+    1399: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    1404: aload_0
+    1405: ldc_w         #448                // DECODED "Tiền Giang"
+    1408: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1411: new           #7                  // class com/package/Y
+    1414: dup
+    1415: ldc2_w        #449                // double 10.36d
+    1418: ldc2_w        #451                // double 106.365d
+    1421: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+    1424: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    1429: aload_0
+    1430: ldc_w         #454                // DECODED "TP. Hồ Chí Minh"
+    1433: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1436: new           #7                  // class com/package/Y
+    1439: dup
+    1440: ldc2_w        #455                // double 10.7769d
+    1443: ldc2_w        #457                // double 106.7009d
+    1446: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+    1449: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    1454: aload_0
+    1455: ldc_w         #460                // DECODED "Trà Vinh"
+    1458: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1461: new           #7                  // class com/package/Y
+    1464: dup
+    1465: ldc2_w        #461                // double 9.934d
+    1468: ldc2_w        #463                // double 106.345d
+    1471: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+    1474: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    1479: aload_0
+    1480: ldc_w         #466                // DECODED "Tuyên Quang"
+    1483: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1486: new           #7                  // class com/package/Y
+    1489: dup
+    1490: ldc2_w        #467                // double 21.817d
+    1493: ldc2_w        #469                // double 105.227d
+    1496: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+    1499: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    1504: aload_0
+    1505: ldc_w         #472                // DECODED "Vĩnh Long"
+    1508: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1511: new           #7                  // class com/package/Y
+    1514: dup
+    1515: ldc2_w        #473                // double 10.243d
+    1518: ldc2_w        #475                // double 105.957d
+    1521: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+    1524: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    1529: aload_0
+    1530: ldc_w         #478                // DECODED "Vĩnh Phúc"
+    1533: invokestatic  #27                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1536: new           #7                  // class com/package/Y
+    1539: dup
+    1540: ldc2_w        #479                // double 21.308d
+    1543: ldc2_w        #481                // double 105.604d
+    1546: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+    1549: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    1554: aload_0
+    1555: ldc_w         #484                // DECODED "Yên Bái"
+    1558: invokestatic  #17                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1561: new           #7                  // class com/package/Y
+    1564: dup
+    1565: ldc2_w        #485                // double 21.705d
+    1568: ldc2_w        #487                // double 104.87d
+    1571: invokespecial #110                // Method com/package/Y."<init>":(DD)V
+    1574: invokeinterface #114,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    1579: aload_0
+    1580: invokestatic  #494                // Method java/util/Collections.unmodifiableMap:(Ljava/util/Map;)Ljava/util/Map;
+    1583: putstatic     #42                 // Field anyValidIdentifierName:Ljava/util/Map;
+    1586: pop2
+    1587: pop2
+    1588: pop2
+    1589: pop2
+    1590: pop2
+    1591: pop2
+    1592: pop2
+    1593: pop2
+    1594: pop2
+    1595: pop2
+    1596: pop2
+    1597: pop2
+    1598: pop2
+    1599: pop2
+    1600: pop2
+    1601: pop2
+    1602: pop2
+    1603: pop2
+    1604: pop2
+    1605: pop2
+    1606: pop2
+    1607: pop2
+    1608: pop2
+    1609: pop2
+    1610: pop2
+    1611: pop2
+    1612: pop2
+    1613: pop2
+    1614: pop2
+    1615: pop2
+    1616: pop2
+    1617: pop2
+    1618: return
+
+  public static java.util.Map anyValidIdentifierName();
+    Code:
+       0: getstatic     #42                 // Field anyValidIdentifierName:Ljava/util/Map;
+       3: areturn
+}

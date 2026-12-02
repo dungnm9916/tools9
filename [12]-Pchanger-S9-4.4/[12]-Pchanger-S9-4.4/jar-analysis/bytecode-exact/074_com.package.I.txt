@@ -1,0 +1,4 @@
+Compiled from "k"
+public interface com.package.I {
+  public abstract void anyValidIdentifierName(com.sun.net.httpserver.HttpExchange);
+}

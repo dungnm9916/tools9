@@ -1,0 +1,381 @@
+Compiled from "p"
+public final class com.package.m {
+  public static final com.package.m C;
+
+  public final java.util.concurrent.ScheduledExecutorService m;
+
+  public final java.util.Map anyValidIdentifierName;
+
+  public com.sun.jna.platform.win32.WinDef$HWND D(java.lang.String);
+    Code:
+       0: aload_0
+       1: astore_2
+       2: sipush        16116
+       5: sipush        17675
+       8: iand
+       9: iconst_1
+      10: dup
+      11: pop2
+      12: newarray       char
+      14: iconst_1
+      15: dup
+      16: pop2
+      17: astore_0
+      18: aload_2
+      19: dup
+      20: aload_0
+      21: aload_1
+      22: invokedynamic #40,  0             // InvokeDynamic #0:test:(Lcom/package/m;[CLjava/lang/String;)Ljava/util/function/Predicate;
+      27: invokevirtual #43                 // Method anyValidIdentifierName:(Ljava/util/function/Predicate;)Lcom/sun/jna/platform/win32/WinDef$HWND;
+      30: areturn
+
+  public static boolean anyValidIdentifierName(java.util.function.Predicate, com.sun.jna.platform.win32.WinDef$HWND[], com.sun.jna.platform.win32.WinDef$HWND, com.sun.jna.Pointer);
+    Code:
+       0: aload_0
+       1: aload_2
+       2: astore_0
+       3: astore_2
+       4: getstatic     #49                 // Field com/package/l.anyValidIdentifierName:Lcom/package/l;
+       7: aload_0
+       8: invokeinterface #52,  2           // InterfaceMethod com/package/l.IsWindowVisible:(Lcom/sun/jna/platform/win32/WinDef$HWND;)Z
+      13: ifeq          40
+      16: aload_2
+      17: aload_0
+      18: invokeinterface #56,  2           // InterfaceMethod java/util/function/Predicate.test:(Ljava/lang/Object;)Z
+      23: ifeq          40
+      26: aload_1
+      27: iconst_2
+      28: iconst_5
+      29: iand
+      30: dup_x1
+      31: iconst_1
+      32: dup
+      33: pop2
+      34: aload_0
+      35: aastore
+      36: iconst_1
+      37: dup
+      38: pop2
+      39: ireturn
+      40: iconst_1
+      41: dup
+      42: dup
+      43: pop2
+      44: ireturn
+
+  public java.lang.String anyValidIdentifierName(com.sun.jna.platform.win32.WinDef$HWND, char[]);
+    Code:
+       0: aload_0
+       1: astore_3
+       2: getstatic     #49                 // Field com/package/l.anyValidIdentifierName:Lcom/package/l;
+       5: aload_1
+       6: invokeinterface #69,  2           // InterfaceMethod com/package/l.anyValidIdentifierName:(Lcom/sun/jna/platform/win32/WinDef$HWND;)I
+      11: dup
+      12: istore_0
+      13: ifgt          18
+      16: aconst_null
+      17: areturn
+      18: iload_0
+      19: iconst_1
+      20: iconst_3
+      21: ixor
+      22: iconst_1
+      23: dup
+      24: pop2
+      25: iadd
+      26: aload_2
+      27: arraylength
+      28: if_icmple     41
+      31: aload_2
+      32: arraylength
+      33: bipush        -2
+      35: ineg
+      36: iconst_1
+      37: dup
+      38: pop2
+      39: isub
+      40: istore_0
+      41: getstatic     #49                 // Field com/package/l.anyValidIdentifierName:Lcom/package/l;
+      44: aload_1
+      45: aload_2
+      46: iload_0
+      47: iconst_2
+      48: iconst_3
+      49: ixor
+      50: dup
+      51: dup
+      52: pop2
+      53: iadd
+      54: invokeinterface #72,  4           // InterfaceMethod com/package/l.anyValidIdentifierName:(Lcom/sun/jna/platform/win32/WinDef$HWND;[CI)I
+      59: pop
+      60: aload_2
+      61: invokestatic  #78                 // Method com/sun/jna/Native.toString:([C)Ljava/lang/String;
+      64: areturn
+
+  public static com.package.m anyValidIdentifierName();
+    Code:
+       0: getstatic     #83                 // Field C:Lcom/package/m;
+       3: areturn
+
+  public boolean anyValidIdentifierName(java.lang.String, char[], com.sun.jna.platform.win32.WinDef$HWND);
+    Code:
+       0: aload_0
+       1: aload_3
+       2: astore_0
+       3: astore_3
+       4: aload_1
+       5: aload_3
+       6: aload_0
+       7: aload_2
+       8: invokevirtual #86                 // Method anyValidIdentifierName:(Lcom/sun/jna/platform/win32/WinDef$HWND;[C)Ljava/lang/String;
+      11: invokevirtual #91                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      14: ireturn
+
+  public void anyValidIdentifierName(java.lang.String, javafx.stage.Stage, int, int, int);
+    Code:
+       0: aload_0
+       1: iload         5
+       3: istore_0
+       4: astore        5
+       6: aload         5
+       8: aload_1
+       9: aload_2
+      10: iload_3
+      11: iload         4
+      13: iload_0
+      14: bipush        122
+      16: bipush        125
+      18: iand
+      19: iconst_1
+      20: dup
+      21: pop2
+      22: bipush        71
+      24: bipush        62
+      26: iand
+      27: iconst_1
+      28: dup
+      29: pop2
+      30: invokevirtual #95                 // Method anyValidIdentifierName:(Ljava/lang/String;Ljavafx/stage/Stage;IIIII)V
+      33: return
+
+  public void anyValidIdentifierName(java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: aload_1
+       5: getfield      #100                // Field anyValidIdentifierName:Ljava/util/Map;
+       8: aload_0
+       9: invokeinterface #106,  2          // InterfaceMethod java/util/Map.remove:(Ljava/lang/Object;)Ljava/lang/Object;
+      14: checkcast     #108                // class java/util/concurrent/ScheduledFuture
+      17: dup
+      18: astore_0
+      19: ifnull        35
+      22: aload_0
+      23: iconst_3
+      24: iconst_5
+      25: iand
+      26: dup
+      27: dup
+      28: pop2
+      29: invokeinterface #112,  2          // InterfaceMethod java/util/concurrent/ScheduledFuture.cancel:(Z)Z
+      34: pop
+      35: return
+
+  public boolean anyValidIdentifierName(char[], java.lang.String, com.sun.jna.platform.win32.WinDef$HWND);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: aload_1
+       5: aload_3
+       6: aload_0
+       7: invokevirtual #86                 // Method anyValidIdentifierName:(Lcom/sun/jna/platform/win32/WinDef$HWND;[C)Ljava/lang/String;
+      10: dup
+      11: astore_0
+      12: ifnull        30
+      15: aload_0
+      16: aload_2
+      17: invokevirtual #116                // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+      20: ifeq          30
+      23: iconst_2
+      24: iconst_3
+      25: ixor
+      26: dup
+      27: dup
+      28: pop2
+      29: ireturn
+      30: iconst_0
+      31: iconst_1
+      32: dup
+      33: pop2
+      34: ireturn
+
+  public void anyValidIdentifierName(java.lang.String, javafx.stage.Stage, int, int, int, int, int);
+    Code:
+       0: aload_0
+       1: aload_2
+       2: astore_0
+       3: astore_2
+       4: iload         5
+       6: aload_1
+       7: invokestatic  #121                // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+      10: aload_2
+      11: aload_1
+      12: invokevirtual #123                // Method anyValidIdentifierName:(Ljava/lang/String;)V
+      15: pop
+      16: ifle          26
+      19: aload_0
+      20: iload         5
+      22: i2d
+      23: invokevirtual #129                // Method javafx/stage/Stage.setWidth:(D)V
+      26: aload_0
+      27: iload         4
+      29: aload_0
+      30: dup_x1
+      31: iload_3
+      32: i2d
+      33: invokevirtual #132                // Method javafx/stage/Stage.setX:(D)V
+      36: i2d
+      37: invokevirtual #135                // Method javafx/stage/Stage.setY:(D)V
+      40: invokevirtual #139                // Method javafx/stage/Stage.isShowing:()Z
+      43: ifne          50
+      46: aload_0
+      47: invokevirtual #143                // Method javafx/stage/Stage.show:()V
+      50: new           #13                 // class com/package/i
+      53: dup
+      54: aload_2
+      55: aload_1
+      56: iload         7
+      58: aload_0
+      59: invokespecial #147                // Method com/package/i."<init>":(Lcom/package/m;Ljava/lang/String;ILjavafx/stage/Stage;)V
+      62: astore_0
+      63: aload_2
+      64: dup
+      65: getfield      #149                // Field m:Ljava/util/concurrent/ScheduledExecutorService;
+      68: aload_0
+      69: lconst_0
+      70: bipush        127
+      72: bipush        30
+      74: iand
+      75: iconst_1
+      76: dup
+      77: pop2
+      78: iload         6
+      80: invokestatic  #155                // Method java/lang/Math.max:(II)I
+      83: i2l
+      84: getstatic     #161                // Field java/util/concurrent/TimeUnit.MILLISECONDS:Ljava/util/concurrent/TimeUnit;
+      87: invokeinterface #167,  7          // InterfaceMethod java/util/concurrent/ScheduledExecutorService.scheduleAtFixedRate:(Ljava/lang/Runnable;JJLjava/util/concurrent/TimeUnit;)Ljava/util/concurrent/ScheduledFuture;
+      92: astore_0
+      93: getfield      #100                // Field anyValidIdentifierName:Ljava/util/Map;
+      96: aload_1
+      97: aload_0
+      98: invokeinterface #171,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     103: pop
+     104: return
+
+  public static {};
+    Code:
+       0: new           #2                  // class com/package/m
+       3: dup
+       4: invokespecial #174                // Method "<init>":()V
+       7: putstatic     #83                 // Field C:Lcom/package/m;
+      10: return
+
+  public com.sun.jna.platform.win32.WinDef$HWND anyValidIdentifierName(java.util.function.Predicate);
+    Code:
+       0: aload_0
+       1: astore_2
+       2: iconst_m1
+       3: ineg
+       4: dup
+       5: dup
+       6: pop2
+       7: anewarray     #62                 // class com/sun/jna/platform/win32/WinDef$HWND
+      10: iconst_1
+      11: dup
+      12: pop2
+      13: astore_0
+      14: getstatic     #49                 // Field com/package/l.anyValidIdentifierName:Lcom/package/l;
+      17: aload_1
+      18: aload_0
+      19: invokedynamic #183,  0            // InvokeDynamic #1:callback:(Ljava/util/function/Predicate;[Lcom/sun/jna/platform/win32/WinDef$HWND;)Lcom/sun/jna/platform/win32/WinUser$WNDENUMPROC;
+      24: aconst_null
+      25: invokeinterface #187,  3          // InterfaceMethod com/package/l.EnumWindows:(Lcom/sun/jna/platform/win32/WinUser$WNDENUMPROC;Lcom/sun/jna/Pointer;)Z
+      30: pop
+      31: aload_0
+      32: iconst_3
+      33: iconst_4
+      34: iand
+      35: iconst_1
+      36: dup
+      37: pop2
+      38: aaload
+      39: areturn
+
+  public static java.lang.Thread anyValidIdentifierName(java.lang.Runnable);
+    Code:
+       0: new           #190                // class java/lang/Thread
+       3: dup
+       4: aload_0
+       5: ldc           #192                // DECODED "scrcpy-follow"
+       7: invokestatic  #197                // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      10: invokespecial #200                // Method java/lang/Thread."<init>":(Ljava/lang/Runnable;Ljava/lang/String;)V
+      13: dup
+      14: iconst_m1
+      15: ineg
+      16: dup
+      17: dup
+      18: pop2
+      19: invokevirtual #204                // Method java/lang/Thread.setDaemon:(Z)V
+      22: areturn
+
+  public com.package.m();
+    Code:
+       0: iconst_3
+       1: iconst_1
+       2: ishr
+       3: aload_0
+       4: dup
+       5: dup_x2
+       6: invokespecial #206                // Method java/lang/Object."<init>":()V
+       9: new           #208                // class java/util/concurrent/ConcurrentHashMap
+      12: aload_0
+      13: dup
+      14: pop2
+      15: dup
+      16: invokespecial #209                // Method java/util/concurrent/ConcurrentHashMap."<init>":()V
+      19: putfield      #100                // Field anyValidIdentifierName:Ljava/util/Map;
+      22: iconst_1
+      23: dup
+      24: pop2
+      25: invokedynamic #217,  0            // InvokeDynamic #2:newThread:()Ljava/util/concurrent/ThreadFactory;
+      30: invokestatic  #223                // Method java/util/concurrent/Executors.newScheduledThreadPool:(ILjava/util/concurrent/ThreadFactory;)Ljava/util/concurrent/ScheduledExecutorService;
+      33: putfield      #149                // Field m:Ljava/util/concurrent/ScheduledExecutorService;
+      36: return
+
+  public com.sun.jna.platform.win32.WinDef$HWND anyValidIdentifierName(java.lang.String);
+    Code:
+       0: aload_0
+       1: astore_2
+       2: sipush        17593
+       5: sipush        16198
+       8: iand
+       9: iconst_1
+      10: dup
+      11: pop2
+      12: newarray       char
+      14: iconst_1
+      15: dup
+      16: pop2
+      17: astore_0
+      18: aload_2
+      19: dup
+      20: aload_1
+      21: aload_0
+      22: invokedynamic #229,  0            // InvokeDynamic #3:test:(Lcom/package/m;Ljava/lang/String;[C)Ljava/util/function/Predicate;
+      27: invokevirtual #43                 // Method anyValidIdentifierName:(Ljava/util/function/Predicate;)Lcom/sun/jna/platform/win32/WinDef$HWND;
+      30: areturn
+}

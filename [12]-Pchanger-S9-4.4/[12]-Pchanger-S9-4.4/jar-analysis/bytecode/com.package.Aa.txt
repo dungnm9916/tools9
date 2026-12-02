@@ -1,0 +1,249 @@
+Compiled from "ja"
+public final class com.package.aa {
+  public static java.nio.file.Path anyValidIdentifierName;
+
+  public static java.nio.file.Path anyValidIdentifierName();
+    Code:
+       0: getstatic     #12                 // Field anyValidIdentifierName:Ljava/nio/file/Path;
+       3: ifnull        10
+       6: getstatic     #12                 // Field anyValidIdentifierName:Ljava/nio/file/Path;
+       9: areturn
+      10: ldc           #2                  // class com/package/aa
+      12: invokevirtual #18                 // Method java/lang/Class.getProtectionDomain:()Ljava/security/ProtectionDomain;
+      15: invokevirtual #24                 // Method java/security/ProtectionDomain.getCodeSource:()Ljava/security/CodeSource;
+      18: invokevirtual #30                 // Method java/security/CodeSource.getLocation:()Ljava/net/URL;
+      21: invokevirtual #36                 // Method java/net/URL.toURI:()Ljava/net/URI;
+      24: dup
+      25: pop
+      26: invokestatic  #42                 // Method java/nio/file/Paths.get:(Ljava/net/URI;)Ljava/nio/file/Path;
+      29: dup
+      30: astore_0
+      31: iconst_3
+      32: iconst_3
+      33: ixor
+      34: iconst_1
+      35: dup
+      36: pop2
+      37: anewarray     #44                 // class java/nio/file/LinkOption
+      40: iconst_1
+      41: dup
+      42: pop2
+      43: invokestatic  #50                 // Method java/nio/file/Files.isDirectory:(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+      46: ifeq          80
+      49: aload_0
+      50: ldc           #52                 // String Qp|cb}j
+      52: invokestatic  #57                 // Method com/package/h.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      55: invokeinterface #63,  2           // InterfaceMethod java/nio/file/Path.endsWith:(Ljava/lang/String;)Z
+      60: ifeq          80
+      63: aload_0
+      64: invokeinterface #66,  1           // InterfaceMethod java/nio/file/Path.getParent:()Ljava/nio/file/Path;
+      69: invokeinterface #66,  1           // InterfaceMethod java/nio/file/Path.getParent:()Ljava/nio/file/Path;
+      74: putstatic     #12                 // Field anyValidIdentifierName:Ljava/nio/file/Path;
+      77: goto          132
+      80: aload_0
+      81: iconst_5
+      82: iconst_3
+      83: ishr
+      84: iconst_1
+      85: dup
+      86: pop2
+      87: anewarray     #44                 // class java/nio/file/LinkOption
+      90: iconst_1
+      91: dup
+      92: pop2
+      93: invokestatic  #69                 // Method java/nio/file/Files.isRegularFile:(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+      96: ifeq          128
+      99: aload_0
+     100: invokeinterface #73,  1           // InterfaceMethod java/nio/file/Path.toString:()Ljava/lang/String;
+     105: ldc           #75                 // String ZH\u001dX
+     107: invokestatic  #78                 // Method com/package/a.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     110: invokevirtual #81                 // Method java/lang/String.endsWith:(Ljava/lang/String;)Z
+     113: ifeq          128
+     116: aload_0
+     117: invokeinterface #66,  1           // InterfaceMethod java/nio/file/Path.getParent:()Ljava/nio/file/Path;
+     122: putstatic     #12                 // Field anyValidIdentifierName:Ljava/nio/file/Path;
+     125: goto          132
+     128: aload_0
+     129: putstatic     #12                 // Field anyValidIdentifierName:Ljava/nio/file/Path;
+     132: getstatic     #12                 // Field anyValidIdentifierName:Ljava/nio/file/Path;
+     135: invokeinterface #84,  1           // InterfaceMethod java/nio/file/Path.toAbsolutePath:()Ljava/nio/file/Path;
+     140: areturn
+     141: pop
+     142: ldc           #86                 // String
+     144: iconst_5
+     145: iconst_3
+     146: ishr
+     147: iconst_1
+     148: dup
+     149: pop2
+     150: anewarray     #80                 // class java/lang/String
+     153: iconst_1
+     154: dup
+     155: pop2
+     156: invokestatic  #89                 // Method java/nio/file/Paths.get:(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;
+     159: invokeinterface #84,  1           // InterfaceMethod java/nio/file/Path.toAbsolutePath:()Ljava/nio/file/Path;
+     164: areturn
+    Exception table:
+       from    to  target type
+          10   140   141   Class java/lang/Exception
+
+  public com.package.aa();
+    Code:
+       0: aload_0
+       1: invokespecial #93                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static java.nio.file.Path anyValidIdentifierName(java.lang.String...);
+    Code:
+       0: invokestatic  #98                 // Method anyValidIdentifierName:()Ljava/nio/file/Path;
+       3: ldc           #86                 // String
+       5: aload_0
+       6: invokestatic  #89                 // Method java/nio/file/Paths.get:(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;
+       9: invokeinterface #102,  2          // InterfaceMethod java/nio/file/Path.resolve:(Ljava/nio/file/Path;)Ljava/nio/file/Path;
+      14: areturn
+
+  public static void anyValidIdentifierName(java.lang.String);
+    Code:
+       0: aload_0
+       1: astore_3
+       2: aload_3
+       3: ldc           #110                // String 6
+       5: invokestatic  #57                 // Method com/package/h.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       8: invokevirtual #114                // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+      11: invokestatic  #116                // Method anyValidIdentifierName:([Ljava/lang/String;)Ljava/nio/file/Path;
+      14: dup
+      15: astore        4
+      17: iconst_3
+      18: iconst_4
+      19: iand
+      20: iconst_1
+      21: dup
+      22: pop2
+      23: anewarray     #44                 // class java/nio/file/LinkOption
+      26: iconst_1
+      27: dup
+      28: pop2
+      29: invokestatic  #119                // Method java/nio/file/Files.exists:(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+      32: ifeq          88
+      35: aload         4
+      37: invokestatic  #123                // Method java/nio/file/Files.isReadable:(Ljava/nio/file/Path;)Z
+      40: ifeq          88
+      43: aload         4
+      45: invokeinterface #84,  1           // InterfaceMethod java/nio/file/Path.toAbsolutePath:()Ljava/nio/file/Path;
+      50: invokeinterface #73,  1           // InterfaceMethod java/nio/file/Path.toString:()Ljava/lang/String;
+      55: invokestatic  #128                // Method java/lang/System.load:(Ljava/lang/String;)V
+      58: getstatic     #132                // Field java/lang/System.out:Ljava/io/PrintStream;
+      61: aload         4
+      63: invokedynamic #144,  0            // InvokeDynamic #0:makeConcatWithConstants:(Ljava/nio/file/Path;)Ljava/lang/String;
+      68: invokevirtual #149                // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+      71: return
+      72: astore_2
+      73: getstatic     #152                // Field java/lang/System.err:Ljava/io/PrintStream;
+      76: aload_2
+      77: invokevirtual #155                // Method java/lang/UnsatisfiedLinkError.getMessage:()Ljava/lang/String;
+      80: invokedynamic #160,  0            // InvokeDynamic #1:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      85: invokevirtual #149                // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+      88: aload_3
+      89: ldc           #162                // String v
+      91: invokestatic  #78                 // Method com/package/a.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      94: ldc           #110                // String 6
+      96: invokestatic  #57                 // Method com/package/h.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      99: invokevirtual #166                // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+     102: invokedynamic #169,  0            // InvokeDynamic #2:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     107: astore_2
+     108: ldc           #171                // class com/example/fxproject/HelloApplication
+     110: aload_2
+     111: invokevirtual #175                // Method java/lang/Class.getResourceAsStream:(Ljava/lang/String;)Ljava/io/InputStream;
+     114: astore_0
+     115: aload_0
+     116: ifnonnull     133
+     119: new           #177                // class java/io/FileNotFoundException
+     122: dup
+     123: aload_2
+     124: invokedynamic #180,  0            // InvokeDynamic #3:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     129: invokespecial #182                // Method java/io/FileNotFoundException."<init>":(Ljava/lang/String;)V
+     132: athrow
+     133: ldc           #184                // String \u0016^\fX\u0004W\bo\u0019Z\u001dT\u0019u
+     135: invokestatic  #78                 // Method com/package/a.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     138: ldc           #186                // String >utu
+     140: invokestatic  #57                 // Method com/package/h.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     143: iconst_3
+     144: iconst_3
+     145: ixor
+     146: iconst_1
+     147: dup
+     148: pop2
+     149: anewarray     #188                // class java/nio/file/attribute/FileAttribute
+     152: iconst_1
+     153: dup
+     154: pop2
+     155: invokestatic  #192                // Method java/nio/file/Files.createTempFile:(Ljava/lang/String;Ljava/lang/String;[Ljava/nio/file/attribute/FileAttribute;)Ljava/nio/file/Path;
+     158: astore_1
+     159: aload_0
+     160: aload_1
+     161: dup
+     162: invokeinterface #196,  1          // InterfaceMethod java/nio/file/Path.toFile:()Ljava/io/File;
+     167: invokevirtual #201                // Method java/io/File.deleteOnExit:()V
+     170: iconst_m1
+     171: ineg
+     172: dup
+     173: dup
+     174: pop2
+     175: anewarray     #203                // class java/nio/file/CopyOption
+     178: iconst_1
+     179: dup
+     180: pop2
+     181: dup
+     182: iconst_3
+     183: iconst_2
+     184: ishr
+     185: iconst_1
+     186: dup
+     187: pop2
+     188: getstatic     #209                // Field java/nio/file/StandardCopyOption.REPLACE_EXISTING:Ljava/nio/file/StandardCopyOption;
+     191: aastore
+     192: invokestatic  #213                // Method java/nio/file/Files.copy:(Ljava/io/InputStream;Ljava/nio/file/Path;[Ljava/nio/file/CopyOption;)J
+     195: aload_1
+     196: invokeinterface #84,  1           // InterfaceMethod java/nio/file/Path.toAbsolutePath:()Ljava/nio/file/Path;
+     201: invokeinterface #73,  1           // InterfaceMethod java/nio/file/Path.toString:()Ljava/lang/String;
+     206: invokestatic  #128                // Method java/lang/System.load:(Ljava/lang/String;)V
+     209: pop2
+     210: getstatic     #132                // Field java/lang/System.out:Ljava/io/PrintStream;
+     213: aload_1
+     214: invokedynamic #216,  0            // InvokeDynamic #4:makeConcatWithConstants:(Ljava/nio/file/Path;)Ljava/lang/String;
+     219: invokevirtual #149                // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+     222: aload_0
+     223: ifnull        273
+     226: aload_0
+     227: invokevirtual #221                // Method java/io/InputStream.close:()V
+     230: return
+     231: astore_1
+     232: aload_0
+     233: ifnull        252
+     236: aload_0
+     237: invokevirtual #221                // Method java/io/InputStream.close:()V
+     240: aload_1
+     241: goto          253
+     244: astore        4
+     246: aload_1
+     247: aload         4
+     249: invokevirtual #225                // Method java/lang/Throwable.addSuppressed:(Ljava/lang/Throwable;)V
+     252: aload_1
+     253: athrow
+     254: athrow
+     255: astore_0
+     256: getstatic     #152                // Field java/lang/System.err:Ljava/io/PrintStream;
+     259: aload_0
+     260: invokevirtual #155                // Method java/lang/UnsatisfiedLinkError.getMessage:()Ljava/lang/String;
+     263: invokedynamic #228,  0            // InvokeDynamic #5:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     268: invokevirtual #149                // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+     271: aload_0
+     272: athrow
+     273: return
+    Exception table:
+       from    to  target type
+          43    71    72   Class java/lang/UnsatisfiedLinkError
+         115   222   231   Class java/lang/Throwable
+         236   240   244   Class java/lang/Throwable
+         108   254   255   Class java/lang/UnsatisfiedLinkError
+}

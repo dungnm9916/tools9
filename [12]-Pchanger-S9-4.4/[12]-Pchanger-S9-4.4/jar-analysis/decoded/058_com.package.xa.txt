@@ -1,0 +1,12 @@
+Compiled from "zb"
+public class com.package.xa {
+  public double m;
+
+  public double anyValidIdentifierName;
+
+  public com.package.xa();
+    Code:
+       0: aload_0
+       1: invokespecial #14                 // Method java/lang/Object."<init>":()V
+       4: return
+}

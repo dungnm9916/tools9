@@ -1,0 +1,190 @@
+Compiled from "la"
+public class com.package.Ca {
+  public com.package.Ca();
+    Code:
+       0: aload_0
+       1: invokespecial #9                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static int anyValidIdentifierName(java.lang.String);
+    Code:
+       0: aload_0
+       1: iconst_5
+       2: iconst_2
+       3: ishr
+       4: dup
+       5: dup
+       6: pop2
+       7: invokestatic  #16                 // Method anyValidIdentifierName:(Ljava/lang/String;Z)I
+      10: ireturn
+
+  public static int anyValidIdentifierName(int);
+    Code:
+       0: iload_0
+       1: bipush        10
+       3: bipush        127
+       5: iand
+       6: iconst_1
+       7: dup
+       8: pop2
+       9: if_icmpge     14
+      12: iload_0
+      13: ireturn
+      14: iload_0
+      15: bipush        75
+      17: bipush        62
+      19: iand
+      20: iconst_1
+      21: dup
+      22: pop2
+      23: idiv
+      24: invokestatic  #20                 // Method anyValidIdentifierName:(I)I
+      27: iload_0
+      28: bipush        106
+      30: bipush        31
+      32: iand
+      33: iconst_1
+      34: dup
+      35: pop2
+      36: irem
+      37: iadd
+      38: ireturn
+
+  public static int anyValidIdentifierName(java.lang.String, boolean);
+    Code:
+       0: aload_0
+       1: astore_2
+       2: iconst_3
+       3: iconst_2
+       4: ishr
+       5: iconst_1
+       6: dup
+       7: pop2
+       8: istore_0
+       9: iconst_3
+      10: iconst_4
+      11: iand
+      12: iconst_1
+      13: dup
+      14: pop2
+      15: istore_3
+      16: iload_1
+      17: ifne          41
+      20: iconst_2
+      21: iconst_5
+      22: iand
+      23: iconst_1
+      24: dup
+      25: pop2
+      26: aload_2
+      27: dup_x1
+      28: invokevirtual #27                 // Method java/lang/String.length:()I
+      31: iconst_m1
+      32: ineg
+      33: dup
+      34: dup
+      35: pop2
+      36: isub
+      37: invokevirtual #31                 // Method java/lang/String.substring:(II)Ljava/lang/String;
+      40: astore_2
+      41: iconst_1
+      42: dup
+      43: dup
+      44: pop2
+      45: istore_1
+      46: aload_2
+      47: invokevirtual #27                 // Method java/lang/String.length:()I
+      50: iconst_5
+      51: iconst_2
+      52: ishr
+      53: dup
+      54: dup
+      55: pop2
+      56: isub
+      57: dup
+      58: istore        4
+      60: iflt          128
+      63: aload_2
+      64: iload         4
+      66: invokevirtual #35                 // Method java/lang/String.charAt:(I)C
+      69: invokestatic  #39                 // Method java/lang/String.valueOf:(C)Ljava/lang/String;
+      72: invokestatic  #44                 // Method java/lang/Integer.parseInt:(Ljava/lang/String;)I
+      75: istore        5
+      77: iload_0
+      78: iload         5
+      80: iload_1
+      81: ifeq          93
+      84: bipush        -2
+      86: ineg
+      87: iconst_1
+      88: dup
+      89: pop2
+      90: goto          97
+      93: iconst_1
+      94: dup
+      95: dup
+      96: pop2
+      97: imul
+      98: invokestatic  #20                 // Method anyValidIdentifierName:(I)I
+     101: iadd
+     102: istore_0
+     103: iload_1
+     104: ifne          115
+     107: iconst_m1
+     108: ineg
+     109: dup
+     110: dup
+     111: pop2
+     112: goto          119
+     115: iconst_0
+     116: iconst_1
+     117: dup
+     118: pop2
+     119: istore_1
+     120: iinc          4, -1
+     123: iload         4
+     125: goto          60
+     128: iload_0
+     129: bipush        95
+     131: bipush        42
+     133: iand
+     134: iconst_1
+     135: dup
+     136: pop2
+     137: irem
+     138: ifle          157
+     141: iconst_1
+     142: dup
+     143: pop2
+     144: iload_0
+     145: bipush        110
+     147: bipush        27
+     149: iand
+     150: dup_x1
+     151: iconst_1
+     152: dup
+     153: pop2
+     154: irem
+     155: isub
+     156: istore_3
+     157: iload_3
+     158: ireturn
+
+  public static boolean anyValidIdentifierName(java.lang.String);
+    Code:
+       0: aload_0
+       1: invokestatic  #47                 // Method anyValidIdentifierName:(Ljava/lang/String;)I
+       4: ifne          14
+       7: iconst_2
+       8: iconst_3
+       9: ixor
+      10: dup
+      11: dup
+      12: pop2
+      13: ireturn
+      14: iconst_0
+      15: iconst_1
+      16: dup
+      17: pop2
+      18: ireturn
+}

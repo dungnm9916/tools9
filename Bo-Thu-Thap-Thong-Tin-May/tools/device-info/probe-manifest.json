@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "package": "com.pchanger.audit",
+  "minSdk": 21,
+  "targetSdk": 28,
+  "sha256": "143747c72474f995878fe8e471918c640a22a7f3cd527d8678a996bda94c60e0",
+  "source": "source/AuditActivity.java",
+  "rawLocationParcelLayoutSupported": [
+    32
+  ],
+  "networkPermission": false,
+  "appSchemaVersion": 5,
+  "protectedProfileSupported": true,
+  "unreadablePrimaryFallbackSupported": true,
+  "appHardwareMeasurements": true,
+  "environmentSensorTypes": [
+    5,
+    8
+  ],
+  "javaKernelUidMeasurements": true,
+  "reportSchemaVersion": 3,
+  "sourceSha256": "e8e1fe61d53187b6857810041589061cb7c9ffe98d7adbefc938b16ae50dba76"
+}

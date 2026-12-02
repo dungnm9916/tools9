@@ -1,0 +1,1255 @@
+Classfile jar:file:///D:/%5B12%5D-Pchanger-S9-4.4/Pchanger-4.4.jar!/com/package/X.class
+  Last modified Jun 4, 2026; size 6392 bytes
+  MD5 checksum b644def0603685c5a5aa303057d15892
+  Compiled from "k"
+public class com.package.X extends java.lang.Thread
+  minor version: 0
+  major version: 55
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #2                          // com/package/X
+  super_class: #4                         // java/lang/Thread
+  interfaces: 0, fields: 3, methods: 3, attributes: 3
+Constant pool:
+    #1 = Utf8               com/package/X
+    #2 = Class              #1            // com/package/X
+    #3 = Utf8               java/lang/Thread
+    #4 = Class              #3            // java/lang/Thread
+    #5 = Utf8               k
+    #6 = Utf8               com/package/y
+    #7 = Class              #6            // com/package/y
+    #8 = Utf8               C
+    #9 = Utf8               Ljava/lang/String;
+   #10 = Utf8               m
+   #11 = Utf8               Lcom/package/j;
+   #12 = Utf8               anyValidIdentifierName
+   #13 = Utf8               Lcom/package/y;
+   #14 = Utf8               run
+   #15 = Utf8               ()V
+   #16 = Utf8               java/lang/Exception
+   #17 = Class              #16           // java/lang/Exception
+   #18 = NameAndType        #14:#15       // run:()V
+   #19 = Methodref          #4.#18        // java/lang/Thread.run:()V
+   #20 = Utf8               com/android/ddmlib/CollectingOutputReceiver
+   #21 = Class              #20           // com/android/ddmlib/CollectingOutputReceiver
+   #22 = Utf8               <init>
+   #23 = NameAndType        #22:#15       // "<init>":()V
+   #24 = Methodref          #21.#23       // com/android/ddmlib/CollectingOutputReceiver."<init>":()V
+   #25 = NameAndType        #10:#11       // m:Lcom/package/j;
+   #26 = Fieldref           #2.#25        // com/package/X.m:Lcom/package/j;
+   #27 = NameAndType        #12:#13       // anyValidIdentifierName:Lcom/package/y;
+   #28 = Fieldref           #2.#27        // com/package/X.anyValidIdentifierName:Lcom/package/y;
+   #29 = Utf8               \u0003MǡFs]:K5L:\u0001<\u0004xsF
+   #30 = String             #29           // \u0003MǡFs]:K5L:\u0001<\u0004xsF
+   #31 = Utf8               com/package/b
+   #32 = Class              #31           // com/package/b
+   #33 = Utf8               (Ljava/lang/Object;)Ljava/lang/String;
+   #34 = NameAndType        #12:#33       // anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+   #35 = Methodref          #32.#34       // com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+   #36 = Utf8               (ZLjava/lang/String;)V
+   #37 = NameAndType        #12:#36       // anyValidIdentifierName:(ZLjava/lang/String;)V
+   #38 = Methodref          #7.#37        // com/package/y.anyValidIdentifierName:(ZLjava/lang/String;)V
+   #39 = Utf8               h
+   #40 = Utf8               Lcom/package/D;
+   #41 = NameAndType        #39:#40       // h:Lcom/package/D;
+   #42 = Fieldref           #7.#41        // com/package/y.h:Lcom/package/D;
+   #43 = Utf8               (Lcom/package/D;Lcom/android/ddmlib/CollectingOutputReceiver;)V
+   #44 = NameAndType        #12:#43       // anyValidIdentifierName:(Lcom/package/D;Lcom/android/ddmlib/CollectingOutputReceiver;)V
+   #45 = Methodref          #7.#44        // com/package/y.anyValidIdentifierName:(Lcom/package/D;Lcom/android/ddmlib/CollectingOutputReceiver;)V
+   #46 = Utf8               B\\l]h\u0018G_a\u001e>byEqDpT-
+   #47 = String             #46           // B\\l]h\u0018G_a\u001e>byEqDpT-
+   #48 = Utf8               com/package/la
+   #49 = Class              #48           // com/package/la
+   #50 = Methodref          #49.#34       // com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+   #51 = Utf8               com/package/D
+   #52 = Class              #51           // com/package/D
+   #53 = Utf8               ()Lcom/android/ddmlib/IDevice;
+   #54 = NameAndType        #12:#53       // anyValidIdentifierName:()Lcom/android/ddmlib/IDevice;
+   #55 = Methodref          #52.#54       // com/package/D.anyValidIdentifierName:()Lcom/android/ddmlib/IDevice;
+   #56 = Utf8               D
+   #57 = Utf8               ()Ljava/lang/String;
+   #58 = NameAndType        #56:#57       // D:()Ljava/lang/String;
+   #59 = Methodref          #52.#58       // com/package/D.D:()Ljava/lang/String;
+   #60 = Utf8               com/package/Ha
+   #61 = Class              #60           // com/package/Ha
+   #62 = Utf8               (Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Lcom/android/ddmlib/IDevice;
+   #63 = NameAndType        #12:#62       // anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Lcom/android/ddmlib/IDevice;
+   #64 = Methodref          #61.#63       // com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Lcom/android/ddmlib/IDevice;
+   #65 = Utf8               r#J#Du#PZ\'
+   #66 = String             #65           // r#J#Du#PZ\'
+   #67 = Utf8               b
+   #68 = NameAndType        #67:#9        // b:Ljava/lang/String;
+   #69 = Fieldref           #61.#68       // com/package/Ha.b:Ljava/lang/String;
+   #70 = Utf8               (Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+   #71 = NameAndType        #12:#70       // anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+   #72 = Methodref          #61.#71       // com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+   #73 = Utf8               g
+   #74 = NameAndType        #73:#9        // g:Ljava/lang/String;
+   #75 = Fieldref           #61.#74       // com/package/Ha.g:Ljava/lang/String;
+   #76 = Utf8               rm -rf \u0001 && mkdir -p \u0001
+   #77 = String             #76           // rm -rf \u0001 && mkdir -p \u0001
+   #78 = Utf8               java/lang/invoke/StringConcatFactory
+   #79 = Class              #78           // java/lang/invoke/StringConcatFactory
+   #80 = Utf8               makeConcatWithConstants
+   #81 = Utf8               (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+   #82 = NameAndType        #80:#81       // makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+   #83 = Methodref          #79.#82       // java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+   #84 = MethodHandle       6:#83         // REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+   #85 = Utf8               (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+   #86 = NameAndType        #80:#85       // makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+   #87 = InvokeDynamic      #0:#86        // #0:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+   #88 = Utf8               com/example/fxproject/CryptoUtils
+   #89 = Class              #88           // com/example/fxproject/CryptoUtils
+   #90 = Utf8               dk
+   #91 = NameAndType        #90:#57       // dk:()Ljava/lang/String;
+   #92 = Methodref          #89.#91       // com/example/fxproject/CryptoUtils.dk:()Ljava/lang/String;
+   #93 = Utf8               com/package/j
+   #94 = Class              #93           // com/package/j
+   #95 = Utf8               P
+   #96 = NameAndType        #95:#9        // P:Ljava/lang/String;
+   #97 = Fieldref           #94.#96       // com/package/j.P:Ljava/lang/String;
+   #98 = Utf8               com/package/ia
+   #99 = Class              #98           // com/package/ia
+  #100 = Utf8               M
+  #101 = NameAndType        #100:#9       // M:Ljava/lang/String;
+  #102 = Fieldref           #99.#101      // com/package/ia.M:Ljava/lang/String;
+  #103 = NameAndType        #12:#85       // anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+  #104 = Methodref          #7.#103       // com/package/y.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+  #105 = Utf8               B
+  #106 = NameAndType        #105:#9       // B:Ljava/lang/String;
+  #107 = Fieldref           #94.#106      // com/package/j.B:Ljava/lang/String;
+  #108 = NameAndType        #39:#9        // h:Ljava/lang/String;
+  #109 = Fieldref           #99.#108      // com/package/ia.h:Ljava/lang/String;
+  #110 = Utf8               z
+  #111 = NameAndType        #110:#9       // z:Ljava/lang/String;
+  #112 = Fieldref           #94.#111      // com/package/j.z:Ljava/lang/String;
+  #113 = Utf8               H
+  #114 = NameAndType        #113:#9       // H:Ljava/lang/String;
+  #115 = Fieldref           #99.#114      // com/package/ia.H:Ljava/lang/String;
+  #116 = Utf8               O
+  #117 = NameAndType        #116:#9       // O:Ljava/lang/String;
+  #118 = Fieldref           #94.#117      // com/package/j.O:Ljava/lang/String;
+  #119 = Utf8               j
+  #120 = NameAndType        #119:#9       // j:Ljava/lang/String;
+  #121 = Fieldref           #99.#120      // com/package/ia.j:Ljava/lang/String;
+  #122 = Utf8               d}k]fQE\u001e4KUNq^~^b
+  #123 = String             #122          // d}k]fQE\u001e4KUNq^~^b
+  #124 = Utf8               (Ljava/lang/String;)Z
+  #125 = NameAndType        #12:#124      // anyValidIdentifierName:(Ljava/lang/String;)Z
+  #126 = Methodref          #61.#125      // com/package/Ha.anyValidIdentifierName:(Ljava/lang/String;)Z
+  #127 = Utf8               e
+  #128 = NameAndType        #127:#9       // e:Ljava/lang/String;
+  #129 = Fieldref           #94.#128      // com/package/j.e:Ljava/lang/String;
+  #130 = Utf8               d
+  #131 = NameAndType        #130:#9       // d:Ljava/lang/String;
+  #132 = Fieldref           #99.#131      // com/package/ia.d:Ljava/lang/String;
+  #133 = Utf8               q
+  #134 = NameAndType        #133:#9       // q:Ljava/lang/String;
+  #135 = Fieldref           #94.#134      // com/package/j.q:Ljava/lang/String;
+  #136 = Utf8               J
+  #137 = NameAndType        #136:#9       // J:Ljava/lang/String;
+  #138 = Fieldref           #99.#137      // com/package/ia.J:Ljava/lang/String;
+  #139 = Utf8               R
+  #140 = NameAndType        #139:#9       // R:Ljava/lang/String;
+  #141 = Fieldref           #94.#140      // com/package/j.R:Ljava/lang/String;
+  #142 = Fieldref           #99.#74       // com/package/ia.g:Ljava/lang/String;
+  #143 = Fieldref           #94.#131      // com/package/j.d:Ljava/lang/String;
+  #144 = Utf8               A
+  #145 = NameAndType        #144:#9       // A:Ljava/lang/String;
+  #146 = Fieldref           #99.#145      // com/package/ia.A:Ljava/lang/String;
+  #147 = Utf8               w
+  #148 = NameAndType        #147:#9       // w:Ljava/lang/String;
+  #149 = Fieldref           #94.#148      // com/package/j.w:Ljava/lang/String;
+  #150 = Utf8               I
+  #151 = NameAndType        #150:#9       // I:Ljava/lang/String;
+  #152 = Fieldref           #99.#151      // com/package/ia.I:Ljava/lang/String;
+  #153 = Fieldref           #94.#120      // com/package/j.j:Ljava/lang/String;
+  #154 = Utf8               L
+  #155 = NameAndType        #154:#9       // L:Ljava/lang/String;
+  #156 = Fieldref           #99.#155      // com/package/ia.L:Ljava/lang/String;
+  #157 = Utf8               a
+  #158 = NameAndType        #157:#9       // a:Ljava/lang/String;
+  #159 = Fieldref           #94.#158      // com/package/j.a:Ljava/lang/String;
+  #160 = NameAndType        #8:#9         // C:Ljava/lang/String;
+  #161 = Fieldref           #99.#160      // com/package/ia.C:Ljava/lang/String;
+  #162 = Utf8               r
+  #163 = NameAndType        #162:#9       // r:Ljava/lang/String;
+  #164 = Fieldref           #94.#163      // com/package/j.r:Ljava/lang/String;
+  #165 = Utf8               E
+  #166 = NameAndType        #165:#9       // E:Ljava/lang/String;
+  #167 = Fieldref           #99.#166      // com/package/ia.E:Ljava/lang/String;
+  #168 = Fieldref           #94.#101      // com/package/j.M:Ljava/lang/String;
+  #169 = Utf8               k_v
+  #170 = NameAndType        #169:#57      // k_v:()Ljava/lang/String;
+  #171 = Methodref          #89.#170      // com/example/fxproject/CryptoUtils.k_v:()Ljava/lang/String;
+  #172 = NameAndType        #56:#85       // D:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+  #173 = Methodref          #7.#172       // com/package/y.D:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+  #174 = Fieldref           #94.#74       // com/package/j.g:Ljava/lang/String;
+  #175 = Utf8               k_u
+  #176 = NameAndType        #175:#57      // k_u:()Ljava/lang/String;
+  #177 = Methodref          #89.#176      // com/example/fxproject/CryptoUtils.k_u:()Ljava/lang/String;
+  #178 = Fieldref           #94.#151      // com/package/j.I:Ljava/lang/String;
+  #179 = Utf8               k_ur
+  #180 = NameAndType        #179:#57      // k_ur:()Ljava/lang/String;
+  #181 = Methodref          #89.#180      // com/example/fxproject/CryptoUtils.k_ur:()Ljava/lang/String;
+  #182 = Utf8               ia
+  #183 = NameAndType        #182:#9       // ia:Ljava/lang/String;
+  #184 = Fieldref           #94.#183      // com/package/j.ia:Ljava/lang/String;
+  #185 = Utf8               k_uv
+  #186 = NameAndType        #185:#57      // k_uv:()Ljava/lang/String;
+  #187 = Methodref          #89.#186      // com/example/fxproject/CryptoUtils.k_uv:()Ljava/lang/String;
+  #188 = Utf8               t
+  #189 = NameAndType        #188:#9       // t:Ljava/lang/String;
+  #190 = Fieldref           #94.#189      // com/package/j.t:Ljava/lang/String;
+  #191 = Utf8               l
+  #192 = NameAndType        #191:#9       // l:Ljava/lang/String;
+  #193 = Fieldref           #99.#192      // com/package/ia.l:Ljava/lang/String;
+  #194 = Utf8               x
+  #195 = NameAndType        #194:#9       // x:Ljava/lang/String;
+  #196 = Fieldref           #94.#195      // com/package/j.x:Ljava/lang/String;
+  #197 = Utf8               f
+  #198 = NameAndType        #197:#9       // f:Ljava/lang/String;
+  #199 = Fieldref           #99.#198      // com/package/ia.f:Ljava/lang/String;
+  #200 = Utf8               Ea
+  #201 = NameAndType        #200:#9       // Ea:Ljava/lang/String;
+  #202 = Fieldref           #94.#201      // com/package/j.Ea:Ljava/lang/String;
+  #203 = Utf8               i
+  #204 = NameAndType        #203:#9       // i:Ljava/lang/String;
+  #205 = Fieldref           #99.#204      // com/package/ia.i:Ljava/lang/String;
+  #206 = Fieldref           #94.#145      // com/package/j.A:Ljava/lang/String;
+  #207 = Fieldref           #99.#106      // com/package/ia.B:Ljava/lang/String;
+  #208 = Fieldref           #94.#204      // com/package/j.i:Ljava/lang/String;
+  #209 = Fieldref           #99.#128      // com/package/ia.e:Ljava/lang/String;
+  #210 = Utf8               Q
+  #211 = NameAndType        #210:#9       // Q:Ljava/lang/String;
+  #212 = Fieldref           #94.#211      // com/package/j.Q:Ljava/lang/String;
+  #213 = Utf8               F
+  #214 = NameAndType        #213:#9       // F:Ljava/lang/String;
+  #215 = Fieldref           #99.#214      // com/package/ia.F:Ljava/lang/String;
+  #216 = NameAndType        #56:#9        // D:Ljava/lang/String;
+  #217 = Fieldref           #99.#216      // com/package/ia.D:Ljava/lang/String;
+  #218 = Utf8               La
+  #219 = NameAndType        #218:#9       // La:Ljava/lang/String;
+  #220 = Fieldref           #94.#219      // com/package/j.La:Ljava/lang/String;
+  #221 = Utf8               K
+  #222 = NameAndType        #221:#9       // K:Ljava/lang/String;
+  #223 = Fieldref           #99.#222      // com/package/ia.K:Ljava/lang/String;
+  #224 = Utf8               S
+  #225 = NameAndType        #224:#9       // S:Ljava/lang/String;
+  #226 = Fieldref           #94.#225      // com/package/j.S:Ljava/lang/String;
+  #227 = Utf8               G
+  #228 = NameAndType        #227:#9       // G:Ljava/lang/String;
+  #229 = Fieldref           #99.#228      // com/package/ia.G:Ljava/lang/String;
+  #230 = Utf8               n
+  #231 = NameAndType        #230:#9       // n:Ljava/lang/String;
+  #232 = Fieldref           #94.#231      // com/package/j.n:Ljava/lang/String;
+  #233 = NameAndType        #12:#9        // anyValidIdentifierName:Ljava/lang/String;
+  #234 = Fieldref           #99.#233      // com/package/ia.anyValidIdentifierName:Ljava/lang/String;
+  #235 = Utf8               (Ljava/lang/String;)Ljava/lang/String;
+  #236 = NameAndType        #73:#235      // g:(Ljava/lang/String;)Ljava/lang/String;
+  #237 = Methodref          #89.#236      // com/example/fxproject/CryptoUtils.g:(Ljava/lang/String;)Ljava/lang/String;
+  #238 = Fieldref           #99.#158      // com/package/ia.a:Ljava/lang/String;
+  #239 = Utf8               echo \"\u0001\" > \u0001
+  #240 = String             #239          // echo \"\u0001\" > \u0001
+  #241 = InvokeDynamic      #1:#86        // #1:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+  #242 = NameAndType        #12:#235      // anyValidIdentifierName:(Ljava/lang/String;)Ljava/lang/String;
+  #243 = Methodref          #7.#242       // com/package/y.anyValidIdentifierName:(Ljava/lang/String;)Ljava/lang/String;
+  #244 = Utf8               \u00058QL;
+  #245 = String             #244          // \u00058QL;
+  #246 = Utf8               (Lcom/android/ddmlib/IDevice;Lcom/package/j;)Ljava/lang/String;
+  #247 = NameAndType        #12:#246      // anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/package/j;)Ljava/lang/String;
+  #248 = Methodref          #61.#247      // com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/package/j;)Ljava/lang/String;
+  #249 = Fieldref           #7.#145       // com/package/y.A:Ljava/lang/String;
+  #250 = Utf8               com/package/da
+  #251 = Class              #250          // com/package/da
+  #252 = Utf8               (Lcom/android/ddmlib/IDevice;Ljava/lang/String;)V
+  #253 = NameAndType        #12:#252      // anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Ljava/lang/String;)V
+  #254 = Methodref          #251.#253     // com/package/da.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Ljava/lang/String;)V
+  #255 = Utf8               NoName
+  #256 = String             #255          // NoName
+  #257 = Fieldref           #2.#160       // com/package/X.C:Ljava/lang/String;
+  #258 = Utf8               com/package/Ja
+  #259 = Class              #258          // com/package/Ja
+  #260 = NameAndType        #10:#9        // m:Ljava/lang/String;
+  #261 = Fieldref           #259.#260     // com/package/Ja.m:Ljava/lang/String;
+  #262 = Utf8               java/lang/String
+  #263 = Class              #262          // java/lang/String
+  #264 = Utf8               contains
+  #265 = Utf8               (Ljava/lang/CharSequence;)Z
+  #266 = NameAndType        #264:#265     // contains:(Ljava/lang/CharSequence;)Z
+  #267 = Methodref          #263.#266     // java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+  #268 = Utf8               SFrP~
+  #269 = String             #268          // SFrP~
+  #270 = Utf8               Ljava/util/List;
+  #271 = NameAndType        #116:#270     // O:Ljava/util/List;
+  #272 = Fieldref           #61.#271      // com/package/Ha.O:Ljava/util/List;
+  #273 = Utf8               (Lcom/android/ddmlib/IDevice;Ljava/util/List;Z)V
+  #274 = NameAndType        #12:#273      // anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Ljava/util/List;Z)V
+  #275 = Methodref          #61.#274      // com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Ljava/util/List;Z)V
+  #276 = Utf8               \u0014M0\u000bl<Z
+  #277 = String             #276          // \u0014M0\u000bl<Z
+  #278 = Utf8               (Lcom/android/ddmlib/IDevice;)V
+  #279 = NameAndType        #56:#278      // D:(Lcom/android/ddmlib/IDevice;)V
+  #280 = Methodref          #61.#279      // com/package/Ha.D:(Lcom/android/ddmlib/IDevice;)V
+  #281 = Utf8               yAuKe\u0011?
+  #282 = String             #281          // yAuKe\u0011?
+  #283 = Utf8               (Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;)V
+  #284 = NameAndType        #12:#283      // anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;)V
+  #285 = Methodref          #61.#284      // com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;)V
+  #286 = Fieldref           #259.#68      // com/package/Ja.b:Ljava/lang/String;
+  #287 = Utf8               \u0016\u0006{}\u001a
+  #288 = String             #287          // \u0016\u0006{}\u001a
+  #289 = NameAndType        #12:#278      // anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;)V
+  #290 = Methodref          #61.#289      // com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;)V
+  #291 = Fieldref           #259.#151     // com/package/Ja.I:Ljava/lang/String;
+  #292 = Utf8               Q&U#\u000f=J#N6Uu\u000e\u007fh\t
+  #293 = String             #292          // Q&U#\u000f=J#N6Uu\u000e\u007fh\t
+  #294 = Utf8               (Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Ljava/lang/String;
+  #295 = NameAndType        #12:#294      // anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Ljava/lang/String;
+  #296 = Methodref          #61.#295      // com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Ljava/lang/String;
+  #297 = Utf8               2B9\u0003l\u0014mUq\b7N/D~N>R6E\u007fx\n
+  #298 = String             #297          // 2B9\u0003l\u0014mUq\b7N/D~N>R6E\u007fx\n
+  #299 = Utf8               com/package/Ia
+  #300 = Class              #299          // com/package/Ia
+  #301 = NameAndType        #12:#57       // anyValidIdentifierName:()Ljava/lang/String;
+  #302 = Methodref          #300.#301     // com/package/Ia.anyValidIdentifierName:()Ljava/lang/String;
+  #303 = Utf8               =ZbH`\u001bdWp[*[c\u0013cf^OOArH\u007f
+  #304 = String             #303          // =ZbH`\u001bdWp[*[c\u0013cf^OOArH\u007f
+  #305 = Utf8               com/android/ddmlib/IDevice
+  #306 = Class              #305          // com/android/ddmlib/IDevice
+  #307 = Utf8               pushFile
+  #308 = Utf8               (Ljava/lang/String;Ljava/lang/String;)V
+  #309 = NameAndType        #307:#308     // pushFile:(Ljava/lang/String;Ljava/lang/String;)V
+  #310 = InterfaceMethodref #306.#309     // com/android/ddmlib/IDevice.pushFile:(Ljava/lang/String;Ljava/lang/String;)V
+  #311 = Long               1000l
+  #313 = Utf8               sleep
+  #314 = Utf8               (J)V
+  #315 = NameAndType        #313:#314     // sleep:(J)V
+  #316 = Methodref          #2.#315       // com/package/X.sleep:(J)V
+  #317 = Long               5000l
+  #319 = Utf8               R,\u0019jy\u0005
+  #320 = String             #319          // R,\u0019jy\u0005
+  #321 = Utf8               reboot
+  #322 = Utf8               (Ljava/lang/String;)V
+  #323 = NameAndType        #321:#322     // reboot:(Ljava/lang/String;)V
+  #324 = InterfaceMethodref #306.#323     // com/android/ddmlib/IDevice.reboot:(Ljava/lang/String;)V
+  #325 = Utf8               FRỚQ8oSẒd\nuỺ-
+  #326 = String             #325          // FRỚQ8oSẒd\nuỺ-
+  #327 = Utf8               (Ljava/lang/String;)Lcom/android/ddmlib/IDevice;
+  #328 = NameAndType        #12:#327      // anyValidIdentifierName:(Ljava/lang/String;)Lcom/android/ddmlib/IDevice;
+  #329 = Methodref          #7.#328       // com/package/y.anyValidIdentifierName:(Ljava/lang/String;)Lcom/android/ddmlib/IDevice;
+  #330 = Methodref          #52.#289      // com/package/D.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;)V
+  #331 = NameAndType        #154:#278     // L:(Lcom/android/ddmlib/IDevice;)V
+  #332 = Methodref          #61.#331      // com/package/Ha.L:(Lcom/android/ddmlib/IDevice;)V
+  #333 = Utf8               Lcom/package/Oa;
+  #334 = NameAndType        #221:#333     // K:Lcom/package/Oa;
+  #335 = Fieldref           #7.#334       // com/package/y.K:Lcom/package/Oa;
+  #336 = Utf8               com/package/Oa
+  #337 = Class              #336          // com/package/Oa
+  #338 = Utf8               Ljavafx/scene/control/CheckBox;
+  #339 = NameAndType        #224:#338     // S:Ljavafx/scene/control/CheckBox;
+  #340 = Fieldref           #337.#339     // com/package/Oa.S:Ljavafx/scene/control/CheckBox;
+  #341 = Utf8               javafx/scene/control/CheckBox
+  #342 = Class              #341          // javafx/scene/control/CheckBox
+  #343 = Utf8               isSelected
+  #344 = Utf8               ()Z
+  #345 = NameAndType        #343:#344     // isSelected:()Z
+  #346 = Methodref          #342.#345     // javafx/scene/control/CheckBox.isSelected:()Z
+  #347 = Utf8               com/package/h
+  #348 = Class              #347          // com/package/h
+  #349 = Utf8               ()Lcom/package/h;
+  #350 = NameAndType        #12:#349      // anyValidIdentifierName:()Lcom/package/h;
+  #351 = Methodref          #348.#350     // com/package/h.anyValidIdentifierName:()Lcom/package/h;
+  #352 = Utf8               (Lcom/package/D;)Ljava/lang/Process;
+  #353 = NameAndType        #12:#352      // anyValidIdentifierName:(Lcom/package/D;)Ljava/lang/Process;
+  #354 = Methodref          #348.#353     // com/package/h.anyValidIdentifierName:(Lcom/package/D;)Ljava/lang/Process;
+  #355 = Utf8               p
+  #356 = NameAndType        #355:#338     // p:Ljavafx/scene/control/CheckBox;
+  #357 = Fieldref           #337.#356     // com/package/Oa.p:Ljavafx/scene/control/CheckBox;
+  #358 = Utf8               (Ljava/lang/Object;Ljava/lang/Object;)V
+  #359 = MethodType         #358          //  (Ljava/lang/Object;Ljava/lang/Object;)V
+  #360 = Utf8               (Ljava/lang/Boolean;Ljava/lang/String;)V
+  #361 = NameAndType        #12:#360      // anyValidIdentifierName:(Ljava/lang/Boolean;Ljava/lang/String;)V
+  #362 = Methodref          #2.#361       // com/package/X.anyValidIdentifierName:(Ljava/lang/Boolean;Ljava/lang/String;)V
+  #363 = MethodHandle       7:#362        // REF_invokeSpecial com/package/X.anyValidIdentifierName:(Ljava/lang/Boolean;Ljava/lang/String;)V
+  #364 = MethodType         #360          //  (Ljava/lang/Boolean;Ljava/lang/String;)V
+  #365 = Utf8               java/lang/invoke/LambdaMetafactory
+  #366 = Class              #365          // java/lang/invoke/LambdaMetafactory
+  #367 = Utf8               metafactory
+  #368 = Utf8               (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+  #369 = NameAndType        #367:#368     // metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+  #370 = Methodref          #366.#369     // java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+  #371 = MethodHandle       6:#370        // REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+  #372 = Utf8               accept
+  #373 = Utf8               (Lcom/package/X;)Ljava/util/function/BiConsumer;
+  #374 = NameAndType        #372:#373     // accept:(Lcom/package/X;)Ljava/util/function/BiConsumer;
+  #375 = InvokeDynamic      #2:#374       // #2:accept:(Lcom/package/X;)Ljava/util/function/BiConsumer;
+  #376 = Utf8               com/package/Wa
+  #377 = Class              #376          // com/package/Wa
+  #378 = Utf8               (Lcom/package/D;Ljava/util/function/BiConsumer;)Z
+  #379 = NameAndType        #12:#378      // anyValidIdentifierName:(Lcom/package/D;Ljava/util/function/BiConsumer;)Z
+  #380 = Methodref          #377.#379     // com/package/Wa.anyValidIdentifierName:(Lcom/package/D;Ljava/util/function/BiConsumer;)Z
+  #381 = Utf8               \u0019L·Ou>ẻhF
+  #382 = String             #381          // \u0019L·Ou>ẻhF
+  #383 = Utf8               printStackTrace
+  #384 = NameAndType        #383:#15      // printStackTrace:()V
+  #385 = Methodref          #17.#384      // java/lang/Exception.printStackTrace:()V
+  #386 = Utf8               HZoQ#{m[i\u0016)\'YÞ0FỀX-
+  #387 = String             #386          // HZoQ#{m[i\u0016)\'YÞ0FỀX-
+  #388 = Utf8               Lcom/package/X;
+  #389 = Utf8               java/lang/Object
+  #390 = Class              #389          // java/lang/Object
+  #391 = Utf8               (Lcom/package/y;Lcom/package/j;Ljava/lang/String;)V
+  #392 = Methodref          #4.#23        // java/lang/Thread."<init>":()V
+  #393 = Utf8               Ljava/lang/Boolean;
+  #394 = Utf8               Code
+  #395 = Utf8               StackMapTable
+  #396 = Utf8               LineNumberTable
+  #397 = Utf8               LocalVariableTable
+  #398 = Utf8               SourceFile
+  #399 = Utf8               BootstrapMethods
+  #400 = Utf8               NestHost
+{
+  public final java.lang.String C;
+    descriptor: Ljava/lang/String;
+    flags: (0x1011) ACC_PUBLIC, ACC_FINAL, ACC_SYNTHETIC
+
+  public final com.package.j m;
+    descriptor: Lcom/package/j;
+    flags: (0x1011) ACC_PUBLIC, ACC_FINAL, ACC_SYNTHETIC
+
+  public final com.package.y anyValidIdentifierName;
+    descriptor: Lcom/package/y;
+    flags: (0x1011) ACC_PUBLIC, ACC_FINAL, ACC_SYNTHETIC
+
+  public void run();
+    descriptor: ()V
+    flags: (0x1001) ACC_PUBLIC, ACC_SYNTHETIC
+    Code:
+      stack=26, locals=3, args_size=1
+         0: aload_0
+         1: astore_2
+         2: aload_2
+         3: dup
+         4: invokespecial #19                 // Method java/lang/Thread.run:()V
+         7: new           #21                 // class com/android/ddmlib/CollectingOutputReceiver
+        10: dup
+        11: invokespecial #24                 // Method com/android/ddmlib/CollectingOutputReceiver."<init>":()V
+        14: astore_1
+        15: getfield      #26                 // Field m:Lcom/package/j;
+        18: ifnonnull     55
+        21: aload_2
+        22: dup
+        23: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+        26: iconst_3
+        27: iconst_1
+        28: ishr
+        29: dup
+        30: dup
+        31: pop2
+        32: ldc           #30                 // String \u0003MǡFs]:K5L:\u0001<\u0004xsF
+        34: invokestatic  #35                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+        37: invokevirtual #38                 // Method com/package/y.anyValidIdentifierName:(ZLjava/lang/String;)V
+        40: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+        43: aload_2
+        44: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+        47: getfield      #42                 // Field com/package/y.h:Lcom/package/D;
+        50: aload_1
+        51: invokevirtual #45                 // Method com/package/y.anyValidIdentifierName:(Lcom/package/D;Lcom/android/ddmlib/CollectingOutputReceiver;)V
+        54: return
+        55: aload_2
+        56: dup
+        57: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+        60: iconst_3
+        61: iconst_5
+        62: iand
+        63: dup
+        64: dup
+        65: pop2
+        66: ldc           #47                 // String B\\l]h\u0018G_a\u001e>byEqDpT-
+        68: invokestatic  #50                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+        71: invokevirtual #38                 // Method com/package/y.anyValidIdentifierName:(ZLjava/lang/String;)V
+        74: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+        77: getfield      #42                 // Field com/package/y.h:Lcom/package/D;
+        80: invokevirtual #55                 // Method com/package/D.anyValidIdentifierName:()Lcom/android/ddmlib/IDevice;
+        83: aload_2
+        84: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+        87: getfield      #42                 // Field com/package/y.h:Lcom/package/D;
+        90: invokevirtual #59                 // Method com/package/D.D:()Ljava/lang/String;
+        93: invokestatic  #64                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Lcom/android/ddmlib/IDevice;
+        96: astore_0
+        97: aload_0
+        98: ifnull        1310
+       101: aload_1
+       102: aload_2
+       103: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       106: iconst_m1
+       107: ineg
+       108: dup
+       109: dup
+       110: pop2
+       111: ldc           #66                 // String r#J#Du#PZ\'
+       113: invokestatic  #35                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       116: invokevirtual #38                 // Method com/package/y.anyValidIdentifierName:(ZLjava/lang/String;)V
+       119: aload_0
+       120: dup_x1
+       121: aload_1
+       122: getstatic     #69                 // Field com/package/Ha.b:Ljava/lang/String;
+       125: invokestatic  #72                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+       128: pop
+       129: getstatic     #75                 // Field com/package/Ha.g:Ljava/lang/String;
+       132: getstatic     #75                 // Field com/package/Ha.g:Ljava/lang/String;
+       135: invokedynamic #87,  0             // InvokeDynamic #0:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       140: invokestatic  #72                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+       143: pop
+       144: aload_0
+       145: aload_1
+       146: invokestatic  #92                 // Method com/example/fxproject/CryptoUtils.dk:()Ljava/lang/String;
+       149: invokestatic  #92                 // Method com/example/fxproject/CryptoUtils.dk:()Ljava/lang/String;
+       152: invokedynamic #87,  0             // InvokeDynamic #0:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       157: invokestatic  #72                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+       160: aload_0
+       161: aload_1
+       162: aload_2
+       163: dup
+       164: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       167: swap
+       168: getfield      #26                 // Field m:Lcom/package/j;
+       171: getfield      #97                 // Field com/package/j.P:Ljava/lang/String;
+       174: getstatic     #102                // Field com/package/ia.M:Ljava/lang/String;
+       177: invokevirtual #104                // Method com/package/y.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       180: invokestatic  #72                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+       183: aload_0
+       184: aload_1
+       185: aload_2
+       186: dup
+       187: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       190: swap
+       191: getfield      #26                 // Field m:Lcom/package/j;
+       194: getfield      #107                // Field com/package/j.B:Ljava/lang/String;
+       197: getstatic     #109                // Field com/package/ia.h:Ljava/lang/String;
+       200: invokevirtual #104                // Method com/package/y.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       203: invokestatic  #72                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+       206: aload_0
+       207: aload_1
+       208: aload_2
+       209: dup
+       210: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       213: swap
+       214: getfield      #26                 // Field m:Lcom/package/j;
+       217: getfield      #112                // Field com/package/j.z:Ljava/lang/String;
+       220: getstatic     #115                // Field com/package/ia.H:Ljava/lang/String;
+       223: invokevirtual #104                // Method com/package/y.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       226: invokestatic  #72                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+       229: aload_0
+       230: aload_1
+       231: aload_2
+       232: dup
+       233: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       236: swap
+       237: getfield      #26                 // Field m:Lcom/package/j;
+       240: getfield      #118                // Field com/package/j.O:Ljava/lang/String;
+       243: getstatic     #121                // Field com/package/ia.j:Ljava/lang/String;
+       246: invokevirtual #104                // Method com/package/y.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       249: invokestatic  #72                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+       252: pop
+       253: pop2
+       254: pop2
+       255: ldc           #123                // String d}k]fQE\u001e4KUNq^~^b
+       257: invokestatic  #50                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       260: invokestatic  #126                // Method com/package/Ha.anyValidIdentifierName:(Ljava/lang/String;)Z
+       263: ifne          337
+       266: aload_0
+       267: aload_1
+       268: aload_2
+       269: dup
+       270: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       273: swap
+       274: getfield      #26                 // Field m:Lcom/package/j;
+       277: getfield      #129                // Field com/package/j.e:Ljava/lang/String;
+       280: getstatic     #132                // Field com/package/ia.d:Ljava/lang/String;
+       283: invokevirtual #104                // Method com/package/y.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       286: invokestatic  #72                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+       289: aload_0
+       290: aload_1
+       291: aload_2
+       292: dup
+       293: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       296: swap
+       297: getfield      #26                 // Field m:Lcom/package/j;
+       300: getfield      #135                // Field com/package/j.q:Ljava/lang/String;
+       303: getstatic     #138                // Field com/package/ia.J:Ljava/lang/String;
+       306: invokevirtual #104                // Method com/package/y.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       309: invokestatic  #72                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+       312: aload_0
+       313: aload_1
+       314: aload_2
+       315: dup
+       316: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       319: swap
+       320: getfield      #26                 // Field m:Lcom/package/j;
+       323: getfield      #141                // Field com/package/j.R:Ljava/lang/String;
+       326: getstatic     #142                // Field com/package/ia.g:Ljava/lang/String;
+       329: invokevirtual #104                // Method com/package/y.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       332: invokestatic  #72                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+       335: pop
+       336: pop2
+       337: aload_0
+       338: aload_2
+       339: aload_0
+       340: aload_1
+       341: dup_x2
+       342: aload_2
+       343: dup
+       344: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       347: swap
+       348: getfield      #26                 // Field m:Lcom/package/j;
+       351: getfield      #143                // Field com/package/j.d:Ljava/lang/String;
+       354: getstatic     #146                // Field com/package/ia.A:Ljava/lang/String;
+       357: invokevirtual #104                // Method com/package/y.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       360: invokestatic  #72                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+       363: aload_0
+       364: aload_1
+       365: aload_2
+       366: dup
+       367: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       370: swap
+       371: getfield      #26                 // Field m:Lcom/package/j;
+       374: getfield      #149                // Field com/package/j.w:Ljava/lang/String;
+       377: getstatic     #152                // Field com/package/ia.I:Ljava/lang/String;
+       380: invokevirtual #104                // Method com/package/y.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       383: invokestatic  #72                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+       386: aload_0
+       387: aload_1
+       388: aload_2
+       389: dup
+       390: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       393: swap
+       394: getfield      #26                 // Field m:Lcom/package/j;
+       397: getfield      #153                // Field com/package/j.j:Ljava/lang/String;
+       400: getstatic     #156                // Field com/package/ia.L:Ljava/lang/String;
+       403: invokevirtual #104                // Method com/package/y.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       406: invokestatic  #72                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+       409: aload_0
+       410: aload_1
+       411: aload_2
+       412: dup
+       413: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       416: swap
+       417: getfield      #26                 // Field m:Lcom/package/j;
+       420: getfield      #159                // Field com/package/j.a:Ljava/lang/String;
+       423: getstatic     #161                // Field com/package/ia.C:Ljava/lang/String;
+       426: invokevirtual #104                // Method com/package/y.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       429: invokestatic  #72                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+       432: aload_0
+       433: aload_1
+       434: aload_2
+       435: dup
+       436: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       439: swap
+       440: getfield      #26                 // Field m:Lcom/package/j;
+       443: getfield      #164                // Field com/package/j.r:Ljava/lang/String;
+       446: getstatic     #167                // Field com/package/ia.E:Ljava/lang/String;
+       449: invokevirtual #104                // Method com/package/y.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       452: invokestatic  #72                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+       455: aload_0
+       456: aload_1
+       457: aload_2
+       458: dup
+       459: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       462: swap
+       463: getfield      #26                 // Field m:Lcom/package/j;
+       466: getfield      #168                // Field com/package/j.M:Ljava/lang/String;
+       469: invokestatic  #171                // Method com/example/fxproject/CryptoUtils.k_v:()Ljava/lang/String;
+       472: invokevirtual #173                // Method com/package/y.D:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       475: invokestatic  #72                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+       478: aload_0
+       479: aload_1
+       480: aload_2
+       481: dup
+       482: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       485: swap
+       486: getfield      #26                 // Field m:Lcom/package/j;
+       489: getfield      #174                // Field com/package/j.g:Ljava/lang/String;
+       492: invokestatic  #177                // Method com/example/fxproject/CryptoUtils.k_u:()Ljava/lang/String;
+       495: invokevirtual #173                // Method com/package/y.D:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       498: invokestatic  #72                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+       501: aload_0
+       502: aload_1
+       503: aload_2
+       504: dup
+       505: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       508: swap
+       509: getfield      #26                 // Field m:Lcom/package/j;
+       512: getfield      #178                // Field com/package/j.I:Ljava/lang/String;
+       515: invokestatic  #181                // Method com/example/fxproject/CryptoUtils.k_ur:()Ljava/lang/String;
+       518: invokevirtual #173                // Method com/package/y.D:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       521: invokestatic  #72                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+       524: aload_0
+       525: aload_1
+       526: aload_2
+       527: dup
+       528: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       531: swap
+       532: getfield      #26                 // Field m:Lcom/package/j;
+       535: getfield      #184                // Field com/package/j.ia:Ljava/lang/String;
+       538: invokestatic  #187                // Method com/example/fxproject/CryptoUtils.k_uv:()Ljava/lang/String;
+       541: invokevirtual #173                // Method com/package/y.D:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       544: invokestatic  #72                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+       547: aload_0
+       548: aload_1
+       549: aload_2
+       550: dup
+       551: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       554: swap
+       555: getfield      #26                 // Field m:Lcom/package/j;
+       558: getfield      #190                // Field com/package/j.t:Ljava/lang/String;
+       561: getstatic     #193                // Field com/package/ia.l:Ljava/lang/String;
+       564: invokevirtual #104                // Method com/package/y.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       567: invokestatic  #72                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+       570: aload_0
+       571: aload_1
+       572: aload_2
+       573: dup
+       574: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       577: swap
+       578: getfield      #26                 // Field m:Lcom/package/j;
+       581: getfield      #196                // Field com/package/j.x:Ljava/lang/String;
+       584: getstatic     #199                // Field com/package/ia.f:Ljava/lang/String;
+       587: invokevirtual #104                // Method com/package/y.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       590: invokestatic  #72                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+       593: aload_0
+       594: aload_1
+       595: aload_2
+       596: dup
+       597: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       600: swap
+       601: getfield      #26                 // Field m:Lcom/package/j;
+       604: getfield      #202                // Field com/package/j.Ea:Ljava/lang/String;
+       607: getstatic     #205                // Field com/package/ia.i:Ljava/lang/String;
+       610: invokevirtual #104                // Method com/package/y.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       613: invokestatic  #72                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+       616: aload_0
+       617: aload_1
+       618: aload_2
+       619: dup
+       620: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       623: swap
+       624: getfield      #26                 // Field m:Lcom/package/j;
+       627: getfield      #206                // Field com/package/j.A:Ljava/lang/String;
+       630: getstatic     #207                // Field com/package/ia.B:Ljava/lang/String;
+       633: invokevirtual #104                // Method com/package/y.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       636: invokestatic  #72                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+       639: aload_0
+       640: aload_1
+       641: aload_2
+       642: dup
+       643: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       646: swap
+       647: getfield      #26                 // Field m:Lcom/package/j;
+       650: getfield      #208                // Field com/package/j.i:Ljava/lang/String;
+       653: getstatic     #209                // Field com/package/ia.e:Ljava/lang/String;
+       656: invokevirtual #104                // Method com/package/y.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       659: invokestatic  #72                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+       662: aload_0
+       663: aload_1
+       664: aload_2
+       665: dup
+       666: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       669: swap
+       670: getfield      #26                 // Field m:Lcom/package/j;
+       673: getfield      #212                // Field com/package/j.Q:Ljava/lang/String;
+       676: getstatic     #215                // Field com/package/ia.F:Ljava/lang/String;
+       679: invokevirtual #104                // Method com/package/y.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       682: invokestatic  #72                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+       685: aload_0
+       686: aload_1
+       687: aload_2
+       688: dup
+       689: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       692: swap
+       693: getfield      #26                 // Field m:Lcom/package/j;
+       696: getfield      #208                // Field com/package/j.i:Ljava/lang/String;
+       699: getstatic     #217                // Field com/package/ia.D:Ljava/lang/String;
+       702: invokevirtual #104                // Method com/package/y.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       705: invokestatic  #72                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+       708: aload_0
+       709: aload_1
+       710: aload_2
+       711: dup
+       712: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       715: swap
+       716: getfield      #26                 // Field m:Lcom/package/j;
+       719: getfield      #220                // Field com/package/j.La:Ljava/lang/String;
+       722: getstatic     #223                // Field com/package/ia.K:Ljava/lang/String;
+       725: invokevirtual #104                // Method com/package/y.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       728: invokestatic  #72                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+       731: aload_0
+       732: aload_1
+       733: aload_2
+       734: dup
+       735: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       738: swap
+       739: getfield      #26                 // Field m:Lcom/package/j;
+       742: getfield      #226                // Field com/package/j.S:Ljava/lang/String;
+       745: getstatic     #229                // Field com/package/ia.G:Ljava/lang/String;
+       748: invokevirtual #104                // Method com/package/y.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       751: invokestatic  #72                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+       754: aload_0
+       755: aload_1
+       756: aload_2
+       757: dup
+       758: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       761: swap
+       762: getfield      #26                 // Field m:Lcom/package/j;
+       765: getfield      #232                // Field com/package/j.n:Ljava/lang/String;
+       768: getstatic     #234                // Field com/package/ia.anyValidIdentifierName:Ljava/lang/String;
+       771: invokevirtual #104                // Method com/package/y.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       774: invokestatic  #72                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+       777: pop
+       778: pop2
+       779: pop2
+       780: pop2
+       781: pop2
+       782: pop2
+       783: pop2
+       784: pop2
+       785: pop2
+       786: pop2
+       787: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       790: getfield      #42                 // Field com/package/y.h:Lcom/package/D;
+       793: invokevirtual #59                 // Method com/package/D.D:()Ljava/lang/String;
+       796: invokestatic  #237                // Method com/example/fxproject/CryptoUtils.g:(Ljava/lang/String;)Ljava/lang/String;
+       799: getstatic     #238                // Field com/package/ia.a:Ljava/lang/String;
+       802: invokedynamic #241,  0            // InvokeDynamic #1:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       807: invokestatic  #243                // Method com/package/y.anyValidIdentifierName:(Ljava/lang/String;)Ljava/lang/String;
+       810: invokestatic  #72                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+       813: aload_0
+       814: aload_2
+       815: dup
+       816: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       819: iconst_3
+       820: iconst_5
+       821: iand
+       822: dup
+       823: dup
+       824: pop2
+       825: ldc           #245                // String \u00058QL;
+       827: invokestatic  #35                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       830: invokevirtual #38                 // Method com/package/y.anyValidIdentifierName:(ZLjava/lang/String;)V
+       833: getfield      #26                 // Field m:Lcom/package/j;
+       836: invokestatic  #248                // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/package/j;)Ljava/lang/String;
+       839: aload_0
+       840: aload_2
+       841: dup_x1
+       842: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       845: getfield      #249                // Field com/package/y.A:Ljava/lang/String;
+       848: invokestatic  #254                // Method com/package/da.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Ljava/lang/String;)V
+       851: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       854: ldc_w         #256                // String NoName
+       857: putfield      #249                // Field com/package/y.A:Ljava/lang/String;
+       860: pop2
+       861: aload_2
+       862: getfield      #257                // Field C:Ljava/lang/String;
+       865: getstatic     #261                // Field com/package/Ja.m:Ljava/lang/String;
+       868: invokevirtual #267                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+       871: aload_2
+       872: swap
+       873: ifeq          956
+       876: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       879: iconst_2
+       880: iconst_3
+       881: ixor
+       882: dup
+       883: dup
+       884: pop2
+       885: ldc_w         #269                // String SFrP~
+       888: invokestatic  #50                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       891: invokevirtual #38                 // Method com/package/y.anyValidIdentifierName:(ZLjava/lang/String;)V
+       894: aload_1
+       895: aload_2
+       896: aload_0
+       897: dup_x2
+       898: aload_2
+       899: aload_0
+       900: getstatic     #272                // Field com/package/Ha.O:Ljava/util/List;
+       903: iconst_2
+       904: iconst_5
+       905: iand
+       906: iconst_1
+       907: dup
+       908: pop2
+       909: invokestatic  #275                // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Ljava/util/List;Z)V
+       912: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       915: iconst_m1
+       916: ineg
+       917: dup
+       918: dup
+       919: pop2
+       920: ldc_w         #277                // String \u0014M0\u000bl<Z
+       923: invokestatic  #35                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       926: invokevirtual #38                 // Method com/package/y.anyValidIdentifierName:(ZLjava/lang/String;)V
+       929: invokestatic  #280                // Method com/package/Ha.D:(Lcom/android/ddmlib/IDevice;)V
+       932: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       935: iconst_2
+       936: iconst_3
+       937: ixor
+       938: dup
+       939: dup
+       940: pop2
+       941: ldc_w         #282                // String yAuKe\u0011?
+       944: invokestatic  #50                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       947: invokevirtual #38                 // Method com/package/y.anyValidIdentifierName:(ZLjava/lang/String;)V
+       950: invokestatic  #285                // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;)V
+       953: goto          1090
+       956: getfield      #257                // Field C:Ljava/lang/String;
+       959: getstatic     #286                // Field com/package/Ja.b:Ljava/lang/String;
+       962: invokevirtual #267                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+       965: aload_2
+       966: swap
+       967: ifeq          1018
+       970: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       973: iconst_m1
+       974: ineg
+       975: dup
+       976: dup
+       977: pop2
+       978: ldc_w         #288                // String \u0016\u0006{}\u001a
+       981: invokestatic  #35                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       984: invokevirtual #38                 // Method com/package/y.anyValidIdentifierName:(ZLjava/lang/String;)V
+       987: aload_1
+       988: aload_2
+       989: aload_0
+       990: dup_x2
+       991: invokestatic  #290                // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;)V
+       994: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+       997: iconst_3
+       998: iconst_1
+       999: ishr
+      1000: dup
+      1001: dup
+      1002: pop2
+      1003: ldc_w         #282                // String yAuKe\u0011?
+      1006: invokestatic  #50                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      1009: invokevirtual #38                 // Method com/package/y.anyValidIdentifierName:(ZLjava/lang/String;)V
+      1012: invokestatic  #285                // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;)V
+      1015: goto          1090
+      1018: getfield      #257                // Field C:Ljava/lang/String;
+      1021: getstatic     #291                // Field com/package/Ja.I:Ljava/lang/String;
+      1024: invokevirtual #267                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      1027: ifeq          1090
+      1030: aload_0
+      1031: ldc_w         #293                // String Q&U#\u000f=J#N6Uu\u000e\u007fh\t
+      1034: invokestatic  #35                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      1037: invokestatic  #296                // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Ljava/lang/String;
+      1040: aload_0
+      1041: dup
+      1042: aload_2
+      1043: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+      1046: iconst_5
+      1047: iconst_2
+      1048: ishr
+      1049: dup
+      1050: dup
+      1051: pop2
+      1052: ldc_w         #282                // String yAuKe\u0011?
+      1055: invokestatic  #50                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      1058: invokevirtual #38                 // Method com/package/y.anyValidIdentifierName:(ZLjava/lang/String;)V
+      1061: aload_1
+      1062: invokestatic  #285                // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;)V
+      1065: ldc_w         #298                // String 2B9\u0003l\u0014mUq\b7N/D~N>R6E\u007fx\n
+      1068: invokestatic  #35                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      1071: invokestatic  #296                // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Ljava/lang/String;
+      1074: aload_0
+      1075: invokestatic  #302                // Method com/package/Ia.anyValidIdentifierName:()Ljava/lang/String;
+      1078: ldc_w         #304                // String =ZbH`\u001bdWp[*[c\u0013cf^OOArH\u007f
+      1081: invokestatic  #50                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      1084: invokeinterface #310,  3          // InterfaceMethod com/android/ddmlib/IDevice.pushFile:(Ljava/lang/String;Ljava/lang/String;)V
+      1089: pop2
+      1090: ldc2_w        #311                // long 1000l
+      1093: invokestatic  #316                // Method sleep:(J)V
+      1096: ldc2_w        #317                // long 5000l
+      1099: aload_0
+      1100: ldc_w         #320                // String R,\u0019jy\u0005
+      1103: invokestatic  #35                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      1106: invokeinterface #324,  2          // InterfaceMethod com/android/ddmlib/IDevice.reboot:(Ljava/lang/String;)V
+      1111: invokestatic  #316                // Method sleep:(J)V
+      1114: aload_2
+      1115: dup
+      1116: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+      1119: iconst_3
+      1120: iconst_3
+      1121: ixor
+      1122: iconst_1
+      1123: dup
+      1124: pop2
+      1125: ldc_w         #326                // String FRỚQ8oSẒd\nuỺ-
+      1128: invokestatic  #50                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      1131: invokevirtual #38                 // Method com/package/y.anyValidIdentifierName:(ZLjava/lang/String;)V
+      1134: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+      1137: getfield      #42                 // Field com/package/y.h:Lcom/package/D;
+      1140: aload_2
+      1141: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+      1144: aload_2
+      1145: dup_x2
+      1146: getfield      #26                 // Field m:Lcom/package/j;
+      1149: getfield      #97                 // Field com/package/j.P:Ljava/lang/String;
+      1152: invokevirtual #329                // Method com/package/y.anyValidIdentifierName:(Ljava/lang/String;)Lcom/android/ddmlib/IDevice;
+      1155: invokevirtual #330                // Method com/package/D.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;)V
+      1158: getfield      #257                // Field C:Ljava/lang/String;
+      1161: getstatic     #286                // Field com/package/Ja.b:Ljava/lang/String;
+      1164: invokevirtual #267                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      1167: ifeq          1183
+      1170: aload_2
+      1171: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+      1174: getfield      #42                 // Field com/package/y.h:Lcom/package/D;
+      1177: invokevirtual #55                 // Method com/package/D.anyValidIdentifierName:()Lcom/android/ddmlib/IDevice;
+      1180: invokestatic  #332                // Method com/package/Ha.L:(Lcom/android/ddmlib/IDevice;)V
+      1183: getstatic     #335                // Field com/package/y.K:Lcom/package/Oa;
+      1186: getfield      #340                // Field com/package/Oa.S:Ljavafx/scene/control/CheckBox;
+      1189: invokevirtual #346                // Method javafx/scene/control/CheckBox.isSelected:()Z
+      1192: ifeq          1209
+      1195: invokestatic  #351                // Method com/package/h.anyValidIdentifierName:()Lcom/package/h;
+      1198: aload_2
+      1199: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+      1202: getfield      #42                 // Field com/package/y.h:Lcom/package/D;
+      1205: invokevirtual #354                // Method com/package/h.anyValidIdentifierName:(Lcom/package/D;)Ljava/lang/Process;
+      1208: pop
+      1209: getstatic     #335                // Field com/package/y.K:Lcom/package/Oa;
+      1212: getfield      #357                // Field com/package/Oa.p:Ljavafx/scene/control/CheckBox;
+      1215: invokevirtual #346                // Method javafx/scene/control/CheckBox.isSelected:()Z
+      1218: ifeq          1264
+      1221: aload_2
+      1222: getfield      #257                // Field C:Ljava/lang/String;
+      1225: getstatic     #286                // Field com/package/Ja.b:Ljava/lang/String;
+      1228: invokevirtual #267                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      1231: ifne          1264
+      1234: aload_2
+      1235: getfield      #257                // Field C:Ljava/lang/String;
+      1238: getstatic     #261                // Field com/package/Ja.m:Ljava/lang/String;
+      1241: invokevirtual #267                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      1244: ifne          1264
+      1247: aload_2
+      1248: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+      1251: getfield      #42                 // Field com/package/y.h:Lcom/package/D;
+      1254: aload_2
+      1255: invokedynamic #375,  0            // InvokeDynamic #2:accept:(Lcom/package/X;)Ljava/util/function/BiConsumer;
+      1260: invokestatic  #380                // Method com/package/Wa.anyValidIdentifierName:(Lcom/package/D;Ljava/util/function/BiConsumer;)Z
+      1263: pop
+      1264: aload_2
+      1265: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+      1268: iconst_3
+      1269: iconst_3
+      1270: ixor
+      1271: iconst_1
+      1272: dup
+      1273: pop2
+      1274: ldc_w         #382                // String \u0019L·Ou>ẻhF
+      1277: invokestatic  #35                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      1280: invokevirtual #38                 // Method com/package/y.anyValidIdentifierName:(ZLjava/lang/String;)V
+      1283: goto          1310
+      1286: astore_0
+      1287: aload_2
+      1288: aload_0
+      1289: invokevirtual #385                // Method java/lang/Exception.printStackTrace:()V
+      1292: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+      1295: iconst_3
+      1296: iconst_5
+      1297: iand
+      1298: dup
+      1299: dup
+      1300: pop2
+      1301: ldc_w         #387                // String HZoQ#{m[i\u0016)\'YÞ0FỀX-
+      1304: invokestatic  #50                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      1307: invokevirtual #38                 // Method com/package/y.anyValidIdentifierName:(ZLjava/lang/String;)V
+      1310: aload_2
+      1311: dup
+      1312: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+      1315: swap
+      1316: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+      1319: getfield      #42                 // Field com/package/y.h:Lcom/package/D;
+      1322: aload_1
+      1323: invokevirtual #45                 // Method com/package/y.anyValidIdentifierName:(Lcom/package/D;Lcom/android/ddmlib/CollectingOutputReceiver;)V
+      1326: return
+      Exception table:
+         from    to  target type
+            97  1283  1286   Class java/lang/Exception
+      StackMapTable: number_of_entries = 10
+        frame_type = 253 /* append */
+          offset_delta = 55
+          locals = [ class com/android/ddmlib/CollectingOutputReceiver, class com/package/X ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 281
+          locals = [ class com/android/ddmlib/IDevice, class com/android/ddmlib/CollectingOutputReceiver, class com/package/X ]
+          stack = []
+        frame_type = 247 /* same_locals_1_stack_item_frame_extended */
+          offset_delta = 618
+          stack = [ class com/package/X ]
+        frame_type = 125 /* same_locals_1_stack_item */
+          stack = [ class com/package/X ]
+        frame_type = 251 /* same_frame_extended */
+          offset_delta = 71
+        frame_type = 251 /* same_frame_extended */
+          offset_delta = 92
+        frame_type = 25 /* same */
+        frame_type = 54 /* same */
+        frame_type = 85 /* same_locals_1_stack_item */
+          stack = [ class java/lang/Exception ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 23
+          locals = [ class java/lang/Object, class com/android/ddmlib/CollectingOutputReceiver, class com/package/X ]
+          stack = []
+      LineNumberTable:
+        line 93: 2
+        line 29: 7
+        line 48: 15
+        line 76: 21
+        line 51: 54
+        line 156: 55
+        line 99: 74
+        line 74: 97
+        line 25: 102
+        line 197: 119
+        line 260: 129
+        line 321: 144
+        line 330: 160
+        line 314: 183
+        line 300: 206
+        line 303: 229
+        line 455: 255
+        line 338: 266
+        line 304: 289
+        line 425: 312
+        line 254: 337
+        line 229: 363
+        line 256: 386
+        line 450: 409
+        line 322: 432
+        line 388: 455
+        line 492: 478
+        line 488: 501
+        line 411: 524
+        line 417: 547
+        line 377: 570
+        line 320: 593
+        line 366: 616
+        line 329: 639
+        line 412: 662
+        line 380: 685
+        line 283: 708
+        line 420: 731
+        line 334: 754
+        line 430: 780
+        line 440: 787
+        line 365: 833
+        line 469: 839
+        line 407: 861
+        line 315: 876
+        line 265: 894
+        line 267: 912
+        line 438: 929
+        line 400: 932
+        line 332: 950
+        line 454: 956
+        line 472: 970
+        line 288: 987
+        line 301: 994
+        line 266: 1012
+        line 393: 1018
+        line 362: 1030
+        line 262: 1042
+        line 421: 1061
+        line 408: 1065
+        line 379: 1074
+        line 345: 1090
+        line 386: 1099
+        line 236: 1111
+        line 434: 1114
+        line 227: 1134
+        line 296: 1158
+        line 403: 1170
+        line 305: 1183
+        line 318: 1195
+        line 487: 1209
+        line 255: 1247
+        line 405: 1264
+        line 387: 1283
+        line 290: 1286
+        line 436: 1288
+        line 433: 1292
+        line 357: 1310
+        line 446: 1326
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            2    1325     0     a   Lcom/package/X;
+
+  public com.package.X(com.package.y, com.package.j, java.lang.String);
+    descriptor: (Lcom/package/y;Lcom/package/j;Ljava/lang/String;)V
+    flags: (0x1001) ACC_PUBLIC, ACC_SYNTHETIC
+    Code:
+      stack=7, locals=4, args_size=4
+         0: aload_0
+         1: aload_3
+         2: astore_0
+         3: astore_3
+         4: aload_0
+         5: aload_3
+         6: dup_x1
+         7: dup_x2
+         8: aload_2
+         9: aload_3
+        10: aload_1
+        11: putfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+        14: putfield      #26                 // Field m:Lcom/package/j;
+        17: putfield      #257                // Field C:Ljava/lang/String;
+        20: invokespecial #392                // Method java/lang/Thread."<init>":()V
+        23: return
+      LineNumberTable:
+        line 53: 4
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            4      20     0     a   Lcom/package/X;
+            4      20     1     a   Lcom/package/y;
+
+  public void anyValidIdentifierName(java.lang.Boolean, java.lang.String);
+    descriptor: (Ljava/lang/Boolean;Ljava/lang/String;)V
+    flags: (0x1001) ACC_PUBLIC, ACC_SYNTHETIC
+    Code:
+      stack=4, locals=3, args_size=3
+         0: aload_0
+         1: aload_2
+         2: astore_0
+         3: astore_2
+         4: aload_2
+         5: getfield      #28                 // Field anyValidIdentifierName:Lcom/package/y;
+         8: iconst_2
+         9: iconst_5
+        10: iand
+        11: iconst_1
+        12: dup
+        13: pop2
+        14: aload_0
+        15: invokevirtual #38                 // Method com/package/y.anyValidIdentifierName:(ZLjava/lang/String;)V
+        18: return
+      LineNumberTable:
+        line 464: 4
+        line 308: 18
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            4      15     0     a   Lcom/package/X;
+            4      15     1     a   Ljava/lang/Boolean;
+            4      15     2     a   Ljava/lang/String;
+}
+SourceFile: "k"
+BootstrapMethods:
+  0: #84 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #77 rm -rf \u0001 && mkdir -p \u0001
+  1: #84 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #240 echo \"\u0001\" > \u0001
+  2: #371 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #359 (Ljava/lang/Object;Ljava/lang/Object;)V
+      #363 REF_invokeSpecial com/package/X.anyValidIdentifierName:(Ljava/lang/Boolean;Ljava/lang/String;)V
+      #364 (Ljava/lang/Boolean;Ljava/lang/String;)V
+NestHost: class com/package/y

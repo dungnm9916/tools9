@@ -1,0 +1,505 @@
+Compiled from "ba"
+public class com.package.Da {
+  public static final int A = 1;
+
+  public static final int C = 0;
+
+  public static final int m = 500;
+
+  public static final int anyValidIdentifierName = 3500;
+
+  public static void anyValidIdentifierName(javafx.stage.Stage, javafx.event.ActionEvent);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: aload_1
+       5: invokevirtual #21                 // Method javafx/stage/Stage.close:()V
+       8: return
+
+  public static void anyValidIdentifierName(int, int, javafx.stage.Stage);
+    Code:
+       0: iload_0
+       1: istore_3
+       2: iload_3
+       3: i2l
+       4: invokestatic  #33                 // Method java/lang/Thread.sleep:(J)V
+       7: goto          15
+      10: astore_0
+      11: aload_0
+      12: invokevirtual #36                 // Method java/lang/InterruptedException.printStackTrace:()V
+      15: new           #38                 // class javafx/animation/Timeline
+      18: dup
+      19: invokespecial #41                 // Method javafx/animation/Timeline."<init>":()V
+      22: astore_0
+      23: new           #43                 // class javafx/animation/KeyFrame
+      26: dup
+      27: iload_1
+      28: i2d
+      29: invokestatic  #49                 // Method javafx/util/Duration.millis:(D)Ljavafx/util/Duration;
+      32: iconst_3
+      33: iconst_5
+      34: iand
+      35: dup
+      36: dup
+      37: pop2
+      38: anewarray     #51                 // class javafx/animation/KeyValue
+      41: iconst_1
+      42: dup
+      43: pop2
+      44: dup
+      45: iconst_3
+      46: iconst_2
+      47: ishr
+      48: iconst_1
+      49: dup
+      50: pop2
+      51: new           #51                 // class javafx/animation/KeyValue
+      54: dup
+      55: aload_2
+      56: invokevirtual #55                 // Method javafx/stage/Stage.getScene:()Ljavafx/scene/Scene;
+      59: invokevirtual #61                 // Method javafx/scene/Scene.getRoot:()Ljavafx/scene/Parent;
+      62: invokevirtual #67                 // Method javafx/scene/Parent.opacityProperty:()Ljavafx/beans/property/DoubleProperty;
+      65: iconst_3
+      66: iconst_2
+      67: ishr
+      68: iconst_1
+      69: dup
+      70: pop2
+      71: invokestatic  #73                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      74: invokespecial #76                 // Method javafx/animation/KeyValue."<init>":(Ljavafx/beans/value/WritableValue;Ljava/lang/Object;)V
+      77: aastore
+      78: invokespecial #79                 // Method javafx/animation/KeyFrame."<init>":(Ljavafx/util/Duration;[Ljavafx/animation/KeyValue;)V
+      81: astore_1
+      82: aload_2
+      83: aload_0
+      84: dup_x1
+      85: invokevirtual #83                 // Method javafx/animation/Timeline.getKeyFrames:()Ljavafx/collections/ObservableList;
+      88: aload_1
+      89: invokeinterface #89,  2           // InterfaceMethod javafx/collections/ObservableList.add:(Ljava/lang/Object;)Z
+      94: pop
+      95: invokedynamic #107,  0            // InvokeDynamic #0:handle:(Ljavafx/stage/Stage;)Ljavafx/event/EventHandler;
+     100: invokevirtual #111                // Method javafx/animation/Timeline.setOnFinished:(Ljavafx/event/EventHandler;)V
+     103: aload_0
+     104: invokevirtual #114                // Method javafx/animation/Timeline.play:()V
+     107: return
+    Exception table:
+       from    to  target type
+           2     7    10   Class java/lang/InterruptedException
+
+  public com.package.Da();
+    Code:
+       0: aload_0
+       1: invokespecial #115                // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void anyValidIdentifierName(javafx.stage.Stage, java.lang.String, int);
+    Code:
+       0: aload_0
+       1: iload_2
+       2: istore_0
+       3: astore_2
+       4: aload_2
+       5: aload_1
+       6: iload_0
+       7: iconst_3
+       8: iconst_2
+       9: ishr
+      10: iconst_1
+      11: dup
+      12: pop2
+      13: invokestatic  #120                // Method anyValidIdentifierName:(Ljavafx/stage/Stage;Ljava/lang/String;II)V
+      16: return
+
+  public static void anyValidIdentifierName(int, int, javafx.stage.Stage, javafx.event.ActionEvent);
+    Code:
+       0: iload_0
+       1: aload_2
+       2: astore_0
+       3: istore_2
+       4: new           #29                 // class java/lang/Thread
+       7: dup
+       8: iload_2
+       9: iload_1
+      10: aload_0
+      11: invokedynamic #130,  0            // InvokeDynamic #1:run:(IILjavafx/stage/Stage;)Ljava/lang/Runnable;
+      16: invokespecial #133                // Method java/lang/Thread."<init>":(Ljava/lang/Runnable;)V
+      19: invokevirtual #136                // Method java/lang/Thread.start:()V
+      22: return
+
+  public static void anyValidIdentifierName(javafx.stage.Stage, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: aload_1
+       5: aload_0
+       6: sipush        32702
+       9: sipush        3565
+      12: iand
+      13: iconst_1
+      14: dup
+      15: pop2
+      16: iconst_2
+      17: iconst_5
+      18: iand
+      19: iconst_1
+      20: dup
+      21: pop2
+      22: invokestatic  #120                // Method anyValidIdentifierName:(Ljavafx/stage/Stage;Ljava/lang/String;II)V
+      25: return
+
+  public static java.lang.String anyValidIdentifierName(java.lang.Object);
+    Code:
+       0: aload_0
+       1: astore_2
+       2: new           #140                // class java/lang/StringBuffer
+       5: dup
+       6: new           #142                // class java/lang/LinkageError
+       9: dup
+      10: invokespecial #143                // Method java/lang/LinkageError."<init>":()V
+      13: invokevirtual #147                // Method java/lang/LinkageError.getStackTrace:()[Ljava/lang/StackTraceElement;
+      16: iconst_2
+      17: iconst_3
+      18: ixor
+      19: aaload
+      20: dup_x2
+      21: invokevirtual #153                // Method java/lang/StackTraceElement.getClassName:()Ljava/lang/String;
+      24: invokespecial #156                // Method java/lang/StringBuffer."<init>":(Ljava/lang/String;)V
+      27: swap
+      28: invokevirtual #159                // Method java/lang/StackTraceElement.getMethodName:()Ljava/lang/String;
+      31: invokevirtual #163                // Method java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+      34: invokevirtual #166                // Method java/lang/StringBuffer.toString:()Ljava/lang/String;
+      37: dup
+      38: invokevirtual #172                // Method java/lang/String.length:()I
+      41: iconst_3
+      42: iconst_1
+      43: ishr
+      44: isub
+      45: fconst_2
+      46: fconst_1
+      47: pop
+      48: iconst_m1
+      49: ineg
+      50: bipush        -3
+      52: ineg
+      53: ishl
+      54: bipush        -3
+      56: ineg
+      57: bipush        -5
+      59: ineg
+      60: ixor
+      61: ixor
+      62: bipush        -2
+      64: ineg
+      65: bipush        -5
+      67: ineg
+      68: ixor
+      69: bipush        -3
+      71: ineg
+      72: ishl
+      73: bipush        -5
+      75: ineg
+      76: ixor
+      77: bipush        -3
+      79: ineg
+      80: bipush        -5
+      82: ineg
+      83: ixor
+      84: bipush        -3
+      86: ineg
+      87: ishl
+      88: bipush        -3
+      90: ineg
+      91: bipush        -5
+      93: ineg
+      94: ixor
+      95: ixor
+      96: aload_2
+      97: checkcast     #168                // class java/lang/String
+     100: dup
+     101: astore_2
+     102: invokevirtual #172                // Method java/lang/String.length:()I
+     105: dup
+     106: newarray       char
+     108: iconst_1
+     109: dup
+     110: pop2
+     111: swap
+     112: iconst_m1
+     113: ineg
+     114: isub
+     115: dup_x2
+     116: istore_1
+     117: astore_3
+     118: istore        7
+     120: dup_x2
+     121: pop2
+     122: istore        4
+     124: swap
+     125: pop
+     126: swap
+     127: dup
+     128: istore_0
+     129: istore        5
+     131: swap
+     132: astore        6
+     134: goto          199
+     137: aload_3
+     138: iload         4
+     140: aload_2
+     141: iload_1
+     142: iinc          1, -1
+     145: dup_x2
+     146: invokevirtual #176                // Method java/lang/String.charAt:(I)C
+     149: aload         6
+     151: iload_0
+     152: invokevirtual #176                // Method java/lang/String.charAt:(I)C
+     155: ixor
+     156: ixor
+     157: i2c
+     158: castore
+     159: iload_1
+     160: ifge          166
+     163: goto          202
+     166: aload_3
+     167: iload         7
+     169: aload_2
+     170: iload_1
+     171: dup_x2
+     172: invokevirtual #176                // Method java/lang/String.charAt:(I)C
+     175: aload         6
+     177: iload_0
+     178: invokevirtual #176                // Method java/lang/String.charAt:(I)C
+     181: ixor
+     182: ixor
+     183: i2c
+     184: iinc          1, -1
+     187: iinc          0, -1
+     190: castore
+     191: iload_0
+     192: ifge          198
+     195: iload         5
+     197: istore_0
+     198: iload_1
+     199: ifge          137
+     202: new           #168                // class java/lang/String
+     205: dup
+     206: aload_3
+     207: invokespecial #179                // Method java/lang/String."<init>":([C)V
+     210: areturn
+
+  public static void anyValidIdentifierName(javafx.stage.Stage, java.lang.String, int, int);
+    Code:
+       0: aload_0
+       1: astore        6
+       3: sipush        30207
+       6: sipush        3060
+       9: iand
+      10: iconst_1
+      11: dup
+      12: pop2
+      13: istore        4
+      15: sipush        23031
+      18: sipush        10236
+      21: iand
+      22: iconst_1
+      23: dup
+      24: pop2
+      25: istore        5
+      27: new           #17                 // class javafx/stage/Stage
+      30: dup
+      31: invokespecial #183                // Method javafx/stage/Stage."<init>":()V
+      34: astore_0
+      35: iconst_3
+      36: iconst_4
+      37: iand
+      38: aload_0
+      39: dup_x1
+      40: dup_x2
+      41: aload         6
+      43: invokevirtual #187                // Method javafx/stage/Stage.initOwner:(Ljavafx/stage/Window;)V
+      46: iconst_1
+      47: dup
+      48: pop2
+      49: invokevirtual #191                // Method javafx/stage/Stage.setResizable:(Z)V
+      52: getstatic     #197                // Field javafx/stage/StageStyle.TRANSPARENT:Ljavafx/stage/StageStyle;
+      55: invokevirtual #201                // Method javafx/stage/Stage.initStyle:(Ljavafx/stage/StageStyle;)V
+      58: new           #203                // class javafx/scene/text/Text
+      61: dup
+      62: aload_1
+      63: invokespecial #204                // Method javafx/scene/text/Text."<init>":(Ljava/lang/String;)V
+      66: dup
+      67: astore        7
+      69: dup
+      70: ldc           #206                // DECODED "Roboto"
+      72: invokestatic  #210                // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      75: ldc2_w        #211                // double 20.0d
+      78: invokestatic  #218                // Method javafx/scene/text/Font.font:(Ljava/lang/String;D)Ljavafx/scene/text/Font;
+      81: invokevirtual #222                // Method javafx/scene/text/Text.setFont:(Ljavafx/scene/text/Font;)V
+      84: getstatic     #228                // Field javafx/scene/paint/Color.WHITE:Ljavafx/scene/paint/Color;
+      87: invokevirtual #232                // Method javafx/scene/text/Text.setFill:(Ljavafx/scene/paint/Paint;)V
+      90: new           #234                // class javafx/scene/layout/StackPane
+      93: dup
+      94: iconst_m1
+      95: ineg
+      96: dup
+      97: dup
+      98: pop2
+      99: anewarray     #236                // class javafx/scene/Node
+     102: iconst_1
+     103: dup
+     104: pop2
+     105: dup
+     106: iconst_3
+     107: iconst_2
+     108: ishr
+     109: iconst_1
+     110: dup
+     111: pop2
+     112: aload         7
+     114: aastore
+     115: invokespecial #239                // Method javafx/scene/layout/StackPane."<init>":([Ljavafx/scene/Node;)V
+     118: astore        7
+     120: dconst_1
+     121: aload         7
+     123: dup_x2
+     124: ldc           #241                // String N~Xk\u001c6\f>\n/\n\"\u00015D!\n|I\u00079mOe_c@b\u0011\u0018u5\u000e9\t8\u0015=\u001f\u0011#\u007f\t<\u00077\u0012xZ-\u00002\twRaGqNTueCkMkB
+     126: invokestatic  #242                // Method anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     129: invokevirtual #245                // Method javafx/scene/layout/StackPane.setStyle:(Ljava/lang/String;)V
+     132: invokevirtual #249                // Method javafx/scene/layout/StackPane.setOpacity:(D)V
+     135: new           #57                 // class javafx/scene/Scene
+     138: dup
+     139: aload         7
+     141: invokespecial #252                // Method javafx/scene/Scene."<init>":(Ljavafx/scene/Parent;)V
+     144: astore        7
+     146: iload_3
+     147: aload         7
+     149: getstatic     #254                // Field javafx/scene/paint/Color.TRANSPARENT:Ljavafx/scene/paint/Color;
+     152: invokevirtual #255                // Method javafx/scene/Scene.setFill:(Ljavafx/scene/paint/Paint;)V
+     155: aload_1
+     156: aload_0
+     157: dup_x1
+     158: dup_x2
+     159: aload         7
+     161: invokevirtual #259                // Method javafx/stage/Stage.setScene:(Ljavafx/scene/Scene;)V
+     164: invokevirtual #172                // Method java/lang/String.length:()I
+     167: bipush        47
+     169: bipush        90
+     171: iand
+     172: iconst_1
+     173: dup
+     174: pop2
+     175: imul
+     176: i2d
+     177: invokevirtual #262                // Method javafx/stage/Stage.setWidth:(D)V
+     180: ldc2_w        #263                // double 50.0d
+     183: invokevirtual #267                // Method javafx/stage/Stage.setHeight:(D)V
+     186: aload_0
+     187: swap
+     188: ifne          241
+     191: aload         6
+     193: invokevirtual #271                // Method javafx/stage/Stage.getY:()D
+     196: aload         6
+     198: invokevirtual #274                // Method javafx/stage/Stage.getHeight:()D
+     201: dadd
+     202: ldc2_w        #263                // double 50.0d
+     205: dsub
+     206: invokevirtual #277                // Method javafx/stage/Stage.setY:(D)V
+     209: aload_0
+     210: dup
+     211: aload         6
+     213: invokevirtual #280                // Method javafx/stage/Stage.getX:()D
+     216: aload         6
+     218: invokevirtual #283                // Method javafx/stage/Stage.getWidth:()D
+     221: ldc2_w        #284                // double 2.0d
+     224: ddiv
+     225: aload_0
+     226: invokevirtual #283                // Method javafx/stage/Stage.getWidth:()D
+     229: ldc2_w        #284                // double 2.0d
+     232: ddiv
+     233: dsub
+     234: dadd
+     235: invokevirtual #288                // Method javafx/stage/Stage.setX:(D)V
+     238: goto          282
+     241: aload         6
+     243: invokevirtual #271                // Method javafx/stage/Stage.getY:()D
+     246: ldc2_w        #289                // double 10.0d
+     249: dadd
+     250: invokevirtual #277                // Method javafx/stage/Stage.setY:(D)V
+     253: aload_0
+     254: dup
+     255: aload         6
+     257: invokevirtual #280                // Method javafx/stage/Stage.getX:()D
+     260: aload         6
+     262: invokevirtual #283                // Method javafx/stage/Stage.getWidth:()D
+     265: ldc2_w        #284                // double 2.0d
+     268: ddiv
+     269: aload_0
+     270: invokevirtual #283                // Method javafx/stage/Stage.getWidth:()D
+     273: ldc2_w        #284                // double 2.0d
+     276: ddiv
+     277: dsub
+     278: dadd
+     279: invokevirtual #288                // Method javafx/stage/Stage.setX:(D)V
+     282: invokevirtual #293                // Method javafx/stage/Stage.show:()V
+     285: new           #38                 // class javafx/animation/Timeline
+     288: dup
+     289: invokespecial #41                 // Method javafx/animation/Timeline."<init>":()V
+     292: astore_1
+     293: new           #43                 // class javafx/animation/KeyFrame
+     296: dup
+     297: iload         4
+     299: i2d
+     300: invokestatic  #49                 // Method javafx/util/Duration.millis:(D)Ljavafx/util/Duration;
+     303: iconst_3
+     304: iconst_1
+     305: ishr
+     306: dup
+     307: dup
+     308: pop2
+     309: anewarray     #51                 // class javafx/animation/KeyValue
+     312: iconst_1
+     313: dup
+     314: pop2
+     315: dup
+     316: iconst_3
+     317: iconst_2
+     318: ishr
+     319: iconst_1
+     320: dup
+     321: pop2
+     322: new           #51                 // class javafx/animation/KeyValue
+     325: dup
+     326: aload_0
+     327: invokevirtual #55                 // Method javafx/stage/Stage.getScene:()Ljavafx/scene/Scene;
+     330: invokevirtual #61                 // Method javafx/scene/Scene.getRoot:()Ljavafx/scene/Parent;
+     333: invokevirtual #67                 // Method javafx/scene/Parent.opacityProperty:()Ljavafx/beans/property/DoubleProperty;
+     336: iconst_2
+     337: iconst_3
+     338: ixor
+     339: dup
+     340: dup
+     341: pop2
+     342: invokestatic  #73                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     345: invokespecial #76                 // Method javafx/animation/KeyValue."<init>":(Ljavafx/beans/value/WritableValue;Ljava/lang/Object;)V
+     348: aastore
+     349: invokespecial #79                 // Method javafx/animation/KeyFrame."<init>":(Ljavafx/util/Duration;[Ljavafx/animation/KeyValue;)V
+     352: astore_3
+     353: iload_2
+     354: aload_1
+     355: dup_x1
+     356: invokevirtual #83                 // Method javafx/animation/Timeline.getKeyFrames:()Ljavafx/collections/ObservableList;
+     359: aload_3
+     360: invokeinterface #89,  2           // InterfaceMethod javafx/collections/ObservableList.add:(Ljava/lang/Object;)Z
+     365: pop
+     366: iload         5
+     368: aload_0
+     369: invokedynamic #299,  0            // InvokeDynamic #2:handle:(IILjavafx/stage/Stage;)Ljavafx/event/EventHandler;
+     374: invokevirtual #111                // Method javafx/animation/Timeline.setOnFinished:(Ljavafx/event/EventHandler;)V
+     377: aload_1
+     378: invokevirtual #114                // Method javafx/animation/Timeline.play:()V
+     381: return
+}

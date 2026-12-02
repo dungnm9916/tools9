@@ -1,0 +1,201 @@
+Compiled from "LiveDeviceLookup.java"
+public final class com.example.fxproject.ext.LiveDeviceLookup {
+  private static java.util.function.Supplier<com.android.ddmlib.IDevice[]> transports;
+
+  private static java.util.function.Supplier<java.lang.String> property;
+
+  private com.example.fxproject.ext.LiveDeviceLookup();
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static com.android.ddmlib.IDevice resolve(java.lang.Object) throws java.lang.Exception;
+    Code:
+       0: aload_0
+       1: invokevirtual #2                  // Method java/lang/Object.getClass:()Ljava/lang/Class;
+       4: ldc           #3                  // String m
+       6: invokevirtual #4                  // Method java/lang/Class.getField:(Ljava/lang/String;)Ljava/lang/reflect/Field;
+       9: astore_1
+      10: aload_1
+      11: aload_0
+      12: invokevirtual #5                  // Method java/lang/reflect/Field.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      15: checkcast     #6                  // class java/lang/String
+      18: astore_2
+      19: aload_2
+      20: ifnull        32
+      23: aload_2
+      24: ldc           #7                  // String [a-zA-Z0-9._:-]{1,128}
+      26: invokevirtual #8                  // Method java/lang/String.matches:(Ljava/lang/String;)Z
+      29: ifne          42
+      32: new           #9                  // class java/io/IOException
+      35: dup
+      36: ldc           #10                 // String Chưa có định danh gốc để tra ADB hiện tại.
+      38: invokespecial #11                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+      41: athrow
+      42: getstatic     #12                 // Field property:Ljava/util/function/Supplier;
+      45: invokeinterface #13,  1           // InterfaceMethod java/util/function/Supplier.get:()Ljava/lang/Object;
+      50: checkcast     #6                  // class java/lang/String
+      53: astore_3
+      54: aload_3
+      55: ifnull        67
+      58: aload_3
+      59: ldc           #14                 // String [a-zA-Z0-9_.-]+
+      61: invokevirtual #8                  // Method java/lang/String.matches:(Ljava/lang/String;)Z
+      64: ifne          77
+      67: new           #9                  // class java/io/IOException
+      70: dup
+      71: ldc           #15                 // String Property nhận diện ROM không hợp lệ.
+      73: invokespecial #11                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+      76: athrow
+      77: new           #16                 // class java/util/ArrayList
+      80: dup
+      81: invokespecial #17                 // Method java/util/ArrayList."<init>":()V
+      84: astore        4
+      86: aconst_null
+      87: astore        5
+      89: getstatic     #18                 // Field transports:Ljava/util/function/Supplier;
+      92: invokeinterface #13,  1           // InterfaceMethod java/util/function/Supplier.get:()Ljava/lang/Object;
+      97: checkcast     #19                 // class "[Lcom/android/ddmlib/IDevice;"
+     100: astore        6
+     102: aload         6
+     104: arraylength
+     105: istore        7
+     107: iconst_0
+     108: istore        8
+     110: iload         8
+     112: iload         7
+     114: if_icmpge     252
+     117: aload         6
+     119: iload         8
+     121: aaload
+     122: astore        9
+     124: aload         9
+     126: ifnonnull     132
+     129: goto          246
+     132: aload         9
+     134: invokeinterface #20,  1           // InterfaceMethod com/android/ddmlib/IDevice.getState:()Lcom/android/ddmlib/IDevice$DeviceState;
+     139: getstatic     #21                 // Field com/android/ddmlib/IDevice$DeviceState.RECOVERY:Lcom/android/ddmlib/IDevice$DeviceState;
+     142: if_acmpne     172
+     145: aload_2
+     146: aload         9
+     148: invokeinterface #22,  1           // InterfaceMethod com/android/ddmlib/IDevice.getSerialNumber:()Ljava/lang/String;
+     153: invokevirtual #23                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     156: ifeq          172
+     159: aload         4
+     161: aload         9
+     163: invokeinterface #24,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     168: pop
+     169: goto          246
+     172: aload         9
+     174: invokeinterface #25,  1           // InterfaceMethod com/android/ddmlib/IDevice.isOnline:()Z
+     179: ifne          185
+     182: goto          246
+     185: new           #26                 // class com/android/ddmlib/CollectingOutputReceiver
+     188: dup
+     189: invokespecial #27                 // Method com/android/ddmlib/CollectingOutputReceiver."<init>":()V
+     192: astore        10
+     194: aload         9
+     196: aload_3
+     197: invokedynamic #28,  0             // InvokeDynamic #0:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     202: aload         10
+     204: sipush        2000
+     207: invokeinterface #29,  4           // InterfaceMethod com/android/ddmlib/IDevice.executeShellCommand:(Ljava/lang/String;Lcom/android/ddmlib/IShellOutputReceiver;I)V
+     212: aload_2
+     213: aload         10
+     215: invokevirtual #30                 // Method com/android/ddmlib/CollectingOutputReceiver.getOutput:()Ljava/lang/String;
+     218: invokevirtual #31                 // Method java/lang/String.trim:()Ljava/lang/String;
+     221: invokevirtual #23                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     224: ifeq          237
+     227: aload         4
+     229: aload         9
+     231: invokeinterface #24,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     236: pop
+     237: goto          246
+     240: astore        10
+     242: aload         10
+     244: astore        5
+     246: iinc          8, 1
+     249: goto          110
+     252: aload         4
+     254: invokeinterface #33,  1           // InterfaceMethod java/util/List.size:()I
+     259: iconst_1
+     260: if_icmple     273
+     263: new           #9                  // class java/io/IOException
+     266: dup
+     267: ldc           #34                 // String Có nhiều ADB cùng định danh gốc; chưa chọn thiết bị.
+     269: invokespecial #11                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+     272: athrow
+     273: aload         4
+     275: invokeinterface #35,  1           // InterfaceMethod java/util/List.isEmpty:()Z
+     280: ifeq          295
+     283: new           #9                  // class java/io/IOException
+     286: dup
+     287: ldc           #36                 // String Chưa thấy Android online của đúng máy sau đổi ADB.
+     289: aload         5
+     291: invokespecial #37                 // Method java/io/IOException."<init>":(Ljava/lang/String;Ljava/lang/Throwable;)V
+     294: athrow
+     295: aload         4
+     297: iconst_0
+     298: invokeinterface #38,  2           // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+     303: checkcast     #39                 // class com/android/ddmlib/IDevice
+     306: astore        6
+     308: aload_0
+     309: invokevirtual #2                  // Method java/lang/Object.getClass:()Ljava/lang/Class;
+     312: ldc           #40                 // String b
+     314: invokevirtual #4                  // Method java/lang/Class.getField:(Ljava/lang/String;)Ljava/lang/reflect/Field;
+     317: aload_0
+     318: aload         6
+     320: invokevirtual #41                 // Method java/lang/reflect/Field.set:(Ljava/lang/Object;Ljava/lang/Object;)V
+     323: aload         6
+     325: areturn
+    Exception table:
+       from    to  target type
+         185   237   240   Class java/lang/Exception
+
+  private static java.lang.String lambda$static$1();
+    Code:
+       0: ldc           #42                 // String com.example.fxproject.CryptoUtils
+       2: invokestatic  #43                 // Method java/lang/Class.forName:(Ljava/lang/String;)Ljava/lang/Class;
+       5: ldc           #44                 // String p_r
+       7: iconst_0
+       8: anewarray     #45                 // class java/lang/Class
+      11: invokevirtual #46                 // Method java/lang/Class.getMethod:(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+      14: aconst_null
+      15: iconst_0
+      16: anewarray     #47                 // class java/lang/Object
+      19: invokevirtual #48                 // Method java/lang/reflect/Method.invoke:(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+      22: checkcast     #6                  // class java/lang/String
+      25: areturn
+      26: astore_0
+      27: new           #50                 // class java/lang/IllegalStateException
+      30: dup
+      31: ldc           #51                 // String Không đọc được property nhận diện ROM.
+      33: aload_0
+      34: invokespecial #52                 // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;Ljava/lang/Throwable;)V
+      37: athrow
+    Exception table:
+       from    to  target type
+           0    25    26   Class java/lang/ReflectiveOperationException
+
+  private static com.android.ddmlib.IDevice[] lambda$static$0();
+    Code:
+       0: invokestatic  #53                 // Method com/android/ddmlib/AndroidDebugBridge.getBridge:()Lcom/android/ddmlib/AndroidDebugBridge;
+       3: astore_0
+       4: aload_0
+       5: ifnonnull     15
+       8: iconst_0
+       9: anewarray     #39                 // class com/android/ddmlib/IDevice
+      12: goto          19
+      15: aload_0
+      16: invokevirtual #54                 // Method com/android/ddmlib/AndroidDebugBridge.getDevices:()[Lcom/android/ddmlib/IDevice;
+      19: areturn
+
+  static {};
+    Code:
+       0: invokedynamic #55,  0             // InvokeDynamic #1:get:()Ljava/util/function/Supplier;
+       5: putstatic     #18                 // Field transports:Ljava/util/function/Supplier;
+       8: invokedynamic #56,  0             // InvokeDynamic #2:get:()Ljava/util/function/Supplier;
+      13: putstatic     #12                 // Field property:Ljava/util/function/Supplier;
+      16: return
+}

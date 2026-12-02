@@ -1,0 +1,2435 @@
+Compiled from "ExtendedUi.java"
+public final class com.example.fxproject.ext.ExtendedUi {
+  private final javafx.scene.control.CheckBox automatic;
+
+  private final javafx.scene.control.CheckBox date;
+
+  private final javafx.scene.control.CheckBox step;
+
+  private final javafx.scene.control.CheckBox gps;
+
+  private final javafx.scene.control.CheckBox perPackage;
+
+  private final javafx.scene.control.CheckBox shared;
+
+  private final javafx.scene.control.CheckBox kernel;
+
+  private final javafx.scene.control.CheckBox display;
+
+  private final javafx.scene.control.TextField release;
+
+  private final javafx.scene.control.TextField kernelVersion;
+
+  private final javafx.scene.control.TextField builder;
+
+  private final javafx.scene.control.TextField hours;
+
+  private final javafx.scene.control.TextField width;
+
+  private final javafx.scene.control.TextField height;
+
+  private final javafx.scene.control.TextField dpi;
+
+  private final javafx.scene.control.TextField min;
+
+  private final javafx.scene.control.TextField max;
+
+  private final javafx.scene.control.TextField base;
+
+  private final javafx.scene.control.ComboBox<java.lang.String> mode;
+
+  private final javafx.scene.control.ComboBox<java.lang.String> devices;
+
+  private final java.util.Map<java.lang.String, javafx.scene.control.TextField> gpsFields;
+
+  private final javafx.scene.control.TextArea status;
+
+  private final javafx.stage.Stage window;
+
+  private java.util.Properties prepared;
+
+  private final java.util.concurrent.atomic.AtomicBoolean busy;
+
+  public static void install(javafx.stage.Stage);
+    Code:
+       0: aload_0
+       1: ifnonnull     5
+       4: return
+       5: aload_0
+       6: invokedynamic #1,  0              // InvokeDynamic #0:run:(Ljavafx/stage/Stage;)Ljava/lang/Runnable;
+      11: invokestatic  #2                  // Method javafx/application/Platform.runLater:(Ljava/lang/Runnable;)V
+      14: return
+
+  public static void main(java.lang.String[]);
+    Code:
+       0: invokedynamic #3,  0              // InvokeDynamic #1:run:()Ljava/lang/Runnable;
+       5: invokestatic  #4                  // Method javafx/application/Platform.startup:(Ljava/lang/Runnable;)V
+       8: return
+
+  private com.example.fxproject.ext.ExtendedUi(javafx.stage.Stage);
+    Code:
+       0: aload_0
+       1: invokespecial #5                  // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: new           #6                  // class javafx/scene/control/CheckBox
+       8: dup
+       9: ldc           #7                  // String Tự tạo hồ sơ ngẫu nhiên mới mỗi lần ChangeInfo
+      11: invokespecial #8                  // Method javafx/scene/control/CheckBox."<init>":(Ljava/lang/String;)V
+      14: putfield      #9                  // Field automatic:Ljavafx/scene/control/CheckBox;
+      17: aload_0
+      18: new           #6                  // class javafx/scene/control/CheckBox
+      21: dup
+      22: ldc           #10                 // String Bật ngày cài/cập nhật giả
+      24: invokespecial #8                  // Method javafx/scene/control/CheckBox."<init>":(Ljava/lang/String;)V
+      27: putfield      #11                 // Field date:Ljavafx/scene/control/CheckBox;
+      30: aload_0
+      31: new           #6                  // class javafx/scene/control/CheckBox
+      34: dup
+      35: ldc           #12                 // String Bật bộ đếm bước chân giả
+      37: invokespecial #8                  // Method javafx/scene/control/CheckBox."<init>":(Ljava/lang/String;)V
+      40: putfield      #13                 // Field step:Ljavafx/scene/control/CheckBox;
+      43: aload_0
+      44: new           #6                  // class javafx/scene/control/CheckBox
+      47: dup
+      48: ldc           #14                 // String Bật GPS bổ sung
+      50: invokespecial #8                  // Method javafx/scene/control/CheckBox."<init>":(Ljava/lang/String;)V
+      53: putfield      #15                 // Field gps:Ljavafx/scene/control/CheckBox;
+      56: aload_0
+      57: new           #6                  // class javafx/scene/control/CheckBox
+      60: dup
+      61: ldc           #16                 // String Ngày cài/cập nhật riêng cho từng package
+      63: invokespecial #8                  // Method javafx/scene/control/CheckBox."<init>":(Ljava/lang/String;)V
+      66: putfield      #17                 // Field perPackage:Ljavafx/scene/control/CheckBox;
+      69: aload_0
+      70: new           #6                  // class javafx/scene/control/CheckBox
+      73: dup
+      74: ldc           #18                 // String Bước chân theo mốc chung giữa các app / lần khởi động
+      76: invokespecial #8                  // Method javafx/scene/control/CheckBox."<init>":(Ljava/lang/String;)V
+      79: putfield      #19                 // Field shared:Ljavafx/scene/control/CheckBox;
+      82: aload_0
+      83: new           #6                  // class javafx/scene/control/CheckBox
+      86: dup
+      87: ldc           #20                 // String Bật thông tin kernel / uptime cho đường đọc Java
+      89: invokespecial #8                  // Method javafx/scene/control/CheckBox."<init>":(Ljava/lang/String;)V
+      92: putfield      #21                 // Field kernel:Ljavafx/scene/control/CheckBox;
+      95: aload_0
+      96: new           #6                  // class javafx/scene/control/CheckBox
+      99: dup
+     100: ldc           #22                 // String Bật kích thước và DPI màn hình khi Android khởi động
+     102: invokespecial #8                  // Method javafx/scene/control/CheckBox."<init>":(Ljava/lang/String;)V
+     105: putfield      #23                 // Field display:Ljavafx/scene/control/CheckBox;
+     108: aload_0
+     109: new           #24                 // class javafx/scene/control/TextField
+     112: dup
+     113: ldc           #25                 // String 5.4.210
+     115: invokespecial #26                 // Method javafx/scene/control/TextField."<init>":(Ljava/lang/String;)V
+     118: putfield      #27                 // Field release:Ljavafx/scene/control/TextField;
+     121: aload_0
+     122: new           #24                 // class javafx/scene/control/TextField
+     125: dup
+     126: ldc           #28                 // String #1 SMP PREEMPT
+     128: invokespecial #26                 // Method javafx/scene/control/TextField."<init>":(Ljava/lang/String;)V
+     131: putfield      #29                 // Field kernelVersion:Ljavafx/scene/control/TextField;
+     134: aload_0
+     135: new           #24                 // class javafx/scene/control/TextField
+     138: dup
+     139: ldc           #30                 // String android@localhost
+     141: invokespecial #26                 // Method javafx/scene/control/TextField."<init>":(Ljava/lang/String;)V
+     144: putfield      #31                 // Field builder:Ljavafx/scene/control/TextField;
+     147: aload_0
+     148: new           #24                 // class javafx/scene/control/TextField
+     151: dup
+     152: ldc           #32                 // String 24
+     154: invokespecial #26                 // Method javafx/scene/control/TextField."<init>":(Ljava/lang/String;)V
+     157: putfield      #33                 // Field hours:Ljavafx/scene/control/TextField;
+     160: aload_0
+     161: new           #24                 // class javafx/scene/control/TextField
+     164: dup
+     165: ldc           #34                 // String 1080
+     167: invokespecial #26                 // Method javafx/scene/control/TextField."<init>":(Ljava/lang/String;)V
+     170: putfield      #35                 // Field width:Ljavafx/scene/control/TextField;
+     173: aload_0
+     174: new           #24                 // class javafx/scene/control/TextField
+     177: dup
+     178: ldc           #36                 // String 2400
+     180: invokespecial #26                 // Method javafx/scene/control/TextField."<init>":(Ljava/lang/String;)V
+     183: putfield      #37                 // Field height:Ljavafx/scene/control/TextField;
+     186: aload_0
+     187: new           #24                 // class javafx/scene/control/TextField
+     190: dup
+     191: ldc           #38                 // String 420
+     193: invokespecial #26                 // Method javafx/scene/control/TextField."<init>":(Ljava/lang/String;)V
+     196: putfield      #39                 // Field dpi:Ljavafx/scene/control/TextField;
+     199: aload_0
+     200: new           #24                 // class javafx/scene/control/TextField
+     203: dup
+     204: ldc           #40                 // String 7
+     206: invokespecial #26                 // Method javafx/scene/control/TextField."<init>":(Ljava/lang/String;)V
+     209: putfield      #41                 // Field min:Ljavafx/scene/control/TextField;
+     212: aload_0
+     213: new           #24                 // class javafx/scene/control/TextField
+     216: dup
+     217: ldc           #42                 // String 30
+     219: invokespecial #26                 // Method javafx/scene/control/TextField."<init>":(Ljava/lang/String;)V
+     222: putfield      #43                 // Field max:Ljavafx/scene/control/TextField;
+     225: aload_0
+     226: new           #24                 // class javafx/scene/control/TextField
+     229: dup
+     230: ldc           #44                 // String 1000
+     232: invokespecial #26                 // Method javafx/scene/control/TextField."<init>":(Ljava/lang/String;)V
+     235: putfield      #45                 // Field base:Ljavafx/scene/control/TextField;
+     238: aload_0
+     239: new           #46                 // class javafx/scene/control/ComboBox
+     242: dup
+     243: invokespecial #47                 // Method javafx/scene/control/ComboBox."<init>":()V
+     246: putfield      #48                 // Field mode:Ljavafx/scene/control/ComboBox;
+     249: aload_0
+     250: new           #46                 // class javafx/scene/control/ComboBox
+     253: dup
+     254: invokespecial #47                 // Method javafx/scene/control/ComboBox."<init>":()V
+     257: putfield      #49                 // Field devices:Ljavafx/scene/control/ComboBox;
+     260: aload_0
+     261: new           #50                 // class java/util/LinkedHashMap
+     264: dup
+     265: invokespecial #51                 // Method java/util/LinkedHashMap."<init>":()V
+     268: putfield      #52                 // Field gpsFields:Ljava/util/Map;
+     271: aload_0
+     272: new           #53                 // class javafx/scene/control/TextArea
+     275: dup
+     276: invokespecial #54                 // Method javafx/scene/control/TextArea."<init>":()V
+     279: putfield      #55                 // Field status:Ljavafx/scene/control/TextArea;
+     282: aload_0
+     283: new           #56                 // class javafx/stage/Stage
+     286: dup
+     287: invokespecial #57                 // Method javafx/stage/Stage."<init>":()V
+     290: putfield      #58                 // Field window:Ljavafx/stage/Stage;
+     293: aload_0
+     294: new           #59                 // class java/util/concurrent/atomic/AtomicBoolean
+     297: dup
+     298: invokespecial #60                 // Method java/util/concurrent/atomic/AtomicBoolean."<init>":()V
+     301: putfield      #61                 // Field busy:Ljava/util/concurrent/atomic/AtomicBoolean;
+     304: aload_1
+     305: ifnull        316
+     308: aload_0
+     309: getfield      #58                 // Field window:Ljavafx/stage/Stage;
+     312: aload_1
+     313: invokevirtual #62                 // Method javafx/stage/Stage.initOwner:(Ljavafx/stage/Window;)V
+     316: aload_0
+     317: getfield      #58                 // Field window:Ljavafx/stage/Stage;
+     320: ldc           #63                 // String Pchanger Extended — Elixir EXP1 S9
+     322: invokevirtual #64                 // Method javafx/stage/Stage.setTitle:(Ljava/lang/String;)V
+     325: new           #65                 // class javafx/scene/layout/GridPane
+     328: dup
+     329: invokespecial #66                 // Method javafx/scene/layout/GridPane."<init>":()V
+     332: astore_2
+     333: aload_2
+     334: ldc2_w        #67                 // double 12.0d
+     337: invokevirtual #69                 // Method javafx/scene/layout/GridPane.setHgap:(D)V
+     340: aload_2
+     341: ldc2_w        #70                 // double 9.0d
+     344: invokevirtual #72                 // Method javafx/scene/layout/GridPane.setVgap:(D)V
+     347: aload_2
+     348: new           #73                 // class javafx/geometry/Insets
+     351: dup
+     352: ldc2_w        #74                 // double 16.0d
+     355: invokespecial #76                 // Method javafx/geometry/Insets."<init>":(D)V
+     358: invokevirtual #77                 // Method javafx/scene/layout/GridPane.setPadding:(Ljavafx/geometry/Insets;)V
+     361: iconst_0
+     362: istore_3
+     363: new           #78                 // class javafx/scene/control/Label
+     366: dup
+     367: ldc           #79                 // String ChangeInfo lấy màn hình/DPI, kernel, RAM danh nghĩa và CPU có tham chiếu theo model. CPU áp dụng cho đường đọc file Java; xung cụm có làm tròn, không thay chip thật. Bộ chọn và Random chỉ giữ model đủ mẫu tham chiếu CPU/DPI. Ngày dùng khoảng min/max; GPS bám tọa độ đã chọn. Cần ROM Extended cùng bản.
+     369: invokespecial #80                 // Method javafx/scene/control/Label."<init>":(Ljava/lang/String;)V
+     372: astore        4
+     374: aload         4
+     376: iconst_1
+     377: invokevirtual #81                 // Method javafx/scene/control/Label.setWrapText:(Z)V
+     380: aload_2
+     381: aload         4
+     383: iconst_0
+     384: iload_3
+     385: iinc          3, 1
+     388: iconst_2
+     389: iconst_1
+     390: invokevirtual #82                 // Method javafx/scene/layout/GridPane.add:(Ljavafx/scene/Node;IIII)V
+     393: aload_0
+     394: getfield      #9                  // Field automatic:Ljavafx/scene/control/CheckBox;
+     397: iconst_1
+     398: invokevirtual #83                 // Method javafx/scene/control/CheckBox.setSelected:(Z)V
+     401: aload_0
+     402: getfield      #11                 // Field date:Ljavafx/scene/control/CheckBox;
+     405: iconst_1
+     406: invokevirtual #83                 // Method javafx/scene/control/CheckBox.setSelected:(Z)V
+     409: aload_0
+     410: getfield      #13                 // Field step:Ljavafx/scene/control/CheckBox;
+     413: iconst_1
+     414: invokevirtual #83                 // Method javafx/scene/control/CheckBox.setSelected:(Z)V
+     417: aload_0
+     418: getfield      #15                 // Field gps:Ljavafx/scene/control/CheckBox;
+     421: iconst_1
+     422: invokevirtual #83                 // Method javafx/scene/control/CheckBox.setSelected:(Z)V
+     425: aload_0
+     426: getfield      #21                 // Field kernel:Ljavafx/scene/control/CheckBox;
+     429: iconst_1
+     430: invokevirtual #83                 // Method javafx/scene/control/CheckBox.setSelected:(Z)V
+     433: aload_0
+     434: getfield      #23                 // Field display:Ljavafx/scene/control/CheckBox;
+     437: iconst_1
+     438: invokevirtual #83                 // Method javafx/scene/control/CheckBox.setSelected:(Z)V
+     441: aload_2
+     442: aload_0
+     443: getfield      #9                  // Field automatic:Ljavafx/scene/control/CheckBox;
+     446: iconst_0
+     447: iload_3
+     448: iinc          3, 1
+     451: iconst_2
+     452: iconst_1
+     453: invokevirtual #82                 // Method javafx/scene/layout/GridPane.add:(Ljavafx/scene/Node;IIII)V
+     456: aload_2
+     457: aload_0
+     458: getfield      #11                 // Field date:Ljavafx/scene/control/CheckBox;
+     461: iconst_0
+     462: iload_3
+     463: iinc          3, 1
+     466: iconst_2
+     467: iconst_1
+     468: invokevirtual #82                 // Method javafx/scene/layout/GridPane.add:(Ljavafx/scene/Node;IIII)V
+     471: aload_2
+     472: new           #78                 // class javafx/scene/control/Label
+     475: dup
+     476: ldc           #84                 // String Số ngày trước hiện tại: tối thiểu / tối đa
+     478: invokespecial #80                 // Method javafx/scene/control/Label."<init>":(Ljava/lang/String;)V
+     481: iconst_0
+     482: iload_3
+     483: invokevirtual #85                 // Method javafx/scene/layout/GridPane.add:(Ljavafx/scene/Node;II)V
+     486: aload_2
+     487: new           #86                 // class javafx/scene/layout/HBox
+     490: dup
+     491: ldc2_w        #87                 // double 8.0d
+     494: iconst_2
+     495: anewarray     #89                 // class javafx/scene/Node
+     498: dup
+     499: iconst_0
+     500: aload_0
+     501: getfield      #41                 // Field min:Ljavafx/scene/control/TextField;
+     504: aastore
+     505: dup
+     506: iconst_1
+     507: aload_0
+     508: getfield      #43                 // Field max:Ljavafx/scene/control/TextField;
+     511: aastore
+     512: invokespecial #90                 // Method javafx/scene/layout/HBox."<init>":(D[Ljavafx/scene/Node;)V
+     515: iconst_1
+     516: iload_3
+     517: iinc          3, 1
+     520: invokevirtual #85                 // Method javafx/scene/layout/GridPane.add:(Ljavafx/scene/Node;II)V
+     523: aload_0
+     524: getfield      #17                 // Field perPackage:Ljavafx/scene/control/CheckBox;
+     527: iconst_1
+     528: invokevirtual #83                 // Method javafx/scene/control/CheckBox.setSelected:(Z)V
+     531: aload_0
+     532: getfield      #17                 // Field perPackage:Ljavafx/scene/control/CheckBox;
+     535: invokevirtual #91                 // Method javafx/scene/control/CheckBox.disableProperty:()Ljavafx/beans/property/BooleanProperty;
+     538: aload_0
+     539: getfield      #11                 // Field date:Ljavafx/scene/control/CheckBox;
+     542: invokevirtual #92                 // Method javafx/scene/control/CheckBox.selectedProperty:()Ljavafx/beans/property/BooleanProperty;
+     545: invokevirtual #93                 // Method javafx/beans/property/BooleanProperty.not:()Ljavafx/beans/binding/BooleanBinding;
+     548: invokevirtual #94                 // Method javafx/beans/property/BooleanProperty.bind:(Ljavafx/beans/value/ObservableValue;)V
+     551: aload_2
+     552: aload_0
+     553: getfield      #17                 // Field perPackage:Ljavafx/scene/control/CheckBox;
+     556: iconst_0
+     557: iload_3
+     558: iinc          3, 1
+     561: iconst_2
+     562: iconst_1
+     563: invokevirtual #82                 // Method javafx/scene/layout/GridPane.add:(Ljavafx/scene/Node;IIII)V
+     566: aload_2
+     567: aload_0
+     568: getfield      #13                 // Field step:Ljavafx/scene/control/CheckBox;
+     571: iconst_0
+     572: iload_3
+     573: iinc          3, 1
+     576: iconst_2
+     577: iconst_1
+     578: invokevirtual #82                 // Method javafx/scene/layout/GridPane.add:(Ljavafx/scene/Node;IIII)V
+     581: aload_2
+     582: new           #78                 // class javafx/scene/control/Label
+     585: dup
+     586: ldc           #95                 // String Số bước ban đầu
+     588: invokespecial #80                 // Method javafx/scene/control/Label."<init>":(Ljava/lang/String;)V
+     591: iconst_0
+     592: iload_3
+     593: invokevirtual #85                 // Method javafx/scene/layout/GridPane.add:(Ljavafx/scene/Node;II)V
+     596: aload_2
+     597: aload_0
+     598: getfield      #45                 // Field base:Ljavafx/scene/control/TextField;
+     601: iconst_1
+     602: iload_3
+     603: iinc          3, 1
+     606: invokevirtual #85                 // Method javafx/scene/layout/GridPane.add:(Ljavafx/scene/Node;II)V
+     609: aload_0
+     610: getfield      #48                 // Field mode:Ljavafx/scene/control/ComboBox;
+     613: invokevirtual #96                 // Method javafx/scene/control/ComboBox.getItems:()Ljavafx/collections/ObservableList;
+     616: iconst_3
+     617: anewarray     #97                 // class java/lang/String
+     620: dup
+     621: iconst_0
+     622: ldc           #98                 // String Giữ nguyên (0 bước/giây)
+     624: aastore
+     625: dup
+     626: iconst_1
+     627: ldc           #99                 // String Đi bộ (1.2 bước/giây)
+     629: aastore
+     630: dup
+     631: iconst_2
+     632: ldc           #100                // String Nhanh (3 bước/giây)
+     634: aastore
+     635: invokeinterface #101,  2          // InterfaceMethod javafx/collections/ObservableList.addAll:([Ljava/lang/Object;)Z
+     640: pop
+     641: aload_0
+     642: getfield      #48                 // Field mode:Ljavafx/scene/control/ComboBox;
+     645: invokevirtual #102                // Method javafx/scene/control/ComboBox.getSelectionModel:()Ljavafx/scene/control/SingleSelectionModel;
+     648: iconst_1
+     649: invokevirtual #103                // Method javafx/scene/control/SingleSelectionModel.select:(I)V
+     652: aload_2
+     653: new           #78                 // class javafx/scene/control/Label
+     656: dup
+     657: ldc           #104                // String Nhịp tăng khi có sự kiện cảm biến
+     659: invokespecial #80                 // Method javafx/scene/control/Label."<init>":(Ljava/lang/String;)V
+     662: iconst_0
+     663: iload_3
+     664: invokevirtual #85                 // Method javafx/scene/layout/GridPane.add:(Ljavafx/scene/Node;II)V
+     667: aload_2
+     668: aload_0
+     669: getfield      #48                 // Field mode:Ljavafx/scene/control/ComboBox;
+     672: iconst_1
+     673: iload_3
+     674: iinc          3, 1
+     677: invokevirtual #85                 // Method javafx/scene/layout/GridPane.add:(Ljavafx/scene/Node;II)V
+     680: aload_0
+     681: getfield      #19                 // Field shared:Ljavafx/scene/control/CheckBox;
+     684: iconst_1
+     685: invokevirtual #83                 // Method javafx/scene/control/CheckBox.setSelected:(Z)V
+     688: aload_0
+     689: getfield      #19                 // Field shared:Ljavafx/scene/control/CheckBox;
+     692: invokevirtual #91                 // Method javafx/scene/control/CheckBox.disableProperty:()Ljavafx/beans/property/BooleanProperty;
+     695: aload_0
+     696: getfield      #13                 // Field step:Ljavafx/scene/control/CheckBox;
+     699: invokevirtual #92                 // Method javafx/scene/control/CheckBox.selectedProperty:()Ljavafx/beans/property/BooleanProperty;
+     702: invokevirtual #93                 // Method javafx/beans/property/BooleanProperty.not:()Ljavafx/beans/binding/BooleanBinding;
+     705: invokevirtual #94                 // Method javafx/beans/property/BooleanProperty.bind:(Ljavafx/beans/value/ObservableValue;)V
+     708: aload_2
+     709: aload_0
+     710: getfield      #19                 // Field shared:Ljavafx/scene/control/CheckBox;
+     713: iconst_0
+     714: iload_3
+     715: iinc          3, 1
+     718: iconst_2
+     719: iconst_1
+     720: invokevirtual #82                 // Method javafx/scene/layout/GridPane.add:(Ljavafx/scene/Node;IIII)V
+     723: aload_2
+     724: aload_0
+     725: getfield      #21                 // Field kernel:Ljavafx/scene/control/CheckBox;
+     728: iconst_0
+     729: iload_3
+     730: iinc          3, 1
+     733: iconst_2
+     734: iconst_1
+     735: invokevirtual #82                 // Method javafx/scene/layout/GridPane.add:(Ljavafx/scene/Node;IIII)V
+     738: iconst_4
+     739: anewarray     #105                // class "[Ljava/lang/Object;"
+     742: dup
+     743: iconst_0
+     744: iconst_2
+     745: anewarray     #106                // class java/lang/Object
+     748: dup
+     749: iconst_0
+     750: ldc           #107                // String Kernel release
+     752: aastore
+     753: dup
+     754: iconst_1
+     755: aload_0
+     756: getfield      #27                 // Field release:Ljavafx/scene/control/TextField;
+     759: aastore
+     760: aastore
+     761: dup
+     762: iconst_1
+     763: iconst_2
+     764: anewarray     #106                // class java/lang/Object
+     767: dup
+     768: iconst_0
+     769: ldc           #108                // String Kernel version
+     771: aastore
+     772: dup
+     773: iconst_1
+     774: aload_0
+     775: getfield      #29                 // Field kernelVersion:Ljavafx/scene/control/TextField;
+     778: aastore
+     779: aastore
+     780: dup
+     781: iconst_2
+     782: iconst_2
+     783: anewarray     #106                // class java/lang/Object
+     786: dup
+     787: iconst_0
+     788: ldc           #109                // String Build user / host
+     790: aastore
+     791: dup
+     792: iconst_1
+     793: aload_0
+     794: getfield      #31                 // Field builder:Ljavafx/scene/control/TextField;
+     797: aastore
+     798: aastore
+     799: dup
+     800: iconst_3
+     801: iconst_2
+     802: anewarray     #106                // class java/lang/Object
+     805: dup
+     806: iconst_0
+     807: ldc           #110                // String Uptime nền (giờ) + thời gian từ boot
+     809: aastore
+     810: dup
+     811: iconst_1
+     812: aload_0
+     813: getfield      #33                 // Field hours:Ljavafx/scene/control/TextField;
+     816: aastore
+     817: aastore
+     818: astore        5
+     820: aload         5
+     822: arraylength
+     823: istore        6
+     825: iconst_0
+     826: istore        7
+     828: iload         7
+     830: iload         6
+     832: if_icmpge     938
+     835: aload         5
+     837: iload         7
+     839: aaload
+     840: astore        8
+     842: aload         8
+     844: iconst_1
+     845: aaload
+     846: checkcast     #24                 // class javafx/scene/control/TextField
+     849: astore        9
+     851: aload         9
+     853: invokevirtual #111                // Method javafx/scene/control/TextField.disableProperty:()Ljavafx/beans/property/BooleanProperty;
+     856: aload         9
+     858: aload_0
+     859: getfield      #33                 // Field hours:Ljavafx/scene/control/TextField;
+     862: if_acmpne     878
+     865: aload_0
+     866: getfield      #21                 // Field kernel:Ljavafx/scene/control/CheckBox;
+     869: invokevirtual #92                 // Method javafx/scene/control/CheckBox.selectedProperty:()Ljavafx/beans/property/BooleanProperty;
+     872: invokevirtual #93                 // Method javafx/beans/property/BooleanProperty.not:()Ljavafx/beans/binding/BooleanBinding;
+     875: goto          898
+     878: aload_0
+     879: getfield      #21                 // Field kernel:Ljavafx/scene/control/CheckBox;
+     882: invokevirtual #92                 // Method javafx/scene/control/CheckBox.selectedProperty:()Ljavafx/beans/property/BooleanProperty;
+     885: invokevirtual #93                 // Method javafx/beans/property/BooleanProperty.not:()Ljavafx/beans/binding/BooleanBinding;
+     888: aload_0
+     889: getfield      #9                  // Field automatic:Ljavafx/scene/control/CheckBox;
+     892: invokevirtual #92                 // Method javafx/scene/control/CheckBox.selectedProperty:()Ljavafx/beans/property/BooleanProperty;
+     895: invokevirtual #112                // Method javafx/beans/binding/BooleanBinding.or:(Ljavafx/beans/value/ObservableBooleanValue;)Ljavafx/beans/binding/BooleanBinding;
+     898: invokevirtual #94                 // Method javafx/beans/property/BooleanProperty.bind:(Ljavafx/beans/value/ObservableValue;)V
+     901: aload_2
+     902: new           #78                 // class javafx/scene/control/Label
+     905: dup
+     906: aload         8
+     908: iconst_0
+     909: aaload
+     910: checkcast     #97                 // class java/lang/String
+     913: invokespecial #80                 // Method javafx/scene/control/Label."<init>":(Ljava/lang/String;)V
+     916: iconst_0
+     917: iload_3
+     918: invokevirtual #85                 // Method javafx/scene/layout/GridPane.add:(Ljavafx/scene/Node;II)V
+     921: aload_2
+     922: aload         9
+     924: iconst_1
+     925: iload_3
+     926: iinc          3, 1
+     929: invokevirtual #85                 // Method javafx/scene/layout/GridPane.add:(Ljavafx/scene/Node;II)V
+     932: iinc          7, 1
+     935: goto          828
+     938: aload_2
+     939: aload_0
+     940: getfield      #23                 // Field display:Ljavafx/scene/control/CheckBox;
+     943: iconst_0
+     944: iload_3
+     945: iinc          3, 1
+     948: iconst_2
+     949: iconst_1
+     950: invokevirtual #82                 // Method javafx/scene/layout/GridPane.add:(Ljavafx/scene/Node;IIII)V
+     953: iconst_3
+     954: anewarray     #24                 // class javafx/scene/control/TextField
+     957: dup
+     958: iconst_0
+     959: aload_0
+     960: getfield      #35                 // Field width:Ljavafx/scene/control/TextField;
+     963: aastore
+     964: dup
+     965: iconst_1
+     966: aload_0
+     967: getfield      #37                 // Field height:Ljavafx/scene/control/TextField;
+     970: aastore
+     971: dup
+     972: iconst_2
+     973: aload_0
+     974: getfield      #39                 // Field dpi:Ljavafx/scene/control/TextField;
+     977: aastore
+     978: astore        5
+     980: aload         5
+     982: arraylength
+     983: istore        6
+     985: iconst_0
+     986: istore        7
+     988: iload         7
+     990: iload         6
+     992: if_icmpge     1036
+     995: aload         5
+     997: iload         7
+     999: aaload
+    1000: astore        8
+    1002: aload         8
+    1004: invokevirtual #111                // Method javafx/scene/control/TextField.disableProperty:()Ljavafx/beans/property/BooleanProperty;
+    1007: aload_0
+    1008: getfield      #23                 // Field display:Ljavafx/scene/control/CheckBox;
+    1011: invokevirtual #92                 // Method javafx/scene/control/CheckBox.selectedProperty:()Ljavafx/beans/property/BooleanProperty;
+    1014: invokevirtual #93                 // Method javafx/beans/property/BooleanProperty.not:()Ljavafx/beans/binding/BooleanBinding;
+    1017: aload_0
+    1018: getfield      #9                  // Field automatic:Ljavafx/scene/control/CheckBox;
+    1021: invokevirtual #92                 // Method javafx/scene/control/CheckBox.selectedProperty:()Ljavafx/beans/property/BooleanProperty;
+    1024: invokevirtual #112                // Method javafx/beans/binding/BooleanBinding.or:(Ljavafx/beans/value/ObservableBooleanValue;)Ljavafx/beans/binding/BooleanBinding;
+    1027: invokevirtual #94                 // Method javafx/beans/property/BooleanProperty.bind:(Ljavafx/beans/value/ObservableValue;)V
+    1030: iinc          7, 1
+    1033: goto          988
+    1036: aload_2
+    1037: new           #78                 // class javafx/scene/control/Label
+    1040: dup
+    1041: ldc           #113                // String Rộng / cao / DPI (chỉ áp dụng mẫu thủ công)
+    1043: invokespecial #80                 // Method javafx/scene/control/Label."<init>":(Ljava/lang/String;)V
+    1046: iconst_0
+    1047: iload_3
+    1048: invokevirtual #85                 // Method javafx/scene/layout/GridPane.add:(Ljavafx/scene/Node;II)V
+    1051: aload_2
+    1052: new           #86                 // class javafx/scene/layout/HBox
+    1055: dup
+    1056: ldc2_w        #87                 // double 8.0d
+    1059: iconst_3
+    1060: anewarray     #89                 // class javafx/scene/Node
+    1063: dup
+    1064: iconst_0
+    1065: aload_0
+    1066: getfield      #35                 // Field width:Ljavafx/scene/control/TextField;
+    1069: aastore
+    1070: dup
+    1071: iconst_1
+    1072: aload_0
+    1073: getfield      #37                 // Field height:Ljavafx/scene/control/TextField;
+    1076: aastore
+    1077: dup
+    1078: iconst_2
+    1079: aload_0
+    1080: getfield      #39                 // Field dpi:Ljavafx/scene/control/TextField;
+    1083: aastore
+    1084: invokespecial #90                 // Method javafx/scene/layout/HBox."<init>":(D[Ljavafx/scene/Node;)V
+    1087: iconst_1
+    1088: iload_3
+    1089: iinc          3, 1
+    1092: invokevirtual #85                 // Method javafx/scene/layout/GridPane.add:(Ljavafx/scene/Node;II)V
+    1095: aload_2
+    1096: aload_0
+    1097: getfield      #15                 // Field gps:Ljavafx/scene/control/CheckBox;
+    1100: iconst_0
+    1101: iload_3
+    1102: iinc          3, 1
+    1105: iconst_2
+    1106: iconst_1
+    1107: invokevirtual #82                 // Method javafx/scene/layout/GridPane.add:(Ljavafx/scene/Node;IIII)V
+    1110: bipush        9
+    1112: anewarray     #114                // class "[Ljava/lang/String;"
+    1115: dup
+    1116: iconst_0
+    1117: iconst_3
+    1118: anewarray     #97                 // class java/lang/String
+    1121: dup
+    1122: iconst_0
+    1123: ldc           #115                // String latitude
+    1125: aastore
+    1126: dup
+    1127: iconst_1
+    1128: ldc           #116                // String Vĩ độ [-90,90]
+    1130: aastore
+    1131: dup
+    1132: iconst_2
+    1133: ldc           #117                // String
+    1135: aastore
+    1136: aastore
+    1137: dup
+    1138: iconst_1
+    1139: iconst_3
+    1140: anewarray     #97                 // class java/lang/String
+    1143: dup
+    1144: iconst_0
+    1145: ldc           #118                // String longitude
+    1147: aastore
+    1148: dup
+    1149: iconst_1
+    1150: ldc           #119                // String Kinh độ [-180,180]
+    1152: aastore
+    1153: dup
+    1154: iconst_2
+    1155: ldc           #117                // String
+    1157: aastore
+    1158: aastore
+    1159: dup
+    1160: iconst_2
+    1161: iconst_3
+    1162: anewarray     #97                 // class java/lang/String
+    1165: dup
+    1166: iconst_0
+    1167: ldc           #120                // String altitude
+    1169: aastore
+    1170: dup
+    1171: iconst_1
+    1172: ldc           #121                // String Độ cao (m)
+    1174: aastore
+    1175: dup
+    1176: iconst_2
+    1177: ldc           #122                // String 10
+    1179: aastore
+    1180: aastore
+    1181: dup
+    1182: iconst_3
+    1183: iconst_3
+    1184: anewarray     #97                 // class java/lang/String
+    1187: dup
+    1188: iconst_0
+    1189: ldc           #123                // String speed
+    1191: aastore
+    1192: dup
+    1193: iconst_1
+    1194: ldc           #124                // String Tốc độ (m/s)
+    1196: aastore
+    1197: dup
+    1198: iconst_2
+    1199: ldc           #125                // String 1.2
+    1201: aastore
+    1202: aastore
+    1203: dup
+    1204: iconst_4
+    1205: iconst_3
+    1206: anewarray     #97                 // class java/lang/String
+    1209: dup
+    1210: iconst_0
+    1211: ldc           #126                // String bearing
+    1213: aastore
+    1214: dup
+    1215: iconst_1
+    1216: ldc           #127                // String Hướng (độ)
+    1218: aastore
+    1219: dup
+    1220: iconst_2
+    1221: ldc           #128                // String 0
+    1223: aastore
+    1224: aastore
+    1225: dup
+    1226: iconst_5
+    1227: iconst_3
+    1228: anewarray     #97                 // class java/lang/String
+    1231: dup
+    1232: iconst_0
+    1233: ldc           #129                // String accuracy
+    1235: aastore
+    1236: dup
+    1237: iconst_1
+    1238: ldc           #130                // String Sai số ngang (m)
+    1240: aastore
+    1241: dup
+    1242: iconst_2
+    1243: ldc           #122                // String 10
+    1245: aastore
+    1246: aastore
+    1247: dup
+    1248: bipush        6
+    1250: iconst_3
+    1251: anewarray     #97                 // class java/lang/String
+    1254: dup
+    1255: iconst_0
+    1256: ldc           #131                // String verticalAccuracy
+    1258: aastore
+    1259: dup
+    1260: iconst_1
+    1261: ldc           #132                // String Sai số cao độ (m)
+    1263: aastore
+    1264: dup
+    1265: iconst_2
+    1266: ldc           #122                // String 10
+    1268: aastore
+    1269: aastore
+    1270: dup
+    1271: bipush        7
+    1273: iconst_3
+    1274: anewarray     #97                 // class java/lang/String
+    1277: dup
+    1278: iconst_0
+    1279: ldc           #133                // String speedAccuracy
+    1281: aastore
+    1282: dup
+    1283: iconst_1
+    1284: ldc           #134                // String Sai số tốc độ (m/s)
+    1286: aastore
+    1287: dup
+    1288: iconst_2
+    1289: ldc           #135                // String 1
+    1291: aastore
+    1292: aastore
+    1293: dup
+    1294: bipush        8
+    1296: iconst_3
+    1297: anewarray     #97                 // class java/lang/String
+    1300: dup
+    1301: iconst_0
+    1302: ldc           #136                // String bearingAccuracy
+    1304: aastore
+    1305: dup
+    1306: iconst_1
+    1307: ldc           #137                // String Sai số hướng (độ)
+    1309: aastore
+    1310: dup
+    1311: iconst_2
+    1312: ldc           #138                // String 5
+    1314: aastore
+    1315: aastore
+    1316: astore        5
+    1318: aload         5
+    1320: astore        6
+    1322: aload         6
+    1324: arraylength
+    1325: istore        7
+    1327: iconst_0
+    1328: istore        8
+    1330: iload         8
+    1332: iload         7
+    1334: if_icmpge     1432
+    1337: aload         6
+    1339: iload         8
+    1341: aaload
+    1342: astore        9
+    1344: new           #24                 // class javafx/scene/control/TextField
+    1347: dup
+    1348: aload         9
+    1350: iconst_2
+    1351: aaload
+    1352: invokespecial #26                 // Method javafx/scene/control/TextField."<init>":(Ljava/lang/String;)V
+    1355: astore        10
+    1357: aload         10
+    1359: ldc           #139                // String Để trống: giữ giá trị gốc
+    1361: invokevirtual #140                // Method javafx/scene/control/TextField.setPromptText:(Ljava/lang/String;)V
+    1364: aload_0
+    1365: getfield      #52                 // Field gpsFields:Ljava/util/Map;
+    1368: aload         9
+    1370: iconst_0
+    1371: aaload
+    1372: aload         10
+    1374: invokeinterface #141,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    1379: pop
+    1380: aload_2
+    1381: new           #78                 // class javafx/scene/control/Label
+    1384: dup
+    1385: aload         9
+    1387: iconst_1
+    1388: aaload
+    1389: invokespecial #80                 // Method javafx/scene/control/Label."<init>":(Ljava/lang/String;)V
+    1392: iconst_0
+    1393: iload_3
+    1394: invokevirtual #85                 // Method javafx/scene/layout/GridPane.add:(Ljavafx/scene/Node;II)V
+    1397: aload_2
+    1398: aload         10
+    1400: iconst_1
+    1401: iload_3
+    1402: iinc          3, 1
+    1405: invokevirtual #85                 // Method javafx/scene/layout/GridPane.add:(Ljavafx/scene/Node;II)V
+    1408: aload         10
+    1410: invokevirtual #111                // Method javafx/scene/control/TextField.disableProperty:()Ljavafx/beans/property/BooleanProperty;
+    1413: aload_0
+    1414: getfield      #15                 // Field gps:Ljavafx/scene/control/CheckBox;
+    1417: invokevirtual #92                 // Method javafx/scene/control/CheckBox.selectedProperty:()Ljavafx/beans/property/BooleanProperty;
+    1420: invokevirtual #93                 // Method javafx/beans/property/BooleanProperty.not:()Ljavafx/beans/binding/BooleanBinding;
+    1423: invokevirtual #94                 // Method javafx/beans/property/BooleanProperty.bind:(Ljavafx/beans/value/ObservableValue;)V
+    1426: iinc          8, 1
+    1429: goto          1330
+    1432: aload_0
+    1433: getfield      #41                 // Field min:Ljavafx/scene/control/TextField;
+    1436: invokevirtual #111                // Method javafx/scene/control/TextField.disableProperty:()Ljavafx/beans/property/BooleanProperty;
+    1439: aload_0
+    1440: getfield      #11                 // Field date:Ljavafx/scene/control/CheckBox;
+    1443: invokevirtual #92                 // Method javafx/scene/control/CheckBox.selectedProperty:()Ljavafx/beans/property/BooleanProperty;
+    1446: invokevirtual #93                 // Method javafx/beans/property/BooleanProperty.not:()Ljavafx/beans/binding/BooleanBinding;
+    1449: invokevirtual #94                 // Method javafx/beans/property/BooleanProperty.bind:(Ljavafx/beans/value/ObservableValue;)V
+    1452: aload_0
+    1453: getfield      #43                 // Field max:Ljavafx/scene/control/TextField;
+    1456: invokevirtual #111                // Method javafx/scene/control/TextField.disableProperty:()Ljavafx/beans/property/BooleanProperty;
+    1459: aload_0
+    1460: getfield      #11                 // Field date:Ljavafx/scene/control/CheckBox;
+    1463: invokevirtual #92                 // Method javafx/scene/control/CheckBox.selectedProperty:()Ljavafx/beans/property/BooleanProperty;
+    1466: invokevirtual #93                 // Method javafx/beans/property/BooleanProperty.not:()Ljavafx/beans/binding/BooleanBinding;
+    1469: invokevirtual #94                 // Method javafx/beans/property/BooleanProperty.bind:(Ljavafx/beans/value/ObservableValue;)V
+    1472: aload_0
+    1473: getfield      #45                 // Field base:Ljavafx/scene/control/TextField;
+    1476: invokevirtual #111                // Method javafx/scene/control/TextField.disableProperty:()Ljavafx/beans/property/BooleanProperty;
+    1479: aload_0
+    1480: getfield      #13                 // Field step:Ljavafx/scene/control/CheckBox;
+    1483: invokevirtual #92                 // Method javafx/scene/control/CheckBox.selectedProperty:()Ljavafx/beans/property/BooleanProperty;
+    1486: invokevirtual #93                 // Method javafx/beans/property/BooleanProperty.not:()Ljavafx/beans/binding/BooleanBinding;
+    1489: invokevirtual #94                 // Method javafx/beans/property/BooleanProperty.bind:(Ljavafx/beans/value/ObservableValue;)V
+    1492: aload_0
+    1493: getfield      #48                 // Field mode:Ljavafx/scene/control/ComboBox;
+    1496: invokevirtual #142                // Method javafx/scene/control/ComboBox.disableProperty:()Ljavafx/beans/property/BooleanProperty;
+    1499: aload_0
+    1500: getfield      #13                 // Field step:Ljavafx/scene/control/CheckBox;
+    1503: invokevirtual #92                 // Method javafx/scene/control/CheckBox.selectedProperty:()Ljavafx/beans/property/BooleanProperty;
+    1506: invokevirtual #93                 // Method javafx/beans/property/BooleanProperty.not:()Ljavafx/beans/binding/BooleanBinding;
+    1509: invokevirtual #94                 // Method javafx/beans/property/BooleanProperty.bind:(Ljavafx/beans/value/ObservableValue;)V
+    1512: new           #143                // class javafx/scene/control/Button
+    1515: dup
+    1516: ldc           #144                // String Lưu cấu hình / tạo mẫu
+    1518: invokespecial #145                // Method javafx/scene/control/Button."<init>":(Ljava/lang/String;)V
+    1521: astore        6
+    1523: new           #143                // class javafx/scene/control/Button
+    1526: dup
+    1527: ldc           #146                // String Xuất file mẫu
+    1529: invokespecial #145                // Method javafx/scene/control/Button."<init>":(Ljava/lang/String;)V
+    1532: astore        7
+    1534: new           #143                // class javafx/scene/control/Button
+    1537: dup
+    1538: ldc           #147                // String Tìm S9 / TWRP
+    1540: invokespecial #145                // Method javafx/scene/control/Button."<init>":(Ljava/lang/String;)V
+    1543: astore        8
+    1545: new           #143                // class javafx/scene/control/Button
+    1548: dup
+    1549: ldc           #148                // String Áp dụng hồ sơ mẫu
+    1551: invokespecial #145                // Method javafx/scene/control/Button."<init>":(Ljava/lang/String;)V
+    1554: astore        9
+    1556: new           #143                // class javafx/scene/control/Button
+    1559: dup
+    1560: ldc           #149                // String Khôi phục ChangeInfo dang dở
+    1562: invokespecial #145                // Method javafx/scene/control/Button."<init>":(Ljava/lang/String;)V
+    1565: astore        10
+    1567: aload_2
+    1568: new           #86                 // class javafx/scene/layout/HBox
+    1571: dup
+    1572: ldc2_w        #87                 // double 8.0d
+    1575: iconst_2
+    1576: anewarray     #89                 // class javafx/scene/Node
+    1579: dup
+    1580: iconst_0
+    1581: aload         6
+    1583: aastore
+    1584: dup
+    1585: iconst_1
+    1586: aload         7
+    1588: aastore
+    1589: invokespecial #90                 // Method javafx/scene/layout/HBox."<init>":(D[Ljavafx/scene/Node;)V
+    1592: iconst_0
+    1593: iload_3
+    1594: iinc          3, 1
+    1597: iconst_2
+    1598: iconst_1
+    1599: invokevirtual #82                 // Method javafx/scene/layout/GridPane.add:(Ljavafx/scene/Node;IIII)V
+    1602: aload_2
+    1603: new           #86                 // class javafx/scene/layout/HBox
+    1606: dup
+    1607: ldc2_w        #87                 // double 8.0d
+    1610: iconst_2
+    1611: anewarray     #89                 // class javafx/scene/Node
+    1614: dup
+    1615: iconst_0
+    1616: aload         8
+    1618: aastore
+    1619: dup
+    1620: iconst_1
+    1621: aload_0
+    1622: getfield      #49                 // Field devices:Ljavafx/scene/control/ComboBox;
+    1625: aastore
+    1626: invokespecial #90                 // Method javafx/scene/layout/HBox."<init>":(D[Ljavafx/scene/Node;)V
+    1629: iconst_0
+    1630: iload_3
+    1631: iinc          3, 1
+    1634: iconst_2
+    1635: iconst_1
+    1636: invokevirtual #82                 // Method javafx/scene/layout/GridPane.add:(Ljavafx/scene/Node;IIII)V
+    1639: aload_2
+    1640: new           #86                 // class javafx/scene/layout/HBox
+    1643: dup
+    1644: ldc2_w        #87                 // double 8.0d
+    1647: iconst_2
+    1648: anewarray     #89                 // class javafx/scene/Node
+    1651: dup
+    1652: iconst_0
+    1653: aload         9
+    1655: aastore
+    1656: dup
+    1657: iconst_1
+    1658: aload         10
+    1660: aastore
+    1661: invokespecial #90                 // Method javafx/scene/layout/HBox."<init>":(D[Ljavafx/scene/Node;)V
+    1664: iconst_0
+    1665: iload_3
+    1666: iinc          3, 1
+    1669: iconst_2
+    1670: iconst_1
+    1671: invokevirtual #82                 // Method javafx/scene/layout/GridPane.add:(Ljavafx/scene/Node;IIII)V
+    1674: new           #78                 // class javafx/scene/control/Label
+    1677: dup
+    1678: ldc           #150                // String Không cần tạo mẫu trước ChangeInfo. Màn hình/DPI và kernel release lấy từ danh mục đúng brand/model/product, không scale hay sinh build/host ngẫu nhiên. Thiếu thông số màn hình có nguồn sẽ dừng trước khi ghi.\nNgày theo min/max; bước ¼–4× mốc, nhịp ½–1½×; uptime ¼–3×; GPS trong 100 m quanh tọa độ chọn. Bỏ tự ngẫu nhiên giữ cố định dữ liệu sử dụng, phần cứng vẫn theo model.\nMẫu tự động chưa gắn model nên không áp nhóm màn hình/kernel. DPI trong danh mục có thể là cấu hình tham chiếu device tree, không khẳng định mặc định ROM hãng. Kernel chỉ qua Java; thông tin build không có nguồn giữ nguyên.
+    1680: invokespecial #80                 // Method javafx/scene/control/Label."<init>":(Ljava/lang/String;)V
+    1683: astore        11
+    1685: aload         11
+    1687: iconst_1
+    1688: invokevirtual #81                 // Method javafx/scene/control/Label.setWrapText:(Z)V
+    1691: aload_2
+    1692: aload         11
+    1694: iconst_0
+    1695: iload_3
+    1696: iinc          3, 1
+    1699: iconst_2
+    1700: iconst_1
+    1701: invokevirtual #82                 // Method javafx/scene/layout/GridPane.add:(Ljavafx/scene/Node;IIII)V
+    1704: aload_0
+    1705: getfield      #55                 // Field status:Ljavafx/scene/control/TextArea;
+    1708: iconst_0
+    1709: invokevirtual #151                // Method javafx/scene/control/TextArea.setEditable:(Z)V
+    1712: aload_0
+    1713: getfield      #55                 // Field status:Ljavafx/scene/control/TextArea;
+    1716: iconst_1
+    1717: invokevirtual #152                // Method javafx/scene/control/TextArea.setWrapText:(Z)V
+    1720: aload_0
+    1721: getfield      #55                 // Field status:Ljavafx/scene/control/TextArea;
+    1724: iconst_5
+    1725: invokevirtual #153                // Method javafx/scene/control/TextArea.setPrefRowCount:(I)V
+    1728: aload_2
+    1729: aload_0
+    1730: getfield      #55                 // Field status:Ljavafx/scene/control/TextArea;
+    1733: iconst_0
+    1734: iload_3
+    1735: iconst_2
+    1736: iconst_1
+    1737: invokevirtual #82                 // Method javafx/scene/layout/GridPane.add:(Ljavafx/scene/Node;IIII)V
+    1740: aload         6
+    1742: aload_0
+    1743: invokedynamic #154,  0            // InvokeDynamic #2:handle:(Lcom/example/fxproject/ext/ExtendedUi;)Ljavafx/event/EventHandler;
+    1748: invokevirtual #155                // Method javafx/scene/control/Button.setOnAction:(Ljavafx/event/EventHandler;)V
+    1751: aload         7
+    1753: aload_0
+    1754: invokedynamic #156,  0            // InvokeDynamic #3:handle:(Lcom/example/fxproject/ext/ExtendedUi;)Ljavafx/event/EventHandler;
+    1759: invokevirtual #155                // Method javafx/scene/control/Button.setOnAction:(Ljavafx/event/EventHandler;)V
+    1762: aload         8
+    1764: aload_0
+    1765: invokedynamic #157,  0            // InvokeDynamic #4:handle:(Lcom/example/fxproject/ext/ExtendedUi;)Ljavafx/event/EventHandler;
+    1770: invokevirtual #155                // Method javafx/scene/control/Button.setOnAction:(Ljavafx/event/EventHandler;)V
+    1773: aload         9
+    1775: aload_0
+    1776: invokedynamic #158,  0            // InvokeDynamic #5:handle:(Lcom/example/fxproject/ext/ExtendedUi;)Ljavafx/event/EventHandler;
+    1781: invokevirtual #155                // Method javafx/scene/control/Button.setOnAction:(Ljavafx/event/EventHandler;)V
+    1784: aload         10
+    1786: aload_0
+    1787: invokedynamic #159,  0            // InvokeDynamic #6:handle:(Lcom/example/fxproject/ext/ExtendedUi;)Ljavafx/event/EventHandler;
+    1792: invokevirtual #155                // Method javafx/scene/control/Button.setOnAction:(Ljavafx/event/EventHandler;)V
+    1795: new           #160                // class javafx/scene/control/ScrollPane
+    1798: dup
+    1799: aload_2
+    1800: invokespecial #161                // Method javafx/scene/control/ScrollPane."<init>":(Ljavafx/scene/Node;)V
+    1803: astore        12
+    1805: aload         12
+    1807: iconst_1
+    1808: invokevirtual #162                // Method javafx/scene/control/ScrollPane.setFitToWidth:(Z)V
+    1811: aload_0
+    1812: getfield      #58                 // Field window:Ljavafx/stage/Stage;
+    1815: new           #163                // class javafx/scene/Scene
+    1818: dup
+    1819: aload         12
+    1821: ldc2_w        #164                // double 730.0d
+    1824: ldc2_w        #166                // double 800.0d
+    1827: invokespecial #168                // Method javafx/scene/Scene."<init>":(Ljavafx/scene/Parent;DD)V
+    1830: invokevirtual #169                // Method javafx/stage/Stage.setScene:(Ljavafx/scene/Scene;)V
+    1833: invokestatic  #170                // Method root:()Ljava/nio/file/Path;
+    1836: invokestatic  #171                // Method com/example/fxproject/ext/PreparedProfile.load:(Ljava/nio/file/Path;)Ljava/util/Properties;
+    1839: invokestatic  #172                // Method java/lang/System.currentTimeMillis:()J
+    1842: invokestatic  #173                // Method com/example/fxproject/ext/AutomaticProfiles.template:(Ljava/util/Properties;J)Ljava/util/Properties;
+    1845: astore        13
+    1847: aload_0
+    1848: getfield      #9                  // Field automatic:Ljavafx/scene/control/CheckBox;
+    1851: aload         13
+    1853: ldc           #174                // String changeInfo.randomize
+    1855: ldc           #175                // String true
+    1857: invokevirtual #176                // Method java/util/Properties.getProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    1860: invokestatic  #177                // Method java/lang/Boolean.parseBoolean:(Ljava/lang/String;)Z
+    1863: invokevirtual #83                 // Method javafx/scene/control/CheckBox.setSelected:(Z)V
+    1866: aload_0
+    1867: getfield      #11                 // Field date:Ljavafx/scene/control/CheckBox;
+    1870: aload         13
+    1872: ldc           #178                // String install.enabled
+    1874: invokevirtual #179                // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+    1877: invokestatic  #177                // Method java/lang/Boolean.parseBoolean:(Ljava/lang/String;)Z
+    1880: invokevirtual #83                 // Method javafx/scene/control/CheckBox.setSelected:(Z)V
+    1883: aload_0
+    1884: getfield      #13                 // Field step:Ljavafx/scene/control/CheckBox;
+    1887: aload         13
+    1889: ldc           #180                // String step.enabled
+    1891: invokevirtual #179                // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+    1894: invokestatic  #177                // Method java/lang/Boolean.parseBoolean:(Ljava/lang/String;)Z
+    1897: invokevirtual #83                 // Method javafx/scene/control/CheckBox.setSelected:(Z)V
+    1900: aload_0
+    1901: getfield      #15                 // Field gps:Ljavafx/scene/control/CheckBox;
+    1904: aload         13
+    1906: ldc           #181                // String gps.enabled
+    1908: invokevirtual #179                // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+    1911: invokestatic  #177                // Method java/lang/Boolean.parseBoolean:(Ljava/lang/String;)Z
+    1914: invokevirtual #83                 // Method javafx/scene/control/CheckBox.setSelected:(Z)V
+    1917: aload_0
+    1918: getfield      #21                 // Field kernel:Ljavafx/scene/control/CheckBox;
+    1921: aload         13
+    1923: ldc           #182                // String kernel.enabled
+    1925: invokevirtual #179                // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+    1928: invokestatic  #177                // Method java/lang/Boolean.parseBoolean:(Ljava/lang/String;)Z
+    1931: invokevirtual #83                 // Method javafx/scene/control/CheckBox.setSelected:(Z)V
+    1934: aload_0
+    1935: getfield      #23                 // Field display:Ljavafx/scene/control/CheckBox;
+    1938: aload         13
+    1940: ldc           #183                // String display.enabled
+    1942: invokevirtual #179                // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+    1945: invokestatic  #177                // Method java/lang/Boolean.parseBoolean:(Ljava/lang/String;)Z
+    1948: invokevirtual #83                 // Method javafx/scene/control/CheckBox.setSelected:(Z)V
+    1951: aload_0
+    1952: getfield      #17                 // Field perPackage:Ljavafx/scene/control/CheckBox;
+    1955: aload         13
+    1957: ldc           #184                // String install.perPackage
+    1959: invokevirtual #179                // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+    1962: invokestatic  #177                // Method java/lang/Boolean.parseBoolean:(Ljava/lang/String;)Z
+    1965: invokevirtual #83                 // Method javafx/scene/control/CheckBox.setSelected:(Z)V
+    1968: aload_0
+    1969: getfield      #19                 // Field shared:Ljavafx/scene/control/CheckBox;
+    1972: aload         13
+    1974: ldc           #185                // String step.shared
+    1976: invokevirtual #179                // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+    1979: invokestatic  #177                // Method java/lang/Boolean.parseBoolean:(Ljava/lang/String;)Z
+    1982: invokevirtual #83                 // Method javafx/scene/control/CheckBox.setSelected:(Z)V
+    1985: aload_0
+    1986: getfield      #41                 // Field min:Ljavafx/scene/control/TextField;
+    1989: aload         13
+    1991: ldc           #186                // String install.minDays
+    1993: invokevirtual #179                // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+    1996: invokevirtual #187                // Method javafx/scene/control/TextField.setText:(Ljava/lang/String;)V
+    1999: aload_0
+    2000: getfield      #43                 // Field max:Ljavafx/scene/control/TextField;
+    2003: aload         13
+    2005: ldc           #188                // String install.maxDays
+    2007: invokevirtual #179                // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+    2010: invokevirtual #187                // Method javafx/scene/control/TextField.setText:(Ljava/lang/String;)V
+    2013: aload_0
+    2014: getfield      #45                 // Field base:Ljavafx/scene/control/TextField;
+    2017: aload         13
+    2019: ldc           #189                // String step.base
+    2021: invokevirtual #179                // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+    2024: invokevirtual #187                // Method javafx/scene/control/TextField.setText:(Ljava/lang/String;)V
+    2027: aload         13
+    2029: ldc           #190                // String step.perSecond
+    2031: invokevirtual #179                // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+    2034: invokestatic  #191                // Method java/lang/Double.parseDouble:(Ljava/lang/String;)D
+    2037: dstore        14
+    2039: aload_0
+    2040: getfield      #48                 // Field mode:Ljavafx/scene/control/ComboBox;
+    2043: invokevirtual #102                // Method javafx/scene/control/ComboBox.getSelectionModel:()Ljavafx/scene/control/SingleSelectionModel;
+    2046: dload         14
+    2048: dconst_0
+    2049: dcmpl
+    2050: ifne          2057
+    2053: iconst_0
+    2054: goto          2071
+    2057: dload         14
+    2059: ldc2_w        #192                // double 2.1d
+    2062: dcmpl
+    2063: iflt          2070
+    2066: iconst_2
+    2067: goto          2071
+    2070: iconst_1
+    2071: invokevirtual #103                // Method javafx/scene/control/SingleSelectionModel.select:(I)V
+    2074: aload_0
+    2075: getfield      #27                 // Field release:Ljavafx/scene/control/TextField;
+    2078: aload         13
+    2080: ldc           #194                // String kernel.release
+    2082: invokevirtual #179                // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+    2085: invokevirtual #187                // Method javafx/scene/control/TextField.setText:(Ljava/lang/String;)V
+    2088: aload_0
+    2089: getfield      #29                 // Field kernelVersion:Ljavafx/scene/control/TextField;
+    2092: aload         13
+    2094: ldc           #195                // String kernel.version
+    2096: invokevirtual #179                // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+    2099: invokevirtual #187                // Method javafx/scene/control/TextField.setText:(Ljava/lang/String;)V
+    2102: aload_0
+    2103: getfield      #31                 // Field builder:Ljavafx/scene/control/TextField;
+    2106: aload         13
+    2108: ldc           #196                // String kernel.builder
+    2110: invokevirtual #179                // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+    2113: invokevirtual #187                // Method javafx/scene/control/TextField.setText:(Ljava/lang/String;)V
+    2116: aload_0
+    2117: getfield      #33                 // Field hours:Ljavafx/scene/control/TextField;
+    2120: aload         13
+    2122: ldc           #197                // String kernel.uptimeBaseMillis
+    2124: invokevirtual #179                // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+    2127: invokestatic  #191                // Method java/lang/Double.parseDouble:(Ljava/lang/String;)D
+    2130: ldc2_w        #198                // double 3600000.0d
+    2133: ddiv
+    2134: invokestatic  #200                // Method java/lang/Double.toString:(D)Ljava/lang/String;
+    2137: invokevirtual #187                // Method javafx/scene/control/TextField.setText:(Ljava/lang/String;)V
+    2140: aload_0
+    2141: getfield      #35                 // Field width:Ljavafx/scene/control/TextField;
+    2144: aload         13
+    2146: ldc           #201                // String display.width
+    2148: invokevirtual #179                // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+    2151: invokevirtual #187                // Method javafx/scene/control/TextField.setText:(Ljava/lang/String;)V
+    2154: aload_0
+    2155: getfield      #37                 // Field height:Ljavafx/scene/control/TextField;
+    2158: aload         13
+    2160: ldc           #202                // String display.height
+    2162: invokevirtual #179                // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+    2165: invokevirtual #187                // Method javafx/scene/control/TextField.setText:(Ljava/lang/String;)V
+    2168: aload_0
+    2169: getfield      #39                 // Field dpi:Ljavafx/scene/control/TextField;
+    2172: aload         13
+    2174: ldc           #203                // String display.dpi
+    2176: invokevirtual #179                // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+    2179: invokevirtual #187                // Method javafx/scene/control/TextField.setText:(Ljava/lang/String;)V
+    2182: aload_0
+    2183: getfield      #52                 // Field gpsFields:Ljava/util/Map;
+    2186: invokeinterface #204,  1          // InterfaceMethod java/util/Map.entrySet:()Ljava/util/Set;
+    2191: invokeinterface #205,  1          // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+    2196: astore        16
+    2198: aload         16
+    2200: invokeinterface #206,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+    2205: ifeq          2279
+    2208: aload         16
+    2210: invokeinterface #207,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+    2215: checkcast     #208                // class java/util/Map$Entry
+    2218: astore        17
+    2220: aload         13
+    2222: aload         17
+    2224: invokeinterface #209,  1          // InterfaceMethod java/util/Map$Entry.getKey:()Ljava/lang/Object;
+    2229: checkcast     #97                 // class java/lang/String
+    2232: invokedynamic #210,  0            // InvokeDynamic #7:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+    2237: invokevirtual #211                // Method java/util/Properties.containsKey:(Ljava/lang/Object;)Z
+    2240: ifeq          2276
+    2243: aload         17
+    2245: invokeinterface #212,  1          // InterfaceMethod java/util/Map$Entry.getValue:()Ljava/lang/Object;
+    2250: checkcast     #24                 // class javafx/scene/control/TextField
+    2253: aload         13
+    2255: aload         17
+    2257: invokeinterface #209,  1          // InterfaceMethod java/util/Map$Entry.getKey:()Ljava/lang/Object;
+    2262: checkcast     #97                 // class java/lang/String
+    2265: invokedynamic #210,  0            // InvokeDynamic #7:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+    2270: invokevirtual #179                // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+    2273: invokevirtual #187                // Method javafx/scene/control/TextField.setText:(Ljava/lang/String;)V
+    2276: goto          2198
+    2279: aload_0
+    2280: getfield      #55                 // Field status:Ljavafx/scene/control/TextArea;
+    2283: aload_0
+    2284: getfield      #9                  // Field automatic:Ljavafx/scene/control/CheckBox;
+    2287: invokevirtual #213                // Method javafx/scene/control/CheckBox.isSelected:()Z
+    2290: ifeq          2298
+    2293: ldc           #214                // String tự tạo hồ sơ ngẫu nhiên mới.
+    2295: goto          2300
+    2298: ldc           #215                // String dùng hồ sơ cố định đã lưu.
+    2300: invokedynamic #216,  0            // InvokeDynamic #8:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+    2305: invokevirtual #217                // Method javafx/scene/control/TextArea.setText:(Ljava/lang/String;)V
+    2308: goto          2319
+    2311: astore        13
+    2313: aload_0
+    2314: aload         13
+    2316: invokevirtual #219                // Method error:(Ljava/lang/Exception;)V
+    2319: return
+    Exception table:
+       from    to  target type
+        1833  2308  2311   Class java/lang/Exception
+
+  private java.util.Properties create();
+    Code:
+       0: new           #50                 // class java/util/LinkedHashMap
+       3: dup
+       4: invokespecial #51                 // Method java/util/LinkedHashMap."<init>":()V
+       7: astore_1
+       8: aload_0
+       9: getfield      #15                 // Field gps:Ljavafx/scene/control/CheckBox;
+      12: invokevirtual #213                // Method javafx/scene/control/CheckBox.isSelected:()Z
+      15: ifeq          33
+      18: aload_0
+      19: getfield      #52                 // Field gpsFields:Ljava/util/Map;
+      22: aload_1
+      23: invokedynamic #220,  0            // InvokeDynamic #9:accept:(Ljava/util/Map;)Ljava/util/function/BiConsumer;
+      28: invokeinterface #221,  2          // InterfaceMethod java/util/Map.forEach:(Ljava/util/function/BiConsumer;)V
+      33: aload_0
+      34: getfield      #11                 // Field date:Ljavafx/scene/control/CheckBox;
+      37: invokevirtual #213                // Method javafx/scene/control/CheckBox.isSelected:()Z
+      40: aload_0
+      41: getfield      #11                 // Field date:Ljavafx/scene/control/CheckBox;
+      44: invokevirtual #213                // Method javafx/scene/control/CheckBox.isSelected:()Z
+      47: ifeq          66
+      50: aload_0
+      51: getfield      #41                 // Field min:Ljavafx/scene/control/TextField;
+      54: invokevirtual #222                // Method javafx/scene/control/TextField.getText:()Ljava/lang/String;
+      57: invokevirtual #223                // Method java/lang/String.trim:()Ljava/lang/String;
+      60: invokestatic  #224                // Method java/lang/Integer.parseInt:(Ljava/lang/String;)I
+      63: goto          68
+      66: bipush        7
+      68: aload_0
+      69: getfield      #11                 // Field date:Ljavafx/scene/control/CheckBox;
+      72: invokevirtual #213                // Method javafx/scene/control/CheckBox.isSelected:()Z
+      75: ifeq          94
+      78: aload_0
+      79: getfield      #43                 // Field max:Ljavafx/scene/control/TextField;
+      82: invokevirtual #222                // Method javafx/scene/control/TextField.getText:()Ljava/lang/String;
+      85: invokevirtual #223                // Method java/lang/String.trim:()Ljava/lang/String;
+      88: invokestatic  #224                // Method java/lang/Integer.parseInt:(Ljava/lang/String;)I
+      91: goto          96
+      94: bipush        30
+      96: aload_0
+      97: getfield      #13                 // Field step:Ljavafx/scene/control/CheckBox;
+     100: invokevirtual #213                // Method javafx/scene/control/CheckBox.isSelected:()Z
+     103: aload_0
+     104: getfield      #13                 // Field step:Ljavafx/scene/control/CheckBox;
+     107: invokevirtual #213                // Method javafx/scene/control/CheckBox.isSelected:()Z
+     110: ifeq          129
+     113: aload_0
+     114: getfield      #45                 // Field base:Ljavafx/scene/control/TextField;
+     117: invokevirtual #222                // Method javafx/scene/control/TextField.getText:()Ljava/lang/String;
+     120: invokevirtual #223                // Method java/lang/String.trim:()Ljava/lang/String;
+     123: invokestatic  #224                // Method java/lang/Integer.parseInt:(Ljava/lang/String;)I
+     126: goto          130
+     129: iconst_0
+     130: iconst_3
+     131: newarray       double
+     133: dup
+     134: iconst_0
+     135: dconst_0
+     136: dastore
+     137: dup
+     138: iconst_1
+     139: ldc2_w        #225                // double 1.2d
+     142: dastore
+     143: dup
+     144: iconst_2
+     145: ldc2_w        #227                // double 3.0d
+     148: dastore
+     149: aload_0
+     150: getfield      #48                 // Field mode:Ljavafx/scene/control/ComboBox;
+     153: invokevirtual #102                // Method javafx/scene/control/ComboBox.getSelectionModel:()Ljavafx/scene/control/SingleSelectionModel;
+     156: invokevirtual #229                // Method javafx/scene/control/SingleSelectionModel.getSelectedIndex:()I
+     159: daload
+     160: aload_0
+     161: getfield      #15                 // Field gps:Ljavafx/scene/control/CheckBox;
+     164: invokevirtual #213                // Method javafx/scene/control/CheckBox.isSelected:()Z
+     167: aload_1
+     168: invokestatic  #172                // Method java/lang/System.currentTimeMillis:()J
+     171: invokestatic  #230                // Method com/example/fxproject/ext/Profiles.create:(ZIIZIDZLjava/util/Map;J)Ljava/util/Properties;
+     174: astore_2
+     175: aload_2
+     176: aload_0
+     177: getfield      #17                 // Field perPackage:Ljavafx/scene/control/CheckBox;
+     180: invokevirtual #213                // Method javafx/scene/control/CheckBox.isSelected:()Z
+     183: aload_0
+     184: getfield      #19                 // Field shared:Ljavafx/scene/control/CheckBox;
+     187: invokevirtual #213                // Method javafx/scene/control/CheckBox.isSelected:()Z
+     190: aload_0
+     191: getfield      #21                 // Field kernel:Ljavafx/scene/control/CheckBox;
+     194: invokevirtual #213                // Method javafx/scene/control/CheckBox.isSelected:()Z
+     197: aload_0
+     198: getfield      #27                 // Field release:Ljavafx/scene/control/TextField;
+     201: invokevirtual #222                // Method javafx/scene/control/TextField.getText:()Ljava/lang/String;
+     204: aload_0
+     205: getfield      #29                 // Field kernelVersion:Ljavafx/scene/control/TextField;
+     208: invokevirtual #222                // Method javafx/scene/control/TextField.getText:()Ljava/lang/String;
+     211: aload_0
+     212: getfield      #31                 // Field builder:Ljavafx/scene/control/TextField;
+     215: invokevirtual #222                // Method javafx/scene/control/TextField.getText:()Ljava/lang/String;
+     218: aload_0
+     219: getfield      #21                 // Field kernel:Ljavafx/scene/control/CheckBox;
+     222: invokevirtual #213                // Method javafx/scene/control/CheckBox.isSelected:()Z
+     225: ifeq          244
+     228: aload_0
+     229: getfield      #33                 // Field hours:Ljavafx/scene/control/TextField;
+     232: invokevirtual #222                // Method javafx/scene/control/TextField.getText:()Ljava/lang/String;
+     235: invokevirtual #223                // Method java/lang/String.trim:()Ljava/lang/String;
+     238: invokestatic  #191                // Method java/lang/Double.parseDouble:(Ljava/lang/String;)D
+     241: goto          245
+     244: dconst_0
+     245: aload_0
+     246: getfield      #23                 // Field display:Ljavafx/scene/control/CheckBox;
+     249: invokevirtual #213                // Method javafx/scene/control/CheckBox.isSelected:()Z
+     252: aload_0
+     253: getfield      #23                 // Field display:Ljavafx/scene/control/CheckBox;
+     256: invokevirtual #213                // Method javafx/scene/control/CheckBox.isSelected:()Z
+     259: ifeq          278
+     262: aload_0
+     263: getfield      #35                 // Field width:Ljavafx/scene/control/TextField;
+     266: invokevirtual #222                // Method javafx/scene/control/TextField.getText:()Ljava/lang/String;
+     269: invokevirtual #223                // Method java/lang/String.trim:()Ljava/lang/String;
+     272: invokestatic  #224                // Method java/lang/Integer.parseInt:(Ljava/lang/String;)I
+     275: goto          281
+     278: sipush        1080
+     281: aload_0
+     282: getfield      #23                 // Field display:Ljavafx/scene/control/CheckBox;
+     285: invokevirtual #213                // Method javafx/scene/control/CheckBox.isSelected:()Z
+     288: ifeq          307
+     291: aload_0
+     292: getfield      #37                 // Field height:Ljavafx/scene/control/TextField;
+     295: invokevirtual #222                // Method javafx/scene/control/TextField.getText:()Ljava/lang/String;
+     298: invokevirtual #223                // Method java/lang/String.trim:()Ljava/lang/String;
+     301: invokestatic  #224                // Method java/lang/Integer.parseInt:(Ljava/lang/String;)I
+     304: goto          310
+     307: sipush        2400
+     310: aload_0
+     311: getfield      #23                 // Field display:Ljavafx/scene/control/CheckBox;
+     314: invokevirtual #213                // Method javafx/scene/control/CheckBox.isSelected:()Z
+     317: ifeq          336
+     320: aload_0
+     321: getfield      #39                 // Field dpi:Ljavafx/scene/control/TextField;
+     324: invokevirtual #222                // Method javafx/scene/control/TextField.getText:()Ljava/lang/String;
+     327: invokevirtual #223                // Method java/lang/String.trim:()Ljava/lang/String;
+     330: invokestatic  #224                // Method java/lang/Integer.parseInt:(Ljava/lang/String;)I
+     333: goto          339
+     336: sipush        420
+     339: invokestatic  #231                // Method com/example/fxproject/ext/Profiles.configure:(Ljava/util/Properties;ZZZLjava/lang/String;Ljava/lang/String;Ljava/lang/String;DZIII)V
+     342: aload_2
+     343: ldc           #174                // String changeInfo.randomize
+     345: aload_0
+     346: getfield      #9                  // Field automatic:Ljavafx/scene/control/CheckBox;
+     349: invokevirtual #213                // Method javafx/scene/control/CheckBox.isSelected:()Z
+     352: invokestatic  #232                // Method java/lang/Boolean.toString:(Z)Ljava/lang/String;
+     355: invokevirtual #233                // Method java/util/Properties.setProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+     358: pop
+     359: aload_2
+     360: ldc           #234                // String changeInfo.templateVersion
+     362: ldc           #235                // String 2
+     364: invokevirtual #233                // Method java/util/Properties.setProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+     367: pop
+     368: aload_2
+     369: areturn
+
+  private java.util.Properties preview(java.util.Properties);
+    Code:
+       0: aload_0
+       1: getfield      #9                  // Field automatic:Ljavafx/scene/control/CheckBox;
+       4: invokevirtual #213                // Method javafx/scene/control/CheckBox.isSelected:()Z
+       7: ifne          12
+      10: aload_1
+      11: areturn
+      12: aload_1
+      13: ldc           #236                // String gps.latitude
+      15: invokevirtual #211                // Method java/util/Properties.containsKey:(Ljava/lang/Object;)Z
+      18: ifeq          33
+      21: aload_1
+      22: ldc           #236                // String gps.latitude
+      24: invokevirtual #179                // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+      27: invokestatic  #237                // Method java/lang/Double.valueOf:(Ljava/lang/String;)Ljava/lang/Double;
+      30: goto          34
+      33: aconst_null
+      34: astore_2
+      35: aload_1
+      36: ldc           #238                // String gps.longitude
+      38: invokevirtual #211                // Method java/util/Properties.containsKey:(Ljava/lang/Object;)Z
+      41: ifeq          56
+      44: aload_1
+      45: ldc           #238                // String gps.longitude
+      47: invokevirtual #179                // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+      50: invokestatic  #237                // Method java/lang/Double.valueOf:(Ljava/lang/String;)Ljava/lang/Double;
+      53: goto          57
+      56: aconst_null
+      57: astore_3
+      58: aload_1
+      59: invokestatic  #172                // Method java/lang/System.currentTimeMillis:()J
+      62: aload_2
+      63: aload_3
+      64: invokestatic  #239                // Method com/example/fxproject/ext/AutomaticProfiles.randomize:(Ljava/util/Properties;JLjava/lang/Double;Ljava/lang/Double;)Ljava/util/Properties;
+      67: astore        4
+      69: aload         4
+      71: ldc           #183                // String display.enabled
+      73: ldc           #240                // String false
+      75: invokevirtual #233                // Method java/util/Properties.setProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+      78: pop
+      79: aload         4
+      81: ldc           #182                // String kernel.enabled
+      83: ldc           #240                // String false
+      85: invokevirtual #233                // Method java/util/Properties.setProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+      88: pop
+      89: aload         4
+      91: ldc           #241                // String hardware.preview
+      93: ldc           #242                // String unbound
+      95: invokevirtual #233                // Method java/util/Properties.setProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+      98: pop
+      99: aload         4
+     101: areturn
+
+  private void error(java.lang.Exception);
+    Code:
+       0: aload_0
+       1: getfield      #55                 // Field status:Ljavafx/scene/control/TextArea;
+       4: aload_1
+       5: invokevirtual #243                // Method java/lang/Exception.getMessage:()Ljava/lang/String;
+       8: invokedynamic #244,  0            // InvokeDynamic #10:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      13: invokevirtual #217                // Method javafx/scene/control/TextArea.setText:(Ljava/lang/String;)V
+      16: return
+
+  private void background(com.example.fxproject.ext.ExtendedUi$Work);
+    Code:
+       0: aload_0
+       1: getfield      #61                 // Field busy:Ljava/util/concurrent/atomic/AtomicBoolean;
+       4: iconst_0
+       5: iconst_1
+       6: invokevirtual #245                // Method java/util/concurrent/atomic/AtomicBoolean.compareAndSet:(ZZ)Z
+       9: ifne          13
+      12: return
+      13: aload_0
+      14: getfield      #55                 // Field status:Ljavafx/scene/control/TextArea;
+      17: ldc           #246                // String Đang xử lý…
+      19: invokevirtual #217                // Method javafx/scene/control/TextArea.setText:(Ljava/lang/String;)V
+      22: new           #247                // class java/lang/Thread
+      25: dup
+      26: aload_0
+      27: aload_1
+      28: invokedynamic #248,  0            // InvokeDynamic #11:run:(Lcom/example/fxproject/ext/ExtendedUi;Lcom/example/fxproject/ext/ExtendedUi$Work;)Ljava/lang/Runnable;
+      33: ldc           #249                // String pchanger-extra-adb
+      35: invokespecial #250                // Method java/lang/Thread."<init>":(Ljava/lang/Runnable;Ljava/lang/String;)V
+      38: astore_2
+      39: aload_2
+      40: iconst_1
+      41: invokevirtual #251                // Method java/lang/Thread.setDaemon:(Z)V
+      44: aload_2
+      45: invokevirtual #252                // Method java/lang/Thread.start:()V
+      48: return
+
+  private static java.nio.file.Path root();
+    Code:
+       0: ldc           #253                // String pchanger.root
+       2: ldc           #254                // String user.dir
+       4: invokestatic  #255                // Method java/lang/System.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+       7: invokestatic  #256                // Method java/lang/System.getProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      10: iconst_0
+      11: anewarray     #97                 // class java/lang/String
+      14: invokestatic  #257                // Method java/nio/file/Paths.get:(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;
+      17: areturn
+
+  private static java.lang.String adb(java.lang.String...) throws java.lang.Exception;
+    Code:
+       0: invokestatic  #170                // Method root:()Ljava/nio/file/Path;
+       3: ldc_w         #258                // String data/adb/adb.exe
+       6: invokeinterface #259,  2          // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+      11: astore_1
+      12: aload_1
+      13: iconst_0
+      14: anewarray     #260                // class java/nio/file/LinkOption
+      17: invokestatic  #261                // Method java/nio/file/Files.isRegularFile:(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+      20: ifne          37
+      23: new           #262                // class java/io/IOException
+      26: dup
+      27: aload_1
+      28: invokedynamic #263,  0            // InvokeDynamic #12:makeConcatWithConstants:(Ljava/nio/file/Path;)Ljava/lang/String;
+      33: invokespecial #264                // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+      36: athrow
+      37: new           #265                // class java/util/ArrayList
+      40: dup
+      41: invokespecial #266                // Method java/util/ArrayList."<init>":()V
+      44: astore_2
+      45: aload_2
+      46: aload_1
+      47: invokeinterface #267,  1          // InterfaceMethod java/nio/file/Path.toString:()Ljava/lang/String;
+      52: invokeinterface #268,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      57: pop
+      58: aload_2
+      59: aload_0
+      60: invokestatic  #269                // Method java/util/Arrays.asList:([Ljava/lang/Object;)Ljava/util/List;
+      63: invokeinterface #270,  2          // InterfaceMethod java/util/List.addAll:(Ljava/util/Collection;)Z
+      68: pop
+      69: ldc_w         #271                // String pchanger-extra-adb-
+      72: ldc_w         #272                // String .log
+      75: iconst_0
+      76: anewarray     #273                // class java/nio/file/attribute/FileAttribute
+      79: invokestatic  #274                // Method java/nio/file/Files.createTempFile:(Ljava/lang/String;Ljava/lang/String;[Ljava/nio/file/attribute/FileAttribute;)Ljava/nio/file/Path;
+      82: astore_3
+      83: new           #275                // class java/lang/ProcessBuilder
+      86: dup
+      87: aload_2
+      88: invokespecial #276                // Method java/lang/ProcessBuilder."<init>":(Ljava/util/List;)V
+      91: iconst_1
+      92: invokevirtual #277                // Method java/lang/ProcessBuilder.redirectErrorStream:(Z)Ljava/lang/ProcessBuilder;
+      95: aload_3
+      96: invokeinterface #278,  1          // InterfaceMethod java/nio/file/Path.toFile:()Ljava/io/File;
+     101: invokevirtual #279                // Method java/lang/ProcessBuilder.redirectOutput:(Ljava/io/File;)Ljava/lang/ProcessBuilder;
+     104: invokevirtual #280                // Method java/lang/ProcessBuilder.start:()Ljava/lang/Process;
+     107: astore        4
+     109: aload         4
+     111: ldc2_w        #281                // long 45l
+     114: getstatic     #283                // Field java/util/concurrent/TimeUnit.SECONDS:Ljava/util/concurrent/TimeUnit;
+     117: invokevirtual #284                // Method java/lang/Process.waitFor:(JLjava/util/concurrent/TimeUnit;)Z
+     120: ifne          140
+     123: aload         4
+     125: invokevirtual #285                // Method java/lang/Process.destroyForcibly:()Ljava/lang/Process;
+     128: pop
+     129: new           #262                // class java/io/IOException
+     132: dup
+     133: ldc_w         #286                // String ADB quá thời gian.
+     136: invokespecial #264                // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+     139: athrow
+     140: aload_3
+     141: invokestatic  #287                // Method java/nio/file/Files.readString:(Ljava/nio/file/Path;)Ljava/lang/String;
+     144: astore        5
+     146: aload         4
+     148: invokevirtual #288                // Method java/lang/Process.exitValue:()I
+     151: ifeq          164
+     154: new           #262                // class java/io/IOException
+     157: dup
+     158: aload         5
+     160: invokespecial #264                // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+     163: athrow
+     164: aload         5
+     166: astore        6
+     168: aload_3
+     169: invokestatic  #289                // Method java/nio/file/Files.deleteIfExists:(Ljava/nio/file/Path;)Z
+     172: pop
+     173: aload         6
+     175: areturn
+     176: astore        7
+     178: aload_3
+     179: invokestatic  #289                // Method java/nio/file/Files.deleteIfExists:(Ljava/nio/file/Path;)Z
+     182: pop
+     183: aload         7
+     185: athrow
+    Exception table:
+       from    to  target type
+          83   168   176   any
+         176   178   176   any
+
+  private void apply(java.lang.String, java.util.Properties) throws java.lang.Exception;
+    Code:
+       0: iconst_4
+       1: anewarray     #97                 // class java/lang/String
+       4: dup
+       5: iconst_0
+       6: ldc_w         #290                // String -s
+       9: aastore
+      10: dup
+      11: iconst_1
+      12: aload_1
+      13: aastore
+      14: dup
+      15: iconst_2
+      16: ldc_w         #291                // String shell
+      19: aastore
+      20: dup
+      21: iconst_3
+      22: ldc_w         #292                // String getprop ro.twrp.version
+      25: aastore
+      26: invokestatic  #293                // Method adb:([Ljava/lang/String;)Ljava/lang/String;
+      29: invokevirtual #223                // Method java/lang/String.trim:()Ljava/lang/String;
+      32: astore_3
+      33: aload_3
+      34: invokevirtual #294                // Method java/lang/String.isEmpty:()Z
+      37: ifeq          51
+      40: new           #262                // class java/io/IOException
+      43: dup
+      44: ldc_w         #295                // String Chỉ áp dụng khi S9 đang trong TWRP; không tự reboot.
+      47: invokespecial #264                // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+      50: athrow
+      51: iconst_4
+      52: anewarray     #97                 // class java/lang/String
+      55: dup
+      56: iconst_0
+      57: ldc_w         #290                // String -s
+      60: aastore
+      61: dup
+      62: iconst_1
+      63: aload_1
+      64: aastore
+      65: dup
+      66: iconst_2
+      67: ldc_w         #291                // String shell
+      70: aastore
+      71: dup
+      72: iconst_3
+      73: ldc_w         #296                // String getprop ro.product.device
+      76: aastore
+      77: invokestatic  #293                // Method adb:([Ljava/lang/String;)Ljava/lang/String;
+      80: invokevirtual #223                // Method java/lang/String.trim:()Ljava/lang/String;
+      83: astore        4
+      85: aload         4
+      87: ldc_w         #297                // String starlte
+      90: invokevirtual #298                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      93: ifne          122
+      96: aload         4
+      98: ldc_w         #299                // String starltexx
+     101: invokevirtual #298                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     104: ifne          122
+     107: new           #262                // class java/io/IOException
+     110: dup
+     111: aload         4
+     113: invokedynamic #300,  0            // InvokeDynamic #13:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     118: invokespecial #264                // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+     121: athrow
+     122: ldc_w         #301                // String pchanger-extra-
+     125: iconst_0
+     126: anewarray     #273                // class java/nio/file/attribute/FileAttribute
+     129: invokestatic  #302                // Method java/nio/file/Files.createTempDirectory:(Ljava/lang/String;[Ljava/nio/file/attribute/FileAttribute;)Ljava/nio/file/Path;
+     132: astore        5
+     134: aload         5
+     136: ldc_w         #303                // String PchangerExtra.properties
+     139: invokeinterface #259,  2          // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+     144: astore        6
+     146: aload         5
+     148: ldc_w         #304                // String apply-profile.sh
+     151: invokeinterface #259,  2          // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+     156: astore        7
+     158: aload         6
+     160: aload_2
+     161: ldc_w         #305                // String Pchanger Extended
+     164: invokestatic  #306                // Method com/example/fxproject/ext/PreparedProfile.serialize:(Ljava/util/Properties;Ljava/lang/String;)[B
+     167: iconst_0
+     168: anewarray     #307                // class java/nio/file/OpenOption
+     171: invokestatic  #308                // Method java/nio/file/Files.write:(Ljava/nio/file/Path;[B[Ljava/nio/file/OpenOption;)Ljava/nio/file/Path;
+     174: pop
+     175: ldc_w         #309                // class com/example/fxproject/ext/ExtendedUi
+     178: ldc_w         #310                // String /pchanger-extra/apply-profile.sh
+     181: invokevirtual #311                // Method java/lang/Class.getResourceAsStream:(Ljava/lang/String;)Ljava/io/InputStream;
+     184: astore        8
+     186: aload         8
+     188: ifnonnull     202
+     191: new           #262                // class java/io/IOException
+     194: dup
+     195: ldc_w         #312                // String Thiếu script áp dụng.
+     198: invokespecial #264                // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+     201: athrow
+     202: aload         8
+     204: aload         7
+     206: iconst_0
+     207: anewarray     #313                // class java/nio/file/CopyOption
+     210: invokestatic  #314                // Method java/nio/file/Files.copy:(Ljava/io/InputStream;Ljava/nio/file/Path;[Ljava/nio/file/CopyOption;)J
+     213: pop2
+     214: aload         8
+     216: ifnull        254
+     219: aload         8
+     221: invokevirtual #315                // Method java/io/InputStream.close:()V
+     224: goto          254
+     227: astore        9
+     229: aload         8
+     231: ifnull        251
+     234: aload         8
+     236: invokevirtual #315                // Method java/io/InputStream.close:()V
+     239: goto          251
+     242: astore        10
+     244: aload         9
+     246: aload         10
+     248: invokevirtual #317                // Method java/lang/Throwable.addSuppressed:(Ljava/lang/Throwable;)V
+     251: aload         9
+     253: athrow
+     254: iconst_5
+     255: anewarray     #97                 // class java/lang/String
+     258: dup
+     259: iconst_0
+     260: ldc_w         #290                // String -s
+     263: aastore
+     264: dup
+     265: iconst_1
+     266: aload_1
+     267: aastore
+     268: dup
+     269: iconst_2
+     270: ldc_w         #318                // String push
+     273: aastore
+     274: dup
+     275: iconst_3
+     276: aload         6
+     278: invokeinterface #267,  1          // InterfaceMethod java/nio/file/Path.toString:()Ljava/lang/String;
+     283: aastore
+     284: dup
+     285: iconst_4
+     286: ldc_w         #319                // String /tmp/PchangerExtra.properties
+     289: aastore
+     290: invokestatic  #293                // Method adb:([Ljava/lang/String;)Ljava/lang/String;
+     293: pop
+     294: iconst_5
+     295: anewarray     #97                 // class java/lang/String
+     298: dup
+     299: iconst_0
+     300: ldc_w         #290                // String -s
+     303: aastore
+     304: dup
+     305: iconst_1
+     306: aload_1
+     307: aastore
+     308: dup
+     309: iconst_2
+     310: ldc_w         #318                // String push
+     313: aastore
+     314: dup
+     315: iconst_3
+     316: aload         7
+     318: invokeinterface #267,  1          // InterfaceMethod java/nio/file/Path.toString:()Ljava/lang/String;
+     323: aastore
+     324: dup
+     325: iconst_4
+     326: ldc_w         #320                // String /tmp/pchanger-extra-apply.sh
+     329: aastore
+     330: invokestatic  #293                // Method adb:([Ljava/lang/String;)Ljava/lang/String;
+     333: pop
+     334: iconst_4
+     335: anewarray     #97                 // class java/lang/String
+     338: dup
+     339: iconst_0
+     340: ldc_w         #290                // String -s
+     343: aastore
+     344: dup
+     345: iconst_1
+     346: aload_1
+     347: aastore
+     348: dup
+     349: iconst_2
+     350: ldc_w         #291                // String shell
+     353: aastore
+     354: dup
+     355: iconst_3
+     356: ldc_w         #321                // String sh /tmp/pchanger-extra-apply.sh
+     359: aastore
+     360: invokestatic  #293                // Method adb:([Ljava/lang/String;)Ljava/lang/String;
+     363: astore        8
+     365: iconst_4
+     366: anewarray     #97                 // class java/lang/String
+     369: dup
+     370: iconst_0
+     371: ldc_w         #290                // String -s
+     374: aastore
+     375: dup
+     376: iconst_1
+     377: aload_1
+     378: aastore
+     379: dup
+     380: iconst_2
+     381: ldc_w         #291                // String shell
+     384: aastore
+     385: dup
+     386: iconst_3
+     387: ldc_w         #322                // String sha256sum /system_root/system/Utils/PchangerExtra.properties
+     390: aastore
+     391: invokestatic  #293                // Method adb:([Ljava/lang/String;)Ljava/lang/String;
+     394: invokevirtual #223                // Method java/lang/String.trim:()Ljava/lang/String;
+     397: ldc_w         #323                // String \\s+
+     400: invokevirtual #324                // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+     403: iconst_0
+     404: aaload
+     405: astore        9
+     407: iconst_4
+     408: anewarray     #97                 // class java/lang/String
+     411: dup
+     412: iconst_0
+     413: ldc_w         #290                // String -s
+     416: aastore
+     417: dup
+     418: iconst_1
+     419: aload_1
+     420: aastore
+     421: dup
+     422: iconst_2
+     423: ldc_w         #291                // String shell
+     426: aastore
+     427: dup
+     428: iconst_3
+     429: ldc_w         #325                // String sha256sum /system_root/system/etc/PchangerExtra.properties
+     432: aastore
+     433: invokestatic  #293                // Method adb:([Ljava/lang/String;)Ljava/lang/String;
+     436: invokevirtual #223                // Method java/lang/String.trim:()Ljava/lang/String;
+     439: ldc_w         #323                // String \\s+
+     442: invokevirtual #324                // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+     445: iconst_0
+     446: aaload
+     447: astore        10
+     449: ldc_w         #326                // String SHA-256
+     452: invokestatic  #327                // Method java/security/MessageDigest.getInstance:(Ljava/lang/String;)Ljava/security/MessageDigest;
+     455: aload         6
+     457: invokestatic  #328                // Method java/nio/file/Files.readAllBytes:(Ljava/nio/file/Path;)[B
+     460: invokevirtual #329                // Method java/security/MessageDigest.digest:([B)[B
+     463: astore        11
+     465: new           #330                // class java/lang/StringBuilder
+     468: dup
+     469: invokespecial #331                // Method java/lang/StringBuilder."<init>":()V
+     472: astore        12
+     474: aload         11
+     476: astore        13
+     478: aload         13
+     480: arraylength
+     481: istore        14
+     483: iconst_0
+     484: istore        15
+     486: iload         15
+     488: iload         14
+     490: if_icmpge     534
+     493: aload         13
+     495: iload         15
+     497: baload
+     498: istore        16
+     500: aload         12
+     502: ldc_w         #332                // String %02x
+     505: iconst_1
+     506: anewarray     #106                // class java/lang/Object
+     509: dup
+     510: iconst_0
+     511: iload         16
+     513: sipush        255
+     516: iand
+     517: invokestatic  #333                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     520: aastore
+     521: invokestatic  #334                // Method java/lang/String.format:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+     524: invokevirtual #335                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     527: pop
+     528: iinc          15, 1
+     531: goto          486
+     534: aload         9
+     536: aload         12
+     538: invokevirtual #336                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     541: invokevirtual #298                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     544: ifeq          560
+     547: aload         10
+     549: aload         12
+     551: invokevirtual #336                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     554: invokevirtual #298                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     557: ifne          571
+     560: new           #262                // class java/io/IOException
+     563: dup
+     564: ldc_w         #337                // String Hash cấu hình hoặc bản bảo toàn đọc lại không khớp.
+     567: invokespecial #264                // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+     570: athrow
+     571: aload_0
+     572: aload_2
+     573: aload         8
+     575: invokedynamic #338,  0            // InvokeDynamic #14:run:(Lcom/example/fxproject/ext/ExtendedUi;Ljava/util/Properties;Ljava/lang/String;)Ljava/lang/Runnable;
+     580: invokestatic  #2                  // Method javafx/application/Platform.runLater:(Ljava/lang/Runnable;)V
+     583: aload         5
+     585: ldc_w         #303                // String PchangerExtra.properties
+     588: invokeinterface #259,  2          // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+     593: invokestatic  #289                // Method java/nio/file/Files.deleteIfExists:(Ljava/nio/file/Path;)Z
+     596: pop
+     597: aload         5
+     599: ldc_w         #304                // String apply-profile.sh
+     602: invokeinterface #259,  2          // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+     607: invokestatic  #289                // Method java/nio/file/Files.deleteIfExists:(Ljava/nio/file/Path;)Z
+     610: pop
+     611: aload         5
+     613: invokestatic  #289                // Method java/nio/file/Files.deleteIfExists:(Ljava/nio/file/Path;)Z
+     616: pop
+     617: goto          659
+     620: astore        17
+     622: aload         5
+     624: ldc_w         #303                // String PchangerExtra.properties
+     627: invokeinterface #259,  2          // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+     632: invokestatic  #289                // Method java/nio/file/Files.deleteIfExists:(Ljava/nio/file/Path;)Z
+     635: pop
+     636: aload         5
+     638: ldc_w         #304                // String apply-profile.sh
+     641: invokeinterface #259,  2          // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+     646: invokestatic  #289                // Method java/nio/file/Files.deleteIfExists:(Ljava/nio/file/Path;)Z
+     649: pop
+     650: aload         5
+     652: invokestatic  #289                // Method java/nio/file/Files.deleteIfExists:(Ljava/nio/file/Path;)Z
+     655: pop
+     656: aload         17
+     658: athrow
+     659: return
+    Exception table:
+       from    to  target type
+         186   214   227   Class java/lang/Throwable
+         234   239   242   Class java/lang/Throwable
+         134   583   620   any
+         620   622   620   any
+
+  private void lambda$apply$16(java.util.Properties, java.lang.String);
+    Code:
+       0: aload_0
+       1: getfield      #55                 // Field status:Ljavafx/scene/control/TextArea;
+       4: aload_1
+       5: invokestatic  #339                // Method com/example/fxproject/ext/Profiles.describe:(Ljava/util/Properties;)Ljava/lang/String;
+       8: aload_2
+       9: invokedynamic #340,  0            // InvokeDynamic #15:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      14: invokevirtual #217                // Method javafx/scene/control/TextArea.setText:(Ljava/lang/String;)V
+      17: return
+
+  private void lambda$background$15(com.example.fxproject.ext.ExtendedUi$Work);
+    Code:
+       0: aload_1
+       1: invokeinterface #341,  1          // InterfaceMethod com/example/fxproject/ext/ExtendedUi$Work.run:()V
+       6: aload_0
+       7: getfield      #61                 // Field busy:Ljava/util/concurrent/atomic/AtomicBoolean;
+      10: iconst_0
+      11: invokevirtual #342                // Method java/util/concurrent/atomic/AtomicBoolean.set:(Z)V
+      14: goto          50
+      17: astore_2
+      18: aload_0
+      19: aload_2
+      20: invokedynamic #343,  0            // InvokeDynamic #16:run:(Lcom/example/fxproject/ext/ExtendedUi;Ljava/lang/Exception;)Ljava/lang/Runnable;
+      25: invokestatic  #2                  // Method javafx/application/Platform.runLater:(Ljava/lang/Runnable;)V
+      28: aload_0
+      29: getfield      #61                 // Field busy:Ljava/util/concurrent/atomic/AtomicBoolean;
+      32: iconst_0
+      33: invokevirtual #342                // Method java/util/concurrent/atomic/AtomicBoolean.set:(Z)V
+      36: goto          50
+      39: astore_3
+      40: aload_0
+      41: getfield      #61                 // Field busy:Ljava/util/concurrent/atomic/AtomicBoolean;
+      44: iconst_0
+      45: invokevirtual #342                // Method java/util/concurrent/atomic/AtomicBoolean.set:(Z)V
+      48: aload_3
+      49: athrow
+      50: return
+    Exception table:
+       from    to  target type
+           0     6    17   Class java/lang/Exception
+           0     6    39   any
+          17    28    39   any
+
+  private void lambda$background$14(java.lang.Exception);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #219                // Method error:(Ljava/lang/Exception;)V
+       5: return
+
+  private static void lambda$create$13(java.util.Map, java.lang.String, javafx.scene.control.TextField);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokevirtual #222                // Method javafx/scene/control/TextField.getText:()Ljava/lang/String;
+       6: invokeinterface #141,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      11: pop
+      12: return
+
+  private void lambda$new$12(javafx.event.ActionEvent);
+    Code:
+       0: aload_0
+       1: getfield      #49                 // Field devices:Ljavafx/scene/control/ComboBox;
+       4: invokevirtual #344                // Method javafx/scene/control/ComboBox.getValue:()Ljava/lang/Object;
+       7: ifnonnull     25
+      10: aload_0
+      11: new           #345                // class java/lang/IllegalStateException
+      14: dup
+      15: ldc_w         #346                // String Chọn thiết bị trước.
+      18: invokespecial #347                // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;)V
+      21: invokevirtual #219                // Method error:(Ljava/lang/Exception;)V
+      24: return
+      25: aload_0
+      26: getfield      #49                 // Field devices:Ljavafx/scene/control/ComboBox;
+      29: invokevirtual #344                // Method javafx/scene/control/ComboBox.getValue:()Ljava/lang/Object;
+      32: checkcast     #97                 // class java/lang/String
+      35: astore_2
+      36: aload_0
+      37: aload_0
+      38: aload_2
+      39: invokedynamic #348,  0            // InvokeDynamic #17:run:(Lcom/example/fxproject/ext/ExtendedUi;Ljava/lang/String;)Lcom/example/fxproject/ext/ExtendedUi$Work;
+      44: invokevirtual #349                // Method background:(Lcom/example/fxproject/ext/ExtendedUi$Work;)V
+      47: return
+
+  private void lambda$new$11(java.lang.String) throws java.lang.Exception;
+    Code:
+       0: iconst_4
+       1: anewarray     #97                 // class java/lang/String
+       4: dup
+       5: iconst_0
+       6: ldc_w         #290                // String -s
+       9: aastore
+      10: dup
+      11: iconst_1
+      12: aload_1
+      13: aastore
+      14: dup
+      15: iconst_2
+      16: ldc_w         #291                // String shell
+      19: aastore
+      20: dup
+      21: iconst_3
+      22: ldc_w         #292                // String getprop ro.twrp.version
+      25: aastore
+      26: invokestatic  #293                // Method adb:([Ljava/lang/String;)Ljava/lang/String;
+      29: invokevirtual #223                // Method java/lang/String.trim:()Ljava/lang/String;
+      32: invokevirtual #294                // Method java/lang/String.isEmpty:()Z
+      35: ifeq          49
+      38: new           #262                // class java/io/IOException
+      41: dup
+      42: ldc_w         #350                // String Chỉ khôi phục trong TWRP.
+      45: invokespecial #264                // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+      48: athrow
+      49: iconst_4
+      50: anewarray     #97                 // class java/lang/String
+      53: dup
+      54: iconst_0
+      55: ldc_w         #290                // String -s
+      58: aastore
+      59: dup
+      60: iconst_1
+      61: aload_1
+      62: aastore
+      63: dup
+      64: iconst_2
+      65: ldc_w         #291                // String shell
+      68: aastore
+      69: dup
+      70: iconst_3
+      71: ldc_w         #296                // String getprop ro.product.device
+      74: aastore
+      75: invokestatic  #293                // Method adb:([Ljava/lang/String;)Ljava/lang/String;
+      78: invokevirtual #223                // Method java/lang/String.trim:()Ljava/lang/String;
+      81: astore_2
+      82: aload_2
+      83: ldc_w         #297                // String starlte
+      86: invokevirtual #298                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      89: ifne          113
+      92: aload_2
+      93: ldc_w         #299                // String starltexx
+      96: invokevirtual #298                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      99: ifne          113
+     102: new           #262                // class java/io/IOException
+     105: dup
+     106: ldc_w         #351                // String Chỉ dùng S9 starlte.
+     109: invokespecial #264                // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+     112: athrow
+     113: iconst_4
+     114: anewarray     #97                 // class java/lang/String
+     117: dup
+     118: iconst_0
+     119: ldc_w         #290                // String -s
+     122: aastore
+     123: dup
+     124: iconst_1
+     125: aload_1
+     126: aastore
+     127: dup
+     128: iconst_2
+     129: ldc_w         #291                // String shell
+     132: aastore
+     133: dup
+     134: iconst_3
+     135: invokestatic  #352                // Method com/example/fxproject/ext/RecoveryTransaction.rollbackScript:()Ljava/lang/String;
+     138: aastore
+     139: invokestatic  #293                // Method adb:([Ljava/lang/String;)Ljava/lang/String;
+     142: astore_3
+     143: aload_0
+     144: aload_3
+     145: invokedynamic #353,  0            // InvokeDynamic #18:run:(Lcom/example/fxproject/ext/ExtendedUi;Ljava/lang/String;)Ljava/lang/Runnable;
+     150: invokestatic  #2                  // Method javafx/application/Platform.runLater:(Ljava/lang/Runnable;)V
+     153: return
+
+  private void lambda$new$10(java.lang.String);
+    Code:
+       0: aload_0
+       1: getfield      #55                 // Field status:Ljavafx/scene/control/TextArea;
+       4: aload_1
+       5: invokevirtual #217                // Method javafx/scene/control/TextArea.setText:(Ljava/lang/String;)V
+       8: return
+
+  private void lambda$new$9(javafx.event.ActionEvent);
+    Code:
+       0: aload_0
+       1: getfield      #354                // Field prepared:Ljava/util/Properties;
+       4: ifnull        17
+       7: aload_0
+       8: getfield      #49                 // Field devices:Ljavafx/scene/control/ComboBox;
+      11: invokevirtual #344                // Method javafx/scene/control/ComboBox.getValue:()Ljava/lang/Object;
+      14: ifnonnull     32
+      17: aload_0
+      18: new           #345                // class java/lang/IllegalStateException
+      21: dup
+      22: ldc_w         #355                // String Tạo hồ sơ và chọn một thiết bị trước.
+      25: invokespecial #347                // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;)V
+      28: invokevirtual #219                // Method error:(Ljava/lang/Exception;)V
+      31: return
+      32: new           #356                // class java/util/Properties
+      35: dup
+      36: invokespecial #357                // Method java/util/Properties."<init>":()V
+      39: astore_2
+      40: aload_2
+      41: aload_0
+      42: getfield      #354                // Field prepared:Ljava/util/Properties;
+      45: invokevirtual #358                // Method java/util/Properties.putAll:(Ljava/util/Map;)V
+      48: aload_0
+      49: getfield      #49                 // Field devices:Ljavafx/scene/control/ComboBox;
+      52: invokevirtual #344                // Method javafx/scene/control/ComboBox.getValue:()Ljava/lang/Object;
+      55: checkcast     #97                 // class java/lang/String
+      58: astore_3
+      59: aload_0
+      60: aload_0
+      61: aload_3
+      62: aload_2
+      63: invokedynamic #359,  0            // InvokeDynamic #19:run:(Lcom/example/fxproject/ext/ExtendedUi;Ljava/lang/String;Ljava/util/Properties;)Lcom/example/fxproject/ext/ExtendedUi$Work;
+      68: invokevirtual #349                // Method background:(Lcom/example/fxproject/ext/ExtendedUi$Work;)V
+      71: return
+
+  private void lambda$new$8(java.lang.String, java.util.Properties) throws java.lang.Exception;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokevirtual #360                // Method apply:(Ljava/lang/String;Ljava/util/Properties;)V
+       6: return
+
+  private void lambda$new$7(javafx.event.ActionEvent);
+    Code:
+       0: aload_0
+       1: aload_0
+       2: invokedynamic #361,  0            // InvokeDynamic #20:run:(Lcom/example/fxproject/ext/ExtendedUi;)Lcom/example/fxproject/ext/ExtendedUi$Work;
+       7: invokevirtual #349                // Method background:(Lcom/example/fxproject/ext/ExtendedUi$Work;)V
+      10: return
+
+  private void lambda$new$6() throws java.lang.Exception;
+    Code:
+       0: iconst_1
+       1: anewarray     #97                 // class java/lang/String
+       4: dup
+       5: iconst_0
+       6: ldc_w         #362                // String devices
+       9: aastore
+      10: invokestatic  #293                // Method adb:([Ljava/lang/String;)Ljava/lang/String;
+      13: astore_1
+      14: new           #265                // class java/util/ArrayList
+      17: dup
+      18: invokespecial #266                // Method java/util/ArrayList."<init>":()V
+      21: astore_2
+      22: aload_1
+      23: ldc_w         #363                // String \\R
+      26: invokevirtual #324                // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+      29: astore_3
+      30: aload_3
+      31: arraylength
+      32: istore        4
+      34: iconst_0
+      35: istore        5
+      37: iload         5
+      39: iload         4
+      41: if_icmpge     113
+      44: aload_3
+      45: iload         5
+      47: aaload
+      48: astore        6
+      50: aload         6
+      52: invokevirtual #223                // Method java/lang/String.trim:()Ljava/lang/String;
+      55: ldc_w         #323                // String \\s+
+      58: invokevirtual #324                // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+      61: astore        7
+      63: aload         7
+      65: arraylength
+      66: iconst_2
+      67: if_icmpne     107
+      70: aload         7
+      72: iconst_1
+      73: aaload
+      74: ldc_w         #364                // String recovery
+      77: invokevirtual #298                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      80: ifne          96
+      83: aload         7
+      85: iconst_1
+      86: aaload
+      87: ldc_w         #365                // String device
+      90: invokevirtual #298                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      93: ifeq          107
+      96: aload_2
+      97: aload         7
+      99: iconst_0
+     100: aaload
+     101: invokeinterface #268,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     106: pop
+     107: iinc          5, 1
+     110: goto          37
+     113: aload_0
+     114: aload_2
+     115: aload_1
+     116: invokedynamic #366,  0            // InvokeDynamic #21:run:(Lcom/example/fxproject/ext/ExtendedUi;Ljava/util/List;Ljava/lang/String;)Ljava/lang/Runnable;
+     121: invokestatic  #2                  // Method javafx/application/Platform.runLater:(Ljava/lang/Runnable;)V
+     124: return
+
+  private void lambda$new$5(java.util.List, java.lang.String);
+    Code:
+       0: aload_0
+       1: getfield      #49                 // Field devices:Ljavafx/scene/control/ComboBox;
+       4: invokevirtual #96                 // Method javafx/scene/control/ComboBox.getItems:()Ljavafx/collections/ObservableList;
+       7: aload_1
+       8: invokeinterface #367,  2          // InterfaceMethod javafx/collections/ObservableList.setAll:(Ljava/util/Collection;)Z
+      13: pop
+      14: aload_1
+      15: invokeinterface #368,  1          // InterfaceMethod java/util/List.isEmpty:()Z
+      20: ifne          34
+      23: aload_0
+      24: getfield      #49                 // Field devices:Ljavafx/scene/control/ComboBox;
+      27: invokevirtual #102                // Method javafx/scene/control/ComboBox.getSelectionModel:()Ljavafx/scene/control/SingleSelectionModel;
+      30: iconst_0
+      31: invokevirtual #103                // Method javafx/scene/control/SingleSelectionModel.select:(I)V
+      34: aload_0
+      35: getfield      #55                 // Field status:Ljavafx/scene/control/TextArea;
+      38: aload_2
+      39: invokevirtual #217                // Method javafx/scene/control/TextArea.setText:(Ljava/lang/String;)V
+      42: return
+
+  private void lambda$new$4(javafx.event.ActionEvent);
+    Code:
+       0: aload_0
+       1: getfield      #354                // Field prepared:Ljava/util/Properties;
+       4: ifnonnull     18
+       7: new           #345                // class java/lang/IllegalStateException
+      10: dup
+      11: ldc_w         #369                // String Bấm Lưu cấu hình / tạo mẫu trước.
+      14: invokespecial #347                // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;)V
+      17: athrow
+      18: new           #370                // class javafx/stage/FileChooser
+      21: dup
+      22: invokespecial #371                // Method javafx/stage/FileChooser."<init>":()V
+      25: astore_2
+      26: aload_2
+      27: ldc_w         #303                // String PchangerExtra.properties
+      30: invokevirtual #372                // Method javafx/stage/FileChooser.setInitialFileName:(Ljava/lang/String;)V
+      33: aload_2
+      34: aload_0
+      35: getfield      #58                 // Field window:Ljavafx/stage/Stage;
+      38: invokevirtual #373                // Method javafx/stage/FileChooser.showSaveDialog:(Ljavafx/stage/Window;)Ljava/io/File;
+      41: astore_3
+      42: aload_3
+      43: ifnull        81
+      46: aload_3
+      47: invokevirtual #374                // Method java/io/File.toPath:()Ljava/nio/file/Path;
+      50: aload_0
+      51: getfield      #354                // Field prepared:Ljava/util/Properties;
+      54: ldc_w         #375                // String Pchanger Extended profile; timestamps are fixed
+      57: invokestatic  #306                // Method com/example/fxproject/ext/PreparedProfile.serialize:(Ljava/util/Properties;Ljava/lang/String;)[B
+      60: iconst_0
+      61: anewarray     #307                // class java/nio/file/OpenOption
+      64: invokestatic  #308                // Method java/nio/file/Files.write:(Ljava/nio/file/Path;[B[Ljava/nio/file/OpenOption;)Ljava/nio/file/Path;
+      67: pop
+      68: aload_0
+      69: getfield      #55                 // Field status:Ljavafx/scene/control/TextArea;
+      72: aload_3
+      73: invokedynamic #376,  0            // InvokeDynamic #22:makeConcatWithConstants:(Ljava/io/File;)Ljava/lang/String;
+      78: invokevirtual #377                // Method javafx/scene/control/TextArea.appendText:(Ljava/lang/String;)V
+      81: goto          90
+      84: astore_2
+      85: aload_0
+      86: aload_2
+      87: invokevirtual #219                // Method error:(Ljava/lang/Exception;)V
+      90: return
+    Exception table:
+       from    to  target type
+           0    81    84   Class java/lang/Exception
+
+  private void lambda$new$3(javafx.event.ActionEvent);
+    Code:
+       0: aload_0
+       1: invokevirtual #378                // Method create:()Ljava/util/Properties;
+       4: astore_2
+       5: aload_0
+       6: aload_2
+       7: invokevirtual #379                // Method preview:(Ljava/util/Properties;)Ljava/util/Properties;
+      10: astore_3
+      11: invokestatic  #170                // Method root:()Ljava/nio/file/Path;
+      14: aload_2
+      15: invokestatic  #380                // Method com/example/fxproject/ext/PreparedProfile.save:(Ljava/nio/file/Path;Ljava/util/Properties;)V
+      18: aload_0
+      19: aload_3
+      20: putfield      #354                // Field prepared:Ljava/util/Properties;
+      23: aload_0
+      24: getfield      #55                 // Field status:Ljavafx/scene/control/TextArea;
+      27: aload_0
+      28: getfield      #354                // Field prepared:Ljava/util/Properties;
+      31: invokestatic  #339                // Method com/example/fxproject/ext/Profiles.describe:(Ljava/util/Properties;)Ljava/lang/String;
+      34: aload_0
+      35: getfield      #9                  // Field automatic:Ljavafx/scene/control/CheckBox;
+      38: invokevirtual #213                // Method javafx/scene/control/CheckBox.isSelected:()Z
+      41: ifeq          50
+      44: ldc_w         #381                // String \nĐã lưu cấu hình. Mẫu này chưa gắn model; ChangeInfo tra phần cứng theo model và tạo dữ liệu sử dụng mới. Tọa độ trống lấy từ vùng GPS của ChangeInfo.
+      47: goto          53
+      50: ldc_w         #382                // String \nĐã lưu dữ liệu sử dụng cố định; ChangeInfo vẫn tra phần cứng theo model.
+      53: invokedynamic #383,  0            // InvokeDynamic #23:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      58: invokevirtual #217                // Method javafx/scene/control/TextArea.setText:(Ljava/lang/String;)V
+      61: goto          70
+      64: astore_2
+      65: aload_0
+      66: aload_2
+      67: invokevirtual #219                // Method error:(Ljava/lang/Exception;)V
+      70: return
+    Exception table:
+       from    to  target type
+           0    61    64   Class java/lang/Exception
+
+  private static void lambda$main$2();
+    Code:
+       0: new           #309                // class com/example/fxproject/ext/ExtendedUi
+       3: dup
+       4: aconst_null
+       5: invokespecial #384                // Method "<init>":(Ljavafx/stage/Stage;)V
+       8: getfield      #58                 // Field window:Ljavafx/stage/Stage;
+      11: invokevirtual #385                // Method javafx/stage/Stage.show:()V
+      14: return
+
+  private static void lambda$install$1(javafx.stage.Stage);
+    Code:
+       0: aload_0
+       1: invokevirtual #386                // Method javafx/stage/Stage.getScene:()Ljavafx/scene/Scene;
+       4: ifnonnull     8
+       7: return
+       8: aload_0
+       9: invokestatic  #387                // Method com/example/fxproject/ext/DeviceWifiUi.install:(Ljavafx/stage/Stage;)V
+      12: aload_0
+      13: invokevirtual #386                // Method javafx/stage/Stage.getScene:()Ljavafx/scene/Scene;
+      16: invokevirtual #388                // Method javafx/scene/Scene.getRoot:()Ljavafx/scene/Parent;
+      19: instanceof    #389                // class javafx/scene/layout/AnchorPane
+      22: ifeq          113
+      25: aload_0
+      26: invokevirtual #386                // Method javafx/stage/Stage.getScene:()Ljavafx/scene/Scene;
+      29: invokevirtual #388                // Method javafx/scene/Scene.getRoot:()Ljavafx/scene/Parent;
+      32: checkcast     #389                // class javafx/scene/layout/AnchorPane
+      35: astore_1
+      36: aload_1
+      37: ldc_w         #390                // String #pchangerExtraButton
+      40: invokevirtual #391                // Method javafx/scene/layout/AnchorPane.lookup:(Ljava/lang/String;)Ljavafx/scene/Node;
+      43: ifnull        47
+      46: return
+      47: new           #143                // class javafx/scene/control/Button
+      50: dup
+      51: ldc_w         #392                // String Hồ sơ Extended
+      54: invokespecial #145                // Method javafx/scene/control/Button."<init>":(Ljava/lang/String;)V
+      57: astore_2
+      58: aload_2
+      59: ldc_w         #393                // String pchangerExtraButton
+      62: invokevirtual #394                // Method javafx/scene/control/Button.setId:(Ljava/lang/String;)V
+      65: aload_2
+      66: ldc_w         #395                // String -fx-background-color: #2463a6; -fx-text-fill: white;
+      69: invokevirtual #396                // Method javafx/scene/control/Button.setStyle:(Ljava/lang/String;)V
+      72: aload_2
+      73: ldc2_w        #397                // double 140.0d
+      76: invokestatic  #399                // Method java/lang/Double.valueOf:(D)Ljava/lang/Double;
+      79: invokestatic  #400                // Method javafx/scene/layout/AnchorPane.setLeftAnchor:(Ljavafx/scene/Node;Ljava/lang/Double;)V
+      82: aload_2
+      83: ldc2_w        #67                 // double 12.0d
+      86: invokestatic  #399                // Method java/lang/Double.valueOf:(D)Ljava/lang/Double;
+      89: invokestatic  #401                // Method javafx/scene/layout/AnchorPane.setTopAnchor:(Ljavafx/scene/Node;Ljava/lang/Double;)V
+      92: aload_2
+      93: aload_0
+      94: invokedynamic #402,  0            // InvokeDynamic #24:handle:(Ljavafx/stage/Stage;)Ljavafx/event/EventHandler;
+      99: invokevirtual #155                // Method javafx/scene/control/Button.setOnAction:(Ljavafx/event/EventHandler;)V
+     102: aload_1
+     103: invokevirtual #403                // Method javafx/scene/layout/AnchorPane.getChildren:()Ljavafx/collections/ObservableList;
+     106: aload_2
+     107: invokeinterface #404,  2          // InterfaceMethod javafx/collections/ObservableList.add:(Ljava/lang/Object;)Z
+     112: pop
+     113: return
+
+  private static void lambda$install$0(javafx.stage.Stage, javafx.event.ActionEvent);
+    Code:
+       0: new           #309                // class com/example/fxproject/ext/ExtendedUi
+       3: dup
+       4: aload_0
+       5: invokespecial #384                // Method "<init>":(Ljavafx/stage/Stage;)V
+       8: getfield      #58                 // Field window:Ljavafx/stage/Stage;
+      11: invokevirtual #385                // Method javafx/stage/Stage.show:()V
+      14: return
+}

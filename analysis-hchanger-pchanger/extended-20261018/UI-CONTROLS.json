@@ -1,0 +1,1088 @@
+[
+  {
+    "source": "resources/com/example/fxproject/fxml/addClearUninstall.fxml",
+    "type": "HBox",
+    "{http://javafx.com/fxml/1}id": "titleBar",
+    "layoutX": "569.0",
+    "layoutY": "8.0",
+    "prefHeight": "30.0",
+    "prefWidth": "186.0"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/addClearUninstall.fxml",
+    "type": "Button",
+    "{http://javafx.com/fxml/1}id": "mBtnGetPackage",
+    "mnemonicParsing": "false",
+    "prefHeight": "22.0",
+    "prefWidth": "95.0",
+    "styleClass": "get-package-button",
+    "text": "Get Package"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/addClearUninstall.fxml",
+    "type": "Button",
+    "{http://javafx.com/fxml/1}id": "btnMinimize",
+    "styleClass": "window-button",
+    "text": "—"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/addClearUninstall.fxml",
+    "type": "Button",
+    "{http://javafx.com/fxml/1}id": "btnClose",
+    "styleClass": "window-button-close",
+    "text": "✕"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/addClearUninstall.fxml",
+    "type": "SplitPane",
+    "{http://javafx.com/fxml/1}id": "mSplitPane",
+    "dividerPositions": "0.4980289093298292",
+    "layoutY": "54.0",
+    "prefHeight": "384.0",
+    "prefWidth": "763.0"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/addClearUninstall.fxml",
+    "type": "Label",
+    "prefHeight": "10.0",
+    "prefWidth": "112.0",
+    "text": "Clear & Backup",
+    "textFill": "#f8f6f6"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/addClearUninstall.fxml",
+    "type": "VBox",
+    "{http://javafx.com/fxml/1}id": "mVboxClear",
+    "prefHeight": "290.0",
+    "prefWidth": "330.0"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/addClearUninstall.fxml",
+    "type": "Button",
+    "{http://javafx.com/fxml/1}id": "mBtnAddClear",
+    "layoutX": "261.0",
+    "layoutY": "10.0",
+    "mnemonicParsing": "false",
+    "prefHeight": "36.0",
+    "prefWidth": "78.0",
+    "styleClass": "add-button",
+    "text": "ADD"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/addClearUninstall.fxml",
+    "type": "TextField",
+    "{http://javafx.com/fxml/1}id": "mEdtClear",
+    "layoutY": "10.0",
+    "opacity": "0.9",
+    "prefHeight": "35.0",
+    "prefWidth": "249.0",
+    "styleClass": "input-field"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/addClearUninstall.fxml",
+    "type": "Label",
+    "prefHeight": "25.0",
+    "prefWidth": "95.0",
+    "text": "Uninstall",
+    "textFill": "WHITE"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/addClearUninstall.fxml",
+    "type": "VBox",
+    "{http://javafx.com/fxml/1}id": "mVboxUninstall",
+    "prefHeight": "300.0",
+    "prefWidth": "330.0"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/addClearUninstall.fxml",
+    "type": "Button",
+    "{http://javafx.com/fxml/1}id": "mBtnAddUninstall",
+    "layoutX": "261.0",
+    "layoutY": "10.0",
+    "mnemonicParsing": "false",
+    "prefHeight": "36.0",
+    "prefWidth": "78.0",
+    "styleClass": "add-button",
+    "text": "ADD"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/addClearUninstall.fxml",
+    "type": "TextField",
+    "{http://javafx.com/fxml/1}id": "mEdtUninstall",
+    "layoutY": "10.0",
+    "opacity": "0.9",
+    "prefHeight": "35.0",
+    "prefWidth": "249.0",
+    "styleClass": "input-field"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "AnchorPane",
+    "{http://javafx.com/fxml/1}id": "anchorPaneID",
+    "maxHeight": "-Infinity",
+    "maxWidth": "-Infinity",
+    "minHeight": "-Infinity",
+    "minWidth": "-Infinity",
+    "prefHeight": "651.0",
+    "prefWidth": "1069.0",
+    "stylesheets": "@../css/css_hello-view.css"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "HBox",
+    "{http://javafx.com/fxml/1}id": "titleBar",
+    "layoutX": "1046.0",
+    "layoutY": "10.0",
+    "prefHeight": "30.0",
+    "prefWidth": "97.0",
+    "styleClass": "title-bar",
+    "AnchorPane.bottomAnchor": "611.0",
+    "AnchorPane.rightAnchor": "0.0",
+    "AnchorPane.topAnchor": "10.0"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "Button",
+    "{http://javafx.com/fxml/1}id": "btnMinimize",
+    "styleClass": "window-button",
+    "text": "—"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "Button",
+    "{http://javafx.com/fxml/1}id": "btnClose",
+    "styleClass": "window-button-close",
+    "text": "✕"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "ImageView",
+    "{http://javafx.com/fxml/1}id": "mImageLogo",
+    "fitHeight": "30.0",
+    "fitWidth": "33.0",
+    "layoutX": "14.0",
+    "layoutY": "11.0",
+    "pickOnBounds": "true",
+    "preserveRatio": "true"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "Label",
+    "id": "IconPchanger",
+    "graphicTextGap": "2.0",
+    "layoutX": "44.0",
+    "layoutY": "11.0",
+    "prefHeight": "30.0",
+    "prefWidth": "76.0",
+    "text": "Changer"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "Pane",
+    "{http://javafx.com/fxml/1}id": "mPaneScroll",
+    "layoutX": "9.0",
+    "layoutY": "47.0",
+    "prefHeight": "594.0",
+    "prefWidth": "333.0",
+    "styleClass": "Panel-scroll",
+    "AnchorPane.bottomAnchor": "10.0",
+    "AnchorPane.leftAnchor": "10.0",
+    "AnchorPane.topAnchor": "47.0"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "Label",
+    "{http://javafx.com/fxml/1}id": "tvVersion",
+    "layoutX": "201.0",
+    "layoutY": "11.0",
+    "prefHeight": "19.0",
+    "prefWidth": "115.0",
+    "text": "Version: ",
+    "textFill": "WHITE"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "Button",
+    "{http://javafx.com/fxml/1}id": "mBtnReloadDevices",
+    "alignment": "TOP_LEFT",
+    "layoutX": "14.0",
+    "layoutY": "5.0",
+    "mnemonicParsing": "false",
+    "prefHeight": "30.0",
+    "prefWidth": "127.0",
+    "style": "-fx-font-size: 12px;",
+    "styleClass": "ReloadButton",
+    "text": "Reload Devices"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "ImageView",
+    "{http://javafx.com/fxml/1}id": "mImageReload",
+    "fitHeight": "20.0",
+    "fitWidth": "20.0",
+    "pickOnBounds": "true",
+    "preserveRatio": "true"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "ScrollPane",
+    "{http://javafx.com/fxml/1}id": "vScrollItemHolder",
+    "fitToHeight": "true",
+    "fitToWidth": "true",
+    "hbarPolicy": "NEVER",
+    "nodeOrientation": "LEFT_TO_RIGHT",
+    "prefHeight": "546.0",
+    "prefWidth": "320.0",
+    "AnchorPane.bottomAnchor": "10.0",
+    "AnchorPane.leftAnchor": "10.0",
+    "AnchorPane.topAnchor": "80.0"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "VBox",
+    "{http://javafx.com/fxml/1}id": "vItemHolder",
+    "alignment": "TOP_CENTER",
+    "spacing": "5.0"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "TabPane",
+    "{http://javafx.com/fxml/1}id": "mTabPane",
+    "layoutX": "394.0",
+    "layoutY": "20.0",
+    "prefHeight": "764.0",
+    "prefWidth": "724.0",
+    "styleClass": "custom-tab-pane",
+    "tabClosingPolicy": "UNAVAILABLE",
+    "AnchorPane.bottomAnchor": "10.0",
+    "AnchorPane.leftAnchor": "340.0",
+    "AnchorPane.rightAnchor": "10.0",
+    "AnchorPane.topAnchor": "47.0"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "Tab",
+    "{http://javafx.com/fxml/1}id": "mTabChange",
+    "text": "Change"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "Label",
+    "prefHeight": "30.0",
+    "prefWidth": "90.0",
+    "text": "Brand",
+    "textFill": "WHITE"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "ChoiceBox",
+    "{http://javafx.com/fxml/1}id": "mChoiceBoxBrand"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "CheckBox",
+    "{http://javafx.com/fxml/1}id": "mCheckBoxBrand",
+    "mnemonicParsing": "false",
+    "prefHeight": "30.0",
+    "prefWidth": "90.0",
+    "text": "Random",
+    "textFill": "WHITE"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "Label",
+    "prefHeight": "30.0",
+    "prefWidth": "90.0",
+    "text": "Model",
+    "textFill": "WHITE"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "ChoiceBox",
+    "{http://javafx.com/fxml/1}id": "mChoiceBoxModel"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "CheckBox",
+    "{http://javafx.com/fxml/1}id": "mCheckBoxModel",
+    "mnemonicParsing": "false",
+    "prefHeight": "30.0",
+    "prefWidth": "90.0",
+    "text": "Random",
+    "textFill": "WHITE"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "Label",
+    "prefHeight": "30.0",
+    "prefWidth": "90.0",
+    "text": "Country",
+    "textFill": "WHITE"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "ComboBox",
+    "{http://javafx.com/fxml/1}id": "mComboxCountry",
+    "editable": "true"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "CheckBox",
+    "{http://javafx.com/fxml/1}id": "mCheckBoxCountry",
+    "mnemonicParsing": "false",
+    "prefHeight": "30.0",
+    "prefWidth": "90.0",
+    "text": "Random",
+    "textFill": "WHITE"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "Label",
+    "prefHeight": "30.0",
+    "prefWidth": "90.0",
+    "text": "Sim",
+    "textFill": "WHITE"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "ChoiceBox",
+    "{http://javafx.com/fxml/1}id": "mChoiceBoxSim"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "CheckBox",
+    "{http://javafx.com/fxml/1}id": "mCheckBoxSim",
+    "mnemonicParsing": "false",
+    "prefHeight": "30.0",
+    "prefWidth": "90.0",
+    "text": "Random",
+    "textFill": "WHITE"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "Label",
+    "prefHeight": "30.0",
+    "prefWidth": "90.0",
+    "text": "Option Clear",
+    "textFill": "WHITE"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "ChoiceBox",
+    "{http://javafx.com/fxml/1}id": "mChoiceBoxConfigClear"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "Label",
+    "prefHeight": "30.0",
+    "prefWidth": "90.0",
+    "text": "Option Backup",
+    "textFill": "WHITE"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "ChoiceBox",
+    "{http://javafx.com/fxml/1}id": "mChoiceBoxConfigBackup"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "CheckBox",
+    "{http://javafx.com/fxml/1}id": "mCheckBoxVysor",
+    "mnemonicParsing": "false",
+    "prefHeight": "18.0",
+    "prefWidth": "101.0",
+    "text": "Always View",
+    "textFill": "WHITE"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "Tooltip",
+    "text": "Luôn mở view phone sau khi khởi động xong"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "CheckBox",
+    "{http://javafx.com/fxml/1}id": "mCheckBoxDisableGoogle",
+    "mnemonicParsing": "false",
+    "prefHeight": "17.0",
+    "prefWidth": "90.0",
+    "text": "Tắt Google",
+    "textFill": "WHITE"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "CheckBox",
+    "{http://javafx.com/fxml/1}id": "mCheckBoxInstallApk",
+    "mnemonicParsing": "false",
+    "prefHeight": "18.0",
+    "prefWidth": "127.0",
+    "text": "Auto Install Apk",
+    "textFill": "WHITE"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "Label",
+    "{http://javafx.com/fxml/1}id": "mLabelStatusChange",
+    "alignment": "CENTER",
+    "layoutX": "6.0",
+    "layoutY": "268.0",
+    "prefHeight": "17.0",
+    "prefWidth": "280.0",
+    "textFill": "WHITE"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "Label",
+    "prefWidth": "100.0",
+    "text": "Model",
+    "textFill": "#f8f8f8"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "TextField",
+    "{http://javafx.com/fxml/1}id": "mEdtModel",
+    "editable": "false",
+    "focusTraversable": "false",
+    "prefHeight": "25.0",
+    "prefWidth": "180.0",
+    "styleClass": "TextFieldColor"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "Label",
+    "prefWidth": "100.0",
+    "text": "Version",
+    "textFill": "#f8f8f8"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "TextField",
+    "{http://javafx.com/fxml/1}id": "mEdtVersion",
+    "editable": "false",
+    "prefWidth": "180.0",
+    "styleClass": "TextFieldColor"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "Label",
+    "prefWidth": "100.0",
+    "text": "Product",
+    "textFill": "#f8f8f8"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "TextField",
+    "{http://javafx.com/fxml/1}id": "mEdtProduct",
+    "editable": "false",
+    "prefWidth": "180.0",
+    "styleClass": "TextFieldColor"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "Label",
+    "prefWidth": "100.0",
+    "text": "Fingerprint",
+    "textFill": "#f8f8f8"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "TextField",
+    "{http://javafx.com/fxml/1}id": "mEdtFingerprint",
+    "editable": "false",
+    "prefWidth": "180.0",
+    "styleClass": "TextFieldColor"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "Label",
+    "prefWidth": "100.0",
+    "text": "Serial ID",
+    "textFill": "#f8f8f8"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "TextField",
+    "{http://javafx.com/fxml/1}id": "mEdtSeriaID",
+    "editable": "false",
+    "prefWidth": "180.0",
+    "styleClass": "TextFieldColor"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "Label",
+    "alignment": "CENTER",
+    "layoutX": "16.0",
+    "layoutY": "-14.0",
+    "prefHeight": "25.0",
+    "prefWidth": "114.0",
+    "styleClass": "borderBackgroundTitle",
+    "text": "Information Device"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "ImageView",
+    "{http://javafx.com/fxml/1}id": "mImageTabChange",
+    "fitHeight": "25.0",
+    "fitWidth": "20.0",
+    "pickOnBounds": "true",
+    "preserveRatio": "true"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "Tab",
+    "{http://javafx.com/fxml/1}id": "mTabBackupRestore",
+    "text": "Backup & Restore"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "AnchorPane",
+    "{http://javafx.com/fxml/1}id": "anchorPaneTableView",
+    "minHeight": "0.0",
+    "minWidth": "0.0",
+    "prefHeight": "180.0",
+    "prefWidth": "200.0"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "TableView",
+    "{http://javafx.com/fxml/1}id": "mTableViewBackup",
+    "layoutX": "15.0",
+    "layoutY": "46.0",
+    "AnchorPane.bottomAnchor": "10.0",
+    "AnchorPane.topAnchor": "48.0"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "TableColumn",
+    "{http://javafx.com/fxml/1}id": "mTabColName",
+    "prefWidth": "200.0",
+    "text": "Name"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "TableColumn",
+    "{http://javafx.com/fxml/1}id": "mTabColDateCreated",
+    "prefWidth": "150.0",
+    "text": "Date Created"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "TableColumn",
+    "{http://javafx.com/fxml/1}id": "mTabColLastRestore",
+    "prefWidth": "150.0",
+    "text": "Last Restore"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "TableColumn",
+    "{http://javafx.com/fxml/1}id": "mTabColTotalRestore",
+    "prefWidth": "40.0",
+    "text": "Total"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "TableColumn",
+    "{http://javafx.com/fxml/1}id": "mTabColType",
+    "prefWidth": "49.0",
+    "text": "Type"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "TableColumn",
+    "{http://javafx.com/fxml/1}id": "mTabColSize",
+    "maxWidth": "100.0",
+    "prefWidth": "100.0",
+    "text": "Size"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "Label",
+    "{http://javafx.com/fxml/1}id": "tvTotalBackup",
+    "prefHeight": "32.0",
+    "prefWidth": "105.0",
+    "text": "Tổng Số: 0",
+    "textFill": "WHITE"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "TextField",
+    "{http://javafx.com/fxml/1}id": "mEdtSearchTableView",
+    "prefHeight": "32.0",
+    "prefWidth": "168.0",
+    "promptText": "Search",
+    "styleClass": "search-field"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "Label",
+    "{http://javafx.com/fxml/1}id": "tvDuongDanBK",
+    "prefHeight": "32.0",
+    "prefWidth": "344.0",
+    "text": "Đường Dẫn"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "Button",
+    "{http://javafx.com/fxml/1}id": "btnDuongdanBK",
+    "mnemonicParsing": "false",
+    "prefHeight": "25.0",
+    "prefWidth": "58.0",
+    "text": "Edit",
+    "textFill": "WHITE"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "ImageView",
+    "{http://javafx.com/fxml/1}id": "mImageTabBackup",
+    "fitHeight": "25.0",
+    "fitWidth": "20.0",
+    "pickOnBounds": "true",
+    "preserveRatio": "true"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "VBox",
+    "{http://javafx.com/fxml/1}id": "mVboxProgress",
+    "alignment": "CENTER",
+    "layoutX": "319.0",
+    "layoutY": "215.0",
+    "prefHeight": "297.0",
+    "prefWidth": "542.0",
+    "visible": "false"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "ProgressIndicator",
+    "{http://javafx.com/fxml/1}id": "mProgressIndicator",
+    "progress": "0.0"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "Label",
+    "{http://javafx.com/fxml/1}id": "tvStatusProgress",
+    "text": "Label",
+    "textFill": "WHITE"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "Menu",
+    "mnemonicParsing": "false",
+    "text": "Options"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "MenuItem",
+    "{http://javafx.com/fxml/1}id": "mMenuItemLocation",
+    "mnemonicParsing": "false",
+    "text": "Location"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "MenuItem",
+    "{http://javafx.com/fxml/1}id": "mMenuItemAddPackages",
+    "mnemonicParsing": "false",
+    "text": "Add Packages"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "MenuItem",
+    "{http://javafx.com/fxml/1}id": "mMenuItemUpdateTool",
+    "mnemonicParsing": "false",
+    "text": "Update Tool"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "MenuItem",
+    "{http://javafx.com/fxml/1}id": "mMenuItemView",
+    "mnemonicParsing": "false",
+    "text": "Chỉnh View"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "Menu",
+    "mnemonicParsing": "false",
+    "text": "Help"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "MenuItem",
+    "{http://javafx.com/fxml/1}id": "mMenuItemHuongDan",
+    "mnemonicParsing": "false",
+    "text": "Hướng dẫn"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "MenuItem",
+    "{http://javafx.com/fxml/1}id": "mMenuItemContactAdmin",
+    "mnemonicParsing": "false",
+    "text": "Tele Admin"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "MenuItem",
+    "{http://javafx.com/fxml/1}id": "mMenuItemAPI",
+    "mnemonicParsing": "false",
+    "text": "API"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "Region",
+    "{http://javafx.com/fxml/1}id": "resizeTop",
+    "prefHeight": "6",
+    "styleClass": "resize-top",
+    "AnchorPane.leftAnchor": "6",
+    "AnchorPane.rightAnchor": "6",
+    "AnchorPane.topAnchor": "0"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "Region",
+    "{http://javafx.com/fxml/1}id": "resizeBottom",
+    "prefHeight": "6",
+    "styleClass": "resize-bottom",
+    "AnchorPane.bottomAnchor": "0",
+    "AnchorPane.leftAnchor": "6",
+    "AnchorPane.rightAnchor": "6"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "Region",
+    "{http://javafx.com/fxml/1}id": "resizeLeft",
+    "prefWidth": "6",
+    "styleClass": "resize-left",
+    "AnchorPane.bottomAnchor": "6",
+    "AnchorPane.leftAnchor": "0",
+    "AnchorPane.topAnchor": "6"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/hello-view.fxml",
+    "type": "Region",
+    "{http://javafx.com/fxml/1}id": "resizeRight",
+    "prefWidth": "6",
+    "styleClass": "resize-right",
+    "AnchorPane.bottomAnchor": "6",
+    "AnchorPane.rightAnchor": "0",
+    "AnchorPane.topAnchor": "6"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/itemDeviceContainer.fxml",
+    "type": "StackPane",
+    "{http://javafx.com/fxml/1}id": "stateRoot"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/itemDeviceExist.fxml",
+    "type": "VBox",
+    "id": "mVbox",
+    "{http://javafx.com/fxml/1}id": "mVbox",
+    "maxHeight": "-Infinity",
+    "maxWidth": "-Infinity",
+    "minHeight": "-Infinity",
+    "minWidth": "-Infinity",
+    "prefHeight": "94.0",
+    "prefWidth": "300.0",
+    "spacing": "10.0",
+    "stylesheets": "@../css/itemDevice.css"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/itemDeviceExist.fxml",
+    "type": "Label",
+    "{http://javafx.com/fxml/1}id": "itemSerial",
+    "alignment": "TOP_LEFT",
+    "prefHeight": "17.0",
+    "prefWidth": "108.0",
+    "text": "Serial",
+    "textFill": "WHITE"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/itemDeviceExist.fxml",
+    "type": "ImageView",
+    "{http://javafx.com/fxml/1}id": "mImageKey",
+    "fitHeight": "17.0",
+    "fitWidth": "17.0",
+    "pickOnBounds": "true",
+    "preserveRatio": "true"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/itemDeviceExist.fxml",
+    "type": "Label",
+    "{http://javafx.com/fxml/1}id": "itemStatus",
+    "alignment": "TOP_LEFT",
+    "graphicTextGap": "0.0",
+    "prefHeight": "17.0",
+    "prefWidth": "207.0",
+    "text": "Trạng Thái",
+    "textFill": "WHITE"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/itemDeviceExist.fxml",
+    "type": "ImageView",
+    "{http://javafx.com/fxml/1}id": "mImageStatus",
+    "fitHeight": "17.0",
+    "fitWidth": "17.0",
+    "pickOnBounds": "true",
+    "preserveRatio": "true"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/itemDeviceExist.fxml",
+    "type": "HBox",
+    "{http://javafx.com/fxml/1}id": "mHboxControl",
+    "alignment": "CENTER_LEFT",
+    "prefHeight": "45.0",
+    "prefWidth": "330.0",
+    "spacing": "6.0"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/itemDeviceExist.fxml",
+    "type": "Button",
+    "{http://javafx.com/fxml/1}id": "itemBtnRandom",
+    "mnemonicParsing": "false"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/itemDeviceExist.fxml",
+    "type": "Tooltip",
+    "text": "Random Info"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/itemDeviceExist.fxml",
+    "type": "Button",
+    "{http://javafx.com/fxml/1}id": "itemBtnChange",
+    "mnemonicParsing": "false"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/itemDeviceExist.fxml",
+    "type": "Tooltip",
+    "text": "Change Info"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/itemDeviceExist.fxml",
+    "type": "Button",
+    "{http://javafx.com/fxml/1}id": "itemBtnView",
+    "mnemonicParsing": "false"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/itemDeviceExist.fxml",
+    "type": "Tooltip",
+    "text": "View Phone"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/itemDeviceExist.fxml",
+    "type": "Button",
+    "{http://javafx.com/fxml/1}id": "itemBtnBackup",
+    "mnemonicParsing": "false"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/itemDeviceExist.fxml",
+    "type": "Tooltip",
+    "text": "Backup & Change"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/itemDeviceExist.fxml",
+    "type": "Button",
+    "{http://javafx.com/fxml/1}id": "itemBtnRestore",
+    "mnemonicParsing": "false"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/itemDeviceExist.fxml",
+    "type": "Tooltip",
+    "text": "Restore"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/itemDeviceExist.fxml",
+    "type": "Button",
+    "{http://javafx.com/fxml/1}id": "itemBtnInstallApk",
+    "mnemonicParsing": "false"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/itemDeviceExist.fxml",
+    "type": "Tooltip",
+    "text": "Install APK"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/itemDeviceNoExist.fxml",
+    "type": "Label",
+    "{http://javafx.com/fxml/1}id": "itemSerial",
+    "prefHeight": "26.0",
+    "prefWidth": "141.0",
+    "text": "Serial",
+    "textFill": "WHITE"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/itemDeviceNoExist.fxml",
+    "type": "ImageView",
+    "{http://javafx.com/fxml/1}id": "mImageKey",
+    "fitHeight": "17.0",
+    "fitWidth": "17.0",
+    "pickOnBounds": "true",
+    "preserveRatio": "true"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/itemDeviceNoExist.fxml",
+    "type": "Label",
+    "{http://javafx.com/fxml/1}id": "itemStatus",
+    "prefHeight": "26.0",
+    "prefWidth": "207.0",
+    "text": "Trạng Thái",
+    "textFill": "WHITE"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/itemDeviceNoExist.fxml",
+    "type": "ImageView",
+    "{http://javafx.com/fxml/1}id": "mImageStatus",
+    "fitHeight": "17.0",
+    "fitWidth": "17.0",
+    "pickOnBounds": "true",
+    "preserveRatio": "true"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/itemDeviceNoExist.fxml",
+    "type": "Button",
+    "{http://javafx.com/fxml/1}id": "itemBtnCopyKey",
+    "mnemonicParsing": "false",
+    "prefHeight": "20.0",
+    "prefWidth": "200.0",
+    "text": "Copy Key"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/itemDeviceNoExist.fxml",
+    "type": "Button",
+    "{http://javafx.com/fxml/1}id": "itemBtnContactAdmin",
+    "mnemonicParsing": "false",
+    "prefHeight": "25.0",
+    "prefWidth": "200.0",
+    "style": "-fx-background-color: #ab003c;",
+    "text": "Liên Hệ admin"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/itemVboxClearUninstall.fxml",
+    "type": "Label",
+    "{http://javafx.com/fxml/1}id": "mLabelPackage",
+    "layoutX": "-1.0",
+    "prefHeight": "34.0",
+    "prefWidth": "294.0",
+    "text": "Item",
+    "textFill": "WHITE"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/itemVboxClearUninstall.fxml",
+    "type": "Button",
+    "{http://javafx.com/fxml/1}id": "mBtnRemove",
+    "layoutX": "312.0",
+    "layoutY": "5.0",
+    "mnemonicParsing": "false",
+    "style": "-fx-background-radius: 50px;-fx-background-color: #ab003c;",
+    "text": "X",
+    "textFill": "WHITE"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/location_dialog.fxml",
+    "type": "Label",
+    "text": "Link Google Maps:",
+    "GridPane.columnIndex": "0",
+    "GridPane.rowIndex": "0"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/location_dialog.fxml",
+    "type": "TextField",
+    "{http://javafx.com/fxml/1}id": "tfMapsLink",
+    "promptText": "Dán link maps.google.com/...",
+    "GridPane.columnIndex": "1",
+    "GridPane.rowIndex": "0"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/location_dialog.fxml",
+    "type": "Button",
+    "{http://javafx.com/fxml/1}id": "btnParseMapsLink",
+    "text": "Lấy tọa độ",
+    "GridPane.columnIndex": "2",
+    "GridPane.rowIndex": "0"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/location_dialog.fxml",
+    "type": "Label",
+    "text": "Tỉnh/Thành:",
+    "GridPane.columnIndex": "0",
+    "GridPane.rowIndex": "1"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/location_dialog.fxml",
+    "type": "ComboBox",
+    "{http://javafx.com/fxml/1}id": "cbProvince",
+    "promptText": "Chọn tỉnh/thành",
+    "GridPane.columnIndex": "1",
+    "GridPane.rowIndex": "1"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/location_dialog.fxml",
+    "type": "Label",
+    "text": "Tắt fake location:",
+    "GridPane.columnIndex": "0",
+    "GridPane.rowIndex": "2"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/location_dialog.fxml",
+    "type": "CheckBox",
+    "{http://javafx.com/fxml/1}id": "mCheckBoxLocation",
+    "GridPane.columnIndex": "1",
+    "GridPane.rowIndex": "2"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/location_dialog.fxml",
+    "type": "Label",
+    "text": "Latitude:",
+    "GridPane.columnIndex": "0",
+    "GridPane.rowIndex": "4"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/location_dialog.fxml",
+    "type": "TextField",
+    "{http://javafx.com/fxml/1}id": "tfLat",
+    "editable": "false",
+    "GridPane.columnIndex": "1",
+    "GridPane.rowIndex": "4"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/location_dialog.fxml",
+    "type": "Label",
+    "text": "Longitude:",
+    "GridPane.columnIndex": "0",
+    "GridPane.rowIndex": "5"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/location_dialog.fxml",
+    "type": "TextField",
+    "{http://javafx.com/fxml/1}id": "tfLon",
+    "editable": "false",
+    "GridPane.columnIndex": "1",
+    "GridPane.rowIndex": "5"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/popup.fxml",
+    "type": "AnchorPane",
+    "{http://javafx.com/fxml/1}id": "popupAnchorPane",
+    "prefHeight": "213.0",
+    "prefWidth": "273.0",
+    "{http://javafx.com/fxml/1}controller": "com.package.Ga"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/popup.fxml",
+    "type": "Button",
+    "{http://javafx.com/fxml/1}id": "btnClose",
+    "layoutX": "232.0",
+    "layoutY": "166.0",
+    "mnemonicParsing": "false",
+    "prefHeight": "34.0",
+    "prefWidth": "73.0",
+    "text": "Liên hệ"
+  },
+  {
+    "source": "resources/com/example/fxproject/fxml/popup.fxml",
+    "type": "Label",
+    "{http://javafx.com/fxml/1}id": "textViewError",
+    "alignment": "TOP_LEFT",
+    "layoutX": "11.0",
+    "layoutY": "19.0",
+    "prefHeight": "147.0",
+    "prefWidth": "308.0",
+    "text": "Label"
+  }
+]

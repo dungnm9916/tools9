@@ -1,0 +1,36 @@
+Compiled from "m"
+public class com.package.M {
+  public javafx.scene.control.Label A;
+
+  public javafx.scene.control.Button C;
+
+  public javafx.scene.control.Button m;
+
+  public javafx.scene.control.Button anyValidIdentifierName;
+
+  public void anyValidIdentifierName(java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: aload_1
+       5: dup
+       6: getfield      #14                 // Field A:Ljavafx/scene/control/Label;
+       9: aload_0
+      10: invokevirtual #19                 // Method javafx/scene/control/Label.setText:(Ljava/lang/String;)V
+      13: getfield      #21                 // Field C:Ljavafx/scene/control/Button;
+      16: invokedynamic #39,  0             // InvokeDynamic #0:handle:()Ljavafx/event/EventHandler;
+      21: invokevirtual #45                 // Method javafx/scene/control/Button.setOnAction:(Ljavafx/event/EventHandler;)V
+      24: return
+
+  public com.package.M();
+    Code:
+       0: aload_0
+       1: invokespecial #52                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void anyValidIdentifierName(javafx.event.ActionEvent);
+    Code:
+       0: return
+}

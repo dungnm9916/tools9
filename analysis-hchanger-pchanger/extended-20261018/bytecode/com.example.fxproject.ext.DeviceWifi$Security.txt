@@ -1,0 +1,133 @@
+Compiled from "DeviceWifi.java"
+public final class com.example.fxproject.ext.DeviceWifi$Security extends java.lang.Enum<com.example.fxproject.ext.DeviceWifi$Security> {
+  public static final com.example.fxproject.ext.DeviceWifi$Security OPEN;
+
+  public static final com.example.fxproject.ext.DeviceWifi$Security WPA2;
+
+  public static final com.example.fxproject.ext.DeviceWifi$Security WPA3;
+
+  public static final com.example.fxproject.ext.DeviceWifi$Security OWE;
+
+  public static final com.example.fxproject.ext.DeviceWifi$Security WEP;
+
+  public final java.lang.String title;
+
+  public final java.lang.String argument;
+
+  private static final com.example.fxproject.ext.DeviceWifi$Security[] $VALUES;
+
+  public static com.example.fxproject.ext.DeviceWifi$Security[] values();
+    Code:
+       0: getstatic     #1                  // Field $VALUES:[Lcom/example/fxproject/ext/DeviceWifi$Security;
+       3: invokevirtual #2                  // Method "[Lcom/example/fxproject/ext/DeviceWifi$Security;".clone:()Ljava/lang/Object;
+       6: checkcast     #3                  // class "[Lcom/example/fxproject/ext/DeviceWifi$Security;"
+       9: areturn
+
+  public static com.example.fxproject.ext.DeviceWifi$Security valueOf(java.lang.String);
+    Code:
+       0: ldc           #4                  // class com/example/fxproject/ext/DeviceWifi$Security
+       2: aload_0
+       3: invokestatic  #5                  // Method java/lang/Enum.valueOf:(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+       6: checkcast     #4                  // class com/example/fxproject/ext/DeviceWifi$Security
+       9: areturn
+
+  private com.example.fxproject.ext.DeviceWifi$Security(java.lang.String, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: invokespecial #6                  // Method java/lang/Enum."<init>":(Ljava/lang/String;I)V
+       6: aload_0
+       7: aload_3
+       8: putfield      #7                  // Field title:Ljava/lang/String;
+      11: aload_0
+      12: aload         4
+      14: putfield      #8                  // Field argument:Ljava/lang/String;
+      17: return
+
+  public boolean passwordRequired();
+    Code:
+       0: aload_0
+       1: getstatic     #9                  // Field OPEN:Lcom/example/fxproject/ext/DeviceWifi$Security;
+       4: if_acmpeq     18
+       7: aload_0
+       8: getstatic     #10                 // Field OWE:Lcom/example/fxproject/ext/DeviceWifi$Security;
+      11: if_acmpeq     18
+      14: iconst_1
+      15: goto          19
+      18: iconst_0
+      19: ireturn
+
+  public java.lang.String toString();
+    Code:
+       0: aload_0
+       1: getfield      #7                  // Field title:Ljava/lang/String;
+       4: areturn
+
+  static {};
+    Code:
+       0: new           #4                  // class com/example/fxproject/ext/DeviceWifi$Security
+       3: dup
+       4: ldc           #11                 // String OPEN
+       6: iconst_0
+       7: ldc           #12                 // String Không mật khẩu
+       9: ldc           #13                 // String open
+      11: invokespecial #14                 // Method "<init>":(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;)V
+      14: putstatic     #9                  // Field OPEN:Lcom/example/fxproject/ext/DeviceWifi$Security;
+      17: new           #4                  // class com/example/fxproject/ext/DeviceWifi$Security
+      20: dup
+      21: ldc           #15                 // String WPA2
+      23: iconst_1
+      24: ldc           #16                 // String WPA/WPA2 Personal
+      26: ldc           #17                 // String wpa2
+      28: invokespecial #14                 // Method "<init>":(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;)V
+      31: putstatic     #18                 // Field WPA2:Lcom/example/fxproject/ext/DeviceWifi$Security;
+      34: new           #4                  // class com/example/fxproject/ext/DeviceWifi$Security
+      37: dup
+      38: ldc           #19                 // String WPA3
+      40: iconst_2
+      41: ldc           #20                 // String WPA3 Personal
+      43: ldc           #21                 // String wpa3
+      45: invokespecial #14                 // Method "<init>":(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;)V
+      48: putstatic     #22                 // Field WPA3:Lcom/example/fxproject/ext/DeviceWifi$Security;
+      51: new           #4                  // class com/example/fxproject/ext/DeviceWifi$Security
+      54: dup
+      55: ldc           #23                 // String OWE
+      57: iconst_3
+      58: ldc           #24                 // String Enhanced Open (OWE)
+      60: ldc           #25                 // String owe
+      62: invokespecial #14                 // Method "<init>":(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;)V
+      65: putstatic     #10                 // Field OWE:Lcom/example/fxproject/ext/DeviceWifi$Security;
+      68: new           #4                  // class com/example/fxproject/ext/DeviceWifi$Security
+      71: dup
+      72: ldc           #26                 // String WEP
+      74: iconst_4
+      75: ldc           #27                 // String WEP (nếu Android hỗ trợ)
+      77: ldc           #28                 // String wep
+      79: invokespecial #14                 // Method "<init>":(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;)V
+      82: putstatic     #29                 // Field WEP:Lcom/example/fxproject/ext/DeviceWifi$Security;
+      85: iconst_5
+      86: anewarray     #4                  // class com/example/fxproject/ext/DeviceWifi$Security
+      89: dup
+      90: iconst_0
+      91: getstatic     #9                  // Field OPEN:Lcom/example/fxproject/ext/DeviceWifi$Security;
+      94: aastore
+      95: dup
+      96: iconst_1
+      97: getstatic     #18                 // Field WPA2:Lcom/example/fxproject/ext/DeviceWifi$Security;
+     100: aastore
+     101: dup
+     102: iconst_2
+     103: getstatic     #22                 // Field WPA3:Lcom/example/fxproject/ext/DeviceWifi$Security;
+     106: aastore
+     107: dup
+     108: iconst_3
+     109: getstatic     #10                 // Field OWE:Lcom/example/fxproject/ext/DeviceWifi$Security;
+     112: aastore
+     113: dup
+     114: iconst_4
+     115: getstatic     #29                 // Field WEP:Lcom/example/fxproject/ext/DeviceWifi$Security;
+     118: aastore
+     119: putstatic     #1                  // Field $VALUES:[Lcom/example/fxproject/ext/DeviceWifi$Security;
+     122: return
+}

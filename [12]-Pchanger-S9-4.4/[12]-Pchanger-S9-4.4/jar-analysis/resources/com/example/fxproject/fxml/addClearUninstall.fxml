@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="447.0" prefWidth="765.0" styleClass="clear-uninstall-root" stylesheets="@../css/Clear-Uninstall.css" xmlns="http://javafx.com/javafx/21.0.8" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <HBox fx:id="titleBar" layoutX="569.0" layoutY="8.0" prefHeight="30.0" prefWidth="186.0">
+         <children>
+            <Button fx:id="mBtnGetPackage" mnemonicParsing="false" prefHeight="22.0" prefWidth="95.0" styleClass="get-package-button" text="Get Package" />
+            <Button fx:id="btnMinimize" styleClass="window-button" text="—" />
+            <Button fx:id="btnClose" styleClass="window-button-close" text="✕" />
+         </children>
+      </HBox>
+      <SplitPane fx:id="mSplitPane" dividerPositions="0.4980289093298292" layoutY="54.0" prefHeight="384.0" prefWidth="763.0">
+        <items>
+          <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="100.0">
+               <children>
+                  <VBox fillWidth="false" layoutY="-2.0" prefHeight="395.0" prefWidth="350.0">
+                     <children>
+                        <Label prefHeight="10.0" prefWidth="112.0" text="Clear &amp; Backup" textFill="#f8f6f6">
+                           <font>
+                              <Font name="Calibri Italic" size="18.0" />
+                           </font>
+                           <VBox.margin>
+                              <Insets bottom="10.0" left="10.0" top="10.0" />
+                           </VBox.margin>
+                        </Label>
+                        <VBox fx:id="mVboxClear" prefHeight="290.0" prefWidth="330.0">
+                           <VBox.margin>
+                              <Insets left="10.0" right="10.0" />
+                           </VBox.margin>
+                        </VBox>
+                        <Pane>
+                           <children>
+                              <Button fx:id="mBtnAddClear" layoutX="261.0" layoutY="10.0" mnemonicParsing="false" prefHeight="36.0" prefWidth="78.0" styleClass="add-button" text="ADD" />
+                              <TextField fx:id="mEdtClear" layoutY="10.0" opacity="0.9" prefHeight="35.0" prefWidth="249.0" styleClass="input-field" />
+                           </children>
+                           <VBox.margin>
+                              <Insets left="10.0" right="10.0" />
+                           </VBox.margin>
+                        </Pane>
+                     </children>
+                  </VBox>
+               </children>
+            </AnchorPane>
+          <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="160.0" prefWidth="100.0">
+               <children>
+                  <VBox fillWidth="false" layoutY="7.0" prefHeight="384.0" prefWidth="376.0">
+                     <children>
+                        <Label prefHeight="25.0" prefWidth="95.0" text="Uninstall" textFill="WHITE">
+                           <font>
+                              <Font name="Calibri Italic" size="18.0" />
+                           </font>
+                        </Label>
+                        <VBox fx:id="mVboxUninstall" prefHeight="300.0" prefWidth="330.0">
+                           <VBox.margin>
+                              <Insets left="10.0" right="10.0" />
+                           </VBox.margin>
+                        </VBox>
+                        <Pane>
+                           <children>
+                              <Button fx:id="mBtnAddUninstall" layoutX="261.0" layoutY="10.0" mnemonicParsing="false" prefHeight="36.0" prefWidth="78.0" styleClass="add-button" text="ADD" />
+                              <TextField fx:id="mEdtUninstall" layoutY="10.0" opacity="0.9" prefHeight="35.0" prefWidth="249.0" styleClass="input-field" />
+                           </children>
+                           <VBox.margin>
+                              <Insets left="10.0" right="10.0" />
+                           </VBox.margin>
+                        </Pane>
+                     </children>
+                     <padding>
+                        <Insets left="20.0" />
+                     </padding>
+                  </VBox>
+               </children>
+            </AnchorPane>
+        </items>
+      </SplitPane>
+   </children>
+</AnchorPane>

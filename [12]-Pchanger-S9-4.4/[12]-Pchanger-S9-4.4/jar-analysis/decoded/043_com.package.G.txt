@@ -1,0 +1,56 @@
+Compiled from "w"
+public class com.package.G {
+  public java.util.List m;
+
+  public java.lang.String anyValidIdentifierName;
+
+  public java.lang.String anyValidIdentifierName();
+    Code:
+       0: aload_0
+       1: getfield      #12                 // Field anyValidIdentifierName:Ljava/lang/String;
+       4: areturn
+
+  public void anyValidIdentifierName(java.util.List);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: aload_1
+       5: aload_0
+       6: putfield      #17                 // Field m:Ljava/util/List;
+       9: return
+
+  public void anyValidIdentifierName(java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: aload_1
+       5: aload_0
+       6: putfield      #12                 // Field anyValidIdentifierName:Ljava/lang/String;
+       9: return
+
+  public com.package.G(java.lang.String, java.util.List);
+    Code:
+       0: aload_0
+       1: aload_2
+       2: astore_0
+       3: astore_2
+       4: aload_0
+       5: aload_2
+       6: dup_x1
+       7: aload_1
+       8: aload_2
+       9: invokespecial #23                 // Method java/lang/Object."<init>":()V
+      12: putfield      #12                 // Field anyValidIdentifierName:Ljava/lang/String;
+      15: putfield      #17                 // Field m:Ljava/util/List;
+      18: return
+
+  public java.util.List anyValidIdentifierName();
+    Code:
+       0: aload_0
+       1: getfield      #17                 // Field m:Ljava/util/List;
+       4: areturn
+}

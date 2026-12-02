@@ -1,0 +1,95 @@
+test_ambiguous_ram_preserves_real_memory (test_catalog.CatalogTests.test_ambiguous_ram_preserves_real_memory) ... ok
+test_cpu_availability_and_hardware_targets_are_preserved (test_catalog.CatalogTests.test_cpu_availability_and_hardware_targets_are_preserved) ... ok
+test_java_properties_escaping (test_catalog.CatalogTests.test_java_properties_escaping) ... ok
+test_references_do_not_invent_build (test_catalog.CatalogTests.test_references_do_not_invent_build) ... ok
+test_discovery_returns_android_without_partition_write (test_change_measurement.ChangeMeasurementTests.test_discovery_returns_android_without_partition_write) ... ok
+test_incomplete_before_measurement_aborts_before_write (test_change_measurement.ChangeMeasurementTests.test_incomplete_before_measurement_aborts_before_write) ... ok
+test_reference_without_consistent_build_aborts_before_adb (test_change_measurement.ChangeMeasurementTests.test_reference_without_consistent_build_aborts_before_adb) ... ok
+test_apk_android_install_failure_not_reported_success (test_desktop_functions.DesktopFunctions.test_apk_android_install_failure_not_reported_success) ... ok
+test_bad_apk_fails_before_adb (test_desktop_functions.DesktopFunctions.test_bad_apk_fails_before_adb) ... ok
+test_mirror_requires_android_before_spawn (test_desktop_functions.DesktopFunctions.test_mirror_requires_android_before_spawn) ... ok
+test_mirror_serial_env_idempotent_and_owned_shutdown (test_desktop_functions.DesktopFunctions.test_mirror_serial_env_idempotent_and_owned_shutdown) ... ok
+test_daemon_failure_not_hidden_by_recovery_wait (test_devices.BootTransportTests.test_daemon_failure_not_hidden_by_recovery_wait) ... phone: reboot TWRP
+ok
+test_expected_android_reconnect_preserves_stable_home_requirement (test_devices.BootTransportTests.test_expected_android_reconnect_preserves_stable_home_requirement) ... phone: reboot Android
+ok
+test_expected_recovery_reconnect_is_waited_without_reboot_retry (test_devices.BootTransportTests.test_expected_recovery_reconnect_is_waited_without_reboot_retry) ... phone: reboot TWRP
+ok
+test_app_launch_waits_for_stable_pid (test_devices.DeviceTests.test_app_launch_waits_for_stable_pid) ... ok
+test_cpu_topology_guard_counts_ranges (test_devices.DeviceTests.test_cpu_topology_guard_counts_ranges) ... ok
+test_cross_process_style_lease (test_devices.DeviceTests.test_cross_process_style_lease) ... ok
+test_emulator_is_not_physical_device (test_devices.DeviceTests.test_emulator_is_not_physical_device) ... ok
+test_metadata_keeps_all_apk_splits (test_devices.DeviceTests.test_metadata_keeps_all_apk_splits) ... ok
+test_mounted_data_does_not_call_twrp_mount (test_devices.DeviceTests.test_mounted_data_does_not_call_twrp_mount) ... ok
+test_partition_layout_detects_raw_fallback (test_devices.DeviceTests.test_partition_layout_detects_raw_fallback) ... ok
+test_root_absence_not_bypassed (test_devices.DeviceTests.test_root_absence_not_bypassed) ... ok
+test_system_app_backup_rejected (test_devices.DeviceTests.test_system_app_backup_rejected) ... ok
+test_twrp_actual_completion_marker_and_stale_log (test_devices.DeviceTests.test_twrp_actual_completion_marker_and_stale_log) ... ok
+test_unauthorized_device_blocked (test_devices.DeviceTests.test_unauthorized_device_blocked) ... ok
+test_wifi_mdns_device_is_not_usb (test_devices.DeviceTests.test_wifi_mdns_device_is_not_usb) ... ok
+test_wrong_serial_restore_stops_before_adb (test_devices.DeviceTests.test_wrong_serial_restore_stops_before_adb) ... ok
+test_adb_named_device_disconnect_classified_as_infrastructure (test_features.FeatureTests.test_adb_named_device_disconnect_classified_as_infrastructure) ... ok
+test_adb_timeout_stops_queue_instead_of_retry (test_features.FeatureTests.test_adb_timeout_stops_queue_instead_of_retry) ... ok
+test_app_roundtrip_split_uid_and_library_path_remapping (test_features.FeatureTests.test_app_roundtrip_split_uid_and_library_path_remapping) ... ok
+test_app_space_failure_prevents_tar_collection (test_features.FeatureTests.test_app_space_failure_prevents_tar_collection) ... ok
+test_backup_requires_device_space_before_twrp_command (test_features.FeatureTests.test_backup_requires_device_space_before_twrp_command) ... ok
+test_boot_image_bad_header_is_not_restorable (test_features.FeatureTests.test_boot_image_bad_header_is_not_restorable) ... ok
+test_different_version_stops_before_safety (test_features.FeatureTests.test_different_version_stops_before_safety) ... ok
+test_finish_hash_failure_never_publishes_complete (test_features.FeatureTests.test_finish_hash_failure_never_publishes_complete) ... ok
+test_global_device_lock_shared_between_backup_roots (test_features.FeatureTests.test_global_device_lock_shared_between_backup_roots) ... ok
+test_incomplete_backup_records_error_and_stays_unrestorable (test_features.FeatureTests.test_incomplete_backup_records_error_and_stays_unrestorable) ... ok
+test_incomplete_model_never_selected (test_features.FeatureTests.test_incomplete_model_never_selected) ... ok
+test_install_backup_never_overwrites_existing_app (test_features.FeatureTests.test_install_backup_never_overwrites_existing_app) ... ok
+test_install_missing_passes_base_and_splits (test_features.FeatureTests.test_install_missing_passes_base_and_splits) ... ok
+test_library_link_to_other_package_rejected (test_features.FeatureTests.test_library_link_to_other_package_rejected) ... ok
+test_missing_mcs_prevents_uid_remap (test_features.FeatureTests.test_missing_mcs_prevents_uid_remap) ... ok
+test_partition_bad_archive_blocks_before_device (test_features.FeatureTests.test_partition_bad_archive_blocks_before_device) ... ok
+test_partition_staging_space_failure_prevents_push_and_write (test_features.FeatureTests.test_partition_staging_space_failure_prevents_push_and_write) ... ok
+test_partition_verify_blocks_uncertain_write (test_features.FeatureTests.test_partition_verify_blocks_uncertain_write) ... ok
+test_partition_verify_never_rewrites_after_boot_timeout (test_features.FeatureTests.test_partition_verify_never_rewrites_after_boot_timeout) ... ok
+test_queue_checkpoint_survives_interruption_without_replaying (test_features.FeatureTests.test_queue_checkpoint_survives_interruption_without_replaying) ... ok
+test_queue_journal_error_after_action_stops_without_replay (test_features.FeatureTests.test_queue_journal_error_after_action_stops_without_replay) ... ok
+test_queue_journal_error_before_action_blocks_device (test_features.FeatureTests.test_queue_journal_error_before_action_blocks_device) ... ok
+test_queue_move_preserves_pending_once (test_features.FeatureTests.test_queue_move_preserves_pending_once) ... ok
+test_queue_usb_loss_stops_other_jobs_no_retry (test_features.FeatureTests.test_queue_usb_loss_stops_other_jobs_no_retry) ... ok
+test_random_500_rounds_keep_model_and_region_groups (test_features.FeatureTests.test_random_500_rounds_keep_model_and_region_groups) ... ok
+test_raw_partition_usb_loss_keeps_checkpoint_and_never_retries (test_features.FeatureTests.test_raw_partition_usb_loss_keeps_checkpoint_and_never_retries) ... ok
+test_recovery_serial_mismatch_prevents_partition_staging (test_features.FeatureTests.test_recovery_serial_mismatch_prevents_partition_staging) ... ok
+test_restore_method_mismatch_prevents_staging (test_features.FeatureTests.test_restore_method_mismatch_prevents_staging) ... ok
+test_split_apk_mismatch_stops_before_safety_or_writes (test_features.FeatureTests.test_split_apk_mismatch_stops_before_safety_or_writes) ... ok
+test_before_after_two_samples_and_html_escape (test_reports.ComparisonTests.test_before_after_two_samples_and_html_escape) ... ok
+test_unstable_readings_never_reported_changed (test_reports.ComparisonTests.test_unstable_readings_never_reported_changed) ... ok
+test_app_tar_requires_all_roots_and_hashes (test_safety.SafetyTests.test_app_tar_requires_all_roots_and_hashes) ... ok
+test_build_group (test_safety.SafetyTests.test_build_group) ... ok
+test_cancel_waits_for_transaction (test_safety.SafetyTests.test_cancel_waits_for_transaction) ... ok
+test_corrupt_backup (test_safety.SafetyTests.test_corrupt_backup) ... ok
+test_cpu_mismatch (test_safety.SafetyTests.test_cpu_mismatch) ... ok
+test_date_range (test_safety.SafetyTests.test_date_range) ... ok
+test_incomplete_backup (test_safety.SafetyTests.test_incomplete_backup) ... ok
+test_invalid_package (test_safety.SafetyTests.test_invalid_package) ... ok
+test_invalid_serial (test_safety.SafetyTests.test_invalid_serial) ... ok
+test_inventory_crlf_blank_lines_preserve_hash_checks (test_safety.SafetyTests.test_inventory_crlf_blank_lines_preserve_hash_checks) ... ok
+test_manifest_traversal (test_safety.SafetyTests.test_manifest_traversal) ... ok
+test_missing_hardware_reference (test_safety.SafetyTests.test_missing_hardware_reference) ... ok
+test_nan (test_safety.SafetyTests.test_nan) ... ok
+test_paths (test_safety.SafetyTests.test_paths) ... ok
+test_properties_escape (test_safety.SafetyTests.test_properties_escape) ... ok
+test_queue_failure_does_not_touch_other_serial (test_safety.SafetyTests.test_queue_failure_does_not_touch_other_serial) ... ok
+test_random_preserves_model (test_safety.SafetyTests.test_random_preserves_model) ... ok
+test_restore_history (test_safety.SafetyTests.test_restore_history) ... ok
+test_symlink_descendant_write_blocked (test_safety.SafetyTests.test_symlink_descendant_write_blocked) ... ok
+test_tar_crlf_corruption (test_safety.SafetyTests.test_tar_crlf_corruption) ... ok
+test_tar_package_boundary (test_safety.SafetyTests.test_tar_package_boundary) ... ok
+test_tar_traversal_and_symlink (test_safety.SafetyTests.test_tar_traversal_and_symlink) ... ok
+test_twrp_data_excludes_shared_media (test_safety.SafetyTests.test_twrp_data_excludes_shared_media) ... ok
+test_twrp_partition_relative_absolute_names (test_safety.SafetyTests.test_twrp_partition_relative_absolute_names) ... ok
+test_unknown_field (test_safety.SafetyTests.test_unknown_field) ... ok
+test_wrong_device_and_kind (test_safety.SafetyTests.test_wrong_device_and_kind) ... ok
+test_base_props_are_added_and_partition_props_updated (test_transactions.BuildWriterTests.test_base_props_are_added_and_partition_props_updated) ... ok
+test_boot_failure_never_rewrites (test_transactions.Transactions.test_boot_failure_never_rewrites) ... ok
+test_write_failure_rolls_back (test_transactions.Transactions.test_write_failure_rolls_back) ... ok
+
+----------------------------------------------------------------------
+Ran 87 tests in 1.955s
+
+OK

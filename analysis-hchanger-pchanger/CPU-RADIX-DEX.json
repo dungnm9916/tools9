@@ -1,0 +1,393 @@
+[
+  {
+    "dex": "classes5.dex",
+    "method": "Landroid/util/PchangerCpu;::<init>()->V",
+    "strings": [],
+    "static_invocations": []
+  },
+  {
+    "dex": "classes5.dex",
+    "method": "Landroid/util/PchangerCpu;::content(Ljava/lang/String;,Ljava/util/Properties;)->Ljava/lang/String;",
+    "strings": [
+      {
+        "unit": 15,
+        "value": "/sys/devices/system/cpu/possible"
+      },
+      {
+        "unit": 21,
+        "value": "\n"
+      },
+      {
+        "unit": 26,
+        "value": "/sys/devices/system/cpu/present"
+      },
+      {
+        "unit": 36,
+        "value": "/proc/cpuinfo"
+      },
+      {
+        "unit": 43,
+        "value": ","
+      },
+      {
+        "unit": 45,
+        "value": ""
+      },
+      {
+        "unit": 47,
+        "value": "true"
+      },
+      {
+        "unit": 52,
+        "value": "cpu.procAvailable"
+      },
+      {
+        "unit": 65,
+        "value": "cpu.identities"
+      },
+      {
+        "unit": 88,
+        "value": "cpu.architecture"
+      },
+      {
+        "unit": 90,
+        "value": "8"
+      },
+      {
+        "unit": 96,
+        "value": "7"
+      },
+      {
+        "unit": 121,
+        "value": "(?:41:[0-9a-f]{3}|51:(?:80[0-5]|001|20[15])|48:(?:d40|d02|d03|d42)|53:00[2-4]):[0-9]{1,2}:[0-9]{1,2}"
+      },
+      {
+        "unit": 136,
+        "value": "41:c07:"
+      },
+      {
+        "unit": 147,
+        "value": "51:001:"
+      },
+      {
+        "unit": 157,
+        "value": "51:001:[34]:4"
+      },
+      {
+        "unit": 168,
+        "value": "51:20[15]:.*"
+      },
+      {
+        "unit": 178,
+        "value": "51:20[15]:2:1"
+      },
+      {
+        "unit": 189,
+        "value": "48:d02:"
+      },
+      {
+        "unit": 199,
+        "value": "48:d02:2:2"
+      },
+      {
+        "unit": 210,
+        "value": "48:d03:"
+      },
+      {
+        "unit": 220,
+        "value": "48:d03:2:0"
+      },
+      {
+        "unit": 231,
+        "value": "48:d42:"
+      },
+      {
+        "unit": 241,
+        "value": "48:d42:2:[24]"
+      },
+      {
+        "unit": 252,
+        "value": ":"
+      },
+      {
+        "unit": 281,
+        "value": "53"
+      },
+      {
+        "unit": 292,
+        "value": "processor\t: "
+      },
+      {
+        "unit": 302,
+        "value": "\nCPU implementer\t: 0x"
+      },
+      {
+        "unit": 314,
+        "value": "\nCPU architecture: "
+      },
+      {
+        "unit": 324,
+        "value": "\nCPU variant\t: 0x"
+      },
+      {
+        "unit": 338,
+        "value": "\nCPU part\t: 0x"
+      },
+      {
+        "unit": 350,
+        "value": "\nCPU revision\t: "
+      },
+      {
+        "unit": 360,
+        "value": "\n\n"
+      },
+      {
+        "unit": 370,
+        "value": "hardware.cpu"
+      },
+      {
+        "unit": 382,
+        "value": "Hardware\t: "
+      },
+      {
+        "unit": 402,
+        "value": "cpu.frequencyAvailable"
+      },
+      {
+        "unit": 415,
+        "value": "cpu.maxFrequenciesKHz"
+      },
+      {
+        "unit": 444,
+        "value": "[0-9]{6,7}"
+      },
+      {
+        "unit": 472,
+        "value": "/sys/devices/system/cpu/cpu"
+      },
+      {
+        "unit": 531,
+        "value": "0\n"
+      },
+      {
+        "unit": 539,
+        "value": "0-"
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 0,
+        "target": "Landroid/util/PchangerCpu;::count(Ljava/util/Properties;)->I",
+        "nearby_units": [
+          "0x1071",
+          "0x1b",
+          "0xe"
+        ]
+      },
+      {
+        "unit": 7,
+        "target": "Landroid/util/PchangerCpu;::handles(Ljava/lang/String;)->Z",
+        "nearby_units": [
+          "0x1071",
+          "0x1b",
+          "0xe",
+          "0xa",
+          "0x112",
+          "0x38",
+          "0x22a",
+          "0x1071",
+          "0x1c",
+          "0xd"
+        ]
+      },
+      {
+        "unit": 261,
+        "target": "Ljava/lang/Integer;::parseInt(Ljava/lang/String;)->I",
+        "nearby_units": [
+          "0x60d",
+          "0x81a",
+          "0x34",
+          "0x206e",
+          "0x79",
+          "0x87",
+          "0x70c",
+          "0x2812",
+          "0x846",
+          "0x807",
+          "0x1071",
+          "0x5b",
+          "0x8"
+        ]
+      },
+      {
+        "unit": 268,
+        "target": "Ljava/lang/Integer;::parseInt(Ljava/lang/String;)->I",
+        "nearby_units": [
+          "0x2812",
+          "0x846",
+          "0x807",
+          "0x1071",
+          "0x5b",
+          "0x8",
+          "0x80a",
+          "0x3a12",
+          "0xa46",
+          "0xa07",
+          "0x1071",
+          "0x5b",
+          "0xa"
+        ]
+      },
+      {
+        "unit": 330,
+        "target": "Ljava/lang/Integer;::toHexString(I)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x206e",
+          "0x84",
+          "0x2b",
+          "0xb0c",
+          "0xc1a",
+          "0x7",
+          "0x206e",
+          "0x84",
+          "0xcb",
+          "0xb0c",
+          "0x1071",
+          "0x5c",
+          "0x8"
+        ]
+      },
+      {
+        "unit": 372,
+        "target": "Landroid/util/PchangerKernel;::field(Ljava/util/Properties;,Ljava/lang/String;)->Ljava/lang/String;",
+        "nearby_units": [
+          "0x206e",
+          "0x84",
+          "0x87",
+          "0x6d8",
+          "0x106",
+          "0x29",
+          "0xff06",
+          "0x111",
+          "0xd1a",
+          "0x140",
+          "0x2071",
+          "0x42",
+          "0xde"
+        ]
+      },
+      {
+        "unit": 453,
+        "target": "Ljava/lang/Integer;::parseInt(Ljava/lang/String;)->I",
+        "nearby_units": [
+          "0x50e",
+          "0x71a",
+          "0xcf",
+          "0x206e",
+          "0x76",
+          "0x76",
+          "0x70a",
+          "0x739",
+          "0x3",
+          "0x111",
+          "0x1071",
+          "0x5b",
+          "0x6"
+        ]
+      },
+      {
+        "unit": 503,
+        "target": "Ljava/lang/Integer;::parseInt(Ljava/lang/String;)->I",
+        "nearby_units": [
+          "0xb",
+          "0x206e",
+          "0x69",
+          "0x9d",
+          "0x20a",
+          "0x413",
+          "0x30",
+          "0x4233",
+          "0x3",
+          "0x111",
+          "0x1071",
+          "0x5b",
+          "0xd"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes5.dex",
+    "method": "Landroid/util/PchangerCpu;::count(Ljava/util/Properties;)->I",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "hardware.bound"
+      },
+      {
+        "unit": 6,
+        "value": "true"
+      },
+      {
+        "unit": 15,
+        "value": "cpu.enabled"
+      },
+      {
+        "unit": 28,
+        "value": "cpu.coreCount"
+      },
+      {
+        "unit": 30,
+        "value": ""
+      }
+    ],
+    "static_invocations": [
+      {
+        "unit": 36,
+        "target": "Ljava/lang/Integer;::parseInt(Ljava/lang/String;)->I",
+        "nearby_units": [
+          "0x3",
+          "0x1828",
+          "0x1a",
+          "0xf7",
+          "0x11a",
+          "0x0",
+          "0x306e",
+          "0xa0",
+          "0x103",
+          "0x30c",
+          "0x1071",
+          "0x5b",
+          "0x3"
+        ]
+      }
+    ]
+  },
+  {
+    "dex": "classes5.dex",
+    "method": "Landroid/util/PchangerCpu;::handles(Ljava/lang/String;)->Z",
+    "strings": [
+      {
+        "unit": 0,
+        "value": "/proc/cpuinfo"
+      },
+      {
+        "unit": 8,
+        "value": "/sys/devices/system/cpu/possible"
+      },
+      {
+        "unit": 16,
+        "value": "/sys/devices/system/cpu/present"
+      },
+      {
+        "unit": 26,
+        "value": "/sys/devices/system/cpu/cpu"
+      },
+      {
+        "unit": 34,
+        "value": "/sys/devices/system/cpu/cpu[0-9]{1,2}/cpufreq/cpuinfo_max_freq"
+      }
+    ],
+    "static_invocations": []
+  }
+]

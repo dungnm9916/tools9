@@ -1,0 +1,27 @@
+Compiled from "ga"
+public final class com.package.ma {
+  public final long C;
+
+  public final com.package.Aa m;
+
+  public final java.lang.String anyValidIdentifierName;
+
+  public com.package.ma(com.package.Aa, long, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload         4
+       3: astore_0
+       4: astore        4
+       6: aload_0
+       7: aload         4
+       9: dup_x1
+      10: lload_2
+      11: aload         4
+      13: dup
+      14: aload_1
+      15: putfield      #17                 // Field m:Lcom/package/Aa;
+      18: invokespecial #20                 // Method java/lang/Object."<init>":()V
+      21: putfield      #22                 // Field C:J
+      24: putfield      #24                 // Field anyValidIdentifierName:Ljava/lang/String;
+      27: return
+}

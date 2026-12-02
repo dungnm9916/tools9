@@ -1,0 +1,108 @@
+{
+  "rom_sha256": "8dc72a383e412d3f94d5eb8f99d6db1f677a15151009b103d052ee178a96d220",
+  "files": [
+    {
+      "path": "BoCai/CaiDatSach.bat",
+      "size": 284,
+      "sha256": "1646c1e0fc598f0921e27b40000a626d18b48c4c40c4529320fb73af5240c66a"
+    },
+    {
+      "path": "BoCai/Install-EXP1.ps1",
+      "size": 32741,
+      "sha256": "903c3b7ffb5e266fc96ba4723d24623ded278f26e7cc5b681e2b61363382696b"
+    },
+    {
+      "path": "BoCai/KiemTraBoCai.bat",
+      "size": 280,
+      "sha256": "e12979d5b0792f4ed61e68c31d57d898cca240f1c71bd2978b1420ba6e48648e"
+    },
+    {
+      "path": "BoCai/LayLogRecovery.bat",
+      "size": 276,
+      "sha256": "503a9c7b0330d66ae28405750df653ea61f9c39413496702585a48e4de80a04a"
+    },
+    {
+      "path": "BoCai/RomInstall/Pchanger.zip",
+      "size": 1466233051,
+      "sha256": "8dc72a383e412d3f94d5eb8f99d6db1f677a15151009b103d052ee178a96d220"
+    },
+    {
+      "path": "BoCai/RomInstall/Pchanger.zip.sha256",
+      "size": 80,
+      "sha256": "a6683a7bcae0362c3fd433834323caae2ed317cd5a4cbf533f9be6d1afd53d08"
+    },
+    {
+      "path": "BoCai/TiengAnhTWRP.bat",
+      "size": 279,
+      "sha256": "8c3b9eee7a383dd0bb3ea66fb0dd0ba1dcb01ecc211a71d62a63ccb5f4148630"
+    },
+    {
+      "path": "BoCai/TiepTucSauFormatData.bat",
+      "size": 362,
+      "sha256": "c478782aae27afe9dbafdc9bacefae5cd85bf5ead0aec4934f9159ee8df9ac1d"
+    },
+    {
+      "path": "BoCai/VeHomeSauChanger.bat",
+      "size": 300,
+      "sha256": "20eaceb5a501147498b0bd27e2f624837f99a9ab6369556eaa22aed22e84a4bc"
+    },
+    {
+      "path": "BoCai/adb/AdbWinApi.dll",
+      "size": 108136,
+      "sha256": "db92f418f6c384faeebccadbc592fb339af3d51ecfec3ec04bd3572080247bae"
+    },
+    {
+      "path": "BoCai/adb/AdbWinUsbApi.dll",
+      "size": 73320,
+      "sha256": "3ba13420d47c60d958e0d5b333440f9895704879bb7c983b55f195717f621a3e"
+    },
+    {
+      "path": "BoCai/adb/NOTICE.txt",
+      "size": 1089833,
+      "sha256": "51fad5f1496aad5b898f3e2526c433fd6a996d7a11e78a3b35879f4807e3ae00"
+    },
+    {
+      "path": "BoCai/adb/adb.exe",
+      "size": 5969000,
+      "sha256": "0e606318957baac81b997ccd8ee4bcdff79964a9921da07c716aea3e8d856af7"
+    },
+    {
+      "path": "BoCai/adb/source.properties",
+      "size": 38,
+      "sha256": "a2abc4b12c27a0661ff872eb090c23bdc8d3cace2809359d21f30ff247153dfa"
+    },
+    {
+      "path": "MO-BO-CAI.bat",
+      "size": 34,
+      "sha256": "a7cc4877f0afd7a0704eaf395a872e68ece06ee095518f6a2e879083d1cecb02"
+    },
+    {
+      "path": "Odin/Odin3 v3.14.1.exe",
+      "size": 3167744,
+      "sha256": "93e57dab07f008fe4c2ab2be1b6559d86aaf1308d32b5b2f5cbb6bc12f3848f7"
+    },
+    {
+      "path": "Odin/Odin3.ini",
+      "size": 279,
+      "sha256": "aed5f4f29c673f094ae23ceca932093752c8f74c0a95e611a9a8079866b03d81"
+    },
+    {
+      "path": "Odin/S9-TWRP.tar",
+      "size": 42670080,
+      "sha256": "9bca5b66f344289a0fa117a813ab73c5c713fc9211e3a5b39b19aed3082b6a9e"
+    },
+    {
+      "path": "Odin/SS_DL.dll",
+      "size": 2550784,
+      "sha256": "a308b924626dea58c98b3ba0c2be393071cf559cb97b62c3b3b12b6e6048e9b2"
+    },
+    {
+      "path": "README-CAI-DAT.md",
+      "size": 9589,
+      "sha256": "351f146887d61caf4bc9241e5119dab4bc3959fee1390fd0a08392518cb8bf94"
+    }
+  ],
+  "rom_variant": "EXP1 R4 Extended / single ZIP",
+  "extended_framework_sha256": "df30e51c7d3142e20c60b024497401a58c928066adaebade3b2c0131b677a91e",
+  "extended_hardware_validated": false
+}

@@ -1,0 +1,1521 @@
+{
+  "scope": "Static local audit; no device actions, no Pchanger desktop JAR available.",
+  "catalog": {
+    "user_total": 1135,
+    "user_changeable": 0,
+    "bundled_total": 14,
+    "bundled_changeable": 12,
+    "user_with_build": 0
+  },
+  "fxml": {
+    "addClearUninstall.fxml": [
+      {
+        "tag": "HBox",
+        "id": "titleBar"
+      },
+      {
+        "tag": "Button",
+        "id": "mBtnGetPackage",
+        "text": "Get Package"
+      },
+      {
+        "tag": "Button",
+        "id": "btnMinimize",
+        "text": "—"
+      },
+      {
+        "tag": "Button",
+        "id": "btnClose",
+        "text": "✕"
+      },
+      {
+        "tag": "SplitPane",
+        "id": "mSplitPane"
+      },
+      {
+        "tag": "Label",
+        "text": "Clear & Backup"
+      },
+      {
+        "tag": "VBox",
+        "id": "mVboxClear"
+      },
+      {
+        "tag": "Button",
+        "id": "mBtnAddClear",
+        "text": "ADD"
+      },
+      {
+        "tag": "TextField",
+        "id": "mEdtClear"
+      },
+      {
+        "tag": "Label",
+        "text": "Uninstall"
+      },
+      {
+        "tag": "VBox",
+        "id": "mVboxUninstall"
+      },
+      {
+        "tag": "Button",
+        "id": "mBtnAddUninstall",
+        "text": "ADD"
+      },
+      {
+        "tag": "TextField",
+        "id": "mEdtUninstall"
+      }
+    ],
+    "hello-view.fxml": [
+      {
+        "tag": "AnchorPane",
+        "id": "anchorPaneID"
+      },
+      {
+        "tag": "HBox",
+        "id": "titleBar"
+      },
+      {
+        "tag": "Button",
+        "id": "btnMinimize",
+        "text": "—"
+      },
+      {
+        "tag": "Button",
+        "id": "btnClose",
+        "text": "✕"
+      },
+      {
+        "tag": "ImageView",
+        "id": "mImageLogo"
+      },
+      {
+        "tag": "Label",
+        "id": "IconPchanger",
+        "text": "Changer"
+      },
+      {
+        "tag": "Pane",
+        "id": "mPaneScroll"
+      },
+      {
+        "tag": "Label",
+        "id": "tvVersion",
+        "text": "Version: "
+      },
+      {
+        "tag": "Button",
+        "id": "mBtnReloadDevices",
+        "text": "Reload Devices"
+      },
+      {
+        "tag": "ImageView",
+        "id": "mImageReload"
+      },
+      {
+        "tag": "ScrollPane",
+        "id": "vScrollItemHolder"
+      },
+      {
+        "tag": "VBox",
+        "id": "vItemHolder"
+      },
+      {
+        "tag": "TabPane",
+        "id": "mTabPane"
+      },
+      {
+        "tag": "Tab",
+        "id": "mTabChange",
+        "text": "Change"
+      },
+      {
+        "tag": "Label",
+        "text": "Brand"
+      },
+      {
+        "tag": "ChoiceBox",
+        "id": "mChoiceBoxBrand"
+      },
+      {
+        "tag": "CheckBox",
+        "id": "mCheckBoxBrand",
+        "text": "Random"
+      },
+      {
+        "tag": "Label",
+        "text": "Model"
+      },
+      {
+        "tag": "ChoiceBox",
+        "id": "mChoiceBoxModel"
+      },
+      {
+        "tag": "CheckBox",
+        "id": "mCheckBoxModel",
+        "text": "Random"
+      },
+      {
+        "tag": "Label",
+        "text": "Country"
+      },
+      {
+        "tag": "ComboBox",
+        "id": "mComboxCountry"
+      },
+      {
+        "tag": "CheckBox",
+        "id": "mCheckBoxCountry",
+        "text": "Random"
+      },
+      {
+        "tag": "Label",
+        "text": "Sim"
+      },
+      {
+        "tag": "ChoiceBox",
+        "id": "mChoiceBoxSim"
+      },
+      {
+        "tag": "CheckBox",
+        "id": "mCheckBoxSim",
+        "text": "Random"
+      },
+      {
+        "tag": "Label",
+        "text": "Option Clear"
+      },
+      {
+        "tag": "ChoiceBox",
+        "id": "mChoiceBoxConfigClear"
+      },
+      {
+        "tag": "Label",
+        "text": "Option Backup"
+      },
+      {
+        "tag": "ChoiceBox",
+        "id": "mChoiceBoxConfigBackup"
+      },
+      {
+        "tag": "CheckBox",
+        "id": "mCheckBoxVysor",
+        "text": "Always View"
+      },
+      {
+        "tag": "Tooltip",
+        "text": "Luôn mở view phone sau khi khởi động xong"
+      },
+      {
+        "tag": "CheckBox",
+        "id": "mCheckBoxDisableGoogle",
+        "text": "Tắt Google"
+      },
+      {
+        "tag": "CheckBox",
+        "id": "mCheckBoxInstallApk",
+        "text": "Auto Install Apk"
+      },
+      {
+        "tag": "Label",
+        "id": "mLabelStatusChange"
+      },
+      {
+        "tag": "Label",
+        "text": "Model"
+      },
+      {
+        "tag": "TextField",
+        "id": "mEdtModel"
+      },
+      {
+        "tag": "Label",
+        "text": "Version"
+      },
+      {
+        "tag": "TextField",
+        "id": "mEdtVersion"
+      },
+      {
+        "tag": "Label",
+        "text": "Product"
+      },
+      {
+        "tag": "TextField",
+        "id": "mEdtProduct"
+      },
+      {
+        "tag": "Label",
+        "text": "Fingerprint"
+      },
+      {
+        "tag": "TextField",
+        "id": "mEdtFingerprint"
+      },
+      {
+        "tag": "Label",
+        "text": "Serial ID"
+      },
+      {
+        "tag": "TextField",
+        "id": "mEdtSeriaID"
+      },
+      {
+        "tag": "Label",
+        "text": "Information Device"
+      },
+      {
+        "tag": "ImageView",
+        "id": "mImageTabChange"
+      },
+      {
+        "tag": "Tab",
+        "id": "mTabBackupRestore",
+        "text": "Backup & Restore"
+      },
+      {
+        "tag": "AnchorPane",
+        "id": "anchorPaneTableView"
+      },
+      {
+        "tag": "TableView",
+        "id": "mTableViewBackup"
+      },
+      {
+        "tag": "TableColumn",
+        "id": "mTabColName",
+        "text": "Name"
+      },
+      {
+        "tag": "TableColumn",
+        "id": "mTabColDateCreated",
+        "text": "Date Created"
+      },
+      {
+        "tag": "TableColumn",
+        "id": "mTabColLastRestore",
+        "text": "Last Restore"
+      },
+      {
+        "tag": "TableColumn",
+        "id": "mTabColTotalRestore",
+        "text": "Total"
+      },
+      {
+        "tag": "TableColumn",
+        "id": "mTabColType",
+        "text": "Type"
+      },
+      {
+        "tag": "TableColumn",
+        "id": "mTabColSize",
+        "text": "Size"
+      },
+      {
+        "tag": "Label",
+        "id": "tvTotalBackup",
+        "text": "Tổng Số: 0"
+      },
+      {
+        "tag": "TextField",
+        "id": "mEdtSearchTableView",
+        "promptText": "Search"
+      },
+      {
+        "tag": "Label",
+        "id": "tvDuongDanBK",
+        "text": "Đường Dẫn"
+      },
+      {
+        "tag": "Button",
+        "id": "btnDuongdanBK",
+        "text": "Edit"
+      },
+      {
+        "tag": "ImageView",
+        "id": "mImageTabBackup"
+      },
+      {
+        "tag": "VBox",
+        "id": "mVboxProgress"
+      },
+      {
+        "tag": "ProgressIndicator",
+        "id": "mProgressIndicator"
+      },
+      {
+        "tag": "Label",
+        "id": "tvStatusProgress",
+        "text": "Label"
+      },
+      {
+        "tag": "Menu",
+        "text": "Options"
+      },
+      {
+        "tag": "MenuItem",
+        "id": "mMenuItemLocation",
+        "text": "Location"
+      },
+      {
+        "tag": "MenuItem",
+        "id": "mMenuItemAddPackages",
+        "text": "Add Packages"
+      },
+      {
+        "tag": "MenuItem",
+        "id": "mMenuItemUpdateTool",
+        "text": "Update Tool"
+      },
+      {
+        "tag": "MenuItem",
+        "id": "mMenuItemView",
+        "text": "Chỉnh View"
+      },
+      {
+        "tag": "Menu",
+        "text": "Help"
+      },
+      {
+        "tag": "MenuItem",
+        "id": "mMenuItemHuongDan",
+        "text": "Hướng dẫn"
+      },
+      {
+        "tag": "MenuItem",
+        "id": "mMenuItemContactAdmin",
+        "text": "Tele Admin"
+      },
+      {
+        "tag": "MenuItem",
+        "id": "mMenuItemAPI",
+        "text": "API"
+      },
+      {
+        "tag": "Region",
+        "id": "resizeTop"
+      },
+      {
+        "tag": "Region",
+        "id": "resizeBottom"
+      },
+      {
+        "tag": "Region",
+        "id": "resizeLeft"
+      },
+      {
+        "tag": "Region",
+        "id": "resizeRight"
+      }
+    ],
+    "itemDeviceContainer.fxml": [
+      {
+        "tag": "StackPane",
+        "id": "stateRoot"
+      }
+    ],
+    "itemDeviceExist.fxml": [
+      {
+        "tag": "VBox",
+        "id": "mVbox"
+      },
+      {
+        "tag": "Label",
+        "id": "itemSerial",
+        "text": "Serial"
+      },
+      {
+        "tag": "ImageView",
+        "id": "mImageKey"
+      },
+      {
+        "tag": "Label",
+        "id": "itemStatus",
+        "text": "Trạng Thái"
+      },
+      {
+        "tag": "ImageView",
+        "id": "mImageStatus"
+      },
+      {
+        "tag": "HBox",
+        "id": "mHboxControl"
+      },
+      {
+        "tag": "Button",
+        "id": "itemBtnRandom"
+      },
+      {
+        "tag": "Tooltip",
+        "text": "Random Info"
+      },
+      {
+        "tag": "Button",
+        "id": "itemBtnChange"
+      },
+      {
+        "tag": "Tooltip",
+        "text": "Change Info"
+      },
+      {
+        "tag": "Button",
+        "id": "itemBtnView"
+      },
+      {
+        "tag": "Tooltip",
+        "text": "View Phone"
+      },
+      {
+        "tag": "Button",
+        "id": "itemBtnBackup"
+      },
+      {
+        "tag": "Tooltip",
+        "text": "Backup & Change"
+      },
+      {
+        "tag": "Button",
+        "id": "itemBtnRestore"
+      },
+      {
+        "tag": "Tooltip",
+        "text": "Restore"
+      },
+      {
+        "tag": "Button",
+        "id": "itemBtnInstallApk"
+      },
+      {
+        "tag": "Tooltip",
+        "text": "Install APK"
+      }
+    ],
+    "itemDeviceNoExist.fxml": [
+      {
+        "tag": "VBox",
+        "id": "mVbox"
+      },
+      {
+        "tag": "Label",
+        "id": "itemSerial",
+        "text": "Serial"
+      },
+      {
+        "tag": "ImageView",
+        "id": "mImageKey"
+      },
+      {
+        "tag": "Label",
+        "id": "itemStatus",
+        "text": "Trạng Thái"
+      },
+      {
+        "tag": "ImageView",
+        "id": "mImageStatus"
+      },
+      {
+        "tag": "Button",
+        "id": "itemBtnCopyKey",
+        "text": "Copy Key"
+      },
+      {
+        "tag": "Button",
+        "id": "itemBtnContactAdmin",
+        "text": "Liên Hệ admin"
+      }
+    ],
+    "itemVboxClearUninstall.fxml": [
+      {
+        "tag": "AnchorPane",
+        "controller": "com.package.M"
+      },
+      {
+        "tag": "Label",
+        "id": "mLabelPackage",
+        "text": "Item"
+      },
+      {
+        "tag": "Button",
+        "id": "mBtnRemove",
+        "text": "X"
+      }
+    ],
+    "location_dialog.fxml": [
+      {
+        "tag": "Label",
+        "text": "Link Google Maps:"
+      },
+      {
+        "tag": "TextField",
+        "id": "tfMapsLink",
+        "promptText": "Dán link maps.google.com/..."
+      },
+      {
+        "tag": "Button",
+        "id": "btnParseMapsLink",
+        "text": "Lấy tọa độ"
+      },
+      {
+        "tag": "Label",
+        "text": "Tỉnh/Thành:"
+      },
+      {
+        "tag": "ComboBox",
+        "id": "cbProvince",
+        "promptText": "Chọn tỉnh/thành"
+      },
+      {
+        "tag": "Label",
+        "text": "Tắt fake location:"
+      },
+      {
+        "tag": "CheckBox",
+        "id": "mCheckBoxLocation"
+      },
+      {
+        "tag": "Label",
+        "text": "Latitude:"
+      },
+      {
+        "tag": "TextField",
+        "id": "tfLat"
+      },
+      {
+        "tag": "Label",
+        "text": "Longitude:"
+      },
+      {
+        "tag": "TextField",
+        "id": "tfLon"
+      }
+    ],
+    "popup.fxml": [
+      {
+        "tag": "AnchorPane",
+        "id": "popupAnchorPane",
+        "controller": "com.package.Ga"
+      },
+      {
+        "tag": "Button",
+        "id": "btnClose",
+        "text": "Liên hệ"
+      },
+      {
+        "tag": "Label",
+        "id": "textViewError",
+        "text": "Label"
+      }
+    ],
+    "popup_name_backup.fxml": [
+      {
+        "tag": "AnchorPane",
+        "controller": "com.package.Ga"
+      }
+    ]
+  },
+  "rom_hashes": {
+    "framework/framework.jar": {
+      "expected": "df30e51c7d3142e20c60b024497401a58c928066adaebade3b2c0131b677a91e",
+      "actual": "df30e51c7d3142e20c60b024497401a58c928066adaebade3b2c0131b677a91e",
+      "match": true
+    },
+    "framework/services.jar": {
+      "expected": "50189effb34bdb24200b79e5782967c1b3e9b407c653fb53e66118ec59864328",
+      "actual": "50189effb34bdb24200b79e5782967c1b3e9b407c653fb53e66118ec59864328",
+      "match": true
+    },
+    "apex/com.android.wifi/javalib/framework-wifi.jar": {
+      "expected": "f6e321e02a85d1d2729de4ab3691c5b1a1481656a7f3d59e97cafbd8772455a3",
+      "actual": "f6e321e02a85d1d2729de4ab3691c5b1a1481656a7f3d59e97cafbd8772455a3",
+      "match": true
+    },
+    "lib/libandroid_runtime.so": {
+      "expected": "da780ca2e88d302c06f03c596a00f4b336f328b20b463691759b270e0e11d503",
+      "actual": "da780ca2e88d302c06f03c596a00f4b336f328b20b463691759b270e0e11d503",
+      "match": true
+    },
+    "lib64/libandroid_runtime.so": {
+      "expected": "15f71d704ed9dcb9b6f5644dacd1445613cabe3b4ca1d85efdd0d33206363ecb",
+      "actual": "15f71d704ed9dcb9b6f5644dacd1445613cabe3b4ca1d85efdd0d33206363ecb",
+      "match": true
+    },
+    "lib/libpchanger_rt.so": {
+      "expected": "c2cbffbde45e2db6368e65ee42e3ca0be49447d2280602a2ae543eb2835ee157",
+      "actual": "c2cbffbde45e2db6368e65ee42e3ca0be49447d2280602a2ae543eb2835ee157",
+      "match": true
+    },
+    "lib64/libpchanger_rt.so": {
+      "expected": "5dee4f01c3810a8279a59cf84d717cc77bb03908fc0a74fd6263253c977b8e1d",
+      "actual": "5dee4f01c3810a8279a59cf84d717cc77bb03908fc0a74fd6263253c977b8e1d",
+      "match": true
+    }
+  },
+  "rom_dex": {
+    "framework/framework.jar": {
+      "classes.dex": {
+        "helper_types": [
+          "Landroid/content/ContentProvider$CallingIdentity;",
+          "Landroid/content/pm/VerifierDeviceIdentity$1;",
+          "Landroid/content/pm/VerifierDeviceIdentity;",
+          "Landroid/drm/DrmUtils$ExtendedMetadataParser;",
+          "Landroid/security/identity/IdentityCredential;",
+          "Landroid/util/PchangerExtra;",
+          "Lcom/android/net/module/util/NetworkIdentityUtils;",
+          "Ljava/util/IdentityHashMap;",
+          "[Landroid/content/pm/VerifierDeviceIdentity;"
+        ],
+        "helper_method_refs": [
+          "Landroid/util/PchangerExtra;::applyMemoryInfo",
+          "Landroid/util/PchangerExtra;::applyPackageInfo",
+          "Landroid/util/PchangerExtra;::applySensor",
+          "Landroid/util/PchangerExtra;::sensorMetadata"
+        ],
+        "related_strings": [
+          ", .receivedSvTimeInNs = ",
+          "DIALOG_IMEI_INFO",
+          "EXTRA_PROVISIONING_IMEI",
+          "ID_TYPE_IMEI",
+          "IMSI",
+          "Landroid/animation/TimeInterpolator;",
+          "Landroid/util/PchangerExtra;",
+          "Lcom/android/internal/os/RuntimeInit;",
+          "Lcom/android/internal/util/MimeIconUtils;",
+          "SIM_STATE_IMSI",
+          "Sensor.java",
+          "TimeInterpolator.java",
+          "android.app.extra.PROVISIONING_IMEI",
+          "getLatestForegroundPackageUseTimeInMills",
+          "getLatestPackageUseTimeInMills",
+          "getTimeInMillis",
+          "getTotalTimeInForeground",
+          "imei",
+          "mLastPackageUsageTimeInMills",
+          "mTotalTimeInForeground",
+          "mmcc_imsi_unknown_in_hlr",
+          "mmcc_imsi_unknown_in_hlr_msim_template",
+          "receivedSvTimeInNs",
+          "setTimeInMillis",
+          "setTotalTimeInForeground",
+          "updateForegroundTimeIfOnBattery"
+        ]
+      },
+      "classes2.dex": {
+        "helper_types": [
+          "Landroid/hardware/radio/V1_0/CellIdentity;",
+          "Landroid/hardware/radio/V1_0/CellIdentityCdma;",
+          "Landroid/hardware/radio/V1_0/CellIdentityGsm;",
+          "Landroid/hardware/radio/V1_0/CellIdentityLte;",
+          "Landroid/hardware/radio/V1_0/CellIdentityTdscdma;",
+          "Landroid/hardware/radio/V1_0/CellIdentityWcdma;",
+          "Landroid/hardware/radio/V1_2/CellIdentity;",
+          "Landroid/hardware/radio/V1_2/CellIdentityCdma;",
+          "Landroid/hardware/radio/V1_2/CellIdentityGsm;",
+          "Landroid/hardware/radio/V1_2/CellIdentityLte;",
+          "Landroid/hardware/radio/V1_2/CellIdentityOperatorNames;",
+          "Landroid/hardware/radio/V1_2/CellIdentityTdscdma;",
+          "Landroid/hardware/radio/V1_2/CellIdentityWcdma;",
+          "Landroid/hardware/radio/V1_4/CellIdentityNr;",
+          "Landroid/hardware/radio/V1_5/CellIdentity$hidl_discriminator;",
+          "Landroid/hardware/radio/V1_5/CellIdentity;",
+          "Landroid/hardware/radio/V1_5/CellIdentityGsm;",
+          "Landroid/hardware/radio/V1_5/CellIdentityLte;",
+          "Landroid/hardware/radio/V1_5/CellIdentityNr;",
+          "Landroid/hardware/radio/V1_5/CellIdentityTdscdma;",
+          "Landroid/hardware/radio/V1_5/CellIdentityWcdma;",
+          "Landroid/location/util/identity/CallerIdentity;",
+          "Landroid/media/effect/effects/IdentityEffect;",
+          "Landroid/media/permission/ClearCallingIdentityContext;",
+          "Landroid/media/permission/Identity$1;",
+          "Landroid/media/permission/Identity;",
+          "Landroid/media/permission/IdentityContext;",
+          "Landroid/net/NetworkIdentity;",
+          "Landroid/net/lowpan/LowpanIdentity$1;",
+          "Landroid/net/lowpan/LowpanIdentity$Builder;",
+          "Landroid/net/lowpan/LowpanIdentity;",
+          "Landroid/provider/CalendarContract$ExtendedProperties;",
+          "Landroid/provider/CalendarContract$ExtendedPropertiesColumns;",
+          "Landroid/provider/ContactsContract$CommonDataKinds$Identity;",
+          "Landroid/security/identity/AccessControlProfile$1;",
+          "Landroid/security/identity/AccessControlProfile$Builder;",
+          "Landroid/security/identity/AccessControlProfile;",
+          "Landroid/security/identity/AccessControlProfileId;",
+          "Landroid/security/identity/AccessControlProfileParcel$1;",
+          "Landroid/security/identity/AccessControlProfileParcel;",
+          "Landroid/security/identity/AlreadyPersonalizedException;",
+          "Landroid/security/identity/AuthKeyParcel$1;",
+          "Landroid/security/identity/AuthKeyParcel;",
+          "Landroid/security/identity/CipherSuiteNotSupportedException;",
+          "Landroid/security/identity/CredstoreIdentityCredential;",
+          "Landroid/security/identity/CredstoreIdentityCredentialStore;",
+          "Landroid/security/identity/CredstoreResultData$Builder;",
+          "Landroid/security/identity/CredstoreResultData$EntryData;",
+          "Landroid/security/identity/CredstoreResultData;",
+          "Landroid/security/identity/CredstoreWritableIdentityCredential;",
+          "Landroid/security/identity/DocTypeNotSupportedException;",
+          "Landroid/security/identity/EntryNamespaceParcel$1;",
+          "Landroid/security/identity/EntryNamespaceParcel;",
+          "Landroid/security/identity/EntryParcel$1;",
+          "Landroid/security/identity/EntryParcel;",
+          "Landroid/security/identity/EphemeralPublicKeyNotFoundException;",
+          "Landroid/security/identity/GetEntriesResultParcel$1;",
+          "Landroid/security/identity/GetEntriesResultParcel;",
+          "Landroid/security/identity/ICredential$Default;",
+          "Landroid/security/identity/ICredential$Stub$Proxy;",
+          "Landroid/security/identity/ICredential$Stub;",
+          "Landroid/security/identity/ICredential;",
+          "Landroid/security/identity/ICredentialStore$Default;",
+          "Landroid/security/identity/ICredentialStore$Stub$Proxy;",
+          "Landroid/security/identity/ICredentialStore$Stub;",
+          "Landroid/security/identity/ICredentialStore;",
+          "Landroid/security/identity/ICredentialStoreFactory$Default;",
+          "Landroid/security/identity/ICredentialStoreFactory$Stub$Proxy;",
+          "Landroid/security/identity/ICredentialStoreFactory$Stub;",
+          "Landroid/security/identity/ICredentialStoreFactory;",
+          "Landroid/security/identity/IWritableCredential$Default;",
+          "Landroid/security/identity/IWritableCredential$Stub$Proxy;",
+          "Landroid/security/identity/IWritableCredential$Stub;",
+          "Landroid/security/identity/IWritableCredential;",
+          "Landroid/security/identity/IdentityCredential;",
+          "Landroid/security/identity/IdentityCredentialException;",
+          "Landroid/security/identity/IdentityCredentialStore$Ciphersuite;",
+          "Landroid/security/identity/IdentityCredentialStore;",
+          "Landroid/security/identity/InvalidReaderSignatureException;",
+          "Landroid/security/identity/InvalidRequestMessageException;",
+          "Landroid/security/identity/MessageDecryptionException;",
+          "Landroid/security/identity/NoAuthenticationKeyAvailableException;",
+          "Landroid/security/identity/PersonalizationData$1;",
+          "Landroid/security/identity/PersonalizationData$Builder;",
+          "Landroid/security/identity/PersonalizationData$EntryData;",
+          "Landroid/security/identity/PersonalizationData$NamespaceData;",
+          "Landroid/security/identity/PersonalizationData;",
+          "Landroid/security/identity/RequestEntryParcel$1;",
+          "Landroid/security/identity/RequestEntryParcel;",
+          "Landroid/security/identity/RequestNamespaceParcel$1;",
+          "Landroid/security/identity/RequestNamespaceParcel;",
+          "Landroid/security/identity/ResultData$Status;",
+          "Landroid/security/identity/ResultData;",
+          "Landroid/security/identity/ResultEntryParcel$1;",
+          "Landroid/security/identity/ResultEntryParcel;",
+          "Landroid/security/identity/ResultNamespaceParcel$1;",
+          "Landroid/security/identity/ResultNamespaceParcel;",
+          "Landroid/security/identity/SecurityHardwareInfoParcel$1;",
+          "Landroid/security/identity/SecurityHardwareInfoParcel;",
+          "Landroid/security/identity/SessionTranscriptMismatchException;",
+          "Landroid/security/identity/UnknownAuthenticationKeyException;",
+          "Landroid/security/identity/Util;",
+          "Landroid/security/identity/WritableIdentityCredential;",
+          "Landroid/service/NetworkIdentityProto;",
+          "Landroid/service/NetworkIdentitySetProto;",
+          "Landroid/util/PchangerExtra;",
+          "Lcom/android/net/module/util/NetworkIdentityUtils;",
+          "Ljavax/net/ssl/X509ExtendedTrustManager;",
+          "[Landroid/media/permission/Identity;",
+          "[Landroid/net/lowpan/LowpanIdentity;",
+          "[Landroid/security/identity/AccessControlProfileParcel;",
+          "[Landroid/security/identity/AuthKeyParcel;",
+          "[Landroid/security/identity/EntryNamespaceParcel;",
+          "[Landroid/security/identity/EntryParcel;",
+          "[Landroid/security/identity/GetEntriesResultParcel;",
+          "[Landroid/security/identity/RequestEntryParcel;",
+          "[Landroid/security/identity/RequestNamespaceParcel;",
+          "[Landroid/security/identity/ResultEntryParcel;",
+          "[Landroid/security/identity/ResultNamespaceParcel;",
+          "[Landroid/security/identity/SecurityHardwareInfoParcel;"
+        ],
+        "helper_method_refs": [
+          "Landroid/util/PchangerExtra;::applyLocation",
+          "Landroid/util/PchangerExtra;::gpuString",
+          "Landroid/util/PchangerExtra;::property"
+        ],
+        "related_strings": [
+          ", .iccid = ",
+          "ANDROID_ID",
+          "ATTESTATION_ID_IMEI",
+          "COLUMN_IMSI",
+          "FrontendAtsc3TimeInterleaveMode",
+          "FrontendCableTimeInterleaveMode",
+          "FrontendDtmbTimeInterleaveMode",
+          "ICCID_PREFIX",
+          "ID_TYPE_IMEI",
+          "IMEI_NOT_ACCEPTED",
+          "IMSI",
+          "IMSI_DOWNLOADED",
+          "IMSI_PREFIX",
+          "IMSI_PREFIX_XPATTERN",
+          "IMSI_UNKNOWN_IN_HLR",
+          "IMSI_UNKNOWN_IN_HOME_SUBSCRIBER_SERVER",
+          "IMSI_UNKNOWN_IN_VLR",
+          "Identity.java",
+          "ImeInputEventReceiver",
+          "ImsInlineSuggestionSession",
+          "ImsiEncryptionInfo.java",
+          "KM_TAG_ATTESTATION_ID_IMEI",
+          "Landroid/hardware/radio/V1_1/ImsiEncryptionInfo;",
+          "Landroid/hardware/radio/V1_6/ImsiEncryptionInfo;",
+          "Landroid/hardware/tv/tuner/V1_0/Constants$FrontendAtsc3TimeInterleaveMode;",
+          "Landroid/hardware/tv/tuner/V1_1/Constants$FrontendCableTimeInterleaveMode;",
+          "Landroid/hardware/tv/tuner/V1_1/Constants$FrontendDtmbTimeInterleaveMode;",
+          "Landroid/inputmethodservice/IInputMethodSessionWrapper$ImeInputEventReceiver;",
+          "Landroid/inputmethodservice/MultiClientInputMethodClientCallbackAdaptor$ImeInputEventReceiver;",
+          "Landroid/media/tv/tuner/frontend/Atsc3FrontendSettings$TimeInterleaveMode;",
+          "Landroid/media/tv/tuner/frontend/DtmbFrontendSettings$TimeInterleaveMode;",
+          "Landroid/media/tv/tuner/frontend/DvbcFrontendSettings$TimeInterleaveMode;",
+          "Landroid/os/CpuFreqProto$Stats$TimeInState;",
+          "Landroid/os/VintfRuntimeInfo;",
+          "Landroid/util/PchangerExtra;",
+          "Lcom/android/internal/os/RuntimeInit;",
+          "SIM_ICCID",
+          "SIM_ICCID_PUK",
+          "TimeInNs",
+          "TimeInState",
+          "TimeInterleaveMode",
+          "Unable to retrieve IMEI",
+          "VintfRuntimeInfo.java",
+          "android_id",
+          "carrierInfoForImsiEncryption",
+          "getIMSIForAppResponse",
+          "getImei",
+          "getImsiForApp",
+          "getTimeInGpsSignalQualityLevel",
+          "getTimeInMillis",
+          "getTimeInNs",
+          "getTimeInRatMicros",
+          "getTimeInRxSignalStrengthLevelMicros",
+          "getTimeInStateMs",
+          "getTimeInterleaveMode",
+          "getTimeInterleaveModeCapability",
+          "iccid",
+          "iccid_prefix",
+          "imsi",
+          "imsi_prefix_xpattern",
+          "mImeInputStarted",
+          "mImeInputViewStarted",
+          "mStopTimeInFuture",
+          "mTimeInBackgroundMs",
+          "mTimeInForegroundMs",
+          "mTimeInGpsSignalQualityLevel",
+          "mTimeInNs",
+          "mTimeInRatMs",
+          "mTimeInRxSignalStrengthLevelMillis",
+          "mTimeInRxSignalStrengthLevelMs",
+          "mTimeInStateMillis",
+          "mTimeInSupplicantStateMillis",
+          "mTimeInterleaveMode",
+          "mTimeInterleaveModeCap",
+          "removeRunsByEndTimeIndex",
+          "setCarrierInfoForImsiEncryption",
+          "setCarrierInfoForImsiEncryptionResponse",
+          "setCarrierInfoForImsiEncryption_1_6",
+          "setTimeInGpsSignalQualityLevel",
+          "setTimeInMillis",
+          "setTimeInNs",
+          "setTimeInStateMs",
+          "setTimeInterleaveMode",
+          "timeInterleaveModeCap"
+        ]
+      },
+      "classes3.dex": {
+        "helper_types": [
+          "Landroid/hardware/radio/V1_0/CellIdentity;",
+          "Landroid/hardware/radio/V1_0/CellIdentityCdma;",
+          "Landroid/hardware/radio/V1_0/CellIdentityGsm;",
+          "Landroid/hardware/radio/V1_0/CellIdentityLte;",
+          "Landroid/hardware/radio/V1_0/CellIdentityTdscdma;",
+          "Landroid/hardware/radio/V1_0/CellIdentityWcdma;",
+          "Landroid/hardware/radio/V1_2/CellIdentity;",
+          "Landroid/hardware/radio/V1_2/CellIdentityCdma;",
+          "Landroid/hardware/radio/V1_2/CellIdentityGsm;",
+          "Landroid/hardware/radio/V1_2/CellIdentityLte;",
+          "Landroid/hardware/radio/V1_2/CellIdentityOperatorNames;",
+          "Landroid/hardware/radio/V1_2/CellIdentityTdscdma;",
+          "Landroid/hardware/radio/V1_2/CellIdentityWcdma;",
+          "Landroid/hardware/radio/V1_4/CellIdentityNr;",
+          "Landroid/hardware/radio/V1_5/CellIdentity;",
+          "Landroid/hardware/radio/V1_5/CellIdentityGsm;",
+          "Landroid/hardware/radio/V1_5/CellIdentityLte;",
+          "Landroid/hardware/radio/V1_5/CellIdentityNr;",
+          "Landroid/hardware/radio/V1_5/CellIdentityTdscdma;",
+          "Landroid/hardware/radio/V1_5/CellIdentityWcdma;",
+          "Landroid/media/permission/Identity;",
+          "Landroid/service/voice/VoiceInteractionManagerInternal$HotwordDetectionServiceIdentity;",
+          "Landroid/telephony/CellIdentity$1;",
+          "Landroid/telephony/CellIdentity;",
+          "Landroid/telephony/CellIdentityCdma$1;",
+          "Landroid/telephony/CellIdentityCdma;",
+          "Landroid/telephony/CellIdentityGsm$1;",
+          "Landroid/telephony/CellIdentityGsm;",
+          "Landroid/telephony/CellIdentityLte$1;",
+          "Landroid/telephony/CellIdentityLte;",
+          "Landroid/telephony/CellIdentityNr$1;",
+          "Landroid/telephony/CellIdentityNr;",
+          "Landroid/telephony/CellIdentityTdscdma$1;",
+          "Landroid/telephony/CellIdentityTdscdma;",
+          "Landroid/telephony/CellIdentityWcdma$1;",
+          "Landroid/telephony/CellIdentityWcdma;",
+          "Landroid/util/PchangerExtra;",
+          "Ljava/util/IdentityHashMap;",
+          "[Landroid/telephony/CellIdentity;",
+          "[Landroid/telephony/CellIdentityCdma;",
+          "[Landroid/telephony/CellIdentityGsm;",
+          "[Landroid/telephony/CellIdentityLte;",
+          "[Landroid/telephony/CellIdentityNr;",
+          "[Landroid/telephony/CellIdentityTdscdma;",
+          "[Landroid/telephony/CellIdentityWcdma;"
+        ],
+        "helper_method_refs": [
+          "Landroid/util/PchangerExtra;::simForManager",
+          "Landroid/util/PchangerExtra;::simForSubscription",
+          "Landroid/util/PchangerExtra;::simOverride"
+        ],
+        "related_strings": [
+          " iccId=",
+          " providedInternalImeInsets=",
+          ", mIccId=",
+          ",imsi=",
+          "CODE_IMEI_NOT_ACCEPTED",
+          "DataConnectionRealTimeInfo.java",
+          "Display.java",
+          "EarlyPostImeInputStage",
+          "ICCID must be set for a profile.",
+          "IMEI",
+          "IMEI_NOT_ACCEPTED",
+          "IMSI",
+          "IMSI error: Invalid key type",
+          "IMSI error: Subscriber Info is null",
+          "IMSI error: key is required but not found",
+          "IMSI_CARRIER_PUBLIC_KEY_EPDG_STRING",
+          "IMSI_CARRIER_PUBLIC_KEY_WLAN_STRING",
+          "IMSI_KEY_AVAILABILITY_INT",
+          "IMSI_KEY_DOWNLOAD_URL_STRING",
+          "IMSI_PREFIX",
+          "IMSI_UNKNOWN_IN_HOME_SUBSCRIBER_SERVER",
+          "IMSI_UNKNOWN_IN_VLR",
+          "IWLAN_IMEI_NOT_ACCEPTED",
+          "ImeInputEventSender",
+          "ImeInputStage",
+          "ImeInsetsSourceConsumer cannot be null.",
+          "ImeInsetsSourceConsumer#requestShow",
+          "ImeInsetsSourceConsumer.java",
+          "ImeInsetsSourceConsumerProto.java",
+          "ImsiEncryptionInfo",
+          "ImsiEncryptionInfo.java",
+          "KEY_FORCE_IMEI_BOOL",
+          "KEY_SHOW_ICCID_IN_SIM_STATUS_BOOL",
+          "KEY_SIP_CONFIG_IMEI_STRING",
+          "Landroid/animation/TimeInterpolator;",
+          "Landroid/telephony/DataConnectionRealTimeInfo$1;",
+          "Landroid/telephony/DataConnectionRealTimeInfo;",
+          "Landroid/telephony/ImsiEncryptionInfo$1;",
+          "Landroid/telephony/ImsiEncryptionInfo;",
+          "Landroid/util/PchangerExtra;",
+          "Landroid/view/ImeInsetsSourceConsumer;",
+          "Landroid/view/ImeInsetsSourceConsumerProto;",
+          "Landroid/view/ViewRootImpl$EarlyPostImeInputStage;",
+          "Landroid/view/ViewRootImpl$ImeInputStage;",
+          "Landroid/view/ViewRootImpl$NativePostImeInputStage;",
+          "Landroid/view/ViewRootImpl$NativePreImeInputStage;",
+          "Landroid/view/ViewRootImpl$ViewPostImeInputStage;",
+          "Landroid/view/ViewRootImpl$ViewPreImeInputStage;",
+          "Landroid/view/inputmethod/InputMethodManager$ImeInputEventSender;",
+          "Lcom/android/internal/os/RuntimeInit;",
+          "MVNO_TYPE_ICCID",
+          "MVNO_TYPE_IMSI",
+          "NativePostImeInputStage",
+          "NativePreImeInputStage",
+          "SIM_RESTORE_MATCHING_CRITERIA_ICCID",
+          "Telephony#getCarrierInfoForImsiEncryption RemoteException",
+          "ViewPostImeInputStage",
+          "ViewPreImeInputStage",
+          "[ImsiEncryptionInfo mcc=",
+          "[Landroid/telephony/DataConnectionRealTimeInfo;",
+          "[Landroid/telephony/ImsiEncryptionInfo;",
+          "[addSubscriptionInfoRecord]- null iccId",
+          "[getActiveSubscriptionInfoForIccIndex]- null iccid",
+          "clearIccId",
+          "doFullRuntimeInheritanceCheck",
+          "force_imei_bool",
+          "getActiveSubscriptionInfoForIccId",
+          "getCarrierInfoForImsiEncryption",
+          "getCarrierInfoForImsiEncryption NullPointerException",
+          "getCarrierInfoForImsiEncryption RemoteException",
+          "getIccId",
+          "getIccid",
+          "getImei",
+          "getImeiForSlot",
+          "getImsi",
+          "getMergedImsisFromGroup",
+          "getTimeInMillis",
+          "getTimeInstance",
+          "givePrintableIccid",
+          "gps.",
+          "gps.a_glonass_pos_protocol_select",
+          "gps.es_extension_sec",
+          "gps.es_supl_control_plane_support_int",
+          "gps.es_supl_data_plane_only_roaming_plmn_string_array",
+          "gps.gps_lock",
+          "gps.lpp_profile",
+          "gps.nfw_proxy_apps",
+          "gps.persist_lpp_mode_bool",
+          "gps.supl_es",
+          "gps.supl_host",
+          "gps.supl_mode",
+          "gps.supl_port",
+          "gps.supl_ver",
+          "gps.use_emergency_pdn_for_emergency_supl",
+          "iccid",
+          "iccid contains invalid characters: ",
+          "imei",
+          "imsi",
+          "imsi_carrier_public_key_epdg_string",
+          "imsi_carrier_public_key_wlan_string",
+          "imsi_key_availability_int",
+          "imsi_key_download_url_string",
+          "isImsiEncryptionRequired",
+          "lambda$onDataConnectionRealTimeInfoChanged$28",
+          "lambda$onDataConnectionRealTimeInfoChanged$29$PhoneStateListener$IPhoneStateListenerStub",
+          "mFirstPostImeInputStage",
+          "mIccId",
+          "mIccid",
+          "mImeInsetsConsumer",
+          "mImeIsConsumingInput",
+          "mImei",
+          "mImsi",
+          "onDataConnectionRealTimeInfoChanged",
+          "onProcessImeInputStage",
+          "operator.ismanual",
+          "providedInternalImeInsets",
+          "resetCarrierKeysForImsiEncryption",
+          "restoreSimSpecificSettingsForIccIdFromBackup",
+          "ro.pchanger.webview",
+          "setCarrierInfoForImsiEncryption",
+          "setCarrierInfoForImsiEncryption RemoteException",
+          "setIccid",
+          "setImei",
+          "setTimeInMillis",
+          "show_iccid_in_sim_status_bool",
+          "sip_config_imei_string",
+          "timeInMillis must be between the values of getMinDate() and getMaxDate()",
+          "val$iccid"
+        ]
+      },
+      "classes4.dex": {
+        "helper_types": [
+          "Landroid/media/permission/Identity;",
+          "Landroid/telephony/CellIdentity;",
+          "Landroid/util/PchangerExtra;",
+          "Lcom/android/internal/org/bouncycastle/asn1/x509/ExtendedKeyUsage;",
+          "Lcom/android/internal/org/bouncycastle/crypto/ExtendedDigest;",
+          "Lcom/android/internal/org/bouncycastle/jcajce/PKIXExtendedBuilderParameters$1;",
+          "Lcom/android/internal/org/bouncycastle/jcajce/PKIXExtendedBuilderParameters$Builder;",
+          "Lcom/android/internal/org/bouncycastle/jcajce/PKIXExtendedBuilderParameters;",
+          "Lcom/android/internal/org/bouncycastle/jcajce/PKIXExtendedParameters$1;",
+          "Lcom/android/internal/org/bouncycastle/jcajce/PKIXExtendedParameters$Builder;",
+          "Lcom/android/internal/org/bouncycastle/jcajce/PKIXExtendedParameters;",
+          "Lcom/android/internal/org/bouncycastle/jcajce/provider/asymmetric/util/ExtendedInvalidKeySpecException;",
+          "Lcom/android/internal/org/bouncycastle/jcajce/spec/DHExtendedPrivateKeySpec;",
+          "Lcom/android/internal/org/bouncycastle/jcajce/spec/DHExtendedPublicKeySpec;",
+          "Lcom/android/internal/org/bouncycastle/x509/ExtendedPKIXBuilderParameters;",
+          "Lcom/android/internal/org/bouncycastle/x509/ExtendedPKIXParameters;",
+          "Lcom/android/net/module/util/NetworkIdentityUtils;"
+        ],
+        "helper_method_refs": [
+          "Landroid/util/PchangerExtra;::applyBuild",
+          "Landroid/util/PchangerExtra;::gpuString"
+        ],
+        "related_strings": [
+          "CpuTimeInStateReader",
+          "DEVICEINFO_IMEI_INFORMATION",
+          "DIALOG_IMEI_INFO",
+          "IMSI",
+          "INTENT_VALUE_ICC_IMSI",
+          "ImeInsetsSourceProviderProto.java",
+          "Landroid/animation/TimeInterpolator;",
+          "Landroid/telephony/DataConnectionRealTimeInfo;",
+          "Landroid/telephony/ImsiEncryptionInfo;",
+          "Landroid/util/PchangerExtra;",
+          "Lcom/android/internal/os/CachedDeviceState$TimeInStateStopwatch;",
+          "Lcom/android/internal/os/KernelSingleProcessCpuThreadReader$CpuTimeInStateReader;",
+          "Lcom/android/internal/os/ProcTimeInStateReader;",
+          "Lcom/android/internal/os/RuntimeInit$$ExternalSyntheticLambda0;",
+          "Lcom/android/internal/os/RuntimeInit$$ExternalSyntheticLambda1;",
+          "Lcom/android/internal/os/RuntimeInit$1;",
+          "Lcom/android/internal/os/RuntimeInit$ApplicationWtfHandler;",
+          "Lcom/android/internal/os/RuntimeInit$Arguments;",
+          "Lcom/android/internal/os/RuntimeInit$KillApplicationHandler;",
+          "Lcom/android/internal/os/RuntimeInit$LoggingHandler;",
+          "Lcom/android/internal/os/RuntimeInit$MethodAndArgsCaller;",
+          "Lcom/android/internal/os/RuntimeInit;",
+          "Lcom/android/internal/util/MimeIconUtils;",
+          "Lcom/android/server/wm/ImeInsetsSourceProviderProto;",
+          "MimeIconUtils.java",
+          "Missing classname argument to RuntimeInit!",
+          "ProcTimeInStateReader",
+          "ProcTimeInStateReader.java",
+          "RIL_REQUEST_GET_IMEI",
+          "RIL_REQUEST_GET_IMEISV",
+          "RIL_REQUEST_GET_IMSI",
+          "RIL_REQUEST_SET_CARRIER_INFO_IMSI_ENCRYPTION",
+          "RIL_UNSOL_CARRIER_INFO_IMSI_ENCRYPTION",
+          "RuntimeInit",
+          "RuntimeInit.java",
+          "RuntimeInit: Failed capget",
+          "RuntimeInit: Failed capset",
+          "RuntimeInit: Failed to raise ambient capability ",
+          "TRANSACTION_getActiveSubscriptionInfoForIccId",
+          "TRANSACTION_getCarrierInfoForImsiEncryption",
+          "TRANSACTION_getImeiForSlot",
+          "TRANSACTION_getImeiForSubscriber",
+          "TRANSACTION_getMergedImsisFromGroup",
+          "TRANSACTION_onDataConnectionRealTimeInfoChanged",
+          "TRANSACTION_resetCarrierKeysForImsiEncryption",
+          "TRANSACTION_setCarrierInfoForImsiEncryption",
+          "TimeInStateStopwatch",
+          "cpu.active",
+          "cpu.cluster_power.cluster",
+          "cpu.cluster_power.cluster0",
+          "cpu.clusters.cores",
+          "cpu.core_power.cluster",
+          "cpu.core_power.cluster0",
+          "cpu.core_speeds.cluster",
+          "cpu.core_speeds.cluster0",
+          "cpu.idle",
+          "cpu.suspend",
+          "dumpTimeInternal",
+          "getActiveSubscriptionInfoForIccId",
+          "getCarrierInfoForImsiEncryption",
+          "getImeiForSlot",
+          "getImeiForSubscriber",
+          "getMergedImsisFromGroup",
+          "getTimeInMillis",
+          "getTotalTimeInForeground",
+          "gps.on",
+          "gps.signalqualitybased",
+          "gps.voltage",
+          "initializeTimeInStateFormat",
+          "mCpuTimeInStateReader",
+          "mDragScrollStartTimeInMs",
+          "mProcTimeInStateReader",
+          "mTimeInStateTimeFormat",
+          "memory.bandwidths",
+          "onDataConnectionRealTimeInfoChanged",
+          "operator.ismanual",
+          "otherPrimeInfos",
+          "pchanger_jni",
+          "resetCarrierKeysForImsiEncryption",
+          "ro.pchanger.webview",
+          "setCarrierInfoForImsiEncryption",
+          "setTimeInGpsSignalQualityLevel",
+          "setTimeInMillis",
+          "setTimeInStateMs",
+          "timeInSignalQualityLevelMs"
+        ]
+      },
+      "classes5.dex": {
+        "helper_types": [
+          "Landroid/util/PchangerCpu;",
+          "Landroid/util/PchangerDisplay$1;",
+          "Landroid/util/PchangerDisplay;",
+          "Landroid/util/PchangerExtra;",
+          "Landroid/util/PchangerKernel$Cursor;",
+          "Landroid/util/PchangerKernel;"
+        ],
+        "helper_method_refs": [
+          "Landroid/util/PchangerCpu;::<init>",
+          "Landroid/util/PchangerCpu;::content",
+          "Landroid/util/PchangerCpu;::count",
+          "Landroid/util/PchangerCpu;::handles",
+          "Landroid/util/PchangerDisplay$1;::<init>",
+          "Landroid/util/PchangerDisplay$1;::run",
+          "Landroid/util/PchangerDisplay;::<init>",
+          "Landroid/util/PchangerDisplay;::access$000",
+          "Landroid/util/PchangerDisplay;::apply",
+          "Landroid/util/PchangerDisplay;::ready",
+          "Landroid/util/PchangerExtra;::<clinit>",
+          "Landroid/util/PchangerExtra;::<init>",
+          "Landroid/util/PchangerExtra;::allSimsAbsent",
+          "Landroid/util/PchangerExtra;::appProcess",
+          "Landroid/util/PchangerExtra;::applyBuild",
+          "Landroid/util/PchangerExtra;::applyLocation",
+          "Landroid/util/PchangerExtra;::applyMemoryInfo",
+          "Landroid/util/PchangerExtra;::applyPackageInfo",
+          "Landroid/util/PchangerExtra;::applySensor",
+          "Landroid/util/PchangerExtra;::enabled",
+          "Landroid/util/PchangerExtra;::gpuString",
+          "Landroid/util/PchangerExtra;::identity",
+          "Landroid/util/PchangerExtra;::loadProfile",
+          "Landroid/util/PchangerExtra;::number",
+          "Landroid/util/PchangerExtra;::property",
+          "Landroid/util/PchangerExtra;::read",
+          "Landroid/util/PchangerExtra;::scaleMemory",
+          "Landroid/util/PchangerExtra;::sensorMetadata",
+          "Landroid/util/PchangerExtra;::simForManager",
+          "Landroid/util/PchangerExtra;::simForSlot",
+          "Landroid/util/PchangerExtra;::simForSubscription",
+          "Landroid/util/PchangerExtra;::simOverride",
+          "Landroid/util/PchangerExtra;::snapshot",
+          "Landroid/util/PchangerExtra;::socVendor",
+          "Landroid/util/PchangerExtra;::systemSnapshot",
+          "Landroid/util/PchangerExtra;::wifiString",
+          "Landroid/util/PchangerKernel$Cursor;::<init>",
+          "Landroid/util/PchangerKernel;::<init>",
+          "Landroid/util/PchangerKernel;::applyVersion",
+          "Landroid/util/PchangerKernel;::call",
+          "Landroid/util/PchangerKernel;::content",
+          "Landroid/util/PchangerKernel;::field",
+          "Landroid/util/PchangerKernel;::install",
+          "Landroid/util/PchangerKernel;::invoke",
+          "Landroid/util/PchangerKernel;::uname",
+          "Landroid/util/PchangerKernel;::writeVersion"
+        ],
+        "related_strings": [
+          "/system/Utils/PchangerExtra.properties",
+          "/system/etc/PchangerExtra.properties",
+          "/system/etc/PchangerIdentity.properties",
+          "Landroid/util/PchangerCpu;",
+          "Landroid/util/PchangerDisplay$1;",
+          "Landroid/util/PchangerDisplay;",
+          "Landroid/util/PchangerExtra;",
+          "Landroid/util/PchangerKernel$Cursor;",
+          "Landroid/util/PchangerKernel;",
+          "Pchanger display profile: ",
+          "PchangerCpu.java",
+          "PchangerDisplay.java",
+          "PchangerExtra.java",
+          "PchangerKernel.java",
+          "cpu.architecture",
+          "cpu.coreCount",
+          "cpu.enabled",
+          "cpu.frequencyAvailable",
+          "cpu.identities",
+          "cpu.maxFrequenciesKHz",
+          "cpu.procAvailable",
+          "display.dpi",
+          "display.enabled",
+          "display.height",
+          "display.width",
+          "gps.accuracy",
+          "gps.altitude",
+          "gps.bearing",
+          "gps.bearingAccuracy",
+          "gps.latitude",
+          "gps.longitude",
+          "gps.speed",
+          "gps.speedAccuracy",
+          "gps.verticalAccuracy",
+          "install.firstMillis",
+          "install.maxDays",
+          "install.minDays",
+          "install.perPackage",
+          "install.updateMillis",
+          "kernel.builder",
+          "kernel.enabled",
+          "kernel.release",
+          "kernel.releaseOnly",
+          "kernel.uptimeBaseMillis",
+          "kernel.version",
+          "memory.totalBytes",
+          "operator.name",
+          "operator.numeric",
+          "pchanger.ext.display.",
+          "pchanger.ext.display.density",
+          "pchanger.ext.display.managed",
+          "pchanger.ext.display.size",
+          "ro.pchanger.bssid",
+          "ro.pchanger.wifimac",
+          "ro.pchanger.wifiname",
+          "sensor.samsungMetadata",
+          "step.base",
+          "step.perSecond",
+          "step.shared"
+        ]
+      }
+    },
+    "framework/services.jar": {
+      "classes.dex": {
+        "helper_types": [
+          "Landroid/content/pm/VerifierDeviceIdentity;",
+          "Landroid/location/util/identity/CallerIdentity;",
+          "Landroid/net/NetworkIdentity;",
+          "Landroid/security/identity/Util;",
+          "Landroid/service/voice/VoiceInteractionManagerInternal$HotwordDetectionServiceIdentity;",
+          "Landroid/telephony/CellIdentity;",
+          "Lcom/android/net/module/util/NetworkIdentityUtils;",
+          "Lcom/android/server/devicepolicy/CallerIdentity;",
+          "Lcom/android/server/display/ExtendedRemoteDisplayHelper;",
+          "Lcom/android/server/net/NetworkIdentitySet;",
+          "[Landroid/telephony/CellIdentity;"
+        ],
+        "helper_method_refs": [],
+        "related_strings": [
+          "  mInitialSyncRetryTimeInSeconds=",
+          "  mMaxSyncRetryTimeInSeconds=",
+          "  mRetryTimeIncreaseFactor=",
+          ", executionTimeInMaxPeriod=",
+          ", executionTimeInWindow=",
+          "AGPS_REQUEST_SETID_IMSI",
+          "AGPS_SETID_TYPE_IMSI",
+          "Display.getRotation()=",
+          "Display.java",
+          "Landroid/animation/TimeInterpolator;",
+          "Lcom/android/internal/os/RuntimeInit$ApplicationWtfHandler;",
+          "Lcom/android/internal/os/RuntimeInit;",
+          "Sensor.java",
+          "Using locale tag from prop ro.pchanger.lang: ",
+          "android_id",
+          "enablePeriodicTimeInjection",
+          "executionTimeInMaxPeriodMs",
+          "executionTimeInWindowMs",
+          "getDateTimeInstance",
+          "getImei",
+          "getInitialSyncRetryTimeInSeconds",
+          "getMaxSyncRetryTimeInSeconds",
+          "getMergedImsisFromGroup",
+          "getNextWakeFromIdleTimeImpl",
+          "getNightDisplayCustomEndTimeInternal",
+          "getNightDisplayCustomStartTimeInternal",
+          "getPaddedImei",
+          "getRetryTimeIncreaseFactor",
+          "getServerBlobLifetimeInMillis",
+          "getTimeInGpsSignalQualityLevel",
+          "getTimeInMillis",
+          "getTimeInstance",
+          "gps.",
+          "gps.persist_lpp_mode_bool",
+          "imeId=",
+          "lambda$updateForegroundTimeIfOnBattery$97$BatteryStatsService",
+          "mAllowedTimeIntoQuotaMs",
+          "mImeId",
+          "mImeInputStarted",
+          "mImeInputViewStarted",
+          "mImei",
+          "mInitialSyncRetryTimeInSeconds",
+          "mMaxExecutionTimeIntoQuotaMs",
+          "mMaxSyncRetryTimeInSeconds",
+          "mOnDemandTimeInjection",
+          "mRetryTimeIncreaseFactor",
+          "mStopTimeInFuture",
+          "onDemandTimeInjection=%s, refreshSuccess=%s, delay=%s",
+          "ro.pchanger.gps",
+          "ro.pchanger.lang",
+          "ro.pchanger.lang is empty, skip forcing locale",
+          "sensor.notification.use_mocked",
+          "setNightDisplayCustomEndTimeInternal",
+          "setNightDisplayCustomStartTimeInternal",
+          "setTimeImpl",
+          "setTimeInMillis",
+          "timeInSignalQualityLevelMs",
+          "totalTimeInStateMs",
+          "updateDefaultVoiceImeIfNeededLocked",
+          "updateForegroundTimeIfOnBattery"
+        ]
+      },
+      "classes2.dex": {
+        "helper_types": [
+          "Landroid/content/pm/VerifierDeviceIdentity;",
+          "Landroid/media/permission/ClearCallingIdentityContext;",
+          "Landroid/media/permission/Identity;",
+          "Landroid/media/permission/IdentityContext;",
+          "Landroid/service/voice/VoiceInteractionManagerInternal$HotwordDetectionServiceIdentity;",
+          "Landroid/util/PchangerDisplay;",
+          "Lcom/android/server/timezonedetector/CallerIdentityInjector$Real;",
+          "Lcom/android/server/timezonedetector/CallerIdentityInjector;",
+          "Ljava/util/IdentityHashMap;"
+        ],
+        "helper_method_refs": [
+          "Landroid/util/PchangerDisplay;::ready"
+        ],
+        "related_strings": [
+          "  imeInputTarget in display# ",
+          ", TotalTimeInStateMs: ",
+          "INSTANT_APP_ANDROID_ID_FILE",
+          "ImeInsetsSourceProvider.java",
+          "Landroid/animation/TimeInterpolator;",
+          "Landroid/util/PchangerDisplay;",
+          "Lcom/android/server/wm/ImeInsetsSourceProvider$$ExternalSyntheticLambda0;",
+          "Lcom/android/server/wm/ImeInsetsSourceProvider;",
+          "adjustForImeIfNeeded",
+          "android_id",
+          "getDateTimeInstance",
+          "getImeInputTarget",
+          "getLastPackageUsageTimeInMills",
+          "getLatestForegroundPackageUseTimeInMills",
+          "getLatestPackageUseTimeInMills",
+          "getTimeInMillis",
+          "isImeInputTarget",
+          "isUnusedSinceTimeInMillis",
+          "lambda$scheduleShowImePostLayout$0$ImeInsetsSourceProvider",
+          "lastPackageUsageTimeInMills",
+          "lazyInitLastPackageUsageTimeInMills",
+          "mImeInputTarget",
+          "mImeInsetsFrozenUntilStartInput",
+          "mImeInsetsFrozenUntilStartInput=",
+          "mTotalTimeInForeground",
+          "providedInternalImeInsets",
+          "setImeInputTarget",
+          "setLastActivityFinishTimeIfNeeded",
+          "setLastPackageUsageTimeInMills",
+          "setTimeInMillis",
+          "totalTimeInStateMs",
+          "updateForegroundTimeIfOnBattery",
+          "updateImeInputAndControlTarget"
+        ]
+      }
+    },
+    "apex/com.android.wifi/javalib/framework-wifi.jar": {
+      "classes.dex": {
+        "helper_types": [
+          "Landroid/net/wifi/aware/IdentityChangedListener;",
+          "Landroid/util/PchangerExtra;",
+          "Lcom/android/wifi/x/com/android/net/module/util/NetworkIdentityUtils;"
+        ],
+        "helper_method_refs": [
+          "Landroid/util/PchangerExtra;::wifiString"
+        ],
+        "related_strings": [
+          "IMSI",
+          "IMSI exceeding maximum length: ",
+          "IMSI: ",
+          "Landroid/util/PchangerExtra;",
+          "MAX_IMSI_LENGTH",
+          "Missing IMSI",
+          "NODE_SIM_IMSI",
+          "getCreationTimeInMillis",
+          "getExpirationTimeInMillis",
+          "getImsi",
+          "getSubscriptionCreationTimeInMillis",
+          "getUsageLimitStartTimeInMillis",
+          "mCreationTimeInMillis",
+          "mExpirationTimeInMillis",
+          "mImsi",
+          "mSubscriptionCreationTimeInMillis",
+          "mUsageLimitStartTimeInMillis",
+          "ro.pchanger.bssid",
+          "ro.pchanger.wifimac",
+          "setCreationTimeInMillis",
+          "setExpirationTimeInMillis",
+          "setImsi",
+          "setSubscriptionCreationTimeInMillis",
+          "setSubscriptionExpirationTimeInMillis",
+          "setTimeInMillis",
+          "setUsageLimitStartTimeInMillis",
+          "verifyImsi"
+        ]
+      }
+    }
+  },
+  "default_properties": "schema=1\nrevision=disabled\ninstall.enabled=false\nstep.enabled=false\ngps.enabled=false\nkernel.enabled=false\ndisplay.enabled=false\n",
+  "rom_port_guide": "# Elixir 2.0 starlte + Pchanger — EXP1\n\nĐây là bản port thử nghiệm ở mức DEX/binary, chưa build Android từ mã nguồn và chưa thử boot trên S9. File ZIP cài Elixir 2.0 rồi áp dụng các thành phần port trong cùng lần cài.\n\nThiết bị được phép cài: Samsung Galaxy S9 Exynos, codename **starlte**. Gói không dành cho S9 Snapdragon hoặc S9+ star2lte. Trình cài kiểm tra codename trước khi ghi ROM.\n\nGói ghép hook vào framework, services, telephony và Wi-Fi của Elixir; bổ sung JNI ARM32/ARM64, Bionic/bootstrap và cấu hình property/SELinux. Runtime native gốc của Elixir được giữ để duy trì các native API âm lượng theo ứng dụng. Kernel và vendor đến từ Elixir trong gói nền.\n\nĐể thử trên thiết bị: lưu bản sao TWRP của ROM và dữ liệu đang dùng, đưa ZIP EXP1 vào bộ nhớ mà TWRP đọc được rồi chọn Install. Gói không tự Format Data; khả năng giữ nguyên /data giữa hai ROM chưa được xác nhận. Recovery phải có unzip, sha256sum và chcon; trình cài kiểm tra khả năng áp dụng các SELinux context trước bước ghi ROM.\n\nLần boot đầu phải tạo lại ART vì các artifact preopt cũ đã được loại bỏ. Nếu trình cài báo lỗi, giữ recovery log để xác định bước thất bại. Có thể dùng ZIP Elixir OFFICIAL gốc để quay lại nền Elixir; muốn khôi phục môi trường Pchanger cũ thì dùng bản sao TWRP của ROM cũ.\n\nSau khi boot, cần kiểm tra ADB được cấp quyền hợp lệ, màn hình/cảm ứng, Wi-Fi, SIM/âm thanh/camera, tiến trình system_server và ứng dụng ARM32/ARM64. Sau đó mới kiểm tra Pchanger nhận máy, Change Info, serial trong adb devices, các API IMEI/SIM/GPS/GL/Wi-Fi/UA và sự ổn định qua reboot. Chưa có bước thử nào trên điện thoại được thực hiện khi tạo gói.\n\nChứng cứ kiểm tra nằm trong thư mục làm việc: package-validation.json, dex-validation.json, native-abi-audit.json, jni-emulation-results.json, input-emulation-results.json và BAO-CAO-PORT-EXP1.md. SHA-256 của ZIP có trong file .zip.sha256 đi kèm.\n\n\n## Extended consistency — 05/10/2026\n\nFramework và runtime JNI 32/64-bit đã được cập nhật đồng bộ cho GL10/GLES10/GLES20. Hồ sơ bổ sung có bản bảo toàn ở /system/etc/PchangerExtra.properties. ChangeInfo bằng JAR Extended mới lưu identity tại /system/etc/PchangerIdentity.properties; Build/property/sensor metadata chỉ được thay trong UID ứng dụng. Địa chỉ Wi-Fi sinh unicast và ngày build dùng cùng timestamp. Location áp dụng cùng tọa độ trước khi ghi Parcel. Cảm biến vật lý, GPU capabilities/extensions, modem và dữ liệu kernel vẫn là dữ liệu thật. Ngày/bước/GPS bổ sung mặc định tắt; cần bật và áp dụng hồ sơ riêng. Bản consistency mới đã kiểm tra trên PC, chưa xác nhận boot/ART/API trên S9.\n\n\n## Sửa SIM vắng mặt — 11/10/2026\n\nKhi mọi khe SIM được property gsm.sim.state xác nhận ABSENT, Constants bỏ override operator/name/country/IMSI/ICCID/số điện thoại để TelephonyManager/SubscriptionInfo dùng đường đọc gốc. SIM operator properties không nhận carrier giả; network operator giữ dữ liệu modem gốc. Không giả SIM READY. Trạng thái thiếu/UNKNOWN/NOT_READY hoặc nhiều SIM có một khe hiện diện giữ logic cũ; chưa mô phỏng riêng từng subscription. Giữ hồ sơ OnePlus PHB110 nhưng GPU capabilities, CPU kernel, RAM, màn hình và camera thật vẫn là giới hạn chưa giải quyết. Bản mới chưa kiểm tra boot/API trên điện thoại.\n\n\n## Extended bổ sung 12/10/2026\n\nCó cấu hình kernel/uptime cho Java/libcore, màn hình chính và DPI tại WindowManagerService.systemReady, ngày riêng theo package và bước theo mốc chung. Kernel không đổi syscall native hoặc SystemClock; bước chung phụ thuộc đồng hồ hệ thống và sự kiện cảm biến thật. ChangeInfo có snapshot và đọc lại property, tự ghép hồ sơ đã chuẩn bị. Cần framework.jar và services.jar cùng bản; xem GAP-FILL-20261012.md. Bản này chưa xác minh trên điện thoại.\n\n\n## Sửa vòng lặp UID khi boot — 12/10/2026\n\nPchangerKernel đặt cờ chống gọi lặp trước Process.myUid để Os.getuid quay về đối tượng Os gốc. Đã tái hiện StackOverflowError của bản cũ, kiểm tra 10.018 điều kiện hồi quy và thứ tự guard trong DEX. Framework đã được gộp trực tiếp vào ZIP ROM; cần dùng JAR Extended cùng bản, không cần ADDON cho cài mới. Chưa flash thử bản sửa trên điện thoại thật.\n",
+  "fresh_tests": {
+    "run": 87,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "omitted_modules": [
+      {
+        "module": "test_gui.py",
+        "reason": "No module named 'PySide6'"
+      }
+    ]
+  }
+}

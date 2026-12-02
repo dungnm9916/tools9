@@ -1,0 +1,283 @@
+Compiled from "PreparedProfile.java"
+public final class com.example.fxproject.ext.PreparedProfile {
+  private com.example.fxproject.ext.PreparedProfile();
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static byte[] serialize(java.util.Properties, java.lang.String) throws java.io.IOException;
+    Code:
+       0: new           #2                  // class java/io/ByteArrayOutputStream
+       3: dup
+       4: invokespecial #3                  // Method java/io/ByteArrayOutputStream."<init>":()V
+       7: astore_2
+       8: aload_0
+       9: aload_2
+      10: aload_1
+      11: invokevirtual #4                  // Method java/util/Properties.store:(Ljava/io/OutputStream;Ljava/lang/String;)V
+      14: new           #5                  // class java/lang/String
+      17: dup
+      18: aload_2
+      19: invokevirtual #6                  // Method java/io/ByteArrayOutputStream.toByteArray:()[B
+      22: getstatic     #7                  // Field java/nio/charset/StandardCharsets.ISO_8859_1:Ljava/nio/charset/Charset;
+      25: invokespecial #8                  // Method java/lang/String."<init>":([BLjava/nio/charset/Charset;)V
+      28: ldc           #9                  // String \r\n
+      30: ldc           #10                 // String \n
+      32: invokevirtual #11                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+      35: getstatic     #7                  // Field java/nio/charset/StandardCharsets.ISO_8859_1:Ljava/nio/charset/Charset;
+      38: invokevirtual #12                 // Method java/lang/String.getBytes:(Ljava/nio/charset/Charset;)[B
+      41: astore_3
+      42: aload_3
+      43: arraylength
+      44: ldc           #13                 // int 65536
+      46: if_icmple     59
+      49: new           #14                 // class java/io/IOException
+      52: dup
+      53: ldc           #15                 // String Prepared profile too large
+      55: invokespecial #16                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+      58: athrow
+      59: aload_3
+      60: areturn
+
+  public static void save(java.nio.file.Path, java.util.Properties) throws java.lang.Exception;
+    Code:
+       0: aload_0
+       1: ldc           #17                 // String data/extended
+       3: invokeinterface #18,  2           // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+       8: astore_2
+       9: aload_2
+      10: iconst_0
+      11: anewarray     #19                 // class java/nio/file/attribute/FileAttribute
+      14: invokestatic  #20                 // Method java/nio/file/Files.createDirectories:(Ljava/nio/file/Path;[Ljava/nio/file/attribute/FileAttribute;)Ljava/nio/file/Path;
+      17: pop
+      18: aload_2
+      19: ldc           #21                 // String prepared-
+      21: ldc           #22                 // String .properties
+      23: iconst_0
+      24: anewarray     #19                 // class java/nio/file/attribute/FileAttribute
+      27: invokestatic  #23                 // Method java/nio/file/Files.createTempFile:(Ljava/nio/file/Path;Ljava/lang/String;Ljava/lang/String;[Ljava/nio/file/attribute/FileAttribute;)Ljava/nio/file/Path;
+      30: astore_3
+      31: aload_3
+      32: aload_1
+      33: ldc           #24                 // String Prepared Pchanger Extended profile
+      35: invokestatic  #25                 // Method serialize:(Ljava/util/Properties;Ljava/lang/String;)[B
+      38: iconst_0
+      39: anewarray     #26                 // class java/nio/file/OpenOption
+      42: invokestatic  #27                 // Method java/nio/file/Files.write:(Ljava/nio/file/Path;[B[Ljava/nio/file/OpenOption;)Ljava/nio/file/Path;
+      45: pop
+      46: aload_3
+      47: aload_2
+      48: ldc           #28                 // String prepared.properties
+      50: invokeinterface #18,  2           // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+      55: iconst_2
+      56: anewarray     #29                 // class java/nio/file/CopyOption
+      59: dup
+      60: iconst_0
+      61: getstatic     #30                 // Field java/nio/file/StandardCopyOption.REPLACE_EXISTING:Ljava/nio/file/StandardCopyOption;
+      64: aastore
+      65: dup
+      66: iconst_1
+      67: getstatic     #31                 // Field java/nio/file/StandardCopyOption.ATOMIC_MOVE:Ljava/nio/file/StandardCopyOption;
+      70: aastore
+      71: invokestatic  #32                 // Method java/nio/file/Files.move:(Ljava/nio/file/Path;Ljava/nio/file/Path;[Ljava/nio/file/CopyOption;)Ljava/nio/file/Path;
+      74: pop
+      75: goto          103
+      78: astore        4
+      80: aload_3
+      81: aload_2
+      82: ldc           #28                 // String prepared.properties
+      84: invokeinterface #18,  2           // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+      89: iconst_1
+      90: anewarray     #29                 // class java/nio/file/CopyOption
+      93: dup
+      94: iconst_0
+      95: getstatic     #30                 // Field java/nio/file/StandardCopyOption.REPLACE_EXISTING:Ljava/nio/file/StandardCopyOption;
+      98: aastore
+      99: invokestatic  #32                 // Method java/nio/file/Files.move:(Ljava/nio/file/Path;Ljava/nio/file/Path;[Ljava/nio/file/CopyOption;)Ljava/nio/file/Path;
+     102: pop
+     103: aload_3
+     104: invokestatic  #34                 // Method java/nio/file/Files.deleteIfExists:(Ljava/nio/file/Path;)Z
+     107: pop
+     108: goto          121
+     111: astore        5
+     113: aload_3
+     114: invokestatic  #34                 // Method java/nio/file/Files.deleteIfExists:(Ljava/nio/file/Path;)Z
+     117: pop
+     118: aload         5
+     120: athrow
+     121: return
+    Exception table:
+       from    to  target type
+          46    75    78   Class java/nio/file/AtomicMoveNotSupportedException
+          31   103   111   any
+         111   113   111   any
+
+  public static java.util.Properties load(java.nio.file.Path) throws java.lang.Exception;
+    Code:
+       0: aload_0
+       1: ldc           #35                 // String data/extended/prepared.properties
+       3: invokeinterface #18,  2           // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+       8: astore_1
+       9: aload_1
+      10: iconst_0
+      11: anewarray     #36                 // class java/nio/file/LinkOption
+      14: invokestatic  #37                 // Method java/nio/file/Files.exists:(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+      17: ifne          22
+      20: aconst_null
+      21: areturn
+      22: aload_1
+      23: invokestatic  #38                 // Method java/nio/file/Files.readAllBytes:(Ljava/nio/file/Path;)[B
+      26: astore_2
+      27: aload_2
+      28: arraylength
+      29: ldc           #13                 // int 65536
+      31: if_icmple     44
+      34: new           #14                 // class java/io/IOException
+      37: dup
+      38: ldc           #15                 // String Prepared profile too large
+      40: invokespecial #16                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+      43: athrow
+      44: new           #39                 // class java/util/Properties
+      47: dup
+      48: invokespecial #40                 // Method java/util/Properties."<init>":()V
+      51: astore_3
+      52: aload_3
+      53: new           #41                 // class java/io/ByteArrayInputStream
+      56: dup
+      57: aload_2
+      58: invokespecial #42                 // Method java/io/ByteArrayInputStream."<init>":([B)V
+      61: invokevirtual #43                 // Method java/util/Properties.load:(Ljava/io/InputStream;)V
+      64: ldc           #44                 // String 1
+      66: aload_3
+      67: ldc           #45                 // String schema
+      69: invokevirtual #46                 // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+      72: invokevirtual #47                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      75: ifne          88
+      78: new           #14                 // class java/io/IOException
+      81: dup
+      82: ldc           #48                 // String Invalid prepared profile schema
+      84: invokespecial #16                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+      87: athrow
+      88: aload_3
+      89: areturn
+
+  public static java.lang.String script(java.nio.file.Path) throws java.lang.Exception;
+    Code:
+       0: aload_0
+       1: invokestatic  #49                 // Method load:(Ljava/nio/file/Path;)Ljava/util/Properties;
+       4: astore_1
+       5: aload_1
+       6: ifnonnull     14
+       9: ldc           #50                 // String
+      11: goto          18
+      14: aload_1
+      15: invokestatic  #51                 // Method script:(Ljava/util/Properties;)Ljava/lang/String;
+      18: areturn
+
+  public static java.lang.String script(java.util.Properties) throws java.lang.Exception;
+    Code:
+       0: ldc           #44                 // String 1
+       2: aload_0
+       3: ldc           #45                 // String schema
+       5: invokevirtual #46                 // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+       8: invokevirtual #47                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      11: ifne          24
+      14: new           #14                 // class java/io/IOException
+      17: dup
+      18: ldc           #48                 // String Invalid prepared profile schema
+      20: invokespecial #16                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+      23: athrow
+      24: aload_0
+      25: ldc           #52                 // String Pchanger Extended profile for this ChangeInfo
+      27: invokestatic  #25                 // Method serialize:(Ljava/util/Properties;Ljava/lang/String;)[B
+      30: astore_1
+      31: invokestatic  #53                 // Method java/util/Base64.getEncoder:()Ljava/util/Base64$Encoder;
+      34: aload_1
+      35: invokevirtual #54                 // Method java/util/Base64$Encoder.encodeToString:([B)Ljava/lang/String;
+      38: astore_2
+      39: new           #55                 // class java/lang/StringBuilder
+      42: dup
+      43: invokespecial #56                 // Method java/lang/StringBuilder."<init>":()V
+      46: astore_3
+      47: ldc           #57                 // String SHA-256
+      49: invokestatic  #58                 // Method java/security/MessageDigest.getInstance:(Ljava/lang/String;)Ljava/security/MessageDigest;
+      52: aload_1
+      53: invokevirtual #59                 // Method java/security/MessageDigest.digest:([B)[B
+      56: astore        4
+      58: aload         4
+      60: arraylength
+      61: istore        5
+      63: iconst_0
+      64: istore        6
+      66: iload         6
+      68: iload         5
+      70: if_icmpge     112
+      73: aload         4
+      75: iload         6
+      77: baload
+      78: istore        7
+      80: aload_3
+      81: ldc           #60                 // String %02x
+      83: iconst_1
+      84: anewarray     #61                 // class java/lang/Object
+      87: dup
+      88: iconst_0
+      89: iload         7
+      91: sipush        255
+      94: iand
+      95: invokestatic  #62                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      98: aastore
+      99: invokestatic  #63                 // Method java/lang/String.format:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+     102: invokevirtual #64                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     105: pop
+     106: iinc          6, 1
+     109: goto          66
+     112: ldc           #65                 // class com/example/fxproject/ext/PreparedProfile
+     114: ldc           #66                 // String /pchanger-extra/apply-profile.sh
+     116: invokevirtual #67                 // Method java/lang/Class.getResourceAsStream:(Ljava/lang/String;)Ljava/io/InputStream;
+     119: astore        5
+     121: aload         5
+     123: ifnonnull     136
+     126: new           #14                 // class java/io/IOException
+     129: dup
+     130: ldc           #68                 // String Missing matching profile writer
+     132: invokespecial #16                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+     135: athrow
+     136: new           #5                  // class java/lang/String
+     139: dup
+     140: aload         5
+     142: invokevirtual #69                 // Method java/io/InputStream.readAllBytes:()[B
+     145: getstatic     #70                 // Field java/nio/charset/StandardCharsets.UTF_8:Ljava/nio/charset/Charset;
+     148: invokespecial #8                  // Method java/lang/String."<init>":([BLjava/nio/charset/Charset;)V
+     151: astore        4
+     153: aload         5
+     155: ifnull        193
+     158: aload         5
+     160: invokevirtual #71                 // Method java/io/InputStream.close:()V
+     163: goto          193
+     166: astore        6
+     168: aload         5
+     170: ifnull        190
+     173: aload         5
+     175: invokevirtual #71                 // Method java/io/InputStream.close:()V
+     178: goto          190
+     181: astore        7
+     183: aload         6
+     185: aload         7
+     187: invokevirtual #73                 // Method java/lang/Throwable.addSuppressed:(Ljava/lang/Throwable;)V
+     190: aload         6
+     192: athrow
+     193: aload_2
+     194: aload_3
+     195: aload         4
+     197: ldc           #74                 // String \'
+     199: ldc           #75                 // String \'\\\'\'
+     201: invokevirtual #11                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+     204: invokedynamic #76,  0             // InvokeDynamic #0:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+     209: areturn
+    Exception table:
+       from    to  target type
+         121   153   166   Class java/lang/Throwable
+         173   178   181   Class java/lang/Throwable
+}

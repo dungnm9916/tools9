@@ -1,0 +1,388 @@
+Compiled from "da"
+public class com.package.Wa {
+  public static boolean D(java.io.File, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: aload_0
+       5: ldc           #9                  // String KJ}tA
+       7: invokestatic  #15                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      10: invokevirtual #21                 // Method java/lang/String.endsWith:(Ljava/lang/String;)Z
+      13: ireturn
+
+  public static boolean anyValidIdentifierName(java.io.File, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: aload_0
+       5: ldc           #26                 // String u\u0002#\u0000
+       7: invokestatic  #29                 // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      10: invokevirtual #21                 // Method java/lang/String.endsWith:(Ljava/lang/String;)Z
+      13: ireturn
+
+  public static boolean L(com.package.D, java.util.function.BiConsumer);
+    Code:
+       0: aload_0
+       1: astore        6
+       3: getstatic     #38                 // Field com/package/Ha.z:Ljava/io/File;
+       6: ifnull        18
+       9: getstatic     #38                 // Field com/package/Ha.z:Ljava/io/File;
+      12: invokevirtual #44                 // Method java/io/File.isDirectory:()Z
+      15: ifne          45
+      18: aload_1
+      19: iconst_3
+      20: iconst_2
+      21: ishr
+      22: iconst_1
+      23: dup
+      24: pop2
+      25: invokestatic  #50                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      28: ldc           #52                 // String kVc.DmX\"BoZk\u0003]ijN
+      30: invokestatic  #15                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      33: invokeinterface #58,  3           // InterfaceMethod java/util/function/BiConsumer.accept:(Ljava/lang/Object;Ljava/lang/Object;)V
+      38: iconst_2
+      39: iconst_5
+      40: iand
+      41: iconst_1
+      42: dup
+      43: pop2
+      44: ireturn
+      45: getstatic     #38                 // Field com/package/Ha.z:Ljava/io/File;
+      48: invokedynamic #72,  0             // InvokeDynamic #0:accept:()Ljava/io/FilenameFilter;
+      53: invokevirtual #76                 // Method java/io/File.list:(Ljava/io/FilenameFilter;)[Ljava/lang/String;
+      56: dup
+      57: astore_2
+      58: ifnull        66
+      61: aload_2
+      62: arraylength
+      63: ifne          93
+      66: aload_1
+      67: iconst_3
+      68: iconst_3
+      69: ixor
+      70: iconst_1
+      71: dup
+      72: pop2
+      73: invokestatic  #50                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      76: ldc           #78                 // String #2E\u0016?\u001aI\'\u00048I\u000f*#\u000e\u0016.
+      78: invokestatic  #29                 // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      81: invokeinterface #58,  3           // InterfaceMethod java/util/function/BiConsumer.accept:(Ljava/lang/Object;Ljava/lang/Object;)V
+      86: iconst_3
+      87: iconst_3
+      88: ixor
+      89: iconst_1
+      90: dup
+      91: pop2
+      92: ireturn
+      93: iconst_1
+      94: dup
+      95: dup
+      96: pop2
+      97: istore        7
+      99: aload_2
+     100: dup
+     101: astore_2
+     102: arraylength
+     103: istore        4
+     105: iconst_3
+     106: iconst_3
+     107: ixor
+     108: iconst_1
+     109: dup
+     110: pop2
+     111: dup
+     112: istore        5
+     114: iload         4
+     116: if_icmpge     258
+     119: aload_2
+     120: iload         5
+     122: aaload
+     123: astore_0
+     124: getstatic     #38                 // Field com/package/Ha.z:Ljava/io/File;
+     127: invokevirtual #82                 // Method java/io/File.getAbsolutePath:()Ljava/lang/String;
+     130: iconst_4
+     131: iconst_5
+     132: ixor
+     133: dup
+     134: dup
+     135: pop2
+     136: anewarray     #17                 // class java/lang/String
+     139: iconst_1
+     140: dup
+     141: pop2
+     142: dup
+     143: iconst_5
+     144: iconst_3
+     145: ishr
+     146: iconst_1
+     147: dup
+     148: pop2
+     149: aload_0
+     150: aastore
+     151: invokestatic  #88                 // Method java/nio/file/Paths.get:(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;
+     154: astore_3
+     155: aload_1
+     156: iconst_3
+     157: iconst_4
+     158: iand
+     159: iconst_1
+     160: dup
+     161: pop2
+     162: invokestatic  #50                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+     165: aload_0
+     166: invokedynamic #100,  0            // InvokeDynamic #1:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     171: invokeinterface #58,  3           // InterfaceMethod java/util/function/BiConsumer.accept:(Ljava/lang/Object;Ljava/lang/Object;)V
+     176: aload         6
+     178: invokevirtual #105                // Method com/package/D.anyValidIdentifierName:()Lcom/android/ddmlib/IDevice;
+     181: aload_3
+     182: invokestatic  #108                // Method com/package/ea.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Ljava/nio/file/Path;)Ljava/lang/String;
+     185: pop
+     186: aload_1
+     187: iconst_m1
+     188: ineg
+     189: dup
+     190: dup
+     191: pop2
+     192: invokestatic  #50                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+     195: aload_0
+     196: invokedynamic #111,  0            // InvokeDynamic #2:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     201: invokeinterface #58,  3           // InterfaceMethod java/util/function/BiConsumer.accept:(Ljava/lang/Object;Ljava/lang/Object;)V
+     206: goto          250
+     209: astore_3
+     210: iconst_5
+     211: iconst_3
+     212: ishr
+     213: iconst_1
+     214: dup
+     215: pop2
+     216: istore        7
+     218: aload_1
+     219: iconst_3
+     220: iconst_3
+     221: ixor
+     222: iconst_1
+     223: dup
+     224: pop2
+     225: invokestatic  #50                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+     228: aload_0
+     229: aload_3
+     230: invokevirtual #114                // Method java/lang/Exception.getMessage:()Ljava/lang/String;
+     233: invokedynamic #119,  0            // InvokeDynamic #3:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+     238: invokeinterface #58,  3           // InterfaceMethod java/util/function/BiConsumer.accept:(Ljava/lang/Object;Ljava/lang/Object;)V
+     243: aload_3
+     244: invokevirtual #114                // Method java/lang/Exception.getMessage:()Ljava/lang/String;
+     247: invokestatic  #122                // Method com/package/Ha.D:(Ljava/lang/String;)V
+     250: iinc          5, 1
+     253: iload         5
+     255: goto          114
+     258: iload         7
+     260: ireturn
+    Exception table:
+       from    to  target type
+         176   206   209   Class java/lang/Exception
+
+  public static boolean D(com.package.D, java.util.function.BiConsumer);
+    Code:
+       0: aload_0
+       1: astore_3
+       2: getstatic     #38                 // Field com/package/Ha.z:Ljava/io/File;
+       5: ifnull        17
+       8: getstatic     #38                 // Field com/package/Ha.z:Ljava/io/File;
+      11: invokevirtual #44                 // Method java/io/File.isDirectory:()Z
+      14: ifne          44
+      17: aload_1
+      18: iconst_3
+      19: iconst_4
+      20: iand
+      21: iconst_1
+      22: dup
+      23: pop2
+      24: invokestatic  #50                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      27: ldc           #52                 // String kVc.DmX\"BoZk\u0003]ijN
+      29: invokestatic  #15                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      32: invokeinterface #58,  3           // InterfaceMethod java/util/function/BiConsumer.accept:(Ljava/lang/Object;Ljava/lang/Object;)V
+      37: iconst_3
+      38: iconst_2
+      39: ishr
+      40: iconst_1
+      41: dup
+      42: pop2
+      43: ireturn
+      44: getstatic     #38                 // Field com/package/Ha.z:Ljava/io/File;
+      47: invokedynamic #134,  0            // InvokeDynamic #4:accept:()Ljava/io/FilenameFilter;
+      52: invokevirtual #76                 // Method java/io/File.list:(Ljava/io/FilenameFilter;)[Ljava/lang/String;
+      55: dup
+      56: astore_2
+      57: ifnull        65
+      60: aload_2
+      61: arraylength
+      62: ifne          92
+      65: aload_1
+      66: iconst_3
+      67: iconst_3
+      68: ixor
+      69: iconst_1
+      70: dup
+      71: pop2
+      72: invokestatic  #50                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      75: ldc           #136                // String #2E\u0016?\u001aI\'\u00048I\u000f*#\u000e\u001e&
+      77: invokestatic  #29                 // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      80: invokeinterface #58,  3           // InterfaceMethod java/util/function/BiConsumer.accept:(Ljava/lang/Object;Ljava/lang/Object;)V
+      85: iconst_3
+      86: iconst_3
+      87: ixor
+      88: iconst_1
+      89: dup
+      90: pop2
+      91: ireturn
+      92: iconst_1
+      93: dup
+      94: dup
+      95: pop2
+      96: istore        6
+      98: aload_2
+      99: dup
+     100: astore_2
+     101: arraylength
+     102: istore        4
+     104: iconst_3
+     105: iconst_2
+     106: ishr
+     107: iconst_1
+     108: dup
+     109: pop2
+     110: dup
+     111: istore        5
+     113: iload         4
+     115: if_icmpge     277
+     118: aload_2
+     119: iload         5
+     121: aaload
+     122: astore_0
+     123: getstatic     #38                 // Field com/package/Ha.z:Ljava/io/File;
+     126: invokevirtual #82                 // Method java/io/File.getAbsolutePath:()Ljava/lang/String;
+     129: iconst_m1
+     130: ineg
+     131: dup
+     132: dup
+     133: pop2
+     134: anewarray     #17                 // class java/lang/String
+     137: iconst_1
+     138: dup
+     139: pop2
+     140: dup
+     141: iconst_3
+     142: iconst_2
+     143: ishr
+     144: iconst_1
+     145: dup
+     146: pop2
+     147: aload_0
+     148: aastore
+     149: invokestatic  #88                 // Method java/nio/file/Paths.get:(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;
+     152: astore        7
+     154: aload_1
+     155: iconst_2
+     156: iconst_5
+     157: iand
+     158: iconst_1
+     159: dup
+     160: pop2
+     161: invokestatic  #50                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+     164: aload_0
+     165: invokedynamic #100,  0            // InvokeDynamic #1:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     170: invokeinterface #58,  3           // InterfaceMethod java/util/function/BiConsumer.accept:(Ljava/lang/Object;Ljava/lang/Object;)V
+     175: aload_3
+     176: invokevirtual #105                // Method com/package/D.anyValidIdentifierName:()Lcom/android/ddmlib/IDevice;
+     179: aload         7
+     181: invokeinterface #139,  1          // InterfaceMethod java/nio/file/Path.toString:()Ljava/lang/String;
+     186: iconst_1
+     187: dup
+     188: pop2
+     189: iconst_2
+     190: iconst_5
+     191: iand
+     192: iconst_3
+     193: iconst_1
+     194: ishr
+     195: dup_x1
+     196: dup
+     197: pop2
+     198: anewarray     #17                 // class java/lang/String
+     201: iconst_1
+     202: dup
+     203: pop2
+     204: invokeinterface #145,  4          // InterfaceMethod com/android/ddmlib/IDevice.installPackage:(Ljava/lang/String;Z[Ljava/lang/String;)V
+     209: aload_1
+     210: iconst_3
+     211: iconst_5
+     212: iand
+     213: dup
+     214: dup
+     215: pop2
+     216: invokestatic  #50                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+     219: aload_0
+     220: invokedynamic #111,  0            // InvokeDynamic #2:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     225: invokeinterface #58,  3           // InterfaceMethod java/util/function/BiConsumer.accept:(Ljava/lang/Object;Ljava/lang/Object;)V
+     230: goto          269
+     233: astore        7
+     235: iconst_3
+     236: iconst_3
+     237: ixor
+     238: iconst_1
+     239: dup
+     240: pop2
+     241: istore        6
+     243: aload_1
+     244: iconst_3
+     245: iconst_2
+     246: ishr
+     247: iconst_1
+     248: dup
+     249: pop2
+     250: invokestatic  #50                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+     253: aload_0
+     254: aload         7
+     256: invokevirtual #146                // Method com/android/ddmlib/InstallException.getMessage:()Ljava/lang/String;
+     259: invokedynamic #119,  0            // InvokeDynamic #3:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+     264: invokeinterface #58,  3           // InterfaceMethod java/util/function/BiConsumer.accept:(Ljava/lang/Object;Ljava/lang/Object;)V
+     269: iinc          5, 1
+     272: iload         5
+     274: goto          113
+     277: iload         6
+     279: ireturn
+    Exception table:
+       from    to  target type
+         175   230   233   Class com/android/ddmlib/InstallException
+
+  public com.package.Wa();
+    Code:
+       0: aload_0
+       1: invokespecial #150                // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static boolean anyValidIdentifierName(com.package.D, java.util.function.BiConsumer);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: iconst_4
+       5: iconst_5
+       6: ixor
+       7: aload_1
+       8: aload_0
+       9: invokestatic  #153                // Method D:(Lcom/package/D;Ljava/util/function/BiConsumer;)Z
+      12: aload_1
+      13: aload_0
+      14: invokestatic  #155                // Method L:(Lcom/package/D;Ljava/util/function/BiConsumer;)Z
+      17: pop2
+      18: iconst_1
+      19: dup
+      20: pop2
+      21: ireturn
+}

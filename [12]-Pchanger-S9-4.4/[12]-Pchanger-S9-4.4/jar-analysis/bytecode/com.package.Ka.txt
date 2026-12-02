@@ -1,0 +1,296 @@
+Compiled from "qa"
+public class com.package.ka {
+  public double e;
+
+  public double d;
+
+  public double b;
+
+  public double A;
+
+  public double C;
+
+  public final javafx.stage.Stage m;
+
+  public double anyValidIdentifierName;
+
+  public void D(com.package.La, javafx.scene.input.MouseEvent);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: aload_1
+       5: aload_0
+       6: invokevirtual #22                 // Method anyValidIdentifierName:(Lcom/package/La;)V
+       9: return
+
+  public void anyValidIdentifierName(javafx.scene.layout.Region, com.package.La);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: aload_0
+       5: aload_1
+       6: aload_2
+       7: invokedynamic #45,  0             // InvokeDynamic #0:handle:(Lcom/package/ka;Lcom/package/La;)Ljavafx/event/EventHandler;
+      12: invokevirtual #51                 // Method javafx/scene/layout/Region.setOnMouseEntered:(Ljavafx/event/EventHandler;)V
+      15: aload_0
+      16: aload_1
+      17: invokedynamic #57,  0             // InvokeDynamic #1:handle:(Lcom/package/ka;)Ljavafx/event/EventHandler;
+      22: invokevirtual #60                 // Method javafx/scene/layout/Region.setOnMouseExited:(Ljavafx/event/EventHandler;)V
+      25: aload_0
+      26: aload_1
+      27: invokedynamic #64,  0             // InvokeDynamic #2:handle:(Lcom/package/ka;)Ljavafx/event/EventHandler;
+      32: invokevirtual #67                 // Method javafx/scene/layout/Region.setOnMousePressed:(Ljavafx/event/EventHandler;)V
+      35: aload_0
+      36: aload_1
+      37: aload_2
+      38: invokedynamic #71,  0             // InvokeDynamic #3:handle:(Lcom/package/ka;Lcom/package/La;)Ljavafx/event/EventHandler;
+      43: invokevirtual #74                 // Method javafx/scene/layout/Region.setOnMouseDragged:(Ljavafx/event/EventHandler;)V
+      46: return
+
+  public void anyValidIdentifierName(com.package.La, double, double, javafx.scene.input.MouseEvent);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: getstatic     #79                 // Field com/package/Ma.anyValidIdentifierName:[I
+       7: aload_0
+       8: invokevirtual #83                 // Method com/package/La.ordinal:()I
+      11: iaload
+      12: tableswitch   { // 1 to 4
+
+                     1: 151
+
+                     2: 69
+
+                     3: 98
+
+                     4: 44
+               default: 207
+          }
+      44: aload_1
+      45: dup
+      46: getfield      #85                 // Field m:Ljavafx/stage/Stage;
+      49: swap
+      50: getfield      #85                 // Field m:Ljavafx/stage/Stage;
+      53: invokevirtual #91                 // Method javafx/stage/Stage.getMinWidth:()D
+      56: aload_1
+      57: getfield      #93                 // Field b:D
+      60: dload_2
+      61: dadd
+      62: invokestatic  #99                 // Method java/lang/Math.max:(DD)D
+      65: invokevirtual #103                // Method javafx/stage/Stage.setWidth:(D)V
+      68: return
+      69: aload_1
+      70: dup
+      71: getfield      #85                 // Field m:Ljavafx/stage/Stage;
+      74: swap
+      75: getfield      #85                 // Field m:Ljavafx/stage/Stage;
+      78: invokevirtual #106                // Method javafx/stage/Stage.getMinHeight:()D
+      81: aload_1
+      82: getfield      #108                // Field A:D
+      85: dload         4
+      87: dadd
+      88: invokestatic  #99                 // Method java/lang/Math.max:(DD)D
+      91: invokevirtual #111                // Method javafx/stage/Stage.setHeight:(D)V
+      94: return
+      95: goto          152
+      98: aload_1
+      99: getfield      #85                 // Field m:Ljavafx/stage/Stage;
+     102: invokevirtual #91                 // Method javafx/stage/Stage.getMinWidth:()D
+     105: aload_1
+     106: getfield      #93                 // Field b:D
+     109: dload_2
+     110: dsub
+     111: invokestatic  #99                 // Method java/lang/Math.max:(DD)D
+     114: dup2
+     115: dstore        7
+     117: aload_1
+     118: getfield      #85                 // Field m:Ljavafx/stage/Stage;
+     121: invokevirtual #114                // Method javafx/stage/Stage.getWidth:()D
+     124: dcmpl
+     125: ifeq          207
+     128: aload_1
+     129: getfield      #85                 // Field m:Ljavafx/stage/Stage;
+     132: aload_1
+     133: dup_x1
+     134: getfield      #116                // Field e:D
+     137: dload_2
+     138: dadd
+     139: invokevirtual #119                // Method javafx/stage/Stage.setX:(D)V
+     142: getfield      #85                 // Field m:Ljavafx/stage/Stage;
+     145: dload         7
+     147: invokevirtual #103                // Method javafx/stage/Stage.setWidth:(D)V
+     150: return
+     151: aload_1
+     152: iconst_0
+     153: ifne          95
+     156: getfield      #85                 // Field m:Ljavafx/stage/Stage;
+     159: invokevirtual #106                // Method javafx/stage/Stage.getMinHeight:()D
+     162: aload_1
+     163: getfield      #108                // Field A:D
+     166: dload         4
+     168: dsub
+     169: invokestatic  #99                 // Method java/lang/Math.max:(DD)D
+     172: dup2
+     173: dstore_2
+     174: aload_1
+     175: getfield      #85                 // Field m:Ljavafx/stage/Stage;
+     178: invokevirtual #122                // Method javafx/stage/Stage.getHeight:()D
+     181: dcmpl
+     182: ifeq          207
+     185: aload_1
+     186: getfield      #85                 // Field m:Ljavafx/stage/Stage;
+     189: aload_1
+     190: dup_x1
+     191: getfield      #124                // Field d:D
+     194: dload         4
+     196: dadd
+     197: invokevirtual #127                // Method javafx/stage/Stage.setY:(D)V
+     200: getfield      #85                 // Field m:Ljavafx/stage/Stage;
+     203: dload_2
+     204: invokevirtual #111                // Method javafx/stage/Stage.setHeight:(D)V
+     207: return
+
+  public void D(javafx.scene.input.MouseEvent);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: aload_0
+       5: aload_1
+       6: dup
+       7: dup2
+       8: dup2
+       9: dup2
+      10: aload_0
+      11: aload_1
+      12: dup_x2
+      13: aload_0
+      14: invokevirtual #132                // Method javafx/scene/input/MouseEvent.getScreenX:()D
+      17: putfield      #134                // Field anyValidIdentifierName:D
+      20: invokevirtual #137                // Method javafx/scene/input/MouseEvent.getScreenY:()D
+      23: putfield      #139                // Field C:D
+      26: getfield      #85                 // Field m:Ljavafx/stage/Stage;
+      29: invokevirtual #142                // Method javafx/stage/Stage.getX:()D
+      32: putfield      #116                // Field e:D
+      35: getfield      #85                 // Field m:Ljavafx/stage/Stage;
+      38: invokevirtual #145                // Method javafx/stage/Stage.getY:()D
+      41: putfield      #124                // Field d:D
+      44: getfield      #85                 // Field m:Ljavafx/stage/Stage;
+      47: invokevirtual #114                // Method javafx/stage/Stage.getWidth:()D
+      50: putfield      #93                 // Field b:D
+      53: getfield      #85                 // Field m:Ljavafx/stage/Stage;
+      56: invokevirtual #122                // Method javafx/stage/Stage.getHeight:()D
+      59: putfield      #108                // Field A:D
+      62: invokevirtual #149                // Method javafx/scene/input/MouseEvent.consume:()V
+      65: return
+
+  public void anyValidIdentifierName(javafx.scene.input.MouseEvent);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: aload_1
+       5: getfield      #85                 // Field m:Ljavafx/stage/Stage;
+       8: invokevirtual #153                // Method javafx/stage/Stage.getScene:()Ljavafx/scene/Scene;
+      11: getstatic     #159                // Field javafx/scene/Cursor.DEFAULT:Ljavafx/scene/Cursor;
+      14: invokevirtual #165                // Method javafx/scene/Scene.setCursor:(Ljavafx/scene/Cursor;)V
+      17: return
+
+  public com.package.ka(javafx.stage.Stage);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: aload_0
+       5: aload_1
+       6: dup_x1
+       7: invokespecial #169                // Method java/lang/Object."<init>":()V
+      10: putfield      #85                 // Field m:Ljavafx/stage/Stage;
+      13: return
+
+  public void anyValidIdentifierName(com.package.La);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: getstatic     #79                 // Field com/package/Ma.anyValidIdentifierName:[I
+       7: aload_0
+       8: invokevirtual #83                 // Method com/package/La.ordinal:()I
+      11: iaload
+      12: tableswitch   { // 1 to 4
+
+                     1: 44
+
+                     2: 62
+
+                     3: 76
+
+                     4: 93
+               default: 106
+          }
+      44: aload_1
+      45: iconst_0
+      46: ifne          90
+      49: getfield      #85                 // Field m:Ljavafx/stage/Stage;
+      52: invokevirtual #153                // Method javafx/stage/Stage.getScene:()Ljavafx/scene/Scene;
+      55: getstatic     #172                // Field javafx/scene/Cursor.N_RESIZE:Ljavafx/scene/Cursor;
+      58: invokevirtual #165                // Method javafx/scene/Scene.setCursor:(Ljavafx/scene/Cursor;)V
+      61: return
+      62: aload_1
+      63: getfield      #85                 // Field m:Ljavafx/stage/Stage;
+      66: invokevirtual #153                // Method javafx/stage/Stage.getScene:()Ljavafx/scene/Scene;
+      69: getstatic     #175                // Field javafx/scene/Cursor.S_RESIZE:Ljavafx/scene/Cursor;
+      72: invokevirtual #165                // Method javafx/scene/Scene.setCursor:(Ljavafx/scene/Cursor;)V
+      75: return
+      76: aload_1
+      77: getfield      #85                 // Field m:Ljavafx/stage/Stage;
+      80: invokevirtual #153                // Method javafx/stage/Stage.getScene:()Ljavafx/scene/Scene;
+      83: getstatic     #178                // Field javafx/scene/Cursor.W_RESIZE:Ljavafx/scene/Cursor;
+      86: invokevirtual #165                // Method javafx/scene/Scene.setCursor:(Ljavafx/scene/Cursor;)V
+      89: return
+      90: goto          45
+      93: aload_1
+      94: getfield      #85                 // Field m:Ljavafx/stage/Stage;
+      97: invokevirtual #153                // Method javafx/stage/Stage.getScene:()Ljavafx/scene/Scene;
+     100: getstatic     #181                // Field javafx/scene/Cursor.E_RESIZE:Ljavafx/scene/Cursor;
+     103: invokevirtual #165                // Method javafx/scene/Scene.setCursor:(Ljavafx/scene/Cursor;)V
+     106: return
+
+  public void anyValidIdentifierName(com.package.La, javafx.scene.input.MouseEvent);
+    Code:
+       0: aload_0
+       1: aload_2
+       2: astore_0
+       3: astore_2
+       4: aload_0
+       5: dup
+       6: dup_x1
+       7: invokevirtual #149                // Method javafx/scene/input/MouseEvent.consume:()V
+      10: invokevirtual #132                // Method javafx/scene/input/MouseEvent.getScreenX:()D
+      13: aload_2
+      14: getfield      #134                // Field anyValidIdentifierName:D
+      17: dsub
+      18: dstore_3
+      19: invokevirtual #137                // Method javafx/scene/input/MouseEvent.getScreenY:()D
+      22: aload_2
+      23: dup_x2
+      24: getfield      #139                // Field C:D
+      27: dsub
+      28: dstore        5
+      30: aload_1
+      31: dload_3
+      32: dload         5
+      34: aload_0
+      35: invokevirtual #183                // Method anyValidIdentifierName:(Lcom/package/La;DDLjavafx/scene/input/MouseEvent;)V
+      38: return
+}

@@ -1,0 +1,224 @@
+Compiled from "p"
+public class com.package.i implements java.lang.Runnable {
+  public final int d;
+
+  public final javafx.stage.Stage b;
+
+  public com.sun.jna.platform.win32.WinDef$HWND A;
+
+  public int C;
+
+  public final java.lang.String m;
+
+  public final com.package.m anyValidIdentifierName;
+
+  public static void anyValidIdentifierName(javafx.stage.Stage, double, double, double);
+    Code:
+       0: dload         5
+       2: dload_3
+       3: aload_0
+       4: dup_x2
+       5: dload_1
+       6: invokevirtual #27                 // Method javafx/stage/Stage.setX:(D)V
+       9: invokevirtual #30                 // Method javafx/stage/Stage.setY:(D)V
+      12: ldc2_w        #31                 // double 200.0d
+      15: dcmpl
+      16: ifle          25
+      19: aload_0
+      20: dload         5
+      22: invokevirtual #35                 // Method javafx/stage/Stage.setWidth:(D)V
+      25: aload_0
+      26: invokevirtual #39                 // Method javafx/stage/Stage.isShowing:()Z
+      29: ifne          36
+      32: aload_0
+      33: invokevirtual #43                 // Method javafx/stage/Stage.show:()V
+      36: return
+
+  public com.package.i(com.package.m, java.lang.String, int, javafx.stage.Stage);
+    Code:
+       0: aload_0
+       1: aload         4
+       3: astore_0
+       4: astore        4
+       6: iconst_3
+       7: iconst_3
+       8: ixor
+       9: aload         4
+      11: dup_x1
+      12: aconst_null
+      13: aload_0
+      14: aload         4
+      16: dup_x1
+      17: dup_x2
+      18: iload_3
+      19: aload_2
+      20: aload         4
+      22: dup_x1
+      23: aload_1
+      24: putfield      #49                 // Field anyValidIdentifierName:Lcom/package/m;
+      27: putfield      #51                 // Field m:Ljava/lang/String;
+      30: putfield      #53                 // Field d:I
+      33: putfield      #55                 // Field b:Ljavafx/stage/Stage;
+      36: invokespecial #57                 // Method java/lang/Object."<init>":()V
+      39: putfield      #59                 // Field A:Lcom/sun/jna/platform/win32/WinDef$HWND;
+      42: iconst_1
+      43: dup
+      44: pop2
+      45: putfield      #61                 // Field C:I
+      48: return
+
+  public void run();
+    Code:
+       0: aload_0
+       1: astore_1
+       2: aload_1
+       3: getfield      #59                 // Field A:Lcom/sun/jna/platform/win32/WinDef$HWND;
+       6: ifnonnull     54
+       9: aload_1
+      10: dup
+      11: getfield      #49                 // Field anyValidIdentifierName:Lcom/package/m;
+      14: aload_1
+      15: dup_x2
+      16: getfield      #51                 // Field m:Ljava/lang/String;
+      19: invokevirtual #68                 // Method com/package/m.anyValidIdentifierName:(Ljava/lang/String;)Lcom/sun/jna/platform/win32/WinDef$HWND;
+      22: putfield      #59                 // Field A:Lcom/sun/jna/platform/win32/WinDef$HWND;
+      25: getfield      #59                 // Field A:Lcom/sun/jna/platform/win32/WinDef$HWND;
+      28: ifnonnull     46
+      31: aload_1
+      32: getfield      #49                 // Field anyValidIdentifierName:Lcom/package/m;
+      35: aload_1
+      36: dup_x1
+      37: getfield      #51                 // Field m:Ljava/lang/String;
+      40: invokevirtual #70                 // Method com/package/m.D:(Ljava/lang/String;)Lcom/sun/jna/platform/win32/WinDef$HWND;
+      43: putfield      #59                 // Field A:Lcom/sun/jna/platform/win32/WinDef$HWND;
+      46: aload_1
+      47: getfield      #59                 // Field A:Lcom/sun/jna/platform/win32/WinDef$HWND;
+      50: ifnonnull     54
+      53: return
+      54: getstatic     #75                 // Field com/package/l.anyValidIdentifierName:Lcom/package/l;
+      57: aload_1
+      58: getfield      #59                 // Field A:Lcom/sun/jna/platform/win32/WinDef$HWND;
+      61: invokeinterface #79,  2           // InterfaceMethod com/package/l.IsWindow:(Lcom/sun/jna/platform/win32/WinDef$HWND;)Z
+      66: ifne          75
+      69: aload_1
+      70: aconst_null
+      71: putfield      #59                 // Field A:Lcom/sun/jna/platform/win32/WinDef$HWND;
+      74: return
+      75: new           #81                 // class com/sun/jna/platform/win32/WinDef$RECT
+      78: dup
+      79: invokespecial #82                 // Method com/sun/jna/platform/win32/WinDef$RECT."<init>":()V
+      82: astore_0
+      83: getstatic     #87                 // Field com/package/d.anyValidIdentifierName:Lcom/package/d;
+      86: aload_1
+      87: getfield      #59                 // Field A:Lcom/sun/jna/platform/win32/WinDef$HWND;
+      90: bipush        79
+      92: bipush        57
+      94: iand
+      95: iconst_1
+      96: dup
+      97: pop2
+      98: aload_0
+      99: dup
+     100: invokevirtual #91                 // Method com/sun/jna/platform/win32/WinDef$RECT.size:()I
+     103: invokeinterface #94,  5           // InterfaceMethod com/package/d.anyValidIdentifierName:(Lcom/sun/jna/platform/win32/WinDef$HWND;ILcom/sun/jna/platform/win32/WinDef$RECT;I)I
+     108: ifeq          128
+     111: getstatic     #75                 // Field com/package/l.anyValidIdentifierName:Lcom/package/l;
+     114: aload_1
+     115: getfield      #59                 // Field A:Lcom/sun/jna/platform/win32/WinDef$HWND;
+     118: aload_0
+     119: invokeinterface #98,  3           // InterfaceMethod com/package/l.GetWindowRect:(Lcom/sun/jna/platform/win32/WinDef$HWND;Lcom/sun/jna/platform/win32/WinDef$RECT;)Z
+     124: ifne          128
+     127: return
+     128: getstatic     #75                 // Field com/package/l.anyValidIdentifierName:Lcom/package/l;
+     131: aload_1
+     132: getfield      #59                 // Field A:Lcom/sun/jna/platform/win32/WinDef$HWND;
+     135: iconst_1
+     136: iconst_3
+     137: ixor
+     138: iconst_1
+     139: dup
+     140: pop2
+     141: invokeinterface #102,  3          // InterfaceMethod com/package/l.MonitorFromWindow:(Lcom/sun/jna/platform/win32/WinDef$HWND;I)Lcom/sun/jna/platform/win32/WinUser$HMONITOR;
+     146: astore_2
+     147: dconst_1
+     148: dstore_3
+     149: dconst_1
+     150: dstore        5
+     152: aload_2
+     153: ifnull        219
+     156: new           #104                // class com/sun/jna/ptr/IntByReference
+     159: dup
+     160: invokespecial #105                // Method com/sun/jna/ptr/IntByReference."<init>":()V
+     163: astore        7
+     165: new           #104                // class com/sun/jna/ptr/IntByReference
+     168: dup
+     169: invokespecial #105                // Method com/sun/jna/ptr/IntByReference."<init>":()V
+     172: astore        8
+     174: getstatic     #110                // Field com/package/L.m:Lcom/package/L;
+     177: aload_2
+     178: iconst_2
+     179: iconst_5
+     180: iand
+     181: iconst_1
+     182: dup
+     183: pop2
+     184: aload         7
+     186: aload         8
+     188: invokeinterface #113,  5          // InterfaceMethod com/package/L.anyValidIdentifierName:(Lcom/sun/jna/platform/win32/WinUser$HMONITOR;ILcom/sun/jna/ptr/IntByReference;Lcom/sun/jna/ptr/IntByReference;)I
+     193: ifne          219
+     196: aload         8
+     198: aload         7
+     200: invokevirtual #116                // Method com/sun/jna/ptr/IntByReference.getValue:()I
+     203: i2d
+     204: ldc2_w        #117                // double 96.0d
+     207: ddiv
+     208: dstore_3
+     209: invokevirtual #116                // Method com/sun/jna/ptr/IntByReference.getValue:()I
+     212: i2d
+     213: ldc2_w        #117                // double 96.0d
+     216: ddiv
+     217: dstore        5
+     219: aload_0
+     220: dup
+     221: dup_x1
+     222: getfield      #121                // Field com/sun/jna/platform/win32/WinDef$RECT.left:I
+     225: i2d
+     226: dload_3
+     227: ddiv
+     228: dstore        7
+     230: getfield      #124                // Field com/sun/jna/platform/win32/WinDef$RECT.right:I
+     233: aload_0
+     234: getfield      #121                // Field com/sun/jna/platform/win32/WinDef$RECT.left:I
+     237: isub
+     238: i2d
+     239: dload_3
+     240: ddiv
+     241: dstore_3
+     242: getfield      #127                // Field com/sun/jna/platform/win32/WinDef$RECT.bottom:I
+     245: i2d
+     246: dload         5
+     248: ddiv
+     249: aload_1
+     250: getfield      #53                 // Field d:I
+     253: i2d
+     254: dload         5
+     256: ddiv
+     257: dadd
+     258: dstore        5
+     260: aload_1
+     261: getfield      #55                 // Field b:Ljavafx/stage/Stage;
+     264: dload         7
+     266: dload         5
+     268: dload_3
+     269: invokedynamic #141,  0            // InvokeDynamic #0:run:(Ljavafx/stage/Stage;DDD)Ljava/lang/Runnable;
+     274: invokestatic  #147                // Method javafx/application/Platform.runLater:(Ljava/lang/Runnable;)V
+     277: return
+     278: astore_0
+     279: return
+    Exception table:
+       from    to  target type
+           2    53   278   Class java/lang/Throwable
+          54    74   278   Class java/lang/Throwable
+          75   127   278   Class java/lang/Throwable
+         128   277   278   Class java/lang/Throwable
+}

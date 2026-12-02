@@ -1,0 +1,554 @@
+{
+  "jar_sha256": "44aaf6b3ec44b624482268ac3dca45437132d120c9b906dca5104aa76b2b769f",
+  "build_prop_main_matchers": [
+    {
+      "match": ".date=",
+      "value": "j.ja",
+      "description": "Ngày build từ `j.l()`; định dạng `EEE MMM dd HH:mm:ss z yyyy`",
+      "line": 921
+    },
+    {
+      "match": ".utc=",
+      "value": "j.anyValidIdentifierName",
+      "description": "Epoch giây do `j.h()` tạo từ thời gian hiện tại trừ số ngày ngẫu nhiên",
+      "line": 930
+    },
+    {
+      "match": ".fingerprint=",
+      "value": "j.W",
+      "description": "Fingerprint ghép từ brand, product, Android release, build ID và incremental",
+      "line": 939
+    },
+    {
+      "match": ".id=",
+      "value": "j.K",
+      "description": "Build ID sinh bởi `j.anyValidIdentifierName()`",
+      "line": 948
+    },
+    {
+      "match": ".tags=",
+      "value": "j.X",
+      "description": "Cố định `release-keys`",
+      "line": 957
+    },
+    {
+      "match": ".type=",
+      "value": "j.k",
+      "description": "Cố định `user`",
+      "line": 966
+    },
+    {
+      "match": ".incremental=",
+      "value": "j.Y",
+      "description": "Chuỗi incremental sinh bởi `j.a()`",
+      "line": 975
+    },
+    {
+      "match": ".release=",
+      "value": "j.o",
+      "description": "Cố định `12`",
+      "line": 984
+    },
+    {
+      "match": ".brand=",
+      "value": "j.p",
+      "description": "Brand từ hồ sơ model (`a.K()`)",
+      "line": 993
+    },
+    {
+      "match": ".device=",
+      "value": "j.v",
+      "description": "Product từ hồ sơ model (`a.L()`)",
+      "line": 1002
+    },
+    {
+      "match": ".manufacturer=",
+      "value": "j.G",
+      "description": "Manufacturer từ hồ sơ model (`a.C()`)",
+      "line": 1011
+    },
+    {
+      "match": ".model=",
+      "value": "j.d",
+      "description": "Model từ hồ sơ model (`a.anyValidIdentifierName()`)",
+      "line": 1020
+    },
+    {
+      "match": ".name=",
+      "value": "j.v",
+      "description": "Product từ hồ sơ model (`a.L()`)",
+      "line": 1029
+    },
+    {
+      "match": ".user=",
+      "value": "j.u",
+      "description": "Cố định `user`",
+      "line": 1038
+    },
+    {
+      "match": ".host=",
+      "value": "j.Z",
+      "description": "Host sinh ngẫu nhiên bởi `j.j()`",
+      "line": 1047
+    },
+    {
+      "match": ".flavor=",
+      "value": "\"aosp_\" + j.v + \"-user\"",
+      "description": "`aosp_` + product (`j.v`) + `-user`",
+      "line": 1056
+    },
+    {
+      "match": ".locale=",
+      "value": "j.D",
+      "description": "Locale theo quốc gia (`e.I()`)",
+      "line": 1066
+    },
+    {
+      "match": ".lang=",
+      "value": "j.D",
+      "description": "Locale theo quốc gia (`e.I()`)",
+      "line": 1075
+    },
+    {
+      "match": "pchanger.timezone=",
+      "value": "j.y",
+      "description": "Timezone theo quốc gia (`e.F()`)",
+      "line": 1084
+    },
+    {
+      "match": ".product=",
+      "value": "j.v",
+      "description": "Product từ hồ sơ model (`a.L()`)",
+      "line": 1093
+    },
+    {
+      "match": ".description=",
+      "value": "j.H",
+      "description": "Description ghép product, release, build ID, incremental",
+      "line": 1102
+    },
+    {
+      "match": ".baseband=",
+      "value": "j.N",
+      "description": "Chuỗi baseband sinh bởi `j.f()`",
+      "line": 1111
+    },
+    {
+      "match": ".bootloader=",
+      "value": "j.f",
+      "description": "Bằng `j.Y` (incremental)",
+      "line": 1120
+    },
+    {
+      "match": ".serialno2=",
+      "value": "j.P",
+      "description": "Serial: 14 ký tự hex viết thường, sinh bởi `j.F()`",
+      "line": 1129
+    },
+    {
+      "match": ".secure=",
+      "value": "1",
+      "description": "Cố định `1`",
+      "line": 1138
+    },
+    {
+      "match": ".debuggable=",
+      "value": "0",
+      "description": "Cố định `0`",
+      "line": 1147
+    },
+    {
+      "match": ".PDA=",
+      "value": "j.Y",
+      "description": "Chuỗi incremental sinh bởi `j.a()`",
+      "line": 1156
+    },
+    {
+      "match": "ro.treble.enabled=",
+      "value": "true",
+      "description": "Cố định `true`",
+      "line": 1165
+    },
+    {
+      "match": ".did=",
+      "value": "j.c",
+      "description": "DID sinh bởi `j.L()`",
+      "line": 1174
+    },
+    {
+      "match": ".ap_serial=",
+      "value": "j.U",
+      "description": "AP serial sinh bởi `j.K()`",
+      "line": 1183
+    },
+    {
+      "match": ".hardware=",
+      "value": "j.U",
+      "description": "AP serial sinh bởi `j.K()`",
+      "line": 1192
+    },
+    {
+      "match": ".wifimac=",
+      "value": "j.a",
+      "description": "MAC dạng chuỗi sinh bởi `j.G()`",
+      "line": 1201
+    },
+    {
+      "match": ".wifiname=",
+      "value": "j.w",
+      "description": "Tên Wi-Fi: 9 ký tự trong `ABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890`, từ `j.e()`",
+      "line": 1210
+    },
+    {
+      "match": ".bssid=",
+      "value": "j.j",
+      "description": "BSSID dạng chuỗi sinh bởi `j.E()`",
+      "line": 1219
+    },
+    {
+      "match": "pchanger.webview=",
+      "value": "j.l",
+      "description": "Chuỗi WebView/User-Agent từ `H.anyValidIdentifierName(g,false)`",
+      "line": 1228
+    },
+    {
+      "match": "pchanger.gps=",
+      "value": "j.C",
+      "description": "Giá trị sinh bởi `p.D()`; chỉ xác nhận nguồn này, không diễn giải thành tọa độ GPS",
+      "line": 1237
+    },
+    {
+      "match": "ro.product.board=",
+      "value": "j.E",
+      "description": "CPU/board từ hồ sơ model (`a.G()`)",
+      "line": 1246
+    },
+    {
+      "match": "ro.boot.vbmeta.digest=",
+      "value": "j.F",
+      "description": "32 byte SecureRandom → 64 ký tự hex (`j.I()`)",
+      "line": 1255
+    }
+  ],
+  "build_prop_vendor_matchers": [
+    {
+      "match": ".date=",
+      "value": "j.ja",
+      "description": "Ngày build từ `j.l()`; định dạng `EEE MMM dd HH:mm:ss z yyyy`",
+      "line": 2418
+    },
+    {
+      "match": ".utc=",
+      "value": "j.anyValidIdentifierName",
+      "description": "Epoch giây do `j.h()` tạo từ thời gian hiện tại trừ số ngày ngẫu nhiên",
+      "line": 2427
+    },
+    {
+      "match": ".fingerprint=",
+      "value": "j.W",
+      "description": "Fingerprint ghép từ brand, product, Android release, build ID và incremental",
+      "line": 2436
+    },
+    {
+      "match": ".id=",
+      "value": "j.K",
+      "description": "Build ID sinh bởi `j.anyValidIdentifierName()`",
+      "line": 2445
+    },
+    {
+      "match": ".tags=",
+      "value": "j.X",
+      "description": "Cố định `release-keys`",
+      "line": 2454
+    },
+    {
+      "match": ".type=",
+      "value": "j.k",
+      "description": "Cố định `user`",
+      "line": 2463
+    },
+    {
+      "match": ".incremental=",
+      "value": "j.Y",
+      "description": "Chuỗi incremental sinh bởi `j.a()`",
+      "line": 2472
+    },
+    {
+      "match": ".release=",
+      "value": "j.o",
+      "description": "Cố định `12`",
+      "line": 2481
+    },
+    {
+      "match": ".brand=",
+      "value": "j.p",
+      "description": "Brand từ hồ sơ model (`a.K()`)",
+      "line": 2490
+    },
+    {
+      "match": ".device=",
+      "value": "j.v",
+      "description": "Product từ hồ sơ model (`a.L()`)",
+      "line": 2499
+    },
+    {
+      "match": ".manufacturer=",
+      "value": "j.G",
+      "description": "Manufacturer từ hồ sơ model (`a.C()`)",
+      "line": 2508
+    },
+    {
+      "match": ".model=",
+      "value": "j.d",
+      "description": "Model từ hồ sơ model (`a.anyValidIdentifierName()`)",
+      "line": 2517
+    },
+    {
+      "match": ".name=",
+      "value": "j.v",
+      "description": "Product từ hồ sơ model (`a.L()`)",
+      "line": 2526
+    },
+    {
+      "match": ".hardware=",
+      "value": "j.E",
+      "description": "CPU/board từ hồ sơ model (`a.G()`)",
+      "line": 2535
+    },
+    {
+      "match": ".platform=",
+      "value": "j.E",
+      "description": "CPU/board từ hồ sơ model (`a.G()`)",
+      "line": 2544
+    }
+  ],
+  "direct_files": [
+    {
+      "file": "/system_root/system/Utils/SerialNo",
+      "field": "j.P",
+      "description": "Serial: 14 ký tự hex viết thường, sinh bởi `j.F()`",
+      "condition": "Luôn, sau khi precheck thành công",
+      "line": 100
+    },
+    {
+      "file": "/system_root/system/Utils/GLVendor",
+      "field": "j.B",
+      "description": "GPU vendor từ hồ sơ model (`a.c()`)",
+      "condition": "Luôn, sau khi precheck thành công",
+      "line": 111
+    },
+    {
+      "file": "/system_root/system/Utils/GLRender",
+      "field": "j.z",
+      "description": "GPU renderer từ hồ sơ model (`a.D()`)",
+      "condition": "Luôn, sau khi precheck thành công",
+      "line": 122
+    },
+    {
+      "file": "/system_root/system/Utils/GLVersion",
+      "field": "j.O",
+      "description": "Chuỗi GLVersion từ `ha.anyValidIdentifierName()`",
+      "condition": "Luôn, sau khi precheck thành công",
+      "line": 133
+    },
+    {
+      "file": "/system_root/system/Utils/lat",
+      "field": "j.e",
+      "description": "Latitude theo quốc gia/vị trí (`e.G()`)",
+      "condition": "Preferences mCheckBoxLocation == false",
+      "line": 151
+    },
+    {
+      "file": "/system_root/system/Utils/lon",
+      "field": "j.q",
+      "description": "Longitude theo quốc gia/vị trí (`e.L()`)",
+      "condition": "Preferences mCheckBoxLocation == false",
+      "line": 162
+    },
+    {
+      "file": "/system_root/system/Utils/realtime",
+      "field": "j.R",
+      "description": "Chuỗi số từ `ma.C`, bộ tạo uptime `Aa`",
+      "condition": "Preferences mCheckBoxLocation == false",
+      "line": 173
+    },
+    {
+      "file": "/system_root/system/Utils/model",
+      "field": "j.d",
+      "description": "Model từ hồ sơ model (`a.anyValidIdentifierName()`)",
+      "condition": "Luôn, sau khi precheck thành công",
+      "line": 189
+    },
+    {
+      "file": "/system_root/system/Utils/wifiName",
+      "field": "j.w",
+      "description": "Tên Wi-Fi: 9 ký tự trong `ABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890`, từ `j.e()`",
+      "condition": "Luôn, sau khi precheck thành công",
+      "line": 200
+    },
+    {
+      "file": "/system_root/system/Utils/BSSID",
+      "field": "j.j",
+      "description": "BSSID dạng chuỗi sinh bởi `j.E()`",
+      "condition": "Luôn, sau khi precheck thành công",
+      "line": 211
+    },
+    {
+      "file": "/system_root/system/Utils/wifiMac",
+      "field": "j.a",
+      "description": "MAC dạng chuỗi sinh bởi `j.G()`",
+      "condition": "Luôn, sau khi precheck thành công",
+      "line": 222
+    },
+    {
+      "file": "/system_root/system/Utils/salt",
+      "field": "j.r",
+      "description": "20 byte SecureRandom → 40 ký tự hex (`j.H()`)",
+      "condition": "Luôn, sau khi precheck thành công",
+      "line": 233
+    },
+    {
+      "file": "/system_root/system/Utils/IMEI",
+      "field": "j.t",
+      "description": "IMEI sinh ở `fa`, có số kiểm tra, lưu trong hồ sơ model `a.d()`",
+      "condition": "Luôn, sau khi precheck thành công",
+      "line": 288
+    },
+    {
+      "file": "/system_root/system/Utils/Meid",
+      "field": "j.x",
+      "description": "14 ký tự đầu IMEI (`a.d().substring(0,14)`) dùng làm MEID",
+      "condition": "Luôn, sau khi precheck thành công",
+      "line": 299
+    },
+    {
+      "file": "/system_root/system/Utils/SimOperator",
+      "field": "j.Ea",
+      "description": "Phần mã carrier lấy từ lựa chọn nhà mạng",
+      "condition": "Luôn, sau khi precheck thành công",
+      "line": 310
+    },
+    {
+      "file": "/system_root/system/Utils/CountryCode",
+      "field": "j.A",
+      "description": "CountryCode theo hồ sơ nhà mạng (`z.anyValidIdentifierName()`)",
+      "condition": "Luôn, sau khi precheck thành công",
+      "line": 321
+    },
+    {
+      "file": "/system_root/system/Utils/SimSerial",
+      "field": "j.i",
+      "description": "SIM serial từ `j.anyValidIdentifierName(j.Ea)`; cùng giá trị cho SimSerial và IccSerialNumber",
+      "condition": "Luôn, sau khi precheck thành công",
+      "line": 332
+    },
+    {
+      "file": "/system_root/system/Utils/SubscriberId",
+      "field": "j.Q",
+      "description": "SubscriberId từ `j.anyValidIdentifierName(j.La,j.Ea)`",
+      "condition": "Luôn, sau khi precheck thành công",
+      "line": 343
+    },
+    {
+      "file": "/system_root/system/Utils/IccSerialNumber",
+      "field": "j.i",
+      "description": "SIM serial từ `j.anyValidIdentifierName(j.Ea)`; cùng giá trị cho SimSerial và IccSerialNumber",
+      "condition": "Luôn, sau khi precheck thành công",
+      "line": 354
+    },
+    {
+      "file": "/system_root/system/Utils/PhoneNumber",
+      "field": "j.La",
+      "description": "Số điện thoại: tiền tố `0` + chuỗi sinh bởi `j.d()`",
+      "condition": "Luôn, sau khi precheck thành công",
+      "line": 365
+    },
+    {
+      "file": "/system_root/system/Utils/PhoneNumberMsisdn",
+      "field": "j.S",
+      "description": "PhoneNumberMsisdn: `z.D()` + cùng chuỗi `j.d()` dùng tạo PhoneNumber, bỏ tiền tố `0` của PhoneNumber",
+      "condition": "Luôn, sau khi precheck thành công",
+      "line": 376
+    },
+    {
+      "file": "/system_root/system/Utils/SimOperatorName",
+      "field": "j.n",
+      "description": "Tên carrier lấy từ lựa chọn nhà mạng",
+      "condition": "Luôn, sau khi precheck thành công",
+      "line": 387
+    }
+  ],
+  "native_path_writes": [
+    {
+      "path_expression": "CryptoUtils.k_v()",
+      "field": "j.M",
+      "description": "`ga.L()` (thông tin kernel được tạo)",
+      "line": 244
+    },
+    {
+      "path_expression": "CryptoUtils.k_u()",
+      "field": "j.g",
+      "description": "`ma.anyValidIdentifierName` (chuỗi uptime được tạo)",
+      "line": 255
+    },
+    {
+      "path_expression": "CryptoUtils.k_ur()",
+      "field": "j.I",
+      "description": "`ga.anyValidIdentifierName()` (thông tin kernel được tạo)",
+      "line": 266
+    },
+    {
+      "path_expression": "CryptoUtils.k_uv()",
+      "field": "j.ia",
+      "description": "`ga.c()` (chuỗi phiên bản kernel được tạo)",
+      "line": 277
+    }
+  ],
+  "commands": {
+    "all_modes_reset_utils": "rm -rf /system_root/system/Utils && mkdir -p /system_root/system/Utils",
+    "all_modes_reset_native_directory": "rm -rf <CryptoUtils.dk()> && mkdir -p <CryptoUtils.dk()>",
+    "clear_app_package_template": "rm -rf /sdcard/Android/data/<P> && rm -rf /data/data/<P> && rm -rf /data/user_de/0/<P> && rm -rf /data/user/0/<P> && rm -rf /sdcard/Android/data/<P> && rm -rf /data/misc/profiles/ref/<P> && rm -rf /data/misc/profiles/cur/0/<P> && rm -rf /data_mirror/ref_profiles/<P> && rm -rf /data_mirror/data_de/null/0/<P> && rm -rf /data_mirror/data_ce/null/0/<P> && rm -rf /data_mirror/cur_profiles/0/<P>",
+    "clear_app_current_packages": {
+      "com.shopee.vn": "rm -rf /sdcard/Android/data/com.shopee.vn && rm -rf /data/data/com.shopee.vn && rm -rf /data/user_de/0/com.shopee.vn && rm -rf /data/user/0/com.shopee.vn && rm -rf /sdcard/Android/data/com.shopee.vn && rm -rf /data/misc/profiles/ref/com.shopee.vn && rm -rf /data/misc/profiles/cur/0/com.shopee.vn && rm -rf /data_mirror/ref_profiles/com.shopee.vn && rm -rf /data_mirror/data_de/null/0/com.shopee.vn && rm -rf /data_mirror/data_ce/null/0/com.shopee.vn && rm -rf /data_mirror/cur_profiles/0/com.shopee.vn"
+    },
+    "clear_app_reset_system": "rm -rf /data/system/users/0/settings_ssaid* && rm -rf /data/system/users/0/settings_system* && rm -rf /data/system_de/* && rm -rf /data/system_ce/*",
+    "clear_gmail_package_template": "rm -rf /data/data/<P>/* && rm -rf /data/user_de/0/<P>/* && rm -rf /data/user/0/<P>/* && rm -rf /sdcard/Android/data/<P>/* && rm -rf /data/misc/profiles/ref/<P>/* && rm -rf /data/misc/profiles/cur/0/<P>/* && rm -rf /data_mirror/ref_profiles/<P>/* && rm -rf /data_mirror/data_de/null/0/<P>/* && rm -rf /data_mirror/data_ce/null/0/<P>/* && rm -rf /data_mirror/cur_profiles/0/<P>/*",
+    "clear_gmail_packages_first_call": [
+      "com.android.vending",
+      "com.google.android.gms",
+      "com.android.chrome",
+      "com.google.android.gm",
+      "com.google.android.youtube",
+      "com.google.android.apps.books",
+      "com.google.android.gsf",
+      "com.google.android.gsf.login",
+      "com.google.android.ext.services",
+      "com.google.android.googlequicksearchbox",
+      "com.google.android.onetimeinitializer",
+      "com.google.android.ext.shared",
+      "com.google.android.webview",
+      "com.android.webview",
+      "com.google.android.gms.location.history",
+      "com.google.android.syncadapters.contacts",
+      "com.google.android.ims",
+      "com.google.android.calendar",
+      "com.shopee.vn"
+    ],
+    "clear_gmail_accounts": "rm -rf /data/system_ce/0/accounts* && rm -rf /data/system_ce/0/recent* && rm -rf /data/system_ce/0/launch_params && rm -rf /data/system_de/0/accounts* && rm -rf /data/system_de/0/persisted_taskIds.txt",
+    "common_list_sdcard": "ls -1 /sdcard/",
+    "common_remove_sdcard_template": "rm -rf /sdcard/<ENTRY>",
+    "common_sdcard_keep_test": "\"RomInstall,timezone,Backup\".contains(ENTRY)",
+    "common_cleanup": "rm -rf /data/system/graphicsstats/* && rm -rf /data/system/dropbox/* && rm -rf /data/system/netstats/* && rm -rf /data/system/procstats/* && rm -rf /data/system/usagestats/* && rm -rf /data/system/syncmanager-log/* && rm -rf /data/system/log-files.xml && rm -rf /data/system/last-header.txt && rm -rf /data/system/last-fstrim && rm -rf /data/system/entropy.dat && rm -rf /data/system/appops.xml && rm -rf /data/system/cachequota.xml && rm -rf /data/system/device_policies.xml && rm -rf /data/system/diskstats_cache.json && rm -rf /data/system/job && rm -rf /data/system/notification_log* && rm -rf /data/system/profiles.xml && rm -rf /data/system/recoverablekeystore* && rm -rf /data/system/slice && rm -rf /data/system/sync && rm -rf /data/system/watchlist* && rm -rf /data/system/uiderrors.txt && rm -rf /data/system/netpolicy.xml && rm -rf /data/system/users/0/settings_ssaid.xml && rm -rf /data/system/users/0/registered_services && rm -rf /data/system/users/0/runtime-permissions.xml && rm -rf /data/system/package_cache/* && rm -rf /data/local/tmp/* && rm -rf /data/drm && rm -rf /data/anr && rm -rf /data/cache && rm -rf /data/backup && rm -rf /data/tombstones ",
+    "format_data": "twrp format data",
+    "uninstall_template": "pm uninstall <P>",
+    "uninstall_current_packages": [],
+    "relocate_google_apps_search": "find /data/app -name *<GOOGLE_PACKAGE>*",
+    "relocate_google_apps_make": "mkdir -p <NEW_PATH>",
+    "relocate_google_apps_copy": "cp -r <OLD_PATH>/* <NEW_PATH>/",
+    "relocate_google_apps_remove_old": "rm -rf <OLD_PATH>"
+  },
+  "config_packageWipe": [
+    "com.shopee.vn"
+  ],
+  "config_packageUninstall": []
+}

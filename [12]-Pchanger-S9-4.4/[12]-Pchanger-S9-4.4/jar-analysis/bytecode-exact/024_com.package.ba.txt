@@ -1,0 +1,45 @@
+Compiled from "xa"
+public class com.package.ba {
+  public java.lang.String d;
+
+  public java.lang.String b;
+
+  public java.lang.String A;
+
+  public java.lang.String C;
+
+  public java.lang.String m;
+
+  public java.lang.String anyValidIdentifierName;
+
+  public com.package.ba(java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload         5
+       3: astore_0
+       4: astore        5
+       6: aload_0
+       7: aload         5
+       9: dup_x1
+      10: aload         4
+      12: aload_3
+      13: aload         5
+      15: dup_x1
+      16: aload_2
+      17: aload_1
+      18: aload         5
+      20: dup_x1
+      21: invokespecial #19                 // Method java/lang/Object."<init>":()V
+      24: putfield      #21                 // Field b:Ljava/lang/String;
+      27: putfield      #23                 // Field m:Ljava/lang/String;
+      30: putfield      #25                 // Field A:Ljava/lang/String;
+      33: putfield      #27                 // Field d:Ljava/lang/String;
+      36: putfield      #29                 // Field C:Ljava/lang/String;
+      39: return
+
+  public com.package.ba();
+    Code:
+       0: aload_0
+       1: invokespecial #19                 // Method java/lang/Object."<init>":()V
+       4: return
+}

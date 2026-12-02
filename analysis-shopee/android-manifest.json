@@ -1,0 +1,5328 @@
+[
+  {
+    "tag": "manifest",
+    "attrs": {
+      "versionCode": 36128,
+      "versionName": "3.61.28",
+      "installLocation": 1,
+      "compileSdkVersion": 35,
+      "compileSdkVersionCodename": "15",
+      "requiredSplitTypes": "base__abi,base__density",
+      "splitTypes": "",
+      "package": "com.shopee.vn",
+      "platformBuildVersionCode": 35,
+      "platformBuildVersionName": 15
+    }
+  },
+  {
+    "tag": "uses-sdk",
+    "attrs": {
+      "minSdkVersion": 21,
+      "targetSdkVersion": 35
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.ACCESS_BACKGROUND_LOCATION"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.SYSTEM_ALERT_WINDOW"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.SCHEDULE_EXACT_ALARM"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "com.google.android.c2dm.permission.RECEIVE"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.INTERNET"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.ACCESS_NETWORK_STATE"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.ACCESS_WIFI_STATE"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.CAMERA"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.READ_MEDIA_IMAGES"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.READ_MEDIA_AUDIO"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.READ_MEDIA_VIDEO"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.READ_EXTERNAL_STORAGE"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.READ_PHONE_STATE",
+      "maxSdkVersion": 22
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.ACCESS_FINE_LOCATION"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.ACCESS_COARSE_LOCATION"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.RECORD_AUDIO"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.MODIFY_AUDIO_SETTINGS"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.WAKE_LOCK"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.VIBRATE"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.READ_CONTACTS"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.NFC"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.FOREGROUND_SERVICE"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.BLUETOOTH"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.GET_PACKAGE_SIZE"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.BLUETOOTH_CONNECT"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.POST_NOTIFICATIONS"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.USE_FULL_SCREEN_INTENT"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.READ_MEDIA_VISUAL_USER_SELECTED"
+    }
+  },
+  {
+    "tag": "uses-feature",
+    "attrs": {
+      "name": "android.hardware.telephony",
+      "required": false
+    }
+  },
+  {
+    "tag": "uses-feature",
+    "attrs": {
+      "name": "android.hardware.location.network",
+      "required": false
+    }
+  },
+  {
+    "tag": "uses-feature",
+    "attrs": {
+      "name": "android.hardware.camera.autofocus",
+      "required": false
+    }
+  },
+  {
+    "tag": "queries",
+    "attrs": {}
+  },
+  {
+    "tag": "intent",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "android.intent.action.VIEW"
+    }
+  },
+  {
+    "tag": "category",
+    "attrs": {
+      "name": "android.intent.category.BROWSABLE"
+    }
+  },
+  {
+    "tag": "data",
+    "attrs": {
+      "scheme": "http"
+    }
+  },
+  {
+    "tag": "intent",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "android.intent.action.VIEW"
+    }
+  },
+  {
+    "tag": "category",
+    "attrs": {
+      "name": "android.intent.category.BROWSABLE"
+    }
+  },
+  {
+    "tag": "data",
+    "attrs": {
+      "scheme": "https"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "sg.ndi.sp"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.jkos.app"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.dbs.dbspaylah"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.noshufou.android.su"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.noshufou.android.su.elite"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "eu.chainfire.supersu"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.koushikdutta.superuser"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.thirdparty.superuser"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.yellowes.su"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.topjohnwu.magisk"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.koushikdutta.rommanager"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.koushikdutta.rommanager.license"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.dimonvideo.luckypatcher"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.chelpus.lackypatch"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.ramdroid.appquarantine"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.ramdroid.appquarantinepro"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.android.vending.billing.InAppBillingService.COIN"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.chelpus.luckypatcher"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.devadvance.rootcloak"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.devadvance.rootcloakplus"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "de.robv.android.xposed.installer"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.saurik.substrate"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.zachspong.temprootremovejb"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.amphoras.hidemyroot"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.amphoras.hidemyrootadfree"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.formyhm.hiderootPremium"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.formyhm.hideroot"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "sg.com.maribankmobile.digitalbank"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.shopee.bke.digitalbank.sg"
+    }
+  },
+  {
+    "tag": "intent",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "android.intent.action.VIEW"
+    }
+  },
+  {
+    "tag": "data",
+    "attrs": {
+      "scheme": "shopeeseller"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.miui.securitycenter"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.oppo.launcher"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.bbk.launcher2"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.facebook.orca"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.facebook.katana"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.instagram.android"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "jp.naver.line.android"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.pinterest"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "org.telegram.messenger"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "org.telegram.messenger.web"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.twitter.android"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.viber.voip"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.whatsapp"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.zing.zalo"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.ss.android.ugc.trill"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.facebook.lite"
+    }
+  },
+  {
+    "tag": "package",
+    "attrs": {
+      "name": "com.google.android.apps.maps"
+    }
+  },
+  {
+    "tag": "intent",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "com.appsflyer.referrer.INSTALL_PROVIDER"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.WRITE_EXTERNAL_STORAGE"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.SYSTEM_OVERLAY_WINDOW"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.READ_BASIC_PHONE_STATE"
+    }
+  },
+  {
+    "tag": "uses-feature",
+    "attrs": {
+      "name": "android.hardware.camera",
+      "required": true
+    }
+  },
+  {
+    "tag": "uses-feature",
+    "attrs": {
+      "name": "android.hardware.camera.front",
+      "required": false
+    }
+  },
+  {
+    "tag": "uses-feature",
+    "attrs": {
+      "name": "android.hardware.microphone",
+      "required": false
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.HIDE_OVERLAY_WINDOWS"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.FOREGROUND_SERVICE_MICROPHONE"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.FOREGROUND_SERVICE_PHONE_CALL"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.MANAGE_OWN_CALLS"
+    }
+  },
+  {
+    "tag": "instrumentation",
+    "attrs": {
+      "name": "com.shopee.feniks.module.feniks.FeniksInstrumentation",
+      "targetPackage": "com.shopee.vn",
+      "targetProcesses": "com.shopee.vn"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.INSTALL_SHORTCUT"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "com.android.launcher.permission.INSTALL_SHORTCUT"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "Silent Liveness Check"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "Aurora Liveness Check"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.USE_FINGERPRINT"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.USE_BIOMETRIC"
+    }
+  },
+  {
+    "tag": "uses-feature",
+    "attrs": {
+      "name": "android.hardware.camera.any",
+      "required": false
+    }
+  },
+  {
+    "tag": "uses-feature",
+    "attrs": {
+      "name": "android.hardware.camera2",
+      "required": false
+    }
+  },
+  {
+    "tag": "uses-feature",
+    "attrs": {
+      "name": "android.hardware.camera.flash",
+      "required": false
+    }
+  },
+  {
+    "tag": "uses-feature",
+    "attrs": {
+      "glEsVersion": 131072,
+      "required": true
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "com.google.android.gms.permission.AD_ID"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
+    }
+  },
+  {
+    "tag": "permission",
+    "attrs": {
+      "name": "com.shopee.vn.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+      "protectionLevel": 2
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "com.shopee.vn.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.ACCESS_ADSERVICES_ATTRIBUTION"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "com.huawei.appmarket.service.commondata.permission.GET_COMMON_DATA"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.QUERY_ALL_PACKAGES"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "com.sec.android.provider.badge.permission.READ"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "com.sec.android.provider.badge.permission.WRITE"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "com.htc.launcher.permission.READ_SETTINGS"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "com.htc.launcher.permission.UPDATE_SHORTCUT"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "com.sonyericsson.home.permission.BROADCAST_BADGE"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "com.sonymobile.home.permission.PROVIDER_INSERT_BADGE"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "com.anddoes.launcher.permission.UPDATE_COUNT"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "com.majeur.launcher.permission.UPDATE_BADGE"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "com.huawei.android.launcher.permission.CHANGE_BADGE"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "com.huawei.android.launcher.permission.READ_SETTINGS"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "com.huawei.android.launcher.permission.WRITE_SETTINGS"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "com.google.android.providers.gsf.permission.READ_GSERVICES"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.DETECT_SCREEN_RECORDING"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.WRITE_CALENDAR"
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.READ_CALENDAR"
+    }
+  },
+  {
+    "tag": "uses-feature",
+    "attrs": {
+      "name": "android.hardware.nfc",
+      "required": false
+    }
+  },
+  {
+    "tag": "uses-permission",
+    "attrs": {
+      "name": "android.permission.CHANGE_WIFI_STATE"
+    }
+  },
+  {
+    "tag": "uses-feature",
+    "attrs": {
+      "name": "android.hardware.sensor.proximity",
+      "required": false
+    }
+  },
+  {
+    "tag": "application",
+    "attrs": {
+      "theme": 2131952192,
+      "label": 2131891176,
+      "icon": 2131232240,
+      "name": "com.shopee.app.application.ShopeeApplication_",
+      "exported": false,
+      "allowBackup": false,
+      "hardwareAccelerated": true,
+      "largeHeap": true,
+      "supportsRtl": true,
+      "extractNativeLibs": false,
+      "fullBackupContent": 2132082688,
+      "resizeableActivity": false,
+      "networkSecurityConfig": 2132082695,
+      "maxAspectRatio": 1075419546,
+      "appComponentFactory": "com.shopee.app.asm.anr.launch.ShopeeAppComponentFactory",
+      "zygotePreloadName": "com.shopee.shpssdk.wvvvuuww",
+      "requestLegacyExternalStorage": true,
+      "allowNativeHeapPointerTagging": false,
+      "enableOnBackInvokedCallback": false
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "INSTALL_SOURCE_NAME",
+      "value": "play"
+    }
+  },
+  {
+    "tag": "provider",
+    "attrs": {
+      "name": "com.facebook.FacebookContentProvider",
+      "exported": true,
+      "authorities": 2131886924
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952210,
+      "label": 2131891176,
+      "name": "com.shopee.app.ui.home.HomeActivity_",
+      "exported": true,
+      "screenOrientation": 1,
+      "configChanges": 3488,
+      "windowSoftInputMode": 32
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "android.intent.action.MAIN"
+    }
+  },
+  {
+    "tag": "category",
+    "attrs": {
+      "name": "android.intent.category.LAUNCHER"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952210,
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.proxy.ProxyActivity",
+      "exported": true,
+      "launchMode": 2
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {
+      "autoVerify": true
+    }
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "android.intent.action.VIEW"
+    }
+  },
+  {
+    "tag": "category",
+    "attrs": {
+      "name": "android.intent.category.DEFAULT"
+    }
+  },
+  {
+    "tag": "category",
+    "attrs": {
+      "name": "android.intent.category.BROWSABLE"
+    }
+  },
+  {
+    "tag": "data",
+    "attrs": {
+      "scheme": "http",
+      "host": "shopee.vn"
+    }
+  },
+  {
+    "tag": "data",
+    "attrs": {
+      "scheme": "http",
+      "host": "www.shopee.vn"
+    }
+  },
+  {
+    "tag": "data",
+    "attrs": {
+      "scheme": "http",
+      "host": "shopeefood.shopee.vn"
+    }
+  },
+  {
+    "tag": "data",
+    "attrs": {
+      "scheme": "https",
+      "host": "shopee.vn"
+    }
+  },
+  {
+    "tag": "data",
+    "attrs": {
+      "scheme": "https",
+      "host": "www.shopee.vn"
+    }
+  },
+  {
+    "tag": "data",
+    "attrs": {
+      "scheme": "https",
+      "host": "shopeefood.shopee.vn"
+    }
+  },
+  {
+    "tag": "data",
+    "attrs": {
+      "scheme": "https",
+      "host": "vn.shp.ee"
+    }
+  },
+  {
+    "tag": "data",
+    "attrs": {
+      "scheme": "http",
+      "host": "vn.shp.ee"
+    }
+  },
+  {
+    "tag": "data",
+    "attrs": {
+      "host": "u.shopee.vn"
+    }
+  },
+  {
+    "tag": "data",
+    "attrs": {
+      "host": "s.shopee.vn"
+    }
+  },
+  {
+    "tag": "data",
+    "attrs": {
+      "host": "app.u.shopeepay.vn"
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {
+      "autoVerify": true
+    }
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "android.intent.action.VIEW"
+    }
+  },
+  {
+    "tag": "category",
+    "attrs": {
+      "name": "android.intent.category.DEFAULT"
+    }
+  },
+  {
+    "tag": "category",
+    "attrs": {
+      "name": "android.intent.category.BROWSABLE"
+    }
+  },
+  {
+    "tag": "data",
+    "attrs": {
+      "scheme": 2131890026
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {
+      "autoVerify": true
+    }
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "android.intent.action.VIEW"
+    }
+  },
+  {
+    "tag": "category",
+    "attrs": {
+      "name": "android.intent.category.DEFAULT"
+    }
+  },
+  {
+    "tag": "category",
+    "attrs": {
+      "name": "android.intent.category.BROWSABLE"
+    }
+  },
+  {
+    "tag": "data",
+    "attrs": {
+      "scheme": "http"
+    }
+  },
+  {
+    "tag": "data",
+    "attrs": {
+      "scheme": "https"
+    }
+  },
+  {
+    "tag": "data",
+    "attrs": {
+      "host": "shopeepay.vn"
+    }
+  },
+  {
+    "tag": "data",
+    "attrs": {
+      "pathPrefix": "/u/"
+    }
+  },
+  {
+    "tag": "data",
+    "attrs": {
+      "pathPrefix": "/universal-link/"
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {
+      "autoVerify": true
+    }
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "android.intent.action.VIEW"
+    }
+  },
+  {
+    "tag": "category",
+    "attrs": {
+      "name": "android.intent.category.DEFAULT"
+    }
+  },
+  {
+    "tag": "category",
+    "attrs": {
+      "name": "android.intent.category.BROWSABLE"
+    }
+  },
+  {
+    "tag": "data",
+    "attrs": {
+      "scheme": "http"
+    }
+  },
+  {
+    "tag": "data",
+    "attrs": {
+      "scheme": "https"
+    }
+  },
+  {
+    "tag": "data",
+    "attrs": {
+      "host": "sv.shopee.vn"
+    }
+  },
+  {
+    "tag": "data",
+    "attrs": {
+      "pathPattern": "/web/hashtag/.*"
+    }
+  },
+  {
+    "tag": "data",
+    "attrs": {
+      "pathPattern": "/web/.*/video/.*"
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {
+      "autoVerify": true
+    }
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "android.intent.action.VIEW"
+    }
+  },
+  {
+    "tag": "category",
+    "attrs": {
+      "name": "android.intent.category.DEFAULT"
+    }
+  },
+  {
+    "tag": "category",
+    "attrs": {
+      "name": "android.intent.category.BROWSABLE"
+    }
+  },
+  {
+    "tag": "data",
+    "attrs": {
+      "scheme": "http"
+    }
+  },
+  {
+    "tag": "data",
+    "attrs": {
+      "scheme": "https"
+    }
+  },
+  {
+    "tag": "data",
+    "attrs": {
+      "host": "spf.shopee.vn"
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {
+      "autoVerify": true
+    }
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "android.intent.action.VIEW"
+    }
+  },
+  {
+    "tag": "category",
+    "attrs": {
+      "name": "android.intent.category.DEFAULT"
+    }
+  },
+  {
+    "tag": "category",
+    "attrs": {
+      "name": "android.intent.category.BROWSABLE"
+    }
+  },
+  {
+    "tag": "data",
+    "attrs": {
+      "scheme": 2131886812
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {
+      "autoVerify": true
+    }
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "android.intent.action.VIEW"
+    }
+  },
+  {
+    "tag": "category",
+    "attrs": {
+      "name": "android.intent.category.DEFAULT"
+    }
+  },
+  {
+    "tag": "category",
+    "attrs": {
+      "name": "android.intent.category.BROWSABLE"
+    }
+  },
+  {
+    "tag": "data",
+    "attrs": {
+      "scheme": 2131890027
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "google_analytics_deferred_deep_link_enabled",
+      "value": true
+    }
+  },
+  {
+    "tag": "receiver",
+    "attrs": {
+      "name": "com.appsflyer.MultipleInstallBroadcastReceiver",
+      "exported": true
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "com.android.vending.INSTALL_REFERRER"
+    }
+  },
+  {
+    "tag": "receiver",
+    "attrs": {
+      "name": "com.shopee.app.util.ShopeeInstallReceiver",
+      "exported": true
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "com.android.vending.INSTALL_REFERRER"
+    }
+  },
+  {
+    "tag": "provider",
+    "attrs": {
+      "name": "androidx.startup.InitializationProvider",
+      "exported": false,
+      "authorities": "com.shopee.vn.androidx-startup"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "androidx.work.WorkManagerInitializer",
+      "value": "androidx.startup"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "androidx.emoji2.text.EmojiCompatInitializer",
+      "value": "androidx.startup"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "androidx.lifecycle.ProcessLifecycleInitializer",
+      "value": "androidx.startup"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.app.safemode.presentation.ui.SafeModeActivity",
+      "process": ":safemode"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.app.safemode.presentation.ui.SafeModeResetActivity",
+      "process": ":safemode"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.app.safemode.presentation.ui.SafeModeRecoverActivity",
+      "process": ":safemode"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.app.dre.codepush.task.SafeModeDREActivity",
+      "process": ":safemode"
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.shopee.app.safemode.presentation.service.SafeModeService",
+      "exported": false,
+      "process": ":safemode"
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "$applicationId.safemode.SAFESERVICE"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.app.dre.DREDebugActivity",
+      "exported": false
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.app.dre.codepush.debug.CodePushDebugActivity",
+      "exported": false
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.app.dre.codepush.debug.CodePushFileOperationActivity",
+      "exported": false
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.app.dre.codepush.debug.CodePushPreferenceOperationActivity",
+      "exported": false
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.app.dre.codepush.debug.CodePushMMKVOperationActivity",
+      "exported": false
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.app.ui.home.native_home.template_fz.RemoteTagSelectionActivity",
+      "exported": true
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952193,
+      "name": "com.shopee.app.dre.DRESinglePageActivity",
+      "screenOrientation": 1
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.chat2.search2.ChatGenericSearchActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.chat2.ChatListActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952194,
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.chat2.block.BlockedUserActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.product.add.FacebookPageActivity_"
+    }
+  },
+  {
+    "tag": "provider",
+    "attrs": {
+      "name": "androidx.core.content.FileProvider",
+      "exported": false,
+      "authorities": "com.shopee.vn.fileprovider",
+      "grantUriPermissions": true
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "android.support.FILE_PROVIDER_PATHS",
+      "resource": 2132082692
+    }
+  },
+  {
+    "tag": "provider",
+    "attrs": {
+      "name": "com.shopee.app.startup.InitialProvider",
+      "authorities": "com.shopee.vn.initialprovider;com.shopee.vn.FacebookSettingsContentProvider;com.shopee.vn.ShopeeUncaughtExceptionHandlerContentProvider;com.shopee.vn.loguploader.provider;com.shopee.vn.configuration;com.shopee.vn.iv.model.provider;com.shopee.vn.mlkitinitprovider;com.shopee.vn.firebaseinitprovider;com.shopee.vn.AGCInitializeProvider",
+      "initOrder": 101
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.shopee.vn.FacebookSettingsContentProvider",
+      "value": "com.shopee.app.util.FacebookSettingsContentProvider"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.shopee.app.util.FacebookSettingsContentProvider",
+      "value": 10
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.shopee.vn.ShopeeUncaughtExceptionHandlerContentProvider",
+      "value": "com.shopee.app.util.ShopeeUncaughtExceptionHandlerContentProvider"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.shopee.app.util.ShopeeUncaughtExceptionHandlerContentProvider",
+      "value": 101
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.shopee.vn.loguploader.provider",
+      "value": "com.shopee.sz.logupprepare.LogUploaderContentProvider"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.shopee.sz.logupprepare.LogUploaderContentProvider",
+      "value": 0
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.shopee.vn.configuration",
+      "value": "com.shopee.szconfigurationcenter.SSZContentProvider"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.shopee.szconfigurationcenter.SSZContentProvider",
+      "value": 0
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.shopee.vn.iv.model.provider",
+      "value": "com.shopee.iv.model.ModelDownloadProvider"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.shopee.iv.model.ModelDownloadProvider",
+      "value": 0
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.shopee.vn.mlkitinitprovider",
+      "value": "com.google.mlkit.common.internal.MlKitInitProvider"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.google.mlkit.common.internal.MlKitInitProvider",
+      "value": 99
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.shopee.vn.firebaseinitprovider",
+      "value": "com.google.firebase.provider.FirebaseInitProvider"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.google.firebase.provider.FirebaseInitProvider",
+      "value": 100
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.shopee.vn.AGCInitializeProvider",
+      "value": "com.huawei.agconnect.core.provider.AGConnectInitializeProvider"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.huawei.agconnect.core.provider.AGConnectInitializeProvider",
+      "value": 0
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.signup.BindThirdPartyAccountActivity_",
+      "windowSoftInputMode": 16
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.login.loginaccount.LoginAccountActivity_",
+      "windowSoftInputMode": 16
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.myaccount.MyAccountActivity_",
+      "windowSoftInputMode": 3
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952705,
+      "label": 2131890192,
+      "name": "com.facebook.FacebookActivity",
+      "configChanges": 1456
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.myaccount.EmailSetActivity_",
+      "windowSoftInputMode": 2
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.myaccount.PhoneSettings.PhoneSettingsActivity_",
+      "windowSoftInputMode": 3
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.myaccount.SocialAccounts.SocialAccountsActivity_",
+      "windowSoftInputMode": 3
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952192,
+      "label": 2131891176,
+      "name": "com.shopee.app.ui.home.HomeActivity2_",
+      "exported": false,
+      "screenOrientation": 1,
+      "configChanges": 3488,
+      "windowSoftInputMode": 32
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.webview.WebPageActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.web2.WebPageActivity2_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.instagram.InstagramAuthPage_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.webview.simpleweb.SimpleWebPageActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.product.twitter.TwitterAuthPage_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.maps.BBMapLocationActivity"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.notification.actionbox.ActionBoxActivity"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.notification.actionbox.ActionBoxActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.notification.activity.ActivityActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952210,
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.chat.ChatActivity_",
+      "windowSoftInputMode": 18
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.follow.following.recommend.RecommendFriendsActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952194,
+      "label": 2131890192,
+      "name": "com.shopee.app.camera.MakePhotoActivity",
+      "screenOrientation": 1
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.product.newsearch.SearchTabActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.notification.setting.NotificationBatchActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.setting.FontSelectionActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.scanner.ScannerActivity_",
+      "screenOrientation": 0
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.setting.emailnotification.EmailNotificationActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.setting.privacy.PrivacyActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.tutorial.TutorialActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952194,
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.tutorial.LanguageInitActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.customer.list.MyCustomerActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.income.MyIncomeActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.customer.order.CustomerOrdersActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.photo.PhotoProxyActivity_",
+      "screenOrientation": 1
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952416,
+      "label": 2131890192,
+      "name": "com.shopee.app.react.util.image.ReactPhotoProxyActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952016,
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.image.ImageBrowserActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.image.SearchPreviewActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.video.VideoViewerActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.video.trim.VideoTrimActivity_",
+      "screenOrientation": 1
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.gallery.GalleryBrowserActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.chat2.buy.BuyProductSelectActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.chat2.order.OrderSelectActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.chat2.order.singletab.OrderSingleTabActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952194,
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.image.editor.ImageEditorActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.gallery.GalleryActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.gallery.instagram.InstagramGalleryActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.image.crop.CropActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131886348,
+      "name": "com.shopee.app.ui.subaccount.ui.chatroom.order.SAOrderListActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952066,
+      "name": "com.shopee.app.react.ReactActivity_",
+      "windowSoftInputMode": 18
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952066,
+      "name": "com.shopee.app.react.ReactActivityV2_",
+      "windowSoftInputMode": 18
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952420,
+      "name": "com.shopee.app.react.ReactTransparentActivity_",
+      "windowSoftInputMode": 18
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952420,
+      "name": "com.shopee.app.react.ReactTransparentActivityV2_",
+      "windowSoftInputMode": 18
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952420,
+      "name": "com.shopee.app.react.NonConfigChangeReactTransparentActivity_",
+      "exported": false,
+      "configChanges": 3488,
+      "windowSoftInputMode": 18
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "livestreaming.product.panel"
+    }
+  },
+  {
+    "tag": "category",
+    "attrs": {
+      "name": "android.intent.category.DEFAULT"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952066,
+      "name": "com.shopee.app.react.ReactTabContainerActivity_",
+      "windowSoftInputMode": 18
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.setting.ForbiddenZone.aptlog.LogListActivity_",
+      "windowSoftInputMode": 2
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952361,
+      "name": "com.shopee.app.ui.setting.ForbiddenZone.aptlog.LogFileIntegratedShareActivity"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952405,
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.setting.ForbiddenZone.network.view.CustomCookieManagerForbiddenZoneActivity_",
+      "windowSoftInputMode": 16
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "firebase_performance_collection_enabled",
+      "value": false
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "google_analytics_automatic_screen_reporting_enabled",
+      "value": false
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.facebook.sdk.ApplicationId",
+      "value": 2131886922
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.facebook.sdk.ClientToken",
+      "value": 2131886923
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.facebook.sdk.AutoLogAppEventsEnabled",
+      "value": false
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.facebook.sdk.ApplicationName",
+      "value": 2131890192
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.shopee.luban.API_KEY",
+      "value": "6d743080e8137941635675b2e76452c7"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.google.android.geo.API_KEY",
+      "value": 2131888734
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.google.mlkit.vision.DEPENDENCIES",
+      "value": "barcode"
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.shopee.app.react.sync.BundleSyncService",
+      "enabled": true,
+      "exported": false
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "com.firebase.jobdispatcher.ACTION_EXECUTE"
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.shopee.app.react.sync.NewBundleSyncService",
+      "enabled": true,
+      "exported": false,
+      "process": ":sync"
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "com.shopee.react.sync.NewBundleSyncService"
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.shopee.app.react.sync.RNMainService"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.garena.sdk.applicationId",
+      "value": 10003
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 16973832,
+      "label": 2131886348,
+      "name": "com.shopee.app.util.youtube.OpenYouTubePlayerActivity",
+      "screenOrientation": 0,
+      "configChanges": 1184
+    }
+  },
+  {
+    "tag": "receiver",
+    "attrs": {
+      "name": "com.shopee.app.util.FailedMessageBroadcastReceiver"
+    }
+  },
+  {
+    "tag": "receiver",
+    "attrs": {
+      "name": "com.shopee.app.ui.auth.phone.SmsOtpReceiver",
+      "exported": true
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "com.google.android.gms.auth.api.phone.SMS_RETRIEVED"
+    }
+  },
+  {
+    "tag": "receiver",
+    "attrs": {
+      "name": "com.dieam.reactnativepushnotification.modules.RNPushNotificationPublisher"
+    }
+  },
+  {
+    "tag": "receiver",
+    "attrs": {
+      "name": "com.dieam.reactnativepushnotification.modules.RNPushNotificationBootEventReceiver",
+      "exported": true
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "android.intent.action.BOOT_COMPLETED"
+    }
+  },
+  {
+    "tag": "receiver",
+    "attrs": {
+      "name": "com.shopee.app.dre.instantmodule.drenotification.DREPushNotificationPublisher"
+    }
+  },
+  {
+    "tag": "receiver",
+    "attrs": {
+      "name": "com.shopee.app.dre.instantmodule.drenotification.DREPushNotificationBootEventReceiver",
+      "exported": true
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "android.intent.action.BOOT_COMPLETED"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.google.android.gms.version",
+      "value": 2131427348
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.shopee.app.pushnotification.fcm.ShopeeFcmMessageService",
+      "exported": true
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "com.google.firebase.MESSAGING_EVENT"
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.shopee.app.util.datapoint.DataPointService"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131951951,
+      "label": 2131890192,
+      "name": "com.shopee.app.plugin.df.DynamicFeatureLoadingActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.image.icimage.IcImagePreviewActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952420,
+      "label": 2131890192,
+      "name": "com.shopee.app.line.LineAuthProxyActivity"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.notification.setting.notificationsound.NotificationSoundsActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952194,
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.setting.about.AboutActivity"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952194,
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.setting.about.sharelog.ShareLogActivity"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.setting.deviceinfo.DeviceInfoActivity"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.search.ImageSearchProxyActivity_",
+      "screenOrientation": 1
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.login.origin.LoginActivity_",
+      "screenOrientation": 1,
+      "windowSoftInputMode": 32
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.guest.signup.GuestCartSignUpActivity_",
+      "screenOrientation": 1,
+      "windowSoftInputMode": 32
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.signuplogin.phone.LoginWithPhoneActivity_",
+      "screenOrientation": 1,
+      "windowSoftInputMode": 32
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.signuplogin.SignUpLoginActivity_",
+      "screenOrientation": 1,
+      "windowSoftInputMode": 32
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.signuplogin.username.SignUpWithUsernameActivity_",
+      "screenOrientation": 1,
+      "windowSoftInputMode": 32
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.signuplogin.firstlogin.LoginWithEmailUsernameActivity_",
+      "screenOrientation": 1,
+      "windowSoftInputMode": 32
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.signuplogin.email.SignupWithEmailActivity_",
+      "screenOrientation": 1,
+      "windowSoftInputMode": 32
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.signuplogin.removephone.SignupWithoutPhoneActivity_",
+      "screenOrientation": 1,
+      "windowSoftInputMode": 32
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.login.relogin.ReloginActivity_",
+      "screenOrientation": 1,
+      "windowSoftInputMode": 32
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.login.dynamic.DynamicReloginActivity_",
+      "screenOrientation": 1,
+      "windowSoftInputMode": 32
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.ivs.IvsLoginProxyActivity_",
+      "screenOrientation": 1
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.apple.AppleAuthActivity_",
+      "screenOrientation": 1
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.signup.SignUpActivity_",
+      "screenOrientation": 1
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.otp.VerifyOtpActivity_",
+      "screenOrientation": 1
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952198,
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.otp.newui.VerifyOtp2Activity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952198,
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.signuplogin.loginchain.proxy.ChainProxyActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952422,
+      "name": "com.shopee.app.ui.auth2.captcha.WebCaptchaPopupActivity"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952417,
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.password.set.proxy.SetPasswordProxyActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.password.set.v0.SetPasswordV0Activity_",
+      "screenOrientation": 1,
+      "windowSoftInputMode": 16
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.password.set.v1.SetPasswordV1Activity_",
+      "screenOrientation": 1,
+      "windowSoftInputMode": 16
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.password.reset.ResetPasswordActivity_",
+      "screenOrientation": 1
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952417,
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.password.reset.ResetPasswordProxyActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.signup.existeduser.ExistedUserActivity_",
+      "screenOrientation": 1
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.signup.existeduser.accountrecovery.AccountRecoveryExistedUserActivity_",
+      "screenOrientation": 1
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.signup.existeduser.reclaimfailed.ReclaimPhoneFailureActivity_",
+      "screenOrientation": 1
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.password.reset.email.EmailPasswordSentActivity_",
+      "screenOrientation": 1
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952416,
+      "label": 2131890192,
+      "name": "com.shopee.app.react.util.image.MediaControllerProxyActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952417,
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.delink.PhoneDelinkLoginProxyActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.chat2.chathistory.ChatHistoryActivity_",
+      "screenOrientation": 1
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.bizchat.NewBizChatActivity",
+      "screenOrientation": 1,
+      "windowSoftInputMode": 18
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.filepreview.FilePreviewActivity_",
+      "screenOrientation": 1
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.subaccount.ui.chatlist.SAChatListActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.subaccount.ui.chatlistsearch.SAChatGenericSearchActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952195,
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.chat2.mediabrowser.ChatMediaBrowserActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.switchaccount.SwitchAccountActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.home.native_home.preview_tools.page.TemplateListActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.home.native_home.preview_tools.page.TemplateInfoActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.home.native_home.preview_tools.page.PreviewActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.inspect.TranslationInspectActivity",
+      "screenOrientation": 1
+    }
+  },
+  {
+    "tag": "receiver",
+    "attrs": {
+      "name": "com.shopee.app.geofences.ShopeeGeofenceReceiver"
+    }
+  },
+  {
+    "tag": "uses-library",
+    "attrs": {
+      "name": "org.apache.http.legacy",
+      "required": false
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952418,
+      "label": 2131890024,
+      "name": "com.shopee.app.ui.search.RnImageSearchProxyActivity",
+      "enabled": false,
+      "exported": true,
+      "taskAffinity": "com.shopee.app.ui.search.RnImageSearchProxyActivity",
+      "excludeFromRecents": true,
+      "launchMode": 2,
+      "autoRemoveFromRecents": true
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "android.intent.action.SEND"
+    }
+  },
+  {
+    "tag": "category",
+    "attrs": {
+      "name": "android.intent.category.DEFAULT"
+    }
+  },
+  {
+    "tag": "data",
+    "attrs": {
+      "mimeType": "image/*"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.subaccount.ui.chatroom.tobuyer.SAToBuyerChatActivity_",
+      "screenOrientation": 1,
+      "windowSoftInputMode": 18
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.subaccount.ui.chatroom.tobuyer.SAToBuyerChatHistoryActivity_",
+      "screenOrientation": 1,
+      "windowSoftInputMode": 18
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.subaccount.ui.chatroom.toagent.SAToAgentChatActivity_",
+      "screenOrientation": 1,
+      "windowSoftInputMode": 18
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952417,
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.whatsapp.view.WhatsappLoginProxyActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952418,
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.biometric.BiometricPromptActivity"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952418,
+      "label": 2131890192,
+      "name": "com.shopee.app.dre.instantmodule.biometrics.DREBiometricPromptActivity"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.biometric.EnableBiometricActivity_",
+      "screenOrientation": 1
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.network.monitor.NetworkMonitorActivity",
+      "windowSoftInputMode": 2
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952417,
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.chat.minichat.MiniChatActivity_",
+      "windowSoftInputMode": 18
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.network.monitor.TcpMonitorActivity",
+      "windowSoftInputMode": 2
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952417,
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.cookie.view.v2.CookiePrefsPopupV2Activity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.app.react.pagetrack.debug.RNTrackDebugActivity",
+      "screenOrientation": 1
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.network.diagnosis.DiagnosisForbiddenZoneActivity",
+      "windowSoftInputMode": 2
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952417,
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.chat2.rrorder.RREligibleOrdersActivity_",
+      "windowSoftInputMode": 18
+    }
+  },
+  {
+    "tag": "receiver",
+    "attrs": {
+      "name": "com.shopee.app.ui.subaccount.receivers.SAToAgentFailedChatMessageBroadcastReceiver"
+    }
+  },
+  {
+    "tag": "receiver",
+    "attrs": {
+      "name": "com.shopee.app.ui.subaccount.receivers.SAToBuyerFailedChatMessageBroadcastReceiver"
+    }
+  },
+  {
+    "tag": "receiver",
+    "attrs": {
+      "name": "com.shopee.app.ui.notification.NotificationDeleteReceiver"
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.shopee.app.ui.floatingbubble.ActivityFloatBubbleService",
+      "enabled": true,
+      "exported": false,
+      "stopWithTask": true
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.shopee.app.ui.floatingbubble.SystemFloatBubbleService",
+      "enabled": true,
+      "exported": false,
+      "stopWithTask": true
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.app.ui.floatingbubble.StartNativeFloatingBubbleActivity",
+      "exported": false,
+      "configChanges": 1440
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.app.maintenance.ui.MaintenanceModeActivity",
+      "exported": false,
+      "screenOrientation": 1
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.landing.AccountAuthLandingActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952194,
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.setting.about.pfb.DREPFBInfoActivity"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952194,
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.setting.about.pfb.DREAssetsInfoActivity"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.setting.about.dynamictranslation.DynamicTranslationResourceVersionsActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952417,
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.chat2.livestream.ChatLivestreamSessionActivity_",
+      "windowSoftInputMode": 18
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952417,
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.updatephone.UpdatePhoneProxyActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952417,
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.biometric.enabledefault.EnableDefaultBioProxyActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952417,
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.biometric.enablepopup.EnableBiometricPopupProxyActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952417,
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.guest.redirect.SignUpAddressFlowProxyActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952417,
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.alternativeauth.bind3rd.Bind3rdAccountProxyActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952417,
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.signuplogin.shared.cancel.CancelSignUpInitActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952417,
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.thirdparty.page.VerifyThirdPartyProxyActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952417,
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.alternativeauth.entry.AlternativeAuthProxyActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952198,
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.signup2.drawer.DrawerSignupProxyActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952198,
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.auth2.continueauth.view.ContinueAuthActivity_"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.ui.setting.ForbiddenZone.chat.views.ChatCollectionActivity",
+      "windowSoftInputMode": 16
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "label": 2131890192,
+      "name": "com.shopee.app.opa.presentation.ui.OpalpActivity",
+      "windowSoftInputMode": 16
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952198,
+      "name": "com.shopee.app.ui.proxy.CustomTabProxyActivity",
+      "exported": false
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952196,
+      "name": "com.shopee.app.ui.drawer.DrawerActivity",
+      "windowSoftInputMode": 2
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952723,
+      "name": "com.shopee.sz.mediasdk.ui.activity.SSZMediaActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "configChanges": 1073743008,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952723,
+      "name": "com.shopee.sz.mediasdk.ui.activity.album.SSZMediaAlbumChoiceActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "configChanges": 1073743008
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952723,
+      "name": "com.shopee.sz.mediasdk.ui.activity.livecover.SSZMediaLiveCoverChoiceActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "configChanges": 1073743008
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952722,
+      "name": "com.shopee.sz.mediasdk.editpage.SSZMultipleEditActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "configChanges": 1073743008,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952722,
+      "name": "com.shopee.sz.mediasdk.ui.activity.SSZMediaEditActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "configChanges": 1073743008,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952722,
+      "name": "com.shopee.sz.mediasdk.draftbox.ui.SSZMediaDraftBoxActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "configChanges": 1073743008,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952735,
+      "name": "com.shopee.sz.mediasdk.ui.activity.SSZMediaTrimmerActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "configChanges": 1073743008,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952735,
+      "name": "com.shopee.sz.mediasdk.ui.activity.SSZMediaTemplateAlbumActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "configChanges": 1073743008,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952735,
+      "name": "com.shopee.sz.mediasdk.ui.activity.album.SSZMediaAlbumSingleChoiceActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "configChanges": 1073743008,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952735,
+      "name": "com.shopee.sz.mediasdk.ui.activity.album.SSZMediaAlbumLiveCoverChoiceActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "configChanges": 1073743008,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952735,
+      "name": "com.shopee.sz.mediasdk.ui.activity.preview.SSZMediaTemplateFullscreenPreviewActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "configChanges": 1073743008,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952735,
+      "name": "com.shopee.sz.mediasdk.ui.activity.preview.SSZNewMediaPreviewActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "configChanges": 1073743008,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952735,
+      "name": "com.shopee.sz.mediasdk.ui.activity.SSZSspTemplatePreviewActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "configChanges": 1073743008,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952733,
+      "name": "com.shopee.sz.mediasdk.ui.activity.SSZMediaTemplateOneClipAlbumActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "configChanges": 1073743008,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952735,
+      "name": "com.shopee.sz.mediasdk.ui.activity.SSZMediaTemplateSwitchActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "configChanges": 1073743008,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952735,
+      "name": "com.shopee.sz.mediasdk.magic.SSZMagicEffectEditActivity",
+      "screenOrientation": 1,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952735,
+      "name": "com.shopee.sz.mediasdk.magicedit.activity.SSZMagicEffectEditNewActivity",
+      "screenOrientation": 1,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952721,
+      "name": "com.shopee.sz.mediasdk.music.SSZMusicChooseActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952735,
+      "name": "com.shopee.sz.mediasdk.ui.activity.SSZMediaStickerDurationActivity",
+      "screenOrientation": 1,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952735,
+      "name": "com.shopee.sz.mediasdk.effects.SSZTransitionEffectsActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "configChanges": 1073743008,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952735,
+      "name": "com.shopee.sz.mediasdk.effects.multiple.SSZMultipleEffectActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "configChanges": 1073743008,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952735,
+      "name": "com.shopee.sz.mediasdk.voiceover.SSZMediaVoiceOverActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "configChanges": 1073743008,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952721,
+      "name": "com.shopee.sz.mediasdk.music.SSZMusicCategoryListActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "configChanges": 1073743008,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952721,
+      "name": "com.shopee.sz.mediasdk.music.SSZMusicListActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "configChanges": 1073743008,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952735,
+      "name": "com.shopee.sz.mediasdk.ui.activity.SSZMediaChooseCoverActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "configChanges": 1073743008,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952735,
+      "name": "com.shopee.sz.mediasdk.coverchoose.activity.SSZMediaChooseCoverActivity2",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "configChanges": 1073743008,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952735,
+      "name": "com.shopee.sz.mediasdk.coverchoose.activity.SSZMediaCoverEditActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "configChanges": 1073743008,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952735,
+      "name": "com.shopee.sz.mediasdk.editpage.trim.SSZMultipleTrimmerActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "configChanges": 1073743008,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952735,
+      "name": "com.shopee.sz.mediasdk.editpage.trim.SSZMultipleTrimmerNewActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "configChanges": 1073743008,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952735,
+      "name": "com.shopee.sz.mediasdk.draftbox.ui.SSZDraftMultipleEditActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "configChanges": 1073743008,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952735,
+      "name": "com.shopee.sz.mediasdk.editpage.stickerduration.SSZMultipleStickerDurationActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "configChanges": 1073743008,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952727,
+      "name": "com.shopee.sz.mediasdk.productclip.SSZMediaChooseProductActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "configChanges": 1073743008,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952735,
+      "name": "com.shopee.sz.mediasdk.productclip.activity.SSZMediaProductClipAlbumActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "configChanges": 1073743008
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952025,
+      "name": "com.shopee.sz.mediasdk.productclip.activity.SSZRemotePreviewActivity",
+      "launchMode": 1,
+      "configChanges": 1073743008,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952735,
+      "name": "com.shopee.sz.mediasdk.ui.activity.album.SSZMediaAlbumAddClipActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "configChanges": 1073743008
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952025,
+      "name": "com.shopee.sz.mediasdk.tryon.SSZTryOnActivity",
+      "launchMode": 1,
+      "configChanges": 1073743008,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952735,
+      "name": "com.shopee.sz.mediasdk.tryon.SSZMediaTryOnAlbumActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "configChanges": 1073743008
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952735,
+      "name": "com.shopee.sz.mediasdk.aiposter.SSZMediaAiProductImageBackgroundActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "configChanges": 1073743008,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.sz.mediasdk.watchdog.MediaSdkWatchDogActivity",
+      "exported": false,
+      "launchMode": 1
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952735,
+      "name": "com.shopee.sz.mediasdk.sticker.product.SSZMediaProductStickerAlbumActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "configChanges": 1073743008
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952735,
+      "name": "com.shopee.sz.mediasdk.ui.activity.livecover.SSZMeidaLiveCoverCropActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952735,
+      "name": "com.shopee.sz.mediasdk.fittingroom.crop.SSZMediaFittingRoomCropActivity",
+      "screenOrientation": 1,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952722,
+      "name": "com.shopee.sz.mediasdk.fittingroom.view.SSZEditBodySizeActivity",
+      "screenOrientation": 1,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952724,
+      "name": "com.shopee.sz.mediasdk.sticker.crop.SSZMediaStickerCropActivity",
+      "screenOrientation": 1,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.addon.commonerrorhandler.impl.ui.IssueReportActivity",
+      "screenOrientation": 1
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.addon.commonerrorhandler.impl.ui.IssueReportSafeModeActivity",
+      "process": ":safemode",
+      "screenOrientation": 1
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.addon.commonerrorhandler.impl.ui.network.NetworkTroubleShootingActivity",
+      "screenOrientation": 1
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952025,
+      "name": "com.shopee.sz.mediasdk.album.preview.activity.SSZBasePreviewActivity",
+      "launchMode": 1,
+      "configChanges": 1073743008,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952025,
+      "name": "com.shopee.sz.mediasdk.album.preview.chat.SSZChatPreviewActivity",
+      "launchMode": 1,
+      "configChanges": 1073743008,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952025,
+      "name": "com.shopee.sz.mediasdk.album.preview.template.SSZTemplatePreviewActivity",
+      "launchMode": 1,
+      "configChanges": 1073743008,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952025,
+      "name": "com.shopee.sz.mediasdk.album.preview.template.oneclip.SSZTemplateOneClipPreviewActivity",
+      "launchMode": 1,
+      "configChanges": 1073743008,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131951990,
+      "name": "com.shopee.halfpdp.HalfPdpActivity",
+      "launchMode": 0,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952016,
+      "name": "com.shopee.chat.sdk.ui.image.ImageBrowserActivity"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952417,
+      "name": "com.shopee.chat.sdk.ui.chatroom.minichat.MiniBizChatActivity",
+      "windowSoftInputMode": 18
+    }
+  },
+  {
+    "tag": "receiver",
+    "attrs": {
+      "name": "com.shopee.chat.sdk.data.job.FailedBizChatMessageBroadcastReceiver"
+    }
+  },
+  {
+    "tag": "receiver",
+    "attrs": {
+      "name": "com.shopee.addon.widgetcheckin.CheckInAppWidget",
+      "exported": false,
+      "process": ":widget"
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "android.appwidget.action.APPWIDGET_UPDATE"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "android.appwidget.provider",
+      "resource": 2132082690
+    }
+  },
+  {
+    "tag": "receiver",
+    "attrs": {
+      "name": "com.shopee.addon.widgetcheckin.receiver.UpdateWidgetReceiver",
+      "exported": true
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "android.intent.action.BOOT_COMPLETED"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopeepay.nfc.kyc.NfcKycDemoActivity",
+      "exported": false
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.shopee.video_player.cache.SSZDownloadService",
+      "exported": false
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "com.google.android.exoplayer.downloadService.action.RESTART"
+    }
+  },
+  {
+    "tag": "category",
+    "attrs": {
+      "name": "android.intent.category.DEFAULT"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.sz.log.ErrorInfoActivity",
+      "exported": false
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952422,
+      "name": "com.shopee.webpopup.WebPopupActivity"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131951907,
+      "label": 2131886348,
+      "name": "com.shopee.android.pluginchat.ui.setting.messageshortcut.MessageShortcutsActivity"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131951907,
+      "label": 2131886348,
+      "name": "com.shopee.android.pluginchat.ui.setting.messageshortcut.MessageShortcutsEditActivity",
+      "windowSoftInputMode": 16
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131951907,
+      "label": 2131886348,
+      "name": "com.shopee.android.pluginchat.ui.setting.chatsetting.ChatSettingActivity"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131951907,
+      "label": 2131886348,
+      "name": "com.shopee.android.pluginchat.ui.setting.chatpermission.ChatPermissionActivity"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131951907,
+      "label": 2131886348,
+      "name": "com.shopee.android.pluginchat.ui.setting.shopsetting.SetAutoReplyActivity",
+      "windowSoftInputMode": 16
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131951907,
+      "label": 2131886348,
+      "name": "com.shopee.android.pluginchat.ui.product.ProductSelectionActivity"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131951616,
+      "name": "com.shopee.pluginaccount.ui.editprofile.EditProfileActivity",
+      "windowSoftInputMode": 2
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131951616,
+      "name": "com.shopee.pluginaccount.ui.editprofile.bio.EditProfileBioActivity",
+      "windowSoftInputMode": 16
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131951616,
+      "name": "com.shopee.pluginaccount.ui.editprofile.nickname.EditNicknameActivity",
+      "windowSoftInputMode": 16
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131951616,
+      "name": "com.shopee.pluginaccount.ui.editprofile.username.EditUsernameActivity",
+      "windowSoftInputMode": 16
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131951616,
+      "name": "com.shopee.pluginaccount.ui.editprofile.username.v2.EditUsernameActivity",
+      "windowSoftInputMode": 16
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952417,
+      "name": "com.shopee.pluginaccount.ui.editprofile.username.EditUsernameProxyActivity"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131951616,
+      "name": "com.shopee.pluginaccount.ui.setting.language.LanguageSettingActivity"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131951616,
+      "name": "com.shopee.pluginaccount.ui.changepassword.checkpassword.CheckPasswordActivity",
+      "windowSoftInputMode": 16
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131951616,
+      "name": "com.shopee.pluginaccount.ui.changepassword.mailsetting.MailSettingActivity",
+      "windowSoftInputMode": 16
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131951616,
+      "name": "com.shopee.pluginaccount.ui.changepassword.phoneask.PhoneAskActivity",
+      "windowSoftInputMode": 16
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131951616,
+      "name": "com.shopee.pluginaccount.ui.changepassword.setnewpassword.SetNewPasswordActivity",
+      "windowSoftInputMode": 16
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952417,
+      "name": "com.shopee.pluginaccount.ui.changepassword.IsAuthProxyActivity"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131951616,
+      "name": "com.shopee.pluginaccount.ui.changepassword.phoneverify.PhoneVerifyActivity",
+      "windowSoftInputMode": 16
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131951616,
+      "name": "com.shopee.pluginaccount.ui.socialaccounts.SocialAccountsActivity",
+      "windowSoftInputMode": 16
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952420,
+      "name": "com.shopee.pluginaccount.socialmedia.line.LineAuthProxyActivity"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131951616,
+      "name": "com.shopee.pluginaccount.ui.editprofile.identity.IdentityInformationActivity",
+      "windowSoftInputMode": 16
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952420,
+      "name": "com.shopee.pluginaccount.socialmedia.line.LineReAuthActivity"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 16973840,
+      "name": "com.shopeepay.sppalipay.noti.AliPayNotificationProxyActivity",
+      "exported": false
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.shopee.internetcall.nativefloatingbubble.ActivityFloatBubbleService",
+      "enabled": true,
+      "exported": false,
+      "stopWithTask": true
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.shopee.internetcall.nativefloatingbubble.SystemFloatBubbleService",
+      "enabled": true,
+      "exported": false,
+      "stopWithTask": true
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.internetcall.nativefloatingbubble.StartNativeFloatingBubbleActivity",
+      "exported": false,
+      "configChanges": 1440
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952162,
+      "name": "com.shopee.livechat.chatcore.view.ProxyActivity"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.google.android.gms.wallet.api.enabled",
+      "value": true
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.react.sdkv2.activity.ReactActivity"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952420,
+      "name": "com.shopee.react.sdkv2.activity.ReactTransparentActivity"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.facebook.shopee.react.devsupport.DevSettingsActivity"
+    }
+  },
+  {
+    "tag": "provider",
+    "attrs": {
+      "name": "com.reactnativecommunity.webview.RNCWebViewFileProvider",
+      "exported": false,
+      "authorities": "com.shopee.vn.fileprovider",
+      "grantUriPermissions": true
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "android.support.FILE_PROVIDER_PATHS",
+      "resource": 2132082693
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.shopee.internetcall.webrtc.service.RTCService",
+      "foregroundServiceType": 132
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952416,
+      "name": "com.shopee.addon.rnfloatingbubble.view.FloatingBubblePipHostActivity",
+      "taskAffinity": ".floatingbubbleactivity",
+      "excludeFromRecents": true,
+      "launchMode": 3,
+      "configChanges": 3456,
+      "supportsPictureInPicture": true
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.demoluban.portal.oom.leakmaker.ActivityLeakMaker$LeakedActivity"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.demoluban.portal.block.BlockTestActivity",
+      "exported": true
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.shopee.feniks.module.feniks.service.Syntax",
+      "process": 2131886126
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.shopee.feniks.module.feniks.service.Symbol",
+      "process": 2131886125
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.shopee.feniks.module.feniks.service.Switch",
+      "process": 2131886124
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.shopee.feniks.module.feniks.service.Survey",
+      "process": 2131886123
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.shopee.feniks.module.feniks.service.Supply",
+      "process": 2131886122
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952476,
+      "name": "com.shopee.luban.module.focuswindow.server.LuBanActivity",
+      "exported": true,
+      "process": 2131886781,
+      "launchMode": 3
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952476,
+      "name": "com.shopee.luban.module.focuswindow.server.MoveTaskToBackActivity",
+      "exported": true,
+      "process": 2131886781
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952476,
+      "name": "com.shopee.luban.module.focuswindow.server.LuBanActivity12",
+      "exported": true,
+      "process": 2131886781
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131951862,
+      "name": "com.shopee.luban.module.focuswindow.server.LuBanActivityNew",
+      "exported": true,
+      "process": 2131886781
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.shopee.luban.module.focuswindow.server.CoreService",
+      "process": 2131886781
+    }
+  },
+  {
+    "tag": "receiver",
+    "attrs": {
+      "name": "com.shopee.addon.wacodelistener.impl.WhatsAppOtpReceiver",
+      "enabled": true,
+      "exported": true
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "com.whatsapp.otp.OTP_RETRIEVED"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952063,
+      "name": "com.shopee.addon.printer.impl.PrinterProxyActivity"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.react.sdk.activity.ReactActivity"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952420,
+      "name": "com.shopee.react.sdk.activity.ReactTransparentActivity"
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.google.firebase.components.ComponentDiscoveryService",
+      "exported": false,
+      "directBootAware": true
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar",
+      "value": "com.google.firebase.components.ComponentRegistrar"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar",
+      "value": "com.google.firebase.components.ComponentRegistrar"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.google.firebase.components:com.google.firebase.iid.Registrar",
+      "value": "com.google.firebase.components.ComponentRegistrar"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar",
+      "value": "com.google.firebase.components.ComponentRegistrar"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar",
+      "value": "com.google.firebase.components.ComponentRegistrar"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar",
+      "value": "com.google.firebase.components.ComponentRegistrar"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.facebook.CustomTabMainActivity"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.facebook.CustomTabActivity",
+      "exported": true
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "android.intent.action.VIEW"
+    }
+  },
+  {
+    "tag": "category",
+    "attrs": {
+      "name": "android.intent.category.DEFAULT"
+    }
+  },
+  {
+    "tag": "category",
+    "attrs": {
+      "name": "android.intent.category.BROWSABLE"
+    }
+  },
+  {
+    "tag": "data",
+    "attrs": {
+      "scheme": "fbconnect",
+      "host": "cct.com.shopee.vn"
+    }
+  },
+  {
+    "tag": "provider",
+    "attrs": {
+      "name": "com.shopee.shopeetracker.data.ShopeeTrackerContentProvider",
+      "enabled": true,
+      "exported": false,
+      "authorities": "com.shopee.vn.ShopeeTrackerContentProvider"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.shopee.shopeetracker.android.MainProcessName",
+      "value": "com.shopee.vn"
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "androidx.credentials.playservices.CredentialProviderMetadataHolder",
+      "enabled": true,
+      "exported": false
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "androidx.credentials.CREDENTIAL_PROVIDER_KEY",
+      "value": "androidx.credentials.playservices.CredentialProviderPlayServicesImpl"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952358,
+      "name": "androidx.credentials.playservices.HiddenActivity",
+      "enabled": true,
+      "exported": false,
+      "configChanges": 1440,
+      "fitsSystemWindows": true
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 16973840,
+      "name": "com.google.android.gms.auth.api.signin.internal.SignInHubActivity",
+      "exported": false,
+      "excludeFromRecents": true
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.google.android.gms.auth.api.signin.RevocationBoundService",
+      "permission": "com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION",
+      "exported": true,
+      "visibleToInstantApps": true
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.google.mlkit.common.internal.MlKitComponentDiscoveryService",
+      "exported": false,
+      "directBootAware": true
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.google.firebase.components:com.google.mlkit.vision.barcode.internal.BarcodeRegistrar",
+      "value": "com.google.firebase.components.ComponentRegistrar"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar",
+      "value": "com.google.firebase.components.ComponentRegistrar"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar",
+      "value": "com.google.firebase.components.ComponentRegistrar"
+    }
+  },
+  {
+    "tag": "receiver",
+    "attrs": {
+      "name": "com.google.firebase.iid.FirebaseInstanceIdReceiver",
+      "permission": "com.google.android.c2dm.permission.SEND",
+      "exported": true
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "com.google.android.c2dm.intent.RECEIVE"
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.google.firebase.messaging.FirebaseMessagingService",
+      "exported": false,
+      "directBootAware": true
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {
+      "priority": 4294966796
+    }
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "com.google.firebase.MESSAGING_EVENT"
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.google.android.gms.tagmanager.TagManagerService",
+      "enabled": true,
+      "exported": false
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.google.android.gms.tagmanager.TagManagerPreviewActivity",
+      "exported": true,
+      "noHistory": true
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "data",
+    "attrs": {
+      "scheme": "tagmanager.c.com.shopee.vn"
+    }
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "android.intent.action.VIEW"
+    }
+  },
+  {
+    "tag": "category",
+    "attrs": {
+      "name": "android.intent.category.DEFAULT"
+    }
+  },
+  {
+    "tag": "category",
+    "attrs": {
+      "name": "android.intent.category.BROWSABLE"
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "androidx.work.impl.background.gcm.WorkManagerGcmService",
+      "permission": "com.google.android.gms.permission.BIND_NETWORK_TASK_SERVICE",
+      "exported": 2131034119,
+      "directBootAware": false
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "com.google.android.gms.gcm.ACTION_TASK_READY"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 16973840,
+      "name": "com.google.android.gms.common.api.GoogleApiActivity",
+      "exported": false
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "androidx.work.impl.background.systemalarm.SystemAlarmService",
+      "enabled": 2131034120,
+      "exported": false,
+      "directBootAware": false
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "androidx.work.impl.background.systemjob.SystemJobService",
+      "permission": "android.permission.BIND_JOB_SERVICE",
+      "enabled": 2131034122,
+      "exported": true,
+      "directBootAware": false
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "androidx.work.impl.foreground.SystemForegroundService",
+      "enabled": 2131034121,
+      "exported": false,
+      "directBootAware": false
+    }
+  },
+  {
+    "tag": "receiver",
+    "attrs": {
+      "name": "androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver",
+      "enabled": true,
+      "exported": false,
+      "directBootAware": false
+    }
+  },
+  {
+    "tag": "receiver",
+    "attrs": {
+      "name": "androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy",
+      "enabled": false,
+      "exported": false,
+      "directBootAware": false
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "android.intent.action.ACTION_POWER_CONNECTED"
+    }
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "android.intent.action.ACTION_POWER_DISCONNECTED"
+    }
+  },
+  {
+    "tag": "receiver",
+    "attrs": {
+      "name": "androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy",
+      "enabled": false,
+      "exported": false,
+      "directBootAware": false
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "android.intent.action.BATTERY_OKAY"
+    }
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "android.intent.action.BATTERY_LOW"
+    }
+  },
+  {
+    "tag": "receiver",
+    "attrs": {
+      "name": "androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy",
+      "enabled": false,
+      "exported": false,
+      "directBootAware": false
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "android.intent.action.DEVICE_STORAGE_LOW"
+    }
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "android.intent.action.DEVICE_STORAGE_OK"
+    }
+  },
+  {
+    "tag": "receiver",
+    "attrs": {
+      "name": "androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy",
+      "enabled": false,
+      "exported": false,
+      "directBootAware": false
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "android.net.conn.CONNECTIVITY_CHANGE"
+    }
+  },
+  {
+    "tag": "receiver",
+    "attrs": {
+      "name": "androidx.work.impl.background.systemalarm.RescheduleReceiver",
+      "enabled": false,
+      "exported": false,
+      "directBootAware": false
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "android.intent.action.BOOT_COMPLETED"
+    }
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "android.intent.action.TIME_SET"
+    }
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "android.intent.action.TIMEZONE_CHANGED"
+    }
+  },
+  {
+    "tag": "receiver",
+    "attrs": {
+      "name": "androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver",
+      "enabled": 2131034120,
+      "exported": false,
+      "directBootAware": false
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "androidx.work.impl.background.systemalarm.UpdateProxies"
+    }
+  },
+  {
+    "tag": "receiver",
+    "attrs": {
+      "name": "androidx.work.impl.diagnostics.DiagnosticsReceiver",
+      "permission": "android.permission.DUMP",
+      "enabled": true,
+      "exported": true,
+      "directBootAware": false
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "androidx.work.diagnostics.REQUEST_DIAGNOSTICS"
+    }
+  },
+  {
+    "tag": "receiver",
+    "attrs": {
+      "name": "androidx.profileinstaller.ProfileInstallReceiver",
+      "permission": "android.permission.DUMP",
+      "enabled": true,
+      "exported": true,
+      "directBootAware": false
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "androidx.profileinstaller.action.INSTALL_PROFILE"
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "androidx.profileinstaller.action.SKIP_FILE"
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "androidx.profileinstaller.action.SAVE_PROFILE"
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "androidx.profileinstaller.action.BENCHMARK_OPERATION"
+    }
+  },
+  {
+    "tag": "receiver",
+    "attrs": {
+      "name": "com.facebook.CurrentAccessTokenExpirationBroadcastReceiver",
+      "exported": false
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "com.facebook.sdk.ACTION_CURRENT_ACCESS_TOKEN_CHANGED"
+    }
+  },
+  {
+    "tag": "receiver",
+    "attrs": {
+      "name": "com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver",
+      "exported": false
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "com.facebook.sdk.ACTION_CURRENT_AUTHENTICATION_TOKEN_CHANGED"
+    }
+  },
+  {
+    "tag": "receiver",
+    "attrs": {
+      "name": "com.google.android.gms.measurement.AppMeasurementReceiver",
+      "enabled": true,
+      "exported": false
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.google.android.gms.measurement.AppMeasurementService",
+      "enabled": true,
+      "exported": false
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.google.android.gms.measurement.AppMeasurementJobService",
+      "permission": "android.permission.BIND_JOB_SERVICE",
+      "enabled": true,
+      "exported": false
+    }
+  },
+  {
+    "tag": "uses-library",
+    "attrs": {
+      "name": "androidx.window.extensions",
+      "required": false
+    }
+  },
+  {
+    "tag": "uses-library",
+    "attrs": {
+      "name": "androidx.window.sidecar",
+      "required": false
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.google.android.play.core.assetpacks.AssetPackExtractionService",
+      "enabled": false,
+      "exported": true
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.google.android.play.core.assetpacks.versionCode",
+      "value": 20202
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.google.android.play.core.assetpacks.ExtractionForegroundService",
+      "enabled": false,
+      "exported": false,
+      "foregroundServiceType": 1
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.bumptech.glide.integration.okhttp3.OkHttpGlideModule",
+      "value": "GlideModule"
+    }
+  },
+  {
+    "tag": "provider",
+    "attrs": {
+      "name": "com.reactnativecommunity.webviewv2.RNCWebViewFileProvider",
+      "exported": false,
+      "authorities": "com.shopee.vn.fileprovider",
+      "grantUriPermissions": true
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "android.support.FILE_PROVIDER_PATHS",
+      "resource": 2132082693
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "androidx.room.MultiInstanceInvalidationService",
+      "exported": false,
+      "directBootAware": true
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.google.android.datatransport.runtime.backends.TransportBackendDiscovery",
+      "exported": false
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "backend:com.google.android.datatransport.cct.CctBackendFactory",
+      "value": "cct"
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService",
+      "permission": "android.permission.BIND_JOB_SERVICE",
+      "exported": false
+    }
+  },
+  {
+    "tag": "receiver",
+    "attrs": {
+      "name": "com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver",
+      "exported": false
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 16973840,
+      "name": "com.jakewharton.processphoenix.ProcessPhoenix",
+      "process": ":phoenix"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.facebook.soloader.enabled",
+      "value": false
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.shopee.shpssdk.wvvvuvww",
+      "enabled": true,
+      "exported": false,
+      "process": ":wvvvuvww",
+      "isolatedProcess": true,
+      "useAppZygote": true
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952410,
+      "name": "com.google.android.play.core.common.PlayCoreDialogWrapperActivity",
+      "exported": false,
+      "stateNotNeeded": true
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.huawei.hms.client.service.name:ads-identifier",
+      "value": "ads-identifier:3.4.62.300"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "huawei_module_scankit_local",
+      "value": 21200301
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "huawei_module_scankit_sdk_version",
+      "value": "scanplus:2.12.0.301"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.huawei.hms.client.service.name:scanplus",
+      "value": "scanplus:2.12.0.301"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.huawei.hms.min_api_level:scanplus:huawei_module_scankit",
+      "value": 1
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.huawei.hms.min_api_level:scanplus:hmscore",
+      "value": 1
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.huawei.hms.hmsscankit.ScanKitActivity",
+      "launchMode": 2,
+      "configChanges": 4032
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.huawei.hms.client.service.name:dynamic-api",
+      "value": "dynamic-api:1.0.24.300"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.huawei.hms.min_api_level:dynamic-api:huawei_module_dynamicloader",
+      "value": 10
+    }
+  },
+  {
+    "tag": "provider",
+    "attrs": {
+      "name": "com.huawei.hms.mlsdk.common.provider.MLInitializerProvider",
+      "exported": false,
+      "authorities": "com.shopee.vn.MLInitializerProvider"
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.huawei.agconnect.core.ServiceDiscovery",
+      "exported": false
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.iap.android.mppclient.container.activity.ACContainerActivity",
+      "configChanges": 1248
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.iap.android.mppclient.container.activity.H5NetworkCheckActivity"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952343,
+      "name": "com.shopee.shopeepaysdk.livenesscheck.ui.LivenessCheckActivity",
+      "multiprocess": true,
+      "screenOrientation": 1
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.shopeepaysdk.auth.password.ui.updatepp.UpdatePasswordActivity",
+      "multiprocess": true,
+      "screenOrientation": 1,
+      "windowSoftInputMode": 34
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.shopeepaysdk.auth.password.ui.forgetpp.ForgetPasswordActivity",
+      "multiprocess": true,
+      "screenOrientation": 1,
+      "windowSoftInputMode": 34
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.shopeepaysdk.auth.password.ui.ExceptionActivity",
+      "multiprocess": true,
+      "screenOrientation": 1,
+      "windowSoftInputMode": 34
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.shopeepaysdk.auth.shpssdk.ui.AntiScamActivity",
+      "multiprocess": true,
+      "launchMode": 2,
+      "screenOrientation": 1,
+      "windowSoftInputMode": 34
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 16973840,
+      "name": "com.shopee.shopeepaysdk.auth.biometric.core.system.biometric.BiometricEmptyActivity",
+      "multiprocess": true
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.shopeepaysdk.auth.ui.BiometricGuideActivity",
+      "multiprocess": true,
+      "screenOrientation": 1
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131951996,
+      "name": "com.shopee.live.livestreaming.anchor.LiveStreamingAnchorActivityV2",
+      "exported": false,
+      "launchMode": 2,
+      "screenOrientation": 1,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131951995,
+      "name": "com.shopee.live.livestreaming.audience.activity.LiveStreamingAudienceActivity",
+      "exported": false,
+      "stateNotNeeded": false,
+      "excludeFromRecents": true,
+      "screenOrientation": 1,
+      "configChanges": 3488,
+      "allowTaskReparenting": true,
+      "windowSoftInputMode": 48,
+      "autoRemoveFromRecents": true,
+      "resizeableActivity": true,
+      "supportsPictureInPicture": true
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131951995,
+      "name": "com.shopee.live.livestreaming.audience.activity.LiveStreamingReplayActivity",
+      "exported": false,
+      "screenOrientation": 1,
+      "configChanges": 1184,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131951995,
+      "name": "com.shopee.live.livestreaming.feature.forbidden.LiveStreamingForbiddenZoneActivity",
+      "exported": false,
+      "launchMode": 2,
+      "screenOrientation": 1,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "com.shopee.livestreaming.forbiddenzone"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131951995,
+      "name": "com.shopee.live.livestreaming.anchor.voucher.vouchermanager.AddVoucherActivity",
+      "exported": false,
+      "launchMode": 2,
+      "screenOrientation": 1
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131951997,
+      "name": "com.shopee.live.livestreaming.feature.product.clip.ClipErrorPageActivity",
+      "exported": false,
+      "screenOrientation": 1
+    }
+  },
+  {
+    "tag": "receiver",
+    "attrs": {
+      "name": "com.shopee.live.livestreaming.util.NetworkStateReceiver"
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.shopee.live.livestreaming.feature.floatwindow.service.FloatVideoService",
+      "exported": false
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "com.shopee.livestreaming.livefloatservice"
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.shopee.liveimsdk.custom.CustomIMSingleService",
+      "exported": false
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "com.shopee.liveimsdk.CUSTOM_IM_SINGLE_SERVICE"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.mk.eid.activity.ReadCardActivity",
+      "exported": false,
+      "screenOrientation": 1
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.mk.eid.activity.ExtractActivity",
+      "exported": false,
+      "screenOrientation": 1
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952040,
+      "name": "com.mk.eid.views.DialogActivity",
+      "excludeFromRecents": true
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.sz.luckyvideo.publishvideo.PublishVideoActivity",
+      "launchMode": 0,
+      "screenOrientation": 1,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.sz.luckyvideo.importer.SyncInsActivity",
+      "launchMode": 0,
+      "screenOrientation": 1,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.sz.luckyvideo.publishvideo.preview.PreviewVideoActivity",
+      "launchMode": 0,
+      "screenOrientation": 1,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.sz.luckyvideo.interactivetext.mention.MentionActivity",
+      "launchMode": 0,
+      "screenOrientation": 1,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.sz.luckyvideo.nativeplayer.activity.NativePlayerActivity",
+      "launchMode": 0,
+      "screenOrientation": 1,
+      "configChanges": 3376,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "name": "com.shopee.sz.luckyvideo.mergepage.MergePageActivity",
+      "launchMode": 0,
+      "screenOrientation": 1,
+      "configChanges": 3504,
+      "windowSoftInputMode": 48
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.shopee.sz.luckyvideo.common.utils.download.VideoDownloadService",
+      "permission": "android.permission.BIND_JOB_SERVICE",
+      "enabled": true,
+      "exported": false
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "com.google.android.exoplayer.downloadService.action.RESTART"
+    }
+  },
+  {
+    "tag": "category",
+    "attrs": {
+      "name": "android.intent.category.DEFAULT"
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "com.google.android.exoplayer.downloadService.action.RESTART"
+    }
+  },
+  {
+    "tag": "category",
+    "attrs": {
+      "name": "android.intent.category.DEFAULT"
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.shopee.inappcall.connectionservice.ShopeeConnectionService",
+      "permission": "android.permission.BIND_TELECOM_CONNECTION_SERVICE",
+      "exported": true
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "android.telecom.ConnectionService"
+    }
+  },
+  {
+    "tag": "intent-filter",
+    "attrs": {}
+  },
+  {
+    "tag": "action",
+    "attrs": {
+      "name": "android.telecom.ConnectionService"
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.shopee.inappcall.service.InAppIncomingCallService",
+      "foregroundServiceType": 132
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.shopee.inappcall.service.InAppOutgoingCallService",
+      "foregroundServiceType": 132
+    }
+  },
+  {
+    "tag": "service",
+    "attrs": {
+      "name": "com.shopee.inappcall.floatingbubble.ActivityFloatBubbleService",
+      "enabled": true,
+      "exported": false,
+      "stopWithTask": true
+    }
+  },
+  {
+    "tag": "receiver",
+    "attrs": {
+      "name": "com.shopee.inappcall.ui.notification.inappnotification.incomingcall.DeclineCallBroadcastReceiver"
+    }
+  },
+  {
+    "tag": "activity",
+    "attrs": {
+      "theme": 2131952359,
+      "name": "com.shopee.inappcall.ui.callpage.CallFullScreenActivity",
+      "launchMode": 1,
+      "screenOrientation": 1,
+      "showOnLockScreen": true,
+      "showWhenLocked": true
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.shopee.luban.BUILD_UUID",
+      "value": "cdf75021-5359-4a94-877c-dc1edc4f0fef"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.shopee.luban.REGION",
+      "value": "VN"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.shopee.luban.APP_TYPE",
+      "value": "SHOPEE"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.shopee.luban.PLATFORM",
+      "value": "ANDROID"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.android.dynamic.apk.fused.modules",
+      "value": "base,dfplugininappcallsdk,dfpluginquic,dfpluginseabank,dfpluginshopee12,dfpluginshopee15,dfpluginshopee16,dfpluginshopee2,dfpluginshopee8,dfpluginshopee9,dfpluginshopeepay"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.android.vending.splits.required",
+      "value": true
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.android.stamp.source",
+      "value": "https://play.google.com/store"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.android.stamp.type",
+      "value": "STAMP_TYPE_DISTRIBUTION_APK"
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.android.vending.splits",
+      "resource": 2132082703
+    }
+  },
+  {
+    "tag": "meta-data",
+    "attrs": {
+      "name": "com.android.vending.derived.apk.id",
+      "value": 4
+    }
+  }
+]

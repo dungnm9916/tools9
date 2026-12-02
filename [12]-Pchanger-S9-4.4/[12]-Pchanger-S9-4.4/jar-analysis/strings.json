@@ -1,0 +1,9350 @@
+[
+  {
+    "class": "com.package.ea",
+    "method": "anyValidIdentifierName",
+    "line": 242,
+    "value": "rm -rf /data/local/tmp/xapk_install && mkdir -p /data/local/tmp/xapk_install"
+  },
+  {
+    "class": "com.package.ea",
+    "method": "anyValidIdentifierName",
+    "line": 285,
+    "value": "SyncService is null"
+  },
+  {
+    "class": "com.package.ea",
+    "method": "anyValidIdentifierName",
+    "line": 316,
+    "value": "manifest.json"
+  },
+  {
+    "class": "com.package.ea",
+    "method": "anyValidIdentifierName",
+    "line": 355,
+    "value": "UTF-8"
+  },
+  {
+    "class": "com.package.ea",
+    "method": "anyValidIdentifierName",
+    "line": 361,
+    "value": "package_name"
+  },
+  {
+    "class": "com.package.ea",
+    "method": "anyValidIdentifierName",
+    "line": 366,
+    "value": "package_name"
+  },
+  {
+    "class": "com.package.ea",
+    "method": "anyValidIdentifierName",
+    "line": 408,
+    "value": ".apk"
+  },
+  {
+    "class": "com.package.ea",
+    "method": "anyValidIdentifierName",
+    "line": 413,
+    "value": ".obb"
+  },
+  {
+    "class": "com.package.ea",
+    "method": "anyValidIdentifierName",
+    "line": 421,
+    "value": "xapk_"
+  },
+  {
+    "class": "com.package.ea",
+    "method": "anyValidIdentifierName",
+    "line": 597,
+    "value": "XAPK không chứa .apk"
+  },
+  {
+    "class": "com.package.ea",
+    "method": "anyValidIdentifierName",
+    "line": 602,
+    "value": "pm install-create -r"
+  },
+  {
+    "class": "com.package.ea",
+    "method": "anyValidIdentifierName",
+    "line": 661,
+    "value": "success"
+  },
+  {
+    "class": "com.package.ea",
+    "method": "anyValidIdentifierName",
+    "line": 727,
+    "value": "rm -rf /data/local/tmp/xapk_install"
+  },
+  {
+    "class": "com.package.ea",
+    "method": "anyValidIdentifierName",
+    "line": 737,
+    "value": "Success"
+  },
+  {
+    "class": "com.package.ea",
+    "method": "anyValidIdentifierName",
+    "line": 799,
+    "value": "\\s+"
+  },
+  {
+    "class": "com.package.ea",
+    "method": "anyValidIdentifierName",
+    "line": 821,
+    "value": "\\d+"
+  },
+  {
+    "class": "com.package.Aa",
+    "method": "anyValidIdentifierName",
+    "line": 101,
+    "value": "%.2f %.2f"
+  },
+  {
+    "class": "com.package.Ga",
+    "method": "anyValidIdentifierName",
+    "line": 32,
+    "value": "cmd"
+  },
+  {
+    "class": "com.package.Ga",
+    "method": "anyValidIdentifierName",
+    "line": 42,
+    "value": "/c"
+  },
+  {
+    "class": "com.package.Ga",
+    "method": "c",
+    "line": 118,
+    "value": "fxml/popup.fxml"
+  },
+  {
+    "class": "com.package.Ga",
+    "method": "c",
+    "line": 159,
+    "value": "Báo Lỗi"
+  },
+  {
+    "class": "com.package.Ga",
+    "method": "anyValidIdentifierName",
+    "line": 200,
+    "value": "https://t.me/nct070797"
+  },
+  {
+    "class": "com.package.Ga",
+    "method": "anyValidIdentifierName",
+    "line": 240,
+    "value": "fxml/popup.fxml"
+  },
+  {
+    "class": "com.package.Ga",
+    "method": "anyValidIdentifierName",
+    "line": 269,
+    "value": "Hướng Dẫn"
+  },
+  {
+    "class": "com.package.ia",
+    "method": "<clinit>",
+    "line": 63,
+    "value": "SerialNo"
+  },
+  {
+    "class": "com.package.ia",
+    "method": "<clinit>",
+    "line": 69,
+    "value": "GLVendor"
+  },
+  {
+    "class": "com.package.ia",
+    "method": "<clinit>",
+    "line": 75,
+    "value": "GLRender"
+  },
+  {
+    "class": "com.package.ia",
+    "method": "<clinit>",
+    "line": 81,
+    "value": "GLVersion"
+  },
+  {
+    "class": "com.package.ia",
+    "method": "<clinit>",
+    "line": 87,
+    "value": "lat"
+  },
+  {
+    "class": "com.package.ia",
+    "method": "<clinit>",
+    "line": 93,
+    "value": "lon"
+  },
+  {
+    "class": "com.package.ia",
+    "method": "<clinit>",
+    "line": 99,
+    "value": "androidID"
+  },
+  {
+    "class": "com.package.ia",
+    "method": "<clinit>",
+    "line": 105,
+    "value": "model"
+  },
+  {
+    "class": "com.package.ia",
+    "method": "<clinit>",
+    "line": 111,
+    "value": "IccSerialNumber"
+  },
+  {
+    "class": "com.package.ia",
+    "method": "<clinit>",
+    "line": 117,
+    "value": "PhoneNumber"
+  },
+  {
+    "class": "com.package.ia",
+    "method": "<clinit>",
+    "line": 123,
+    "value": "PhoneNumberMsisdn"
+  },
+  {
+    "class": "com.package.ia",
+    "method": "<clinit>",
+    "line": 129,
+    "value": "SimOperatorName"
+  },
+  {
+    "class": "com.package.ia",
+    "method": "<clinit>",
+    "line": 135,
+    "value": "IMEI"
+  },
+  {
+    "class": "com.package.ia",
+    "method": "<clinit>",
+    "line": 141,
+    "value": "Meid"
+  },
+  {
+    "class": "com.package.ia",
+    "method": "<clinit>",
+    "line": 147,
+    "value": "SimOperator"
+  },
+  {
+    "class": "com.package.ia",
+    "method": "<clinit>",
+    "line": 153,
+    "value": "CountryCode"
+  },
+  {
+    "class": "com.package.ia",
+    "method": "<clinit>",
+    "line": 159,
+    "value": "SimSerial"
+  },
+  {
+    "class": "com.package.ia",
+    "method": "<clinit>",
+    "line": 165,
+    "value": "SubscriberId"
+  },
+  {
+    "class": "com.package.ia",
+    "method": "<clinit>",
+    "line": 171,
+    "value": "wifiName"
+  },
+  {
+    "class": "com.package.ia",
+    "method": "<clinit>",
+    "line": 177,
+    "value": "BSSID"
+  },
+  {
+    "class": "com.package.ia",
+    "method": "<clinit>",
+    "line": 183,
+    "value": "wifiMac"
+  },
+  {
+    "class": "com.package.ia",
+    "method": "<clinit>",
+    "line": 189,
+    "value": "realtime"
+  },
+  {
+    "class": "com.package.ia",
+    "method": "<clinit>",
+    "line": 195,
+    "value": "salt"
+  },
+  {
+    "class": "com.package.ia",
+    "method": "<clinit>",
+    "line": 200,
+    "value": "/system/etc/serial"
+  },
+  {
+    "class": "com.package.Fa",
+    "method": "anyValidIdentifierName",
+    "line": 7,
+    "value": "EC"
+  },
+  {
+    "class": "com.package.Fa",
+    "method": "anyValidIdentifierName",
+    "line": 88,
+    "value": "RSA"
+  },
+  {
+    "class": "com.package.Fa",
+    "method": "D",
+    "line": 379,
+    "value": "secp256r1"
+  },
+  {
+    "class": "com.package.Fa",
+    "method": "D",
+    "line": 422,
+    "value": "EC PRIVATE KEY"
+  },
+  {
+    "class": "com.package.Fa",
+    "method": "D",
+    "line": 497,
+    "value": "&"
+  },
+  {
+    "class": "com.package.Fa",
+    "method": "D",
+    "line": 499,
+    "value": "&amp;"
+  },
+  {
+    "class": "com.package.Fa",
+    "method": "D",
+    "line": 502,
+    "value": "<"
+  },
+  {
+    "class": "com.package.Fa",
+    "method": "D",
+    "line": 504,
+    "value": "&lt;"
+  },
+  {
+    "class": "com.package.Fa",
+    "method": "D",
+    "line": 507,
+    "value": ">"
+  },
+  {
+    "class": "com.package.Fa",
+    "method": "D",
+    "line": 509,
+    "value": "&gt;"
+  },
+  {
+    "class": "com.package.Fa",
+    "method": "D",
+    "line": 512,
+    "value": "\""
+  },
+  {
+    "class": "com.package.Fa",
+    "method": "D",
+    "line": 514,
+    "value": "&quot;"
+  },
+  {
+    "class": "com.package.Fa",
+    "method": "D",
+    "line": 517,
+    "value": "'"
+  },
+  {
+    "class": "com.package.Fa",
+    "method": "D",
+    "line": 519,
+    "value": "&apos;"
+  },
+  {
+    "class": "com.package.Fa",
+    "method": "main",
+    "line": 528,
+    "value": "sw"
+  },
+  {
+    "class": "com.package.Fa",
+    "method": "anyValidIdentifierName",
+    "line": 577,
+    "value": "RSA PRIVATE KEY"
+  },
+  {
+    "class": "com.package.Fa",
+    "method": "anyValidIdentifierName",
+    "line": 588,
+    "value": "secp256r1"
+  },
+  {
+    "class": "com.package.Fa",
+    "method": "anyValidIdentifierName",
+    "line": 592,
+    "value": "secp256r1"
+  },
+  {
+    "class": "com.package.Fa",
+    "method": "anyValidIdentifierName",
+    "line": 599,
+    "value": "CN=Android Software Attestation Key (EC TEST), O=Example, C=US"
+  },
+  {
+    "class": "com.package.Fa",
+    "method": "anyValidIdentifierName",
+    "line": 601,
+    "value": "CN=Android Attestation Root (EC TEST), O=Example, C=US"
+  },
+  {
+    "class": "com.package.Fa",
+    "method": "anyValidIdentifierName",
+    "line": 603,
+    "value": "SHA256withECDSA"
+  },
+  {
+    "class": "com.package.Fa",
+    "method": "anyValidIdentifierName",
+    "line": 625,
+    "value": "CN=Android Software Attestation Key (RSA TEST), O=Example, C=US"
+  },
+  {
+    "class": "com.package.Fa",
+    "method": "anyValidIdentifierName",
+    "line": 627,
+    "value": "CN=Android Attestation Root (RSA TEST), O=Example, C=US"
+  },
+  {
+    "class": "com.package.Fa",
+    "method": "anyValidIdentifierName",
+    "line": 629,
+    "value": "SHA256withRSA"
+  },
+  {
+    "class": "com.package.Fa",
+    "method": "anyValidIdentifierName",
+    "line": 735,
+    "value": " "
+  },
+  {
+    "class": "com.package.Fa",
+    "method": "anyValidIdentifierName",
+    "line": 745,
+    "value": "\\r?\\n"
+  },
+  {
+    "class": "com.package.Fa",
+    "method": "anyValidIdentifierName",
+    "line": 772,
+    "value": "\n"
+  },
+  {
+    "class": "com.package.Fa",
+    "method": "anyValidIdentifierName",
+    "line": 784,
+    "value": "sw"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 48,
+    "value": "3.18"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 77,
+    "value": "4.9"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 91,
+    "value": "4.14"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 104,
+    "value": "4.19"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 117,
+    "value": "5.4"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 130,
+    "value": "5.10"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 145,
+    "value": "5.15"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "D",
+    "line": 329,
+    "value": "4.14"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "D",
+    "line": 343,
+    "value": "4.19"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "D",
+    "line": 358,
+    "value": "5.4"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "D",
+    "line": 372,
+    "value": "5.10"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "D",
+    "line": 386,
+    "value": "5.15"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "D",
+    "line": 427,
+    "value": "android12-5"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "D",
+    "line": 437,
+    "value": "android12-3"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "D",
+    "line": 457,
+    "value": "android12-3"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "D",
+    "line": 466,
+    "value": "android12-9"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "D",
+    "line": 486,
+    "value": "android12-9"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "D",
+    "line": 495,
+    "value": "android12-7"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "D",
+    "line": 515,
+    "value": "android12-7"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "D",
+    "line": 524,
+    "value": "android12-5"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "D",
+    "line": 545,
+    "value": "android12-5"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 597,
+    "value": "4.9"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 607,
+    "value": "4.14"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 617,
+    "value": "4.19"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 626,
+    "value": "5.4"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 635,
+    "value": "5.10"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 644,
+    "value": "5.15"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 673,
+    "value": "aosp"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 683,
+    "value": "qualcomm"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 693,
+    "value": "exynos"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 702,
+    "value": "mediatek"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 736,
+    "value": "userdebug"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 746,
+    "value": "eng"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 755,
+    "value": "perf"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 764,
+    "value": "hwasan"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 816,
+    "value": "SMP PREEMPT"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 825,
+    "value": "SMP"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 834,
+    "value": "PREEMPT"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 843,
+    "value": "SMP PREEMPT RT"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 952,
+    "value": "UTC"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 959,
+    "value": "localhost"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 962,
+    "value": "aarch64"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 992,
+    "value": "0123456789abcdef"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 1032,
+    "value": "UTC"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 1085,
+    "value": "UTC"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 1202,
+    "value": "GMT%+d:00"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 1281,
+    "value": "4.9"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 1295,
+    "value": "4.14"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 1309,
+    "value": "4.19"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 1322,
+    "value": "5.4"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 1335,
+    "value": "5.10"
+  },
+  {
+    "class": "com.package.Ka",
+    "method": "anyValidIdentifierName",
+    "line": 1349,
+    "value": "5.15"
+  },
+  {
+    "class": "com.package.ga",
+    "method": "c",
+    "line": 44,
+    "value": "EEE MMM dd HH:mm:ss"
+  },
+  {
+    "class": "com.package.ga",
+    "method": "c",
+    "line": 67,
+    "value": "UTC"
+  },
+  {
+    "class": "com.package.ga",
+    "method": "c",
+    "line": 71,
+    "value": "UTC"
+  },
+  {
+    "class": "com.package.ga",
+    "method": "c",
+    "line": 92,
+    "value": "#%d %s %s %s %d"
+  },
+  {
+    "class": "com.package.ga",
+    "method": "D",
+    "line": 163,
+    "value": "Linux %s %s %s %s"
+  },
+  {
+    "class": "com.package.Da",
+    "method": "anyValidIdentifierName",
+    "line": 337,
+    "value": "Roboto"
+  },
+  {
+    "class": "com.package.ca",
+    "method": "anyValidIdentifierName",
+    "line": 11,
+    "value": "java.version"
+  },
+  {
+    "class": "com.package.ca",
+    "method": "anyValidIdentifierName",
+    "line": 23,
+    "value": "11"
+  },
+  {
+    "class": "com.package.ca",
+    "method": "anyValidIdentifierName",
+    "line": 35,
+    "value": "Cảnh báo JDK không tương thích"
+  },
+  {
+    "class": "com.package.ca",
+    "method": "anyValidIdentifierName",
+    "line": 42,
+    "value": "Phần mềm này yêu cầu chạy bằng JDK 11.\nVui lòng cài hoặc chạy lại bằng JDK 11 để tránh lỗi không mong muốn."
+  },
+  {
+    "class": "com.package.Ea",
+    "method": "D",
+    "line": 135,
+    "value": "\\d{8}"
+  },
+  {
+    "class": "com.package.Ea",
+    "method": "D",
+    "line": 141,
+    "value": "TAC must be exactly 8 digits"
+  },
+  {
+    "class": "com.package.Ea",
+    "method": "anyValidIdentifierName",
+    "line": 197,
+    "value": "\\d{14}"
+  },
+  {
+    "class": "com.package.Ea",
+    "method": "anyValidIdentifierName",
+    "line": 203,
+    "value": "base14 must be exactly 14 digits"
+  },
+  {
+    "class": "com.package.Ea",
+    "method": "anyValidIdentifierName",
+    "line": 229,
+    "value": "\\d{15}"
+  },
+  {
+    "class": "com.package.La",
+    "method": "<clinit>",
+    "line": 37,
+    "value": "TOP"
+  },
+  {
+    "class": "com.package.La",
+    "method": "<clinit>",
+    "line": 49,
+    "value": "BOTTOM"
+  },
+  {
+    "class": "com.package.La",
+    "method": "<clinit>",
+    "line": 61,
+    "value": "LEFT"
+  },
+  {
+    "class": "com.package.La",
+    "method": "<clinit>",
+    "line": 73,
+    "value": "RIGHT"
+  },
+  {
+    "class": "com.package.ha",
+    "method": "anyValidIdentifierName",
+    "line": 90,
+    "value": "%02x"
+  },
+  {
+    "class": "com.package.ha",
+    "method": "anyValidIdentifierName",
+    "line": 172,
+    "value": "2.0"
+  },
+  {
+    "class": "com.package.ha",
+    "method": "anyValidIdentifierName",
+    "line": 182,
+    "value": "3.0"
+  },
+  {
+    "class": "com.package.ha",
+    "method": "anyValidIdentifierName",
+    "line": 191,
+    "value": "3.1"
+  },
+  {
+    "class": "com.package.ha",
+    "method": "anyValidIdentifierName",
+    "line": 200,
+    "value": "3.2"
+  },
+  {
+    "class": "com.package.ha",
+    "method": "anyValidIdentifierName",
+    "line": 223,
+    "value": "Mali"
+  },
+  {
+    "class": "com.package.ha",
+    "method": "anyValidIdentifierName",
+    "line": 232,
+    "value": "Adreno"
+  },
+  {
+    "class": "com.package.ha",
+    "method": "anyValidIdentifierName",
+    "line": 242,
+    "value": "PowerVR"
+  },
+  {
+    "class": "com.package.ha",
+    "method": "anyValidIdentifierName",
+    "line": 251,
+    "value": "Mali"
+  },
+  {
+    "class": "com.package.ha",
+    "method": "anyValidIdentifierName",
+    "line": 332,
+    "value": "OpenGL ES %s v1.r%dp%d-0%dbet%d.mbs2v%d _0.%s"
+  },
+  {
+    "class": "com.package.ha",
+    "method": "anyValidIdentifierName",
+    "line": 411,
+    "value": "Adreno"
+  },
+  {
+    "class": "com.package.ha",
+    "method": "anyValidIdentifierName",
+    "line": 514,
+    "value": "OpenGL ES %s V@%d.%d (GIT@%s, I%s) (Date %04d.%02d.%02d)"
+  },
+  {
+    "class": "com.package.ha",
+    "method": "anyValidIdentifierName",
+    "line": 653,
+    "value": "OpenGL ES %s build %d.%d@%d hash:%s"
+  },
+  {
+    "class": "com.package.la",
+    "method": "anyValidIdentifierName",
+    "line": 13,
+    "value": "Chọn thư mục backup"
+  },
+  {
+    "class": "com.package.la",
+    "method": "anyValidIdentifierName",
+    "line": 213,
+    "value": "Không tìm thấy file, liên hệ admin để hỗ trợ."
+  },
+  {
+    "class": "com.package.la",
+    "method": "anyValidIdentifierName",
+    "line": 271,
+    "value": "Không tìm thấy file, liên hệ admin để hỗ trợ."
+  },
+  {
+    "class": "com.package.la",
+    "method": "anyValidIdentifierName",
+    "line": 454,
+    "value": "Không tìm thấy file, liên hệ admin để hỗ trợ."
+  },
+  {
+    "class": "com.package.la",
+    "method": "anyValidIdentifierName",
+    "line": 505,
+    "value": "1.1"
+  },
+  {
+    "class": "com.package.la",
+    "method": "anyValidIdentifierName",
+    "line": 520,
+    "value": "Chưa chọn"
+  },
+  {
+    "class": "com.package.fa",
+    "method": "anyValidIdentifierName",
+    "line": 31,
+    "value": ","
+  },
+  {
+    "class": "com.package.fa",
+    "method": "anyValidIdentifierName",
+    "line": 111,
+    "value": "="
+  },
+  {
+    "class": "com.package.fa",
+    "method": "anyValidIdentifierName",
+    "line": 116,
+    "value": " = "
+  },
+  {
+    "class": "com.package.fa",
+    "method": "anyValidIdentifierName",
+    "line": 241,
+    "value": "country_code"
+  },
+  {
+    "class": "com.package.fa",
+    "method": "anyValidIdentifierName",
+    "line": 251,
+    "value": "latlng"
+  },
+  {
+    "class": "com.package.fa",
+    "method": "anyValidIdentifierName",
+    "line": 273,
+    "value": "#.######"
+  },
+  {
+    "class": "com.package.fa",
+    "method": "anyValidIdentifierName",
+    "line": 287,
+    "value": ","
+  },
+  {
+    "class": "com.package.fa",
+    "method": "anyValidIdentifierName",
+    "line": 289,
+    "value": "."
+  },
+  {
+    "class": "com.package.fa",
+    "method": "anyValidIdentifierName",
+    "line": 301,
+    "value": ","
+  },
+  {
+    "class": "com.package.fa",
+    "method": "anyValidIdentifierName",
+    "line": 303,
+    "value": "."
+  },
+  {
+    "class": "com.package.fa",
+    "method": "anyValidIdentifierName",
+    "line": 307,
+    "value": "timezones"
+  },
+  {
+    "class": "com.package.fa",
+    "method": "anyValidIdentifierName",
+    "line": 323,
+    "value": "name"
+  },
+  {
+    "class": "com.package.fa",
+    "method": "anyValidIdentifierName",
+    "line": 328,
+    "value": "country_code"
+  },
+  {
+    "class": "com.package.fa",
+    "method": "anyValidIdentifierName",
+    "line": 333,
+    "value": "capital"
+  },
+  {
+    "class": "com.package.fa",
+    "method": "anyValidIdentifierName",
+    "line": 340,
+    "value": "en"
+  },
+  {
+    "class": "com.package.fa",
+    "method": "anyValidIdentifierName",
+    "line": 353,
+    "value": "VN"
+  },
+  {
+    "class": "com.package.fa",
+    "method": "anyValidIdentifierName",
+    "line": 385,
+    "value": ","
+  },
+  {
+    "class": "com.package.fa",
+    "method": "anyValidIdentifierName",
+    "line": 387,
+    "value": "."
+  },
+  {
+    "class": "com.package.fa",
+    "method": "anyValidIdentifierName",
+    "line": 400,
+    "value": ","
+  },
+  {
+    "class": "com.package.fa",
+    "method": "anyValidIdentifierName",
+    "line": 402,
+    "value": "."
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 95,
+    "value": "Error"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 170,
+    "value": "pm uninstall -k --user 0 com.android.vending && "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 174,
+    "value": "pm uninstall -k --user 0 com.google.android.gms && "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 178,
+    "value": "pm uninstall -k --user 0 com.google.android.googlequicksearchbox"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 185,
+    "value": "pm install-existing com.android.vending && "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 189,
+    "value": "pm install-existing com.google.android.gms && "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 193,
+    "value": "pm install-existing com.google.android.googlequicksearchbox"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 237,
+    "value": "Error"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "L",
+    "line": 271,
+    "value": "/data/data/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "L",
+    "line": 276,
+    "value": " "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "L",
+    "line": 280,
+    "value": "/data/user_de/0/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "L",
+    "line": 285,
+    "value": " "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "L",
+    "line": 289,
+    "value": "/sdcard/Android/data/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "L",
+    "line": 294,
+    "value": " "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "L",
+    "line": 298,
+    "value": "/data/misc/profiles/ref/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "L",
+    "line": 303,
+    "value": " "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "L",
+    "line": 307,
+    "value": "/data/misc/profiles/cur/0/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "L",
+    "line": 312,
+    "value": " "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "L",
+    "line": 316,
+    "value": "/data_mirror/ref_profiles/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "L",
+    "line": 321,
+    "value": " "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "L",
+    "line": 325,
+    "value": "/data_mirror/data_de/null/0/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "L",
+    "line": 330,
+    "value": " "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "L",
+    "line": 334,
+    "value": "/data_mirror/data_ce/null/0/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "L",
+    "line": 339,
+    "value": " "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "L",
+    "line": 343,
+    "value": "/data_mirror/cur_profiles/0/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "L",
+    "line": 348,
+    "value": " "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "L",
+    "line": 358,
+    "value": "/data/system"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "L",
+    "line": 361,
+    "value": " "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "L",
+    "line": 365,
+    "value": "/data/system_de"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "L",
+    "line": 368,
+    "value": " "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "L",
+    "line": 372,
+    "value": "/data/system_ce"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "L",
+    "line": 375,
+    "value": " "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 406,
+    "value": "="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 420,
+    "value": "="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 477,
+    "value": "\\data\\adb\\adb.exe"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 482,
+    "value": "\\data\\vysor\\scrcpy.exe"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 487,
+    "value": "Lỗi Adb, Liên hệ admin để hỗ trợ."
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 491,
+    "value": "Không thể kết nối Server, Tắt mở lại tool hoặc Liên hệ admin để hỗ trợ."
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 495,
+    "value": "Có lỗi với model Tool, Liên hệ admin để kiểm tra."
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 499,
+    "value": "\\data\\info\\locationCountry.json"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 503,
+    "value": "\\data\\info\\packageWipe"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 507,
+    "value": "\\data\\key"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 511,
+    "value": "\\data\\info\\packageUninstall"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 515,
+    "value": "\\data\\info\\config.txt"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 519,
+    "value": "\\data\\apk\\Pchanger_GetGmail.apk"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 523,
+    "value": "\\data\\info\\data"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 527,
+    "value": "\\data\\info\\console.log"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 531,
+    "value": "\\update.jar"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 535,
+    "value": "\\data\\info\\update"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 539,
+    "value": "\\data\\info\\version"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 543,
+    "value": "\\data\\image\\"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 547,
+    "value": "\\apk\\"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 551,
+    "value": "\\xapk\\"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 555,
+    "value": "\\data\\tmp\\"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 559,
+    "value": "\\cookies.txt"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 563,
+    "value": "\\cookiesTik.txt"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 567,
+    "value": "\\data\\update.zip"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 571,
+    "value": "twrp mount /system && sleep 1 && twrp remountrw /system && sleep 1 && twrp mount /odm && twrp remountrw /odm && twrp mount /vendor && twrp remountrw /vendor && mount -o remount,rw '/system_root' && mount -o remount,rw '/vendor' &&  mount -o remount,rw '/odm'"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 575,
+    "value": "/system_root/system/Utils"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 579,
+    "value": "/system_root/system/build.prop"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 583,
+    "value": "/system_root/system/system_ext/etc/build.prop"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 587,
+    "value": "/vendor/odm/etc/build.prop"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 591,
+    "value": "/vendor/build.prop"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 595,
+    "value": "/vendor/vendor_dlkm/etc/build.prop"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 599,
+    "value": "\\backup\\new"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 622,
+    "value": "com.android.vending"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 632,
+    "value": "com.google.android.gms"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 642,
+    "value": "com.android.chrome"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 651,
+    "value": "com.google.android.gm"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 660,
+    "value": "com.google.android.youtube"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 669,
+    "value": "com.google.android.apps.books"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 679,
+    "value": "com.google.android.gsf"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 689,
+    "value": "com.google.android.gsf.login"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 699,
+    "value": "com.google.android.ext.services"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 709,
+    "value": "com.google.android.googlequicksearchbox"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 719,
+    "value": "com.google.android.onetimeinitializer"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 729,
+    "value": "com.google.android.ext.shared"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 739,
+    "value": "com.google.android.webview"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 749,
+    "value": "com.android.webview"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 759,
+    "value": "com.google.android.gms.location.history"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 769,
+    "value": "com.google.android.syncadapters.contacts"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 779,
+    "value": "com.google.android.ims"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "<clinit>",
+    "line": 789,
+    "value": "com.google.android.calendar"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 801,
+    "value": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 854,
+    "value": "Error"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 867,
+    "value": "\n"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 874,
+    "value": "ro.boot.serialno2"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 883,
+    "value": "ro.boot.serialno2=bbbbb"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 888,
+    "value": "persist.sys.disable_ipv6"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 897,
+    "value": "persist.sys.disable_ipv6=1"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 916,
+    "value": "error"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 921,
+    "value": ".date="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 930,
+    "value": ".utc="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 939,
+    "value": ".fingerprint="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 948,
+    "value": ".id="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 957,
+    "value": ".tags="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 966,
+    "value": ".type="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 975,
+    "value": ".incremental="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 984,
+    "value": ".release="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 993,
+    "value": ".brand="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 1002,
+    "value": ".device="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 1011,
+    "value": ".manufacturer="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 1020,
+    "value": ".model="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 1029,
+    "value": ".name="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 1038,
+    "value": ".user="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 1047,
+    "value": ".host="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 1056,
+    "value": ".flavor="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 1066,
+    "value": ".locale="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 1075,
+    "value": ".lang="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 1084,
+    "value": "pchanger.timezone="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 1093,
+    "value": ".product="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 1102,
+    "value": ".description="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 1111,
+    "value": ".baseband="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 1120,
+    "value": ".bootloader="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 1129,
+    "value": ".serialno2="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 1138,
+    "value": ".secure="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 1140,
+    "value": "1"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 1147,
+    "value": ".debuggable="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 1149,
+    "value": "0"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 1156,
+    "value": ".PDA="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 1165,
+    "value": "ro.treble.enabled="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 1167,
+    "value": "true"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 1174,
+    "value": ".did="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 1183,
+    "value": ".ap_serial="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 1192,
+    "value": ".hardware="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 1201,
+    "value": ".wifimac="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 1210,
+    "value": ".wifiname="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 1219,
+    "value": ".bssid="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 1228,
+    "value": "pchanger.webview="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 1237,
+    "value": "pchanger.gps="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 1246,
+    "value": "ro.product.board="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 1255,
+    "value": "ro.boot.vbmeta.digest="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 1266,
+    "value": "\n"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1300,
+    "value": "\n"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1309,
+    "value": "\n"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1319,
+    "value": "\n"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1328,
+    "value": "\n"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1337,
+    "value": "\n"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1393,
+    "value": "user.dir"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "c",
+    "line": 1405,
+    "value": "/data/app/~~[^/]+/([^/-]+)-[^/]+=="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "c",
+    "line": 1423,
+    "value": "Package name not found"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1440,
+    "value": "reboot recovery"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1484,
+    "value": "recovery"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1553,
+    "value": "com.google.android.gms"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1563,
+    "value": "com.android.vending"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1572,
+    "value": "com.android.webview"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1601,
+    "value": "\n"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1606,
+    "value": "\n"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1628,
+    "value": "/data/app"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1670,
+    "value": "/data/app"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1750,
+    "value": "rm -rf /data/data/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1758,
+    "value": "/* && "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1763,
+    "value": "rm -rf /data/user_de/0/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1771,
+    "value": "/* && "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1776,
+    "value": "rm -rf /data/user/0/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1784,
+    "value": "/* && "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1789,
+    "value": "rm -rf /sdcard/Android/data/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1797,
+    "value": "/* && "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1802,
+    "value": "rm -rf /data/misc/profiles/ref/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1810,
+    "value": "/* && "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1815,
+    "value": "rm -rf /data/misc/profiles/cur/0/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1823,
+    "value": "/* && "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1828,
+    "value": "rm -rf /data_mirror/ref_profiles/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1836,
+    "value": "/* && "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1841,
+    "value": "rm -rf /data_mirror/data_de/null/0/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1849,
+    "value": "/* && "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1854,
+    "value": "rm -rf /data_mirror/data_ce/null/0/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1862,
+    "value": "/* && "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1867,
+    "value": "rm -rf /data_mirror/cur_profiles/0/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1875,
+    "value": "/*"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1981,
+    "value": "ls /data/adb/modules/pcoder/module.prop"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1986,
+    "value": "inaccessible or not found"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 1991,
+    "value": "No such file"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2034,
+    "value": "dd/MM/yy HH:mm:ss"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 2096,
+    "value": "rm -rf /data/system_ce/0/accounts* && rm -rf /data/system_ce/0/recent* && rm -rf /data/system_ce/0/launch_params && rm -rf /data/system_de/0/accounts* && rm -rf /data/system_de/0/persisted_taskIds.txt"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 2127,
+    "value": "/data/app/~~"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2188,
+    "value": "rm -rf /sdcard/Android/data/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2196,
+    "value": " && "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2201,
+    "value": "rm -rf /data/data/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2209,
+    "value": " && "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2214,
+    "value": "rm -rf /data/user_de/0/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2222,
+    "value": " && "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2227,
+    "value": "rm -rf /data/user/0/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2235,
+    "value": " && "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2240,
+    "value": "rm -rf /sdcard/Android/data/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2248,
+    "value": " && "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2253,
+    "value": "rm -rf /data/misc/profiles/ref/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2261,
+    "value": " && "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2266,
+    "value": "rm -rf /data/misc/profiles/cur/0/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2274,
+    "value": " && "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2279,
+    "value": "rm -rf /data_mirror/ref_profiles/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2287,
+    "value": " && "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2292,
+    "value": "rm -rf /data_mirror/data_de/null/0/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2300,
+    "value": " && "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2305,
+    "value": "rm -rf /data_mirror/data_ce/null/0/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2313,
+    "value": " && "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2318,
+    "value": "rm -rf /data_mirror/cur_profiles/0/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2338,
+    "value": "rm -rf /data/system/users/0/settings_ssaid* && rm -rf /data/system/users/0/settings_system* && rm -rf /data/system_de/* && rm -rf /data/system_ce/*"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2361,
+    "value": "Error"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2374,
+    "value": "\n"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2402,
+    "value": "vendor.sec.rild.libpath2="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2413,
+    "value": "error"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2418,
+    "value": ".date="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2427,
+    "value": ".utc="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2436,
+    "value": ".fingerprint="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2445,
+    "value": ".id="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2454,
+    "value": ".tags="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2463,
+    "value": ".type="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2472,
+    "value": ".incremental="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2481,
+    "value": ".release="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2490,
+    "value": ".brand="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2499,
+    "value": ".device="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2508,
+    "value": ".manufacturer="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2517,
+    "value": ".model="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2526,
+    "value": ".name="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2535,
+    "value": ".hardware="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2544,
+    "value": ".platform="
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2555,
+    "value": "\n"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2563,
+    "value": "vendor.sec.rild.libpath2=/vendor/lib64/libsec-ril-dsds.so"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2566,
+    "value": "\n"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 2623,
+    "value": "com.google.android.googlequicksearchbox"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 2630,
+    "value": "/data/data/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 2635,
+    "value": " "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 2639,
+    "value": "/data/user_de/0/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 2644,
+    "value": " "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 2648,
+    "value": "/sdcard/Android/data/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 2653,
+    "value": " "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 2657,
+    "value": "/data/misc/profiles/ref/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 2662,
+    "value": " "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 2666,
+    "value": "/data/misc/profiles/cur/0/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 2671,
+    "value": " "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 2675,
+    "value": "/data_mirror/ref_profiles/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 2680,
+    "value": " "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 2684,
+    "value": "/data_mirror/data_de/null/0/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 2689,
+    "value": " "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 2693,
+    "value": "/data_mirror/data_ce/null/0/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 2698,
+    "value": " "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 2702,
+    "value": "/data_mirror/cur_profiles/0/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 2707,
+    "value": " "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 2718,
+    "value": "/data/system"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 2721,
+    "value": " "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 2725,
+    "value": "/data/system_de"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 2728,
+    "value": " "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 2732,
+    "value": "/data/system_ce"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "D",
+    "line": 2735,
+    "value": " "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2757,
+    "value": "No such file or directory"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2761,
+    "value": "Error"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2772,
+    "value": "Error"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2792,
+    "value": "RomInstall,timezone,Backup"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2796,
+    "value": "ls -1 /sdcard/"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2799,
+    "value": "\n"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2809,
+    "value": "rm -rf /data/system/graphicsstats/* && rm -rf /data/system/dropbox/* && rm -rf /data/system/netstats/* && rm -rf /data/system/procstats/* && rm -rf /data/system/usagestats/* && rm -rf /data/system/syncmanager-log/* && rm -rf /data/system/log-files.xml && rm -rf /data/system/last-header.txt && rm -rf /data/system/last-fstrim && rm -rf /data/system/entropy.dat && rm -rf /data/system/appops.xml && rm -rf /data/system/cachequota.xml && rm -rf /data/system/device_policies.xml && rm -rf /data/system/diskstats_cache.json && rm -rf /data/system/job && rm -rf /data/system/notification_log* && rm -rf /data/system/profiles.xml && rm -rf /data/system/recoverablekeystore* && rm -rf /data/system/slice && rm -rf /data/system/sync && rm -rf /data/system/watchlist* && rm -rf /data/system/uiderrors.txt && rm -rf /data/system/netpolicy.xml && rm -rf /data/system/users/0/settings_ssaid.xml && rm -rf /data/system/users/0/registered_services && rm -rf /data/system/users/0/runtime-permissions.xml && rm -rf /data/system/package_cache/* && rm -rf /data/local/tmp/* && rm -rf /data/drm && rm -rf /data/anr && rm -rf /data/cache && rm -rf /data/backup && rm -rf /data/tombstones "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2841,
+    "value": "twrp version"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2850,
+    "value": "3.7.0"
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2893,
+    "value": " "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2899,
+    "value": " "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2905,
+    "value": " "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2911,
+    "value": " "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2917,
+    "value": " "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2923,
+    "value": " "
+  },
+  {
+    "class": "com.package.Ha",
+    "method": "anyValidIdentifierName",
+    "line": 2929,
+    "value": " "
+  },
+  {
+    "class": "com.package.da",
+    "method": "anyValidIdentifierName",
+    "line": 75,
+    "value": "name_file"
+  },
+  {
+    "class": "com.package.da",
+    "method": "anyValidIdentifierName",
+    "line": 247,
+    "value": "name_file"
+  },
+  {
+    "class": "com.package.da",
+    "method": "anyValidIdentifierName",
+    "line": 257,
+    "value": "username"
+  },
+  {
+    "class": "com.package.da",
+    "method": "anyValidIdentifierName",
+    "line": 267,
+    "value": "spc_st"
+  },
+  {
+    "class": "com.package.da",
+    "method": "anyValidIdentifierName",
+    "line": 277,
+    "value": "spc_f"
+  },
+  {
+    "class": "com.package.da",
+    "method": "anyValidIdentifierName",
+    "line": 287,
+    "value": "sid_tt"
+  },
+  {
+    "class": "com.package.da",
+    "method": "anyValidIdentifierName",
+    "line": 297,
+    "value": "updated_at"
+  },
+  {
+    "class": "com.package.da",
+    "method": "D",
+    "line": 333,
+    "value": "ls /data/data/com.shopee.vn/app_webview_com.shopee.vn/Default/Cookies"
+  },
+  {
+    "class": "com.package.da",
+    "method": "D",
+    "line": 336,
+    "value": "No such file"
+  },
+  {
+    "class": "com.package.da",
+    "method": "D",
+    "line": 359,
+    "value": "/data/data/com.shopee.vn/app_webview_com.shopee.vn/Default/Cookies"
+  },
+  {
+    "class": "com.package.da",
+    "method": "D",
+    "line": 367,
+    "value": "%.shopee.vn"
+  },
+  {
+    "class": "com.package.da",
+    "method": "D",
+    "line": 369,
+    "value": "SPC_F"
+  },
+  {
+    "class": "com.package.da",
+    "method": "D",
+    "line": 373,
+    "value": "%.shopee.vn"
+  },
+  {
+    "class": "com.package.da",
+    "method": "D",
+    "line": 375,
+    "value": "SPC_ST"
+  },
+  {
+    "class": "com.package.da",
+    "method": "D",
+    "line": 379,
+    "value": "%.shopee.vn"
+  },
+  {
+    "class": "com.package.da",
+    "method": "D",
+    "line": 381,
+    "value": "username"
+  },
+  {
+    "class": "com.package.da",
+    "method": "<clinit>",
+    "line": 421,
+    "value": "org.sqlite.JDBC"
+  },
+  {
+    "class": "com.package.da",
+    "method": "<clinit>",
+    "line": 429,
+    "value": "sqlite-jdbc missing"
+  },
+  {
+    "class": "com.package.da",
+    "method": "anyValidIdentifierName",
+    "line": 473,
+    "value": "["
+  },
+  {
+    "class": "com.package.da",
+    "method": "anyValidIdentifierName",
+    "line": 511,
+    "value": "{"
+  },
+  {
+    "class": "com.package.da",
+    "method": "anyValidIdentifierName",
+    "line": 540,
+    "value": "username"
+  },
+  {
+    "class": "com.package.da",
+    "method": "anyValidIdentifierName",
+    "line": 545,
+    "value": "username"
+  },
+  {
+    "class": "com.package.da",
+    "method": "anyValidIdentifierName",
+    "line": 550,
+    "value": "username"
+  },
+  {
+    "class": "com.package.da",
+    "method": "anyValidIdentifierName",
+    "line": 681,
+    "value": ".tmp"
+  },
+  {
+    "class": "com.package.da",
+    "method": "anyValidIdentifierName",
+    "line": 792,
+    "value": "SELECT name, value, encrypted_value FROM cookies WHERE host_key LIKE ? AND LOWER(name)=LOWER(?) ORDER BY last_access_utc DESC LIMIT 1"
+  },
+  {
+    "class": "com.package.da",
+    "method": "anyValidIdentifierName",
+    "line": 839,
+    "value": "value"
+  },
+  {
+    "class": "com.package.da",
+    "method": "anyValidIdentifierName",
+    "line": 865,
+    "value": "encrypted_value"
+  },
+  {
+    "class": "com.package.da",
+    "method": "anyValidIdentifierName",
+    "line": 956,
+    "value": "ls /data/data/com.ss.android.ugc.trill/app_webview/Default/Cookies"
+  },
+  {
+    "class": "com.package.da",
+    "method": "anyValidIdentifierName",
+    "line": 959,
+    "value": "No such file"
+  },
+  {
+    "class": "com.package.da",
+    "method": "anyValidIdentifierName",
+    "line": 969,
+    "value": "am force-stop com.ss.android.ugc.trill"
+  },
+  {
+    "class": "com.package.da",
+    "method": "anyValidIdentifierName",
+    "line": 989,
+    "value": "/data/data/com.ss.android.ugc.trill/app_webview/Default/Cookies"
+  },
+  {
+    "class": "com.package.da",
+    "method": "anyValidIdentifierName",
+    "line": 997,
+    "value": "%.tiktok.com"
+  },
+  {
+    "class": "com.package.da",
+    "method": "anyValidIdentifierName",
+    "line": 999,
+    "value": "sid_tt"
+  },
+  {
+    "class": "com.package.da",
+    "method": "anyValidIdentifierName",
+    "line": 1006,
+    "value": "%.tiktokv.com"
+  },
+  {
+    "class": "com.package.da",
+    "method": "anyValidIdentifierName",
+    "line": 1008,
+    "value": "sid_tt"
+  },
+  {
+    "class": "com.package.da",
+    "method": "anyValidIdentifierName",
+    "line": 1015,
+    "value": "%.byteoversea.com"
+  },
+  {
+    "class": "com.package.da",
+    "method": "anyValidIdentifierName",
+    "line": 1017,
+    "value": "sid_tt"
+  },
+  {
+    "class": "com.package.da",
+    "method": "anyValidIdentifierName",
+    "line": 1145,
+    "value": "Cookies"
+  },
+  {
+    "class": "com.package.aa",
+    "method": "anyValidIdentifierName",
+    "line": 34,
+    "value": "classes"
+  },
+  {
+    "class": "com.package.aa",
+    "method": "anyValidIdentifierName",
+    "line": 58,
+    "value": ".jar"
+  },
+  {
+    "class": "com.package.aa",
+    "method": "anyValidIdentifierName",
+    "line": 110,
+    "value": "/"
+  },
+  {
+    "class": "com.package.aa",
+    "method": "anyValidIdentifierName",
+    "line": 147,
+    "value": "\\"
+  },
+  {
+    "class": "com.package.aa",
+    "method": "anyValidIdentifierName",
+    "line": 149,
+    "value": "/"
+  },
+  {
+    "class": "com.package.aa",
+    "method": "anyValidIdentifierName",
+    "line": 166,
+    "value": "fxproj_native_"
+  },
+  {
+    "class": "com.package.aa",
+    "method": "anyValidIdentifierName",
+    "line": 168,
+    "value": ".dll"
+  },
+  {
+    "class": "com.package.Wa",
+    "method": "D",
+    "line": 10,
+    "value": ".xapk"
+  },
+  {
+    "class": "com.package.Wa",
+    "method": "anyValidIdentifierName",
+    "line": 22,
+    "value": ".apk"
+  },
+  {
+    "class": "com.package.Wa",
+    "method": "L",
+    "line": 44,
+    "value": "APK dir not found"
+  },
+  {
+    "class": "com.package.Wa",
+    "method": "L",
+    "line": 71,
+    "value": "No APK to install"
+  },
+  {
+    "class": "com.package.Wa",
+    "method": "D",
+    "line": 205,
+    "value": "APK dir not found"
+  },
+  {
+    "class": "com.package.Wa",
+    "method": "D",
+    "line": 232,
+    "value": "No APK to install"
+  },
+  {
+    "class": "com.package.f",
+    "method": "D",
+    "line": 87,
+    "value": "file"
+  },
+  {
+    "class": "com.package.f",
+    "method": "D",
+    "line": 94,
+    "value": "full"
+  },
+  {
+    "class": "com.package.f",
+    "method": "D",
+    "line": 101,
+    "value": "note"
+  },
+  {
+    "class": "com.package.f",
+    "method": "D",
+    "line": 141,
+    "value": "0"
+  },
+  {
+    "class": "com.package.f",
+    "method": "D",
+    "line": 143,
+    "value": "0"
+  },
+  {
+    "class": "com.package.f",
+    "method": "D",
+    "line": 145,
+    "value": "0"
+  },
+  {
+    "class": "com.package.f",
+    "method": "D",
+    "line": 147,
+    "value": "0"
+  },
+  {
+    "class": "com.package.f",
+    "method": "D",
+    "line": 163,
+    "value": "0"
+  },
+  {
+    "class": "com.package.f",
+    "method": "D",
+    "line": 165,
+    "value": "0"
+  },
+  {
+    "class": "com.package.f",
+    "method": "D",
+    "line": 167,
+    "value": "0"
+  },
+  {
+    "class": "com.package.f",
+    "method": "D",
+    "line": 169,
+    "value": "0"
+  },
+  {
+    "class": "com.package.f",
+    "method": "anyValidIdentifierName",
+    "line": 823,
+    "value": "Xóa tạm thời"
+  },
+  {
+    "class": "com.package.f",
+    "method": "anyValidIdentifierName",
+    "line": 829,
+    "value": "Vĩnh viễn"
+  },
+  {
+    "class": "com.package.f",
+    "method": "L",
+    "line": 886,
+    "value": "user.dir"
+  },
+  {
+    "class": "com.package.f",
+    "method": "anyValidIdentifierName",
+    "line": 1068,
+    "value": "file"
+  },
+  {
+    "class": "com.package.f",
+    "method": "anyValidIdentifierName",
+    "line": 1076,
+    "value": "full"
+  },
+  {
+    "class": "com.package.f",
+    "method": "anyValidIdentifierName",
+    "line": 1637,
+    "value": "file"
+  },
+  {
+    "class": "com.package.f",
+    "method": "anyValidIdentifierName",
+    "line": 1645,
+    "value": "full"
+  },
+  {
+    "class": "com.package.f",
+    "method": "anyValidIdentifierName",
+    "line": 1712,
+    "value": "Untitled"
+  },
+  {
+    "class": "com.package.f",
+    "method": "anyValidIdentifierName",
+    "line": 1717,
+    "value": "[\\\\/:*?\"<>|]"
+  },
+  {
+    "class": "com.package.f",
+    "method": "anyValidIdentifierName",
+    "line": 1719,
+    "value": "_"
+  },
+  {
+    "class": "com.package.f",
+    "method": "anyValidIdentifierName",
+    "line": 1722,
+    "value": "\\p{Cntrl}"
+  },
+  {
+    "class": "com.package.f",
+    "method": "anyValidIdentifierName",
+    "line": 1724,
+    "value": "_"
+  },
+  {
+    "class": "com.package.f",
+    "method": "anyValidIdentifierName",
+    "line": 1731,
+    "value": "Untitled"
+  },
+  {
+    "class": "com.package.c",
+    "method": "anyValidIdentifierName",
+    "line": 44,
+    "value": "restored"
+  },
+  {
+    "class": "com.package.c",
+    "method": "anyValidIdentifierName",
+    "line": 56,
+    "value": "restored"
+  },
+  {
+    "class": "com.package.c",
+    "method": "anyValidIdentifierName",
+    "line": 62,
+    "value": "restored"
+  },
+  {
+    "class": "com.package.oa",
+    "method": "anyValidIdentifierName",
+    "line": 41,
+    "value": "https://skctool.xyz/s9_2023/php/getinfonetwork.php"
+  },
+  {
+    "class": "com.package.oa",
+    "method": "anyValidIdentifierName",
+    "line": 106,
+    "value": "name"
+  },
+  {
+    "class": "com.package.oa",
+    "method": "anyValidIdentifierName",
+    "line": 110,
+    "value": "carrier"
+  },
+  {
+    "class": "com.package.oa",
+    "method": "anyValidIdentifierName",
+    "line": 114,
+    "value": "phone"
+  },
+  {
+    "class": "com.package.oa",
+    "method": "anyValidIdentifierName",
+    "line": 137,
+    "value": "https://pchanger.9router.net/private/get_data_devices.php"
+  },
+  {
+    "class": "com.package.oa",
+    "method": "anyValidIdentifierName",
+    "line": 237,
+    "value": "model_name"
+  },
+  {
+    "class": "com.package.oa",
+    "method": "anyValidIdentifierName",
+    "line": 245,
+    "value": "brand"
+  },
+  {
+    "class": "com.package.oa",
+    "method": "anyValidIdentifierName",
+    "line": 249,
+    "value": "model"
+  },
+  {
+    "class": "com.package.oa",
+    "method": "anyValidIdentifierName",
+    "line": 254,
+    "value": "manufacturer"
+  },
+  {
+    "class": "com.package.oa",
+    "method": "anyValidIdentifierName",
+    "line": 258,
+    "value": "product"
+  },
+  {
+    "class": "com.package.oa",
+    "method": "anyValidIdentifierName",
+    "line": 262,
+    "value": "cpu"
+  },
+  {
+    "class": "com.package.oa",
+    "method": "anyValidIdentifierName",
+    "line": 266,
+    "value": "gpu_vendor"
+  },
+  {
+    "class": "com.package.oa",
+    "method": "anyValidIdentifierName",
+    "line": 270,
+    "value": "gpu_model"
+  },
+  {
+    "class": "com.package.m",
+    "method": "anyValidIdentifierName",
+    "line": 323,
+    "value": "scrcpy-follow"
+  },
+  {
+    "class": "com.package.l",
+    "method": "<clinit>",
+    "line": 9,
+    "value": "user32"
+  },
+  {
+    "class": "com.package.L",
+    "method": "<clinit>",
+    "line": 11,
+    "value": "Shcore"
+  },
+  {
+    "class": "com.package.d",
+    "method": "<clinit>",
+    "line": 11,
+    "value": "dwmapi"
+  },
+  {
+    "class": "com.package.b",
+    "method": "anyValidIdentifierName",
+    "line": 425,
+    "value": "◀ Back"
+  },
+  {
+    "class": "com.package.b",
+    "method": "anyValidIdentifierName",
+    "line": 431,
+    "value": "● Home"
+  },
+  {
+    "class": "com.package.b",
+    "method": "anyValidIdentifierName",
+    "line": 437,
+    "value": "▢ Recents"
+  },
+  {
+    "class": "com.package.b",
+    "method": "anyValidIdentifierName",
+    "line": 458,
+    "value": "scrcpy-nav-btn"
+  },
+  {
+    "class": "com.package.b",
+    "method": "anyValidIdentifierName",
+    "line": 463,
+    "value": "scrcpy-nav-btn"
+  },
+  {
+    "class": "com.package.b",
+    "method": "anyValidIdentifierName",
+    "line": 468,
+    "value": "scrcpy-nav-btn"
+  },
+  {
+    "class": "com.package.b",
+    "method": "anyValidIdentifierName",
+    "line": 530,
+    "value": "/com/example/fxproject/css/scrcpy_navbar.css"
+  },
+  {
+    "class": "com.package.h",
+    "method": "anyValidIdentifierName",
+    "line": 54,
+    "value": "os.name"
+  },
+  {
+    "class": "com.package.h",
+    "method": "anyValidIdentifierName",
+    "line": 60,
+    "value": "win"
+  },
+  {
+    "class": "com.package.h",
+    "method": "D",
+    "line": 107,
+    "value": "view="
+  },
+  {
+    "class": "com.package.h",
+    "method": "D",
+    "line": 112,
+    "value": "view="
+  },
+  {
+    "class": "com.package.h",
+    "method": "anyValidIdentifierName",
+    "line": 293,
+    "value": "//"
+  },
+  {
+    "class": "com.package.h",
+    "method": "anyValidIdentifierName",
+    "line": 318,
+    "value": "view="
+  },
+  {
+    "class": "com.package.h",
+    "method": "anyValidIdentifierName",
+    "line": 323,
+    "value": "view="
+  },
+  {
+    "class": "com.package.h",
+    "method": "anyValidIdentifierName",
+    "line": 337,
+    "value": "vi-tri="
+  },
+  {
+    "class": "com.package.h",
+    "method": "anyValidIdentifierName",
+    "line": 342,
+    "value": "vi_tri="
+  },
+  {
+    "class": "com.package.h",
+    "method": "anyValidIdentifierName",
+    "line": 347,
+    "value": "vitri="
+  },
+  {
+    "class": "com.package.h",
+    "method": "anyValidIdentifierName",
+    "line": 628,
+    "value": "Call ScrcpyManager.init() once at startup"
+  },
+  {
+    "class": "com.package.h",
+    "method": "anyValidIdentifierName",
+    "line": 643,
+    "value": "item.getSerial() is null (item key)"
+  },
+  {
+    "class": "com.package.J",
+    "method": "anyValidIdentifierName",
+    "line": 38,
+    "value": "\\R"
+  },
+  {
+    "class": "com.package.J",
+    "method": "anyValidIdentifierName",
+    "line": 114,
+    "value": "cmd"
+  },
+  {
+    "class": "com.package.J",
+    "method": "anyValidIdentifierName",
+    "line": 123,
+    "value": "/c"
+  },
+  {
+    "class": "com.package.J",
+    "method": "anyValidIdentifierName",
+    "line": 157,
+    "value": "bash"
+  },
+  {
+    "class": "com.package.J",
+    "method": "anyValidIdentifierName",
+    "line": 166,
+    "value": "-lc"
+  },
+  {
+    "class": "com.package.J",
+    "method": "anyValidIdentifierName",
+    "line": 342,
+    "value": "-s"
+  },
+  {
+    "class": "com.package.J",
+    "method": "anyValidIdentifierName",
+    "line": 361,
+    "value": "--turn-screen-off"
+  },
+  {
+    "class": "com.package.J",
+    "method": "anyValidIdentifierName",
+    "line": 370,
+    "value": "--stay-awake"
+  },
+  {
+    "class": "com.package.J",
+    "method": "anyValidIdentifierName",
+    "line": 379,
+    "value": "--no-audio"
+  },
+  {
+    "class": "com.package.J",
+    "method": "anyValidIdentifierName",
+    "line": 389,
+    "value": "--max-size=2048"
+  },
+  {
+    "class": "com.package.J",
+    "method": "anyValidIdentifierName",
+    "line": 399,
+    "value": "--prefer-text"
+  },
+  {
+    "class": "com.package.J",
+    "method": "anyValidIdentifierName",
+    "line": 441,
+    "value": "--shortcut-mod=lctrl"
+  },
+  {
+    "class": "com.package.J",
+    "method": "anyValidIdentifierName",
+    "line": 465,
+    "value": "--no-audio"
+  },
+  {
+    "class": "com.package.J",
+    "method": "anyValidIdentifierName",
+    "line": 494,
+    "value": "-s"
+  },
+  {
+    "class": "com.package.J",
+    "method": "anyValidIdentifierName",
+    "line": 513,
+    "value": "--max-size=2048"
+  },
+  {
+    "class": "com.package.J",
+    "method": "anyValidIdentifierName",
+    "line": 563,
+    "value": "unknown option"
+  },
+  {
+    "class": "com.package.J",
+    "method": "anyValidIdentifierName",
+    "line": 568,
+    "value": "unrecognized option"
+  },
+  {
+    "class": "com.package.J",
+    "method": "anyValidIdentifierName",
+    "line": 604,
+    "value": " "
+  },
+  {
+    "class": "com.package.J",
+    "method": "anyValidIdentifierName",
+    "line": 611,
+    "value": " "
+  },
+  {
+    "class": "com.package.J",
+    "method": "anyValidIdentifierName",
+    "line": 618,
+    "value": " "
+  },
+  {
+    "class": "com.package.J",
+    "method": "anyValidIdentifierName",
+    "line": 633,
+    "value": " "
+  },
+  {
+    "class": "com.package.H",
+    "method": "main",
+    "line": 9,
+    "value": "samsung"
+  },
+  {
+    "class": "com.package.H",
+    "method": "main",
+    "line": 11,
+    "value": "SM-A528B"
+  },
+  {
+    "class": "com.package.H",
+    "method": "main",
+    "line": 13,
+    "value": "14"
+  },
+  {
+    "class": "com.package.H",
+    "method": "main",
+    "line": 15,
+    "value": "UP1A.231005.007"
+  },
+  {
+    "class": "com.package.H",
+    "method": "c",
+    "line": 64,
+    "value": "QP1A"
+  },
+  {
+    "class": "com.package.H",
+    "method": "c",
+    "line": 74,
+    "value": "RP1A"
+  },
+  {
+    "class": "com.package.H",
+    "method": "c",
+    "line": 84,
+    "value": "SP1A"
+  },
+  {
+    "class": "com.package.H",
+    "method": "c",
+    "line": 93,
+    "value": "TP1A"
+  },
+  {
+    "class": "com.package.H",
+    "method": "c",
+    "line": 102,
+    "value": "UP1A"
+  },
+  {
+    "class": "com.package.H",
+    "method": "c",
+    "line": 111,
+    "value": "VP1A"
+  },
+  {
+    "class": "com.package.H",
+    "method": "c",
+    "line": 168,
+    "value": "%03d"
+  },
+  {
+    "class": "com.package.H",
+    "method": "anyValidIdentifierName",
+    "line": 220,
+    "value": "0"
+  },
+  {
+    "class": "com.package.H",
+    "method": "anyValidIdentifierName",
+    "line": 274,
+    "value": "AppleWebKit/537.36 (KHTML, like Gecko)"
+  },
+  {
+    "class": "com.package.H",
+    "method": "anyValidIdentifierName",
+    "line": 277,
+    "value": "Mobile Safari/537.36"
+  },
+  {
+    "class": "com.package.H",
+    "method": "anyValidIdentifierName",
+    "line": 283,
+    "value": "Mozilla/5.0 (Linux; Android %s; %s Build/%s; wv) %s Version/4.0 Chrome/%s Mobile %s"
+  },
+  {
+    "class": "com.package.H",
+    "method": "anyValidIdentifierName",
+    "line": 348,
+    "value": "Mozilla/5.0 (Linux; Android %s; %s Build/%s) %s Chrome/%s Mobile %s"
+  },
+  {
+    "class": "com.package.H",
+    "method": "anyValidIdentifierName",
+    "line": 493,
+    "value": "\\s+"
+  },
+  {
+    "class": "com.package.H",
+    "method": "anyValidIdentifierName",
+    "line": 495,
+    "value": " "
+  },
+  {
+    "class": "com.package.H",
+    "method": "D",
+    "line": 519,
+    "value": "11"
+  },
+  {
+    "class": "com.package.H",
+    "method": "D",
+    "line": 529,
+    "value": "12"
+  },
+  {
+    "class": "com.package.H",
+    "method": "D",
+    "line": 539,
+    "value": "12L"
+  },
+  {
+    "class": "com.package.H",
+    "method": "D",
+    "line": 548,
+    "value": "13"
+  },
+  {
+    "class": "com.package.H",
+    "method": "D",
+    "line": 557,
+    "value": "14"
+  },
+  {
+    "class": "com.package.H",
+    "method": "D",
+    "line": 566,
+    "value": "15"
+  },
+  {
+    "class": "com.package.H",
+    "method": "anyValidIdentifierName",
+    "line": 610,
+    "value": "SM-A528B"
+  },
+  {
+    "class": "com.package.H",
+    "method": "anyValidIdentifierName",
+    "line": 619,
+    "value": "SM-S921B"
+  },
+  {
+    "class": "com.package.H",
+    "method": "anyValidIdentifierName",
+    "line": 629,
+    "value": "Pixel 7 Pro"
+  },
+  {
+    "class": "com.package.H",
+    "method": "anyValidIdentifierName",
+    "line": 638,
+    "value": "Pixel 8"
+  },
+  {
+    "class": "com.package.H",
+    "method": "anyValidIdentifierName",
+    "line": 647,
+    "value": "2201117TG"
+  },
+  {
+    "class": "com.package.H",
+    "method": "anyValidIdentifierName",
+    "line": 656,
+    "value": "CPH2449"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 105,
+    "value": "JP"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 107,
+    "value": "ja"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 118,
+    "value": "KR"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 120,
+    "value": "ko"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 130,
+    "value": "CN"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 132,
+    "value": "zh"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 142,
+    "value": "TW"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 144,
+    "value": "zh"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 154,
+    "value": "HK"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 156,
+    "value": "zh"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 166,
+    "value": "MO"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 168,
+    "value": "zh"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 179,
+    "value": "VN"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 181,
+    "value": "vi"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 192,
+    "value": "TH"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 194,
+    "value": "th"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 205,
+    "value": "LA"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 207,
+    "value": "lo"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 218,
+    "value": "KH"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 220,
+    "value": "km"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 231,
+    "value": "MY"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 233,
+    "value": "ms"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 244,
+    "value": "SG"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 246,
+    "value": "en"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 257,
+    "value": "ID"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 259,
+    "value": "id"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 270,
+    "value": "PH"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 272,
+    "value": "en"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 283,
+    "value": "MM"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 285,
+    "value": "my"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 296,
+    "value": "BN"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 298,
+    "value": "ms"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 309,
+    "value": "IN"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 311,
+    "value": "hi"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 322,
+    "value": "PK"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 324,
+    "value": "ur"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 335,
+    "value": "BD"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 337,
+    "value": "bn"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 348,
+    "value": "LK"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 350,
+    "value": "si"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 361,
+    "value": "NP"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 363,
+    "value": "ne"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 374,
+    "value": "MV"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 376,
+    "value": "dv"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 387,
+    "value": "FR"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 389,
+    "value": "fr"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 400,
+    "value": "DE"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 402,
+    "value": "de"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 413,
+    "value": "IT"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 415,
+    "value": "it"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 426,
+    "value": "ES"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 428,
+    "value": "es"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 439,
+    "value": "PT"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 441,
+    "value": "pt"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 452,
+    "value": "RU"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 454,
+    "value": "ru"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 465,
+    "value": "UA"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 467,
+    "value": "uk"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 478,
+    "value": "PL"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 480,
+    "value": "pl"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 491,
+    "value": "CZ"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 493,
+    "value": "cs"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 504,
+    "value": "SK"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 506,
+    "value": "sk"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 517,
+    "value": "HU"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 519,
+    "value": "hu"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 530,
+    "value": "RO"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 532,
+    "value": "ro"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 543,
+    "value": "NL"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 545,
+    "value": "nl"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 556,
+    "value": "BE"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 558,
+    "value": "nl"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 569,
+    "value": "CH"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 571,
+    "value": "de"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 580,
+    "value": "AT"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 582,
+    "value": "de"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 591,
+    "value": "SE"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 593,
+    "value": "sv"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 602,
+    "value": "NO"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 604,
+    "value": "no"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 613,
+    "value": "DK"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 615,
+    "value": "da"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 624,
+    "value": "FI"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 626,
+    "value": "fi"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 635,
+    "value": "GR"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 637,
+    "value": "el"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 646,
+    "value": "TR"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 648,
+    "value": "tr"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 657,
+    "value": "GB"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 659,
+    "value": "en"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 668,
+    "value": "IE"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 670,
+    "value": "en"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 679,
+    "value": "SA"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 681,
+    "value": "ar"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 690,
+    "value": "AE"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 692,
+    "value": "ar"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 701,
+    "value": "EG"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 703,
+    "value": "ar"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 712,
+    "value": "IR"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 714,
+    "value": "fa"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 723,
+    "value": "IL"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 725,
+    "value": "he"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 734,
+    "value": "US"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 736,
+    "value": "en"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 745,
+    "value": "CA"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 747,
+    "value": "en"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 756,
+    "value": "MX"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 758,
+    "value": "es"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 767,
+    "value": "BR"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 769,
+    "value": "pt"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 778,
+    "value": "AR"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 780,
+    "value": "es"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 789,
+    "value": "CL"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 791,
+    "value": "es"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 800,
+    "value": "CO"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 802,
+    "value": "es"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 811,
+    "value": "PE"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 813,
+    "value": "es"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 822,
+    "value": "VE"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 824,
+    "value": "es"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 833,
+    "value": "ZA"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 835,
+    "value": "en"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 844,
+    "value": "NG"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 846,
+    "value": "en"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 855,
+    "value": "KE"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 857,
+    "value": "en"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 866,
+    "value": "GH"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 868,
+    "value": "en"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 877,
+    "value": "ET"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 879,
+    "value": "am"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 888,
+    "value": "DZ"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 890,
+    "value": "ar"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 899,
+    "value": "MA"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 901,
+    "value": "ar"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 910,
+    "value": "TN"
+  },
+  {
+    "class": "com.package.e",
+    "method": "<clinit>",
+    "line": 912,
+    "value": "ar"
+  },
+  {
+    "class": "com.package.j",
+    "method": "a",
+    "line": 183,
+    "value": "AP2A"
+  },
+  {
+    "class": "com.package.j",
+    "method": "a",
+    "line": 193,
+    "value": "AP31"
+  },
+  {
+    "class": "com.package.j",
+    "method": "a",
+    "line": 203,
+    "value": "UP1A"
+  },
+  {
+    "class": "com.package.j",
+    "method": "a",
+    "line": 212,
+    "value": "UP2A"
+  },
+  {
+    "class": "com.package.j",
+    "method": "a",
+    "line": 221,
+    "value": "BP2A"
+  },
+  {
+    "class": "com.package.j",
+    "method": "a",
+    "line": 230,
+    "value": "BP3A"
+  },
+  {
+    "class": "com.package.j",
+    "method": "a",
+    "line": 291,
+    "value": "%02d%02d%02d"
+  },
+  {
+    "class": "com.package.j",
+    "method": "m",
+    "line": 424,
+    "value": "yyyy-MM-dd"
+  },
+  {
+    "class": "com.package.j",
+    "method": "E",
+    "line": 622,
+    "value": "ABCDEF1234567890"
+  },
+  {
+    "class": "com.package.j",
+    "method": "E",
+    "line": 660,
+    "value": ":"
+  },
+  {
+    "class": "com.package.j",
+    "method": "l",
+    "line": 726,
+    "value": "EEE MMM dd HH:mm:ss z yyyy"
+  },
+  {
+    "class": "com.package.j",
+    "method": "H",
+    "line": 784,
+    "value": "%02x"
+  },
+  {
+    "class": "com.package.j",
+    "method": "b",
+    "line": 817,
+    "value": "12"
+  },
+  {
+    "class": "com.package.j",
+    "method": "C",
+    "line": 886,
+    "value": "abcdef1234567890"
+  },
+  {
+    "class": "com.package.j",
+    "method": "anyValidIdentifierName",
+    "line": 980,
+    "value": "89"
+  },
+  {
+    "class": "com.package.j",
+    "method": "<init>",
+    "line": 1176,
+    "value": "-"
+  },
+  {
+    "class": "com.package.j",
+    "method": "<init>",
+    "line": 1188,
+    "value": "-"
+  },
+  {
+    "class": "com.package.j",
+    "method": "K",
+    "line": 1297,
+    "value": "ABCD1234567890"
+  },
+  {
+    "class": "com.package.j",
+    "method": "I",
+    "line": 1370,
+    "value": "0123456789abcdef"
+  },
+  {
+    "class": "com.package.j",
+    "method": "G",
+    "line": 1443,
+    "value": "abcdef1234567890"
+  },
+  {
+    "class": "com.package.j",
+    "method": "G",
+    "line": 1481,
+    "value": ":"
+  },
+  {
+    "class": "com.package.j",
+    "method": "F",
+    "line": 1512,
+    "value": "ABCDEF1234567890"
+  },
+  {
+    "class": "com.package.j",
+    "method": "c",
+    "line": 1572,
+    "value": "-"
+  },
+  {
+    "class": "com.package.j",
+    "method": "L",
+    "line": 1582,
+    "value": "ABCDEFGHIJKLMN1234567890"
+  },
+  {
+    "class": "com.package.j",
+    "method": "D",
+    "line": 1644,
+    "value": "01"
+  },
+  {
+    "class": "com.package.j",
+    "method": "D",
+    "line": 1654,
+    "value": "02"
+  },
+  {
+    "class": "com.package.j",
+    "method": "D",
+    "line": 1664,
+    "value": "03"
+  },
+  {
+    "class": "com.package.j",
+    "method": "D",
+    "line": 1673,
+    "value": "04"
+  },
+  {
+    "class": "com.package.j",
+    "method": "D",
+    "line": 1682,
+    "value": "05"
+  },
+  {
+    "class": "com.package.j",
+    "method": "anyValidIdentifierName",
+    "line": 1831,
+    "value": "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+  },
+  {
+    "class": "com.package.w",
+    "method": "anyValidIdentifierName",
+    "line": 175,
+    "value": "stateRoot"
+  },
+  {
+    "class": "com.package.w",
+    "method": "anyValidIdentifierName",
+    "line": 181,
+    "value": "/com/example/fxproject/fxml/itemDeviceNoExist.fxml"
+  },
+  {
+    "class": "com.package.w",
+    "method": "anyValidIdentifierName",
+    "line": 218,
+    "value": "/com/example/fxproject/fxml/itemDeviceExist.fxml"
+  },
+  {
+    "class": "com.package.w",
+    "method": "anyValidIdentifierName",
+    "line": 319,
+    "value": "createDeviceNode"
+  },
+  {
+    "class": "com.package.Z",
+    "method": "anyValidIdentifierName",
+    "line": 83,
+    "value": "note"
+  },
+  {
+    "class": "com.package.Z",
+    "method": "<clinit>",
+    "line": 182,
+    "value": "dd/MM/yy HH:mm:ss"
+  },
+  {
+    "class": "com.package.Z",
+    "method": "<init>",
+    "line": 263,
+    "value": "id"
+  },
+  {
+    "class": "com.package.Z",
+    "method": "<init>",
+    "line": 273,
+    "value": "name"
+  },
+  {
+    "class": "com.package.Z",
+    "method": "<init>",
+    "line": 284,
+    "value": "dateCreated"
+  },
+  {
+    "class": "com.package.Z",
+    "method": "<init>",
+    "line": 295,
+    "value": "lastRestore"
+  },
+  {
+    "class": "com.package.Z",
+    "method": "<init>",
+    "line": 306,
+    "value": "totalRestore"
+  },
+  {
+    "class": "com.package.Z",
+    "method": "<init>",
+    "line": 322,
+    "value": "type"
+  },
+  {
+    "class": "com.package.Z",
+    "method": "<init>",
+    "line": 333,
+    "value": "size"
+  },
+  {
+    "class": "com.package.Z",
+    "method": "<init>",
+    "line": 335,
+    "value": "0"
+  },
+  {
+    "class": "com.package.Z",
+    "method": "<init>",
+    "line": 345,
+    "value": "dirFileBackup"
+  },
+  {
+    "class": "com.package.Z",
+    "method": "<init>",
+    "line": 355,
+    "value": "nameFolder"
+  },
+  {
+    "class": "com.package.Z",
+    "method": "anyValidIdentifierName",
+    "line": 701,
+    "value": "\n"
+  },
+  {
+    "class": "com.package.Z",
+    "method": "anyValidIdentifierName",
+    "line": 744,
+    "value": "0"
+  },
+  {
+    "class": "com.package.Z",
+    "method": "anyValidIdentifierName",
+    "line": 759,
+    "value": "note"
+  },
+  {
+    "class": "com.package.Z",
+    "method": "anyValidIdentifierName",
+    "line": 805,
+    "value": "0"
+  },
+  {
+    "class": "com.package.Z",
+    "method": "anyValidIdentifierName",
+    "line": 808,
+    "value": "0"
+  },
+  {
+    "class": "com.package.Z",
+    "method": "D",
+    "line": 874,
+    "value": "dirFileBackup is null"
+  },
+  {
+    "class": "com.package.Z",
+    "method": "D",
+    "line": 891,
+    "value": "\n"
+  },
+  {
+    "class": "com.package.Z",
+    "method": "D",
+    "line": 954,
+    "value": "note"
+  },
+  {
+    "class": "com.package.p",
+    "method": "anyValidIdentifierName",
+    "line": 178,
+    "value": "LC_ALL_PACK"
+  },
+  {
+    "class": "com.package.p",
+    "method": "<clinit>",
+    "line": 305,
+    "value": "qcom"
+  },
+  {
+    "class": "com.package.p",
+    "method": "<clinit>",
+    "line": 315,
+    "value": "mtk"
+  },
+  {
+    "class": "com.package.p",
+    "method": "<clinit>",
+    "line": 324,
+    "value": "slsi"
+  },
+  {
+    "class": "com.package.p",
+    "method": "<clinit>",
+    "line": 345,
+    "value": "KODIAK"
+  },
+  {
+    "class": "com.package.p",
+    "method": "<clinit>",
+    "line": 355,
+    "value": "DRAGON"
+  },
+  {
+    "class": "com.package.p",
+    "method": "<clinit>",
+    "line": 365,
+    "value": "PHOENIX"
+  },
+  {
+    "class": "com.package.p",
+    "method": "<clinit>",
+    "line": 374,
+    "value": "ORION"
+  },
+  {
+    "class": "com.package.p",
+    "method": "<clinit>",
+    "line": 383,
+    "value": "LYNX"
+  },
+  {
+    "class": "com.package.p",
+    "method": "<clinit>",
+    "line": 392,
+    "value": "PEGASUS"
+  },
+  {
+    "class": "com.package.p",
+    "method": "<clinit>",
+    "line": 402,
+    "value": "HYDRA"
+  },
+  {
+    "class": "com.package.p",
+    "method": "<clinit>",
+    "line": 412,
+    "value": "TITAN"
+  },
+  {
+    "class": "com.package.p",
+    "method": "<clinit>",
+    "line": 432,
+    "value": "MPSS.HI.4.3.3"
+  },
+  {
+    "class": "com.package.p",
+    "method": "<clinit>",
+    "line": 441,
+    "value": "MPSS.HI.5.1.2"
+  },
+  {
+    "class": "com.package.p",
+    "method": "<clinit>",
+    "line": 451,
+    "value": "MPSS.JO.7.0.1"
+  },
+  {
+    "class": "com.package.p",
+    "method": "<clinit>",
+    "line": 460,
+    "value": "MPSS.PCHANGER.9.9.9"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "d",
+    "line": 167,
+    "value": "tvDuongDanBK"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "d",
+    "line": 174,
+    "value": "tvDuongDanBK"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "d",
+    "line": 180,
+    "value": "tvDuongDanBK"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "j",
+    "line": 220,
+    "value": "https://www.messenger.com/t/100005695157594"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "d",
+    "line": 319,
+    "value": "https://drive.google.com/drive/u/1/folders/1OMG-OGN5S5WyNoZdRYGueR5HqfuH5jK8"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "I",
+    "line": 341,
+    "value": "FXPchanger"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "G",
+    "line": 461,
+    "value": "HTTP"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "G",
+    "line": 471,
+    "value": "Socks5"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "D",
+    "line": 523,
+    "value": "mChoiceBoxBrand"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "I",
+    "line": 598,
+    "value": "http://pchanger.info/pchanger-api-docs.html"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "D",
+    "line": 701,
+    "value": "mChoiceBoxConfigBackup"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "F",
+    "line": 789,
+    "value": "https://docs.google.com/document/d/1eJ1nyxlhMLguUug1_HME0reFkIB7jqQ9xbEmgEZC9xI"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 837,
+    "value": "getprop "
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 857,
+    "value": "No Key!"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 859,
+    "value": "Not Pchanger."
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 883,
+    "value": "Thiếu key"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 888,
+    "value": "4144b12e835613f"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 899,
+    "value": "No Key!"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 901,
+    "value": "Kiểm tra dây cắm"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 925,
+    "value": "Thiếu key"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 930,
+    "value": "fde73860568c49f"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 941,
+    "value": "No Key!"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 943,
+    "value": "Lỗi trùng serial"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 967,
+    "value": "Thiếu key"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 988,
+    "value": "expired"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 999,
+    "value": "not_found"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 1003,
+    "value": "Chưa kích hoạt!"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 1008,
+    "value": "Server từ chối"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 1056,
+    "value": "Liên hệ admin: C1"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 1101,
+    "value": "Grant invalid"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 1126,
+    "value": "Grant verify failed: "
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 1165,
+    "value": "run"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 1183,
+    "value": "Authorized by native"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 1186,
+    "value": "Native deny"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 1205,
+    "value": "Liên hệ admin: C2"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "L",
+    "line": 1447,
+    "value": "Thiết bị đã được Reload!"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "L",
+    "line": 1472,
+    "value": "Có một số thiết bị đang làm việc."
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 1504,
+    "value": "mChoiceBoxConfigClear"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "c",
+    "line": 1531,
+    "value": "/com/example/fxproject/fxml/addClearUninstall.fxml"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "L",
+    "line": 1607,
+    "value": "/com/example/fxproject/fxml/location_dialog.fxml"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "L",
+    "line": 1635,
+    "value": "Chọn vị trí"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 1697,
+    "value": "/com/example/fxproject/fxml/itemDeviceContainer.fxml"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 1726,
+    "value": "createDeviceNode"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 1781,
+    "value": "mChoiceBoxCountry"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 1806,
+    "value": ","
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 1826,
+    "value": "-"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 1937,
+    "value": "getprop "
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 1946,
+    "value": "getprop "
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 1971,
+    "value": "anchorPaneID"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 1978,
+    "value": "anchorPaneTableView"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 1985,
+    "value": "mPaneScroll"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 1992,
+    "value": "btnMinimize"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 1999,
+    "value": "mBtnReloadDevices"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2006,
+    "value": "btnClose"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2013,
+    "value": "btnDuongdanBK"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2020,
+    "value": "mMenuItemUpdateTool"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2027,
+    "value": "mMenuItemView"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2034,
+    "value": "mMenuItemAddPackages"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2041,
+    "value": "mMenuItemContactAdmin"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2048,
+    "value": "mMenuItemHuongDan"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2055,
+    "value": "mMenuItemAPI"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2062,
+    "value": "mMenuItemLocation"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2069,
+    "value": "mEdtModel"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2076,
+    "value": "mEdtVersion"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2083,
+    "value": "mEdtProduct"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2090,
+    "value": "mEdtFingerprint"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2097,
+    "value": "mEdtSeriaID"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2104,
+    "value": "mEdtSearchTableView"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2111,
+    "value": "vItemHolder"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2118,
+    "value": "mVboxProgress"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2125,
+    "value": "mProgressIndicator"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2132,
+    "value": "mLabelStatusChange"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2139,
+    "value": "tvDuongDanBK"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2146,
+    "value": "tvVersion"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2153,
+    "value": "tvTotalBackup"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2160,
+    "value": "tvStatusProgress"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2167,
+    "value": "vScrollItemHolder"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2174,
+    "value": "mTabPane"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2181,
+    "value": "mChoiceBoxBrand"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2188,
+    "value": "mChoiceBoxSim"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2195,
+    "value": "mChoiceBoxModel"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2202,
+    "value": "mChoiceBoxConfigClear"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2209,
+    "value": "mChoiceBoxConfigBackup"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2216,
+    "value": "mComboxCountry"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2223,
+    "value": "mCheckBoxBrand"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2230,
+    "value": "mCheckBoxModel"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2237,
+    "value": "mCheckBoxCountry"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2244,
+    "value": "mCheckBoxSim"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2251,
+    "value": "mCheckBoxVysor"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2258,
+    "value": "mCheckBoxDisableGoogle"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2265,
+    "value": "mCheckBoxInstallApk"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2272,
+    "value": "mTabBackupRestore"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2279,
+    "value": "mTabChange"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2286,
+    "value": "mTableViewBackup"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2293,
+    "value": "mTabColName"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2300,
+    "value": "mTabColDateCreated"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2307,
+    "value": "mTabColLastRestore"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2314,
+    "value": "mTabColTotalRestore"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2321,
+    "value": "mTabColType"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2328,
+    "value": "mTabColSize"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2335,
+    "value": "mImageLogo"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2342,
+    "value": "mImageReload"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2349,
+    "value": "mImageTabChange"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2356,
+    "value": "mImageTabBackup"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2363,
+    "value": "mImageTabContact"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2370,
+    "value": "mImageContactFacebook"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2377,
+    "value": "resizeRight"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2384,
+    "value": "resizeLeft"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2391,
+    "value": "resizeBottom"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2398,
+    "value": "resizeTop"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2650,
+    "value": "mChoiceBoxBrand"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2654,
+    "value": "mChoiceBoxCountry"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2658,
+    "value": "mChoiceBoxConfigClear"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2662,
+    "value": "mChoiceBoxConfigBackup"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2666,
+    "value": "mCheckBoxBrand"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2670,
+    "value": "mCheckBoxModel"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2674,
+    "value": "mCheckBoxCountry"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2678,
+    "value": "mCheckBoxSim"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2682,
+    "value": "mCheckBoxDisableGoogle"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2686,
+    "value": "mCheckBoxInstallApk"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2690,
+    "value": "mCheckBoxVysor"
+  },
+  {
+    "class": "com.package.Oa",
+    "method": "anyValidIdentifierName",
+    "line": 2737,
+    "value": "InitFirstTime"
+  },
+  {
+    "class": "com.package.Xa",
+    "method": "run",
+    "line": 18,
+    "value": "Kết nối Server..."
+  },
+  {
+    "class": "com.package.Xa",
+    "method": "run",
+    "line": 33,
+    "value": "Khởi tạo ADB..."
+  },
+  {
+    "class": "com.package.Xa",
+    "method": "run",
+    "line": 45,
+    "value": "Khởi tạo ADB...1"
+  },
+  {
+    "class": "com.package.Xa",
+    "method": "anyValidIdentifierName",
+    "line": 75,
+    "value": "Khởi tạo ADB...2"
+  },
+  {
+    "class": "com.package.Xa",
+    "method": "anyValidIdentifierName",
+    "line": 88,
+    "value": "Khởi tạo ADB...3"
+  },
+  {
+    "class": "com.package.va",
+    "method": "c",
+    "line": 75,
+    "value": "."
+  },
+  {
+    "class": "com.package.va",
+    "method": "d",
+    "line": 135,
+    "value": "com.example.android"
+  },
+  {
+    "class": "com.package.va",
+    "method": "d",
+    "line": 152,
+    "value": "com.example.android"
+  },
+  {
+    "class": "com.package.va",
+    "method": "K",
+    "line": 243,
+    "value": "Lỗi"
+  },
+  {
+    "class": "com.package.va",
+    "method": "D",
+    "line": 276,
+    "value": "-fx-background-color: #505a8f; -fx-background-radius: 15 0 0 0"
+  },
+  {
+    "class": "com.package.va",
+    "method": "anyValidIdentifierName",
+    "line": 288,
+    "value": "-fx-background-color: #F6F6F600"
+  },
+  {
+    "class": "com.package.va",
+    "method": "I",
+    "line": 297,
+    "value": "mBtnAddClear"
+  },
+  {
+    "class": "com.package.va",
+    "method": "I",
+    "line": 304,
+    "value": "mBtnAddUninstall"
+  },
+  {
+    "class": "com.package.va",
+    "method": "I",
+    "line": 311,
+    "value": "mBtnGetPackage"
+  },
+  {
+    "class": "com.package.va",
+    "method": "I",
+    "line": 318,
+    "value": "btnMinimize"
+  },
+  {
+    "class": "com.package.va",
+    "method": "I",
+    "line": 325,
+    "value": "btnClose"
+  },
+  {
+    "class": "com.package.va",
+    "method": "I",
+    "line": 332,
+    "value": "mEdtClear"
+  },
+  {
+    "class": "com.package.va",
+    "method": "I",
+    "line": 339,
+    "value": "mEdtUninstall"
+  },
+  {
+    "class": "com.package.va",
+    "method": "I",
+    "line": 346,
+    "value": "mVboxClear"
+  },
+  {
+    "class": "com.package.va",
+    "method": "I",
+    "line": 353,
+    "value": "mVboxUninstall"
+  },
+  {
+    "class": "com.package.va",
+    "method": "L",
+    "line": 410,
+    "value": "."
+  },
+  {
+    "class": "com.package.va",
+    "method": "F",
+    "line": 477,
+    "value": "Lỗi"
+  },
+  {
+    "class": "com.package.va",
+    "method": "anyValidIdentifierName",
+    "line": 568,
+    "value": "Lỗi"
+  },
+  {
+    "class": "com.package.va",
+    "method": "c",
+    "line": 601,
+    "value": "Lỗi"
+  },
+  {
+    "class": "com.package.va",
+    "method": "anyValidIdentifierName",
+    "line": 622,
+    "value": "package:"
+  },
+  {
+    "class": "com.package.va",
+    "method": "anyValidIdentifierName",
+    "line": 627,
+    "value": "package:"
+  },
+  {
+    "class": "com.package.va",
+    "method": "L",
+    "line": 669,
+    "value": "com.example.android"
+  },
+  {
+    "class": "com.package.va",
+    "method": "L",
+    "line": 686,
+    "value": "com.example.android"
+  },
+  {
+    "class": "com.package.va",
+    "method": "D",
+    "line": 736,
+    "value": "Lỗi"
+  },
+  {
+    "class": "com.package.va",
+    "method": "anyValidIdentifierName",
+    "line": 799,
+    "value": "X"
+  },
+  {
+    "class": "com.package.va",
+    "method": "anyValidIdentifierName",
+    "line": 919,
+    "value": "pm list packages -3"
+  },
+  {
+    "class": "com.package.va",
+    "method": "anyValidIdentifierName",
+    "line": 934,
+    "value": "\\r?\\n"
+  },
+  {
+    "class": "com.package.va",
+    "method": "anyValidIdentifierName",
+    "line": 1009,
+    "value": "Chọn package"
+  },
+  {
+    "class": "com.package.u",
+    "method": "anyValidIdentifierName",
+    "line": 7,
+    "value": "ProvincesVN"
+  },
+  {
+    "class": "com.package.u",
+    "method": "anyValidIdentifierName",
+    "line": 10,
+    "value": "All"
+  },
+  {
+    "class": "com.package.u",
+    "method": "anyValidIdentifierName",
+    "line": 14,
+    "value": "ProvincesVN"
+  },
+  {
+    "class": "com.package.u",
+    "method": "anyValidIdentifierName",
+    "line": 27,
+    "value": "ProvincesVN"
+  },
+  {
+    "class": "com.package.u",
+    "method": "anyValidIdentifierName",
+    "line": 58,
+    "value": "All"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 102,
+    "value": "All"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 111,
+    "value": "An Giang"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 120,
+    "value": "Bà Rịa - Vũng Tàu"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 129,
+    "value": "Bắc Giang"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 138,
+    "value": "Bắc Kạn"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 147,
+    "value": "Bạc Liêu"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 156,
+    "value": "Bắc Ninh"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 165,
+    "value": "Bến Tre"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 174,
+    "value": "Bình Định"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 183,
+    "value": "Bình Dương"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 192,
+    "value": "Bình Phước"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 201,
+    "value": "Bình Thuận"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 210,
+    "value": "Cà Mau"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 219,
+    "value": "Cần Thơ"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 228,
+    "value": "Cao Bằng"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 237,
+    "value": "Đà Nẵng"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 246,
+    "value": "Đắk Lắk"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 255,
+    "value": "Đắk Nông"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 264,
+    "value": "Điện Biên"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 273,
+    "value": "Đồng Nai"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 282,
+    "value": "Đồng Tháp"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 291,
+    "value": "Gia Lai"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 300,
+    "value": "Hà Giang"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 309,
+    "value": "Hà Nam"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 318,
+    "value": "Hà Nội"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 327,
+    "value": "Hà Tĩnh"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 336,
+    "value": "Hải Dương"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 345,
+    "value": "Hải Phòng"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 354,
+    "value": "Hậu Giang"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 363,
+    "value": "Hòa Bình"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 372,
+    "value": "Hưng Yên"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 381,
+    "value": "Khánh Hòa"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 390,
+    "value": "Kiên Giang"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 399,
+    "value": "Kon Tum"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 408,
+    "value": "Lai Châu"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 417,
+    "value": "Lâm Đồng"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 426,
+    "value": "Lạng Sơn"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 435,
+    "value": "Lào Cai"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 444,
+    "value": "Long An"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 453,
+    "value": "Nam Định"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 462,
+    "value": "Nghệ An"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 471,
+    "value": "Ninh Bình"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 480,
+    "value": "Ninh Thuận"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 489,
+    "value": "Phú Thọ"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 498,
+    "value": "Phú Yên"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 507,
+    "value": "Quảng Bình"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 516,
+    "value": "Quảng Nam"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 525,
+    "value": "Quảng Ngãi"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 534,
+    "value": "Quảng Ninh"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 543,
+    "value": "Quảng Trị"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 552,
+    "value": "Sóc Trăng"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 561,
+    "value": "Sơn La"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 570,
+    "value": "Tây Ninh"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 579,
+    "value": "Thái Bình"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 588,
+    "value": "Thái Nguyên"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 597,
+    "value": "Thanh Hóa"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 606,
+    "value": "Thừa Thiên - Huế"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 615,
+    "value": "Tiền Giang"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 624,
+    "value": "TP. Hồ Chí Minh"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 633,
+    "value": "Trà Vinh"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 642,
+    "value": "Tuyên Quang"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 651,
+    "value": "Vĩnh Long"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 660,
+    "value": "Vĩnh Phúc"
+  },
+  {
+    "class": "com.package.u",
+    "method": "<clinit>",
+    "line": 669,
+    "value": "Yên Bái"
+  },
+  {
+    "class": "com.package.W",
+    "method": "D",
+    "line": 17,
+    "value": "\\s"
+  },
+  {
+    "class": "com.package.W",
+    "method": "<clinit>",
+    "line": 139,
+    "value": "BC"
+  },
+  {
+    "class": "com.package.W",
+    "method": "L",
+    "line": 157,
+    "value": "\\"
+  },
+  {
+    "class": "com.package.W",
+    "method": "L",
+    "line": 159,
+    "value": "\\\\"
+  },
+  {
+    "class": "com.package.W",
+    "method": "L",
+    "line": 162,
+    "value": "\""
+  },
+  {
+    "class": "com.package.W",
+    "method": "L",
+    "line": 164,
+    "value": "\\\""
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 178,
+    "value": "empty grant"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 183,
+    "value": "\\."
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 195,
+    "value": "bad grant format"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 209,
+    "value": "\\s"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 220,
+    "value": "\\s"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 231,
+    "value": "\\s"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 276,
+    "value": "bad grant sig"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 289,
+    "value": "serial"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 294,
+    "value": "serial"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 302,
+    "value": "exp"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 307,
+    "value": "exp"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 318,
+    "value": "serial mismatch"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 328,
+    "value": "iat"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 333,
+    "value": "iat"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 350,
+    "value": "grant not yet valid"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 360,
+    "value": "grant expired (with skew)"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 365,
+    "value": "PCHANGER-SESSION-KEY"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 386,
+    "value": "-"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 407,
+    "value": "serial"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 415,
+    "value": "run"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 431,
+    "value": "Content-Type"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 433,
+    "value": "application/json"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 436,
+    "value": "Accept"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 438,
+    "value": "application/json"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 459,
+    "value": "content-type"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 489,
+    "value": "application/json"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 527,
+    "value": "ok"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 532,
+    "value": "ok"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 538,
+    "value": "ok"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 545,
+    "value": "ok"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 551,
+    "value": "true"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 554,
+    "value": "ok"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 573,
+    "value": "reason"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 578,
+    "value": "reason"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 584,
+    "value": "reason"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 589,
+    "value": "unknown"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 593,
+    "value": "exp_iso"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 598,
+    "value": "exp_iso"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 604,
+    "value": "exp_iso"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 616,
+    "value": "grant_b64"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 621,
+    "value": "exp_iso"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 626,
+    "value": "user_name"
+  },
+  {
+    "class": "com.package.W",
+    "method": "L",
+    "line": 642,
+    "value": "PCHANGER-HKDF-SALT"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 716,
+    "value": "\\s"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 932,
+    "value": "Ed25519"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 946,
+    "value": "Ed25519"
+  },
+  {
+    "class": "com.package.W",
+    "method": "D",
+    "line": 1025,
+    "value": "HmacSHA256"
+  },
+  {
+    "class": "com.package.W",
+    "method": "D",
+    "line": 1038,
+    "value": "HmacSHA256"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 1077,
+    "value": "null"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 1081,
+    "value": "\r"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 1083,
+    "value": "\\r"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 1086,
+    "value": "\n"
+  },
+  {
+    "class": "com.package.W",
+    "method": "anyValidIdentifierName",
+    "line": 1088,
+    "value": "\\n"
+  },
+  {
+    "class": "com.package.Q",
+    "method": "anyValidIdentifierName",
+    "line": 40,
+    "value": "license-guard"
+  },
+  {
+    "class": "com.package.Q",
+    "method": "anyValidIdentifierName",
+    "line": 226,
+    "value": "getprop sys.boot_completed"
+  },
+  {
+    "class": "com.package.Q",
+    "method": "anyValidIdentifierName",
+    "line": 229,
+    "value": "1"
+  },
+  {
+    "class": "com.package.Q",
+    "method": "anyValidIdentifierName",
+    "line": 236,
+    "value": "getprop "
+  },
+  {
+    "class": "com.package.Q",
+    "method": "anyValidIdentifierName",
+    "line": 264,
+    "value": "expired"
+  },
+  {
+    "class": "com.example.fxproject.HelloApplication",
+    "method": "start",
+    "line": 152,
+    "value": "127.0.0.1"
+  },
+  {
+    "class": "com.example.fxproject.HelloApplication",
+    "method": "start",
+    "line": 177,
+    "value": "Không thể kill tiến trình đang giữ 8080. Thoát hoặc chọn port khác."
+  },
+  {
+    "class": "com.example.fxproject.HelloApplication",
+    "method": "start",
+    "line": 246,
+    "value": "stageX"
+  },
+  {
+    "class": "com.example.fxproject.HelloApplication",
+    "method": "start",
+    "line": 252,
+    "value": "stageY"
+  },
+  {
+    "class": "com.example.fxproject.HelloApplication",
+    "method": "start",
+    "line": 258,
+    "value": "stageWidth"
+  },
+  {
+    "class": "com.example.fxproject.HelloApplication",
+    "method": "start",
+    "line": 264,
+    "value": "stageHeight"
+  },
+  {
+    "class": "com.example.fxproject.HelloApplication",
+    "method": "start",
+    "line": 284,
+    "value": "/com/example/fxproject/fxml/hello-view.fxml"
+  },
+  {
+    "class": "com.example.fxproject.HelloApplication",
+    "method": "anyValidIdentifierName",
+    "line": 387,
+    "value": "127.0.0.1"
+  },
+  {
+    "class": "com.example.fxproject.HelloApplication",
+    "method": "anyValidIdentifierName",
+    "line": 432,
+    "value": "stageX"
+  },
+  {
+    "class": "com.example.fxproject.HelloApplication",
+    "method": "anyValidIdentifierName",
+    "line": 438,
+    "value": "stageY"
+  },
+  {
+    "class": "com.example.fxproject.HelloApplication",
+    "method": "anyValidIdentifierName",
+    "line": 444,
+    "value": "stageWidth"
+  },
+  {
+    "class": "com.example.fxproject.HelloApplication",
+    "method": "anyValidIdentifierName",
+    "line": 450,
+    "value": "stageHeight"
+  },
+  {
+    "class": "com.example.fxproject.HelloApplication",
+    "method": "anyValidIdentifierName",
+    "line": 552,
+    "value": "os.name"
+  },
+  {
+    "class": "com.example.fxproject.HelloApplication",
+    "method": "anyValidIdentifierName",
+    "line": 556,
+    "value": "win"
+  },
+  {
+    "class": "com.example.fxproject.HelloApplication",
+    "method": "anyValidIdentifierName",
+    "line": 576,
+    "value": "cmd"
+  },
+  {
+    "class": "com.example.fxproject.HelloApplication",
+    "method": "anyValidIdentifierName",
+    "line": 586,
+    "value": "/c"
+  },
+  {
+    "class": "com.example.fxproject.HelloApplication",
+    "method": "anyValidIdentifierName",
+    "line": 596,
+    "value": "cmd /c "
+  },
+  {
+    "class": "com.example.fxproject.HelloApplication",
+    "method": "anyValidIdentifierName",
+    "line": 617,
+    "value": "bash"
+  },
+  {
+    "class": "com.example.fxproject.HelloApplication",
+    "method": "anyValidIdentifierName",
+    "line": 627,
+    "value": "-lc"
+  },
+  {
+    "class": "com.example.fxproject.HelloApplication",
+    "method": "anyValidIdentifierName",
+    "line": 638,
+    "value": "bash -lc "
+  },
+  {
+    "class": "com.example.fxproject.HelloApplication",
+    "method": "anyValidIdentifierName",
+    "line": 642,
+    "value": "^\"|\"$"
+  },
+  {
+    "class": "com.example.fxproject.HelloApplication",
+    "method": "anyValidIdentifierName",
+    "line": 653,
+    "value": "os.name"
+  },
+  {
+    "class": "com.example.fxproject.HelloApplication",
+    "method": "anyValidIdentifierName",
+    "line": 659,
+    "value": "win"
+  },
+  {
+    "class": "com.package.q",
+    "method": "anyValidIdentifierName",
+    "line": 28,
+    "value": "Lỗi"
+  },
+  {
+    "class": "com.package.q",
+    "method": "anyValidIdentifierName",
+    "line": 107,
+    "value": "Không thể lưu file"
+  },
+  {
+    "class": "com.package.q",
+    "method": "anyValidIdentifierName",
+    "line": 177,
+    "value": "* "
+  },
+  {
+    "class": "com.package.q",
+    "method": "<init>",
+    "line": 237,
+    "value": "Không thể đọc file"
+  },
+  {
+    "class": "com.package.q",
+    "method": "<init>",
+    "line": 289,
+    "value": "Save"
+  },
+  {
+    "class": "com.package.q",
+    "method": "<init>",
+    "line": 296,
+    "value": "Cancel"
+  },
+  {
+    "class": "com.package.q",
+    "method": "<init>",
+    "line": 311,
+    "value": "-fx-text-fill: -fx-text-inner-color;"
+  },
+  {
+    "class": "com.package.q",
+    "method": "<init>",
+    "line": 326,
+    "value": "Consolas"
+  },
+  {
+    "class": "com.package.q",
+    "method": "anyValidIdentifierName",
+    "line": 521,
+    "value": "Lưu"
+  },
+  {
+    "class": "com.package.q",
+    "method": "anyValidIdentifierName",
+    "line": 535,
+    "value": "Không lưu"
+  },
+  {
+    "class": "com.package.q",
+    "method": "anyValidIdentifierName",
+    "line": 592,
+    "value": "Không thể lưu file"
+  },
+  {
+    "class": "com.package.o",
+    "method": "<clinit>",
+    "line": 7,
+    "value": "ABCDEFGHIJKLMN1234567890"
+  },
+  {
+    "class": "com.package.o",
+    "method": "anyValidIdentifierName",
+    "line": 76,
+    "value": "Random kí tự (Tránh bị ghi đè backup cũ)"
+  },
+  {
+    "class": "com.package.o",
+    "method": "anyValidIdentifierName",
+    "line": 84,
+    "value": "randomTrung"
+  },
+  {
+    "class": "com.package.o",
+    "method": "anyValidIdentifierName",
+    "line": 98,
+    "value": "Đặt Tên Backup"
+  },
+  {
+    "class": "com.package.o",
+    "method": "anyValidIdentifierName",
+    "line": 107,
+    "value": "OK"
+  },
+  {
+    "class": "com.package.o",
+    "method": "anyValidIdentifierName",
+    "line": 114,
+    "value": "Hủy"
+  },
+  {
+    "class": "com.package.o",
+    "method": "anyValidIdentifierName",
+    "line": 181,
+    "value": "Acc 1"
+  },
+  {
+    "class": "com.package.o",
+    "method": "anyValidIdentifierName",
+    "line": 193,
+    "value": "Tên File:"
+  },
+  {
+    "class": "com.package.o",
+    "method": "anyValidIdentifierName",
+    "line": 256,
+    "value": "No such file or directory"
+  },
+  {
+    "class": "com.package.o",
+    "method": "anyValidIdentifierName",
+    "line": 341,
+    "value": "[\\w .-]+"
+  },
+  {
+    "class": "com.example.fxproject.CryptoUtils",
+    "method": "anyValidIdentifierName",
+    "line": 21,
+    "value": "os.arch"
+  },
+  {
+    "class": "com.example.fxproject.CryptoUtils",
+    "method": "anyValidIdentifierName",
+    "line": 27,
+    "value": "sun.arch.data.model"
+  },
+  {
+    "class": "com.example.fxproject.CryptoUtils",
+    "method": "anyValidIdentifierName",
+    "line": 33,
+    "value": "64"
+  },
+  {
+    "class": "com.example.fxproject.CryptoUtils",
+    "method": "anyValidIdentifierName",
+    "line": 37,
+    "value": "64"
+  },
+  {
+    "class": "com.example.fxproject.CryptoUtils",
+    "method": "anyValidIdentifierName",
+    "line": 54,
+    "value": "x64"
+  },
+  {
+    "class": "com.example.fxproject.CryptoUtils",
+    "method": "anyValidIdentifierName",
+    "line": 57,
+    "value": "x86"
+  },
+  {
+    "class": "com.example.fxproject.CryptoUtils",
+    "method": "anyValidIdentifierName",
+    "line": 62,
+    "value": "cryptoutils64.dll"
+  },
+  {
+    "class": "com.example.fxproject.CryptoUtils",
+    "method": "anyValidIdentifierName",
+    "line": 65,
+    "value": "cryptoutils32.dll"
+  },
+  {
+    "class": "com.example.fxproject.CryptoUtils",
+    "method": "anyValidIdentifierName",
+    "line": 74,
+    "value": "java.home"
+  },
+  {
+    "class": "com.example.fxproject.CryptoUtils",
+    "method": "anyValidIdentifierName",
+    "line": 95,
+    "value": "data"
+  },
+  {
+    "class": "com.example.fxproject.CryptoUtils",
+    "method": "anyValidIdentifierName",
+    "line": 105,
+    "value": "natives"
+  },
+  {
+    "class": "com.example.fxproject.CryptoUtils",
+    "method": "anyValidIdentifierName",
+    "line": 127,
+    "value": "FXP_NATIVE_DIR"
+  },
+  {
+    "class": "com.example.fxproject.CryptoUtils",
+    "method": "anyValidIdentifierName",
+    "line": 189,
+    "value": "user.dir"
+  },
+  {
+    "class": "com.example.fxproject.CryptoUtils",
+    "method": "anyValidIdentifierName",
+    "line": 203,
+    "value": "src/main/java/com/example/fxproject/native"
+  },
+  {
+    "class": "com.example.fxproject.CryptoUtils",
+    "method": "anyValidIdentifierName",
+    "line": 208,
+    "value": "build64"
+  },
+  {
+    "class": "com.example.fxproject.CryptoUtils",
+    "method": "anyValidIdentifierName",
+    "line": 211,
+    "value": "build32"
+  },
+  {
+    "class": "com.example.fxproject.CryptoUtils",
+    "method": "anyValidIdentifierName",
+    "line": 295,
+    "value": "java.library.path"
+  },
+  {
+    "class": "com.example.fxproject.CryptoUtils",
+    "method": "anyValidIdentifierName",
+    "line": 318,
+    "value": "[CryptoUtils] Hint: đảm bảo 2 file phụ thuộc nằm CHUNG THƯ MỤC:"
+  },
+  {
+    "class": "com.example.fxproject.CryptoUtils",
+    "method": "anyValidIdentifierName",
+    "line": 324,
+    "value": "libcrypto-3-x64.dll"
+  },
+  {
+    "class": "com.example.fxproject.CryptoUtils",
+    "method": "anyValidIdentifierName",
+    "line": 327,
+    "value": "libcrypto-3.dll"
+  },
+  {
+    "class": "com.example.fxproject.CryptoUtils",
+    "method": "anyValidIdentifierName",
+    "line": 332,
+    "value": "          - libwinpthread-1.dll"
+  },
+  {
+    "class": "com.example.fxproject.CryptoUtils",
+    "method": "anyValidIdentifierName",
+    "line": 386,
+    "value": "libcrypto-3-x64.dll"
+  },
+  {
+    "class": "com.example.fxproject.CryptoUtils",
+    "method": "anyValidIdentifierName",
+    "line": 395,
+    "value": "libwinpthread-1.dll"
+  },
+  {
+    "class": "com.example.fxproject.CryptoUtils",
+    "method": "anyValidIdentifierName",
+    "line": 413,
+    "value": "libcrypto-3.dll"
+  },
+  {
+    "class": "com.example.fxproject.CryptoUtils",
+    "method": "anyValidIdentifierName",
+    "line": 423,
+    "value": "libwinpthread-1.dll"
+  },
+  {
+    "class": "com.package.ra",
+    "method": "<clinit>",
+    "line": 25,
+    "value": "0123456789ABCDEF"
+  },
+  {
+    "class": "com.package.ra",
+    "method": "<clinit>",
+    "line": 29,
+    "value": "TrOng<3Uyen29798"
+  },
+  {
+    "class": "com.package.ra",
+    "method": "<clinit>",
+    "line": 33,
+    "value": "TrOng<3Uyen<>213"
+  },
+  {
+    "class": "com.package.ra",
+    "method": "anyValidIdentifierName",
+    "line": 109,
+    "value": "Secret key's length must be 128, 192 or 256 bits"
+  },
+  {
+    "class": "com.package.ra",
+    "method": "anyValidIdentifierName",
+    "line": 138,
+    "value": "AES"
+  },
+  {
+    "class": "com.package.ra",
+    "method": "anyValidIdentifierName",
+    "line": 142,
+    "value": "AES/CBC/PKCS5Padding"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "lambda$initialize$3",
+    "line": 82,
+    "value": "Vui lòng dán link Google Maps."
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "lambda$initialize$3",
+    "line": 93,
+    "value": "Không trích xuất được tọa độ từ link."
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 114,
+    "value": "à"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 116,
+    "value": "a"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 119,
+    "value": "á"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 121,
+    "value": "a"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 124,
+    "value": "ả"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 126,
+    "value": "a"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 129,
+    "value": "ã"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 131,
+    "value": "a"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 134,
+    "value": "ạ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 136,
+    "value": "a"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 139,
+    "value": "ă"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 141,
+    "value": "a"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 144,
+    "value": "ằ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 146,
+    "value": "a"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 149,
+    "value": "ắ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 151,
+    "value": "a"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 154,
+    "value": "ẳ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 156,
+    "value": "a"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 159,
+    "value": "ẵ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 161,
+    "value": "a"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 164,
+    "value": "ặ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 166,
+    "value": "a"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 169,
+    "value": "â"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 171,
+    "value": "a"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 174,
+    "value": "ầ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 176,
+    "value": "a"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 179,
+    "value": "ấ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 181,
+    "value": "a"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 184,
+    "value": "ẩ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 186,
+    "value": "a"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 189,
+    "value": "ẫ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 191,
+    "value": "a"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 194,
+    "value": "ậ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 196,
+    "value": "a"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 199,
+    "value": "đ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 201,
+    "value": "d"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 204,
+    "value": "è"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 206,
+    "value": "e"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 209,
+    "value": "é"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 211,
+    "value": "e"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 214,
+    "value": "ẻ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 216,
+    "value": "e"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 219,
+    "value": "ẽ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 221,
+    "value": "e"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 224,
+    "value": "ẹ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 226,
+    "value": "e"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 229,
+    "value": "ê"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 231,
+    "value": "e"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 234,
+    "value": "ề"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 236,
+    "value": "e"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 239,
+    "value": "ế"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 241,
+    "value": "e"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 244,
+    "value": "ể"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 246,
+    "value": "e"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 249,
+    "value": "ễ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 251,
+    "value": "e"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 254,
+    "value": "ệ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 256,
+    "value": "e"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 259,
+    "value": "ì"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 261,
+    "value": "i"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 264,
+    "value": "í"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 266,
+    "value": "i"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 269,
+    "value": "ỉ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 271,
+    "value": "i"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 274,
+    "value": "ĩ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 276,
+    "value": "i"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 279,
+    "value": "ị"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 281,
+    "value": "i"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 284,
+    "value": "ò"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 286,
+    "value": "o"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 289,
+    "value": "ó"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 291,
+    "value": "o"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 294,
+    "value": "ỏ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 296,
+    "value": "o"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 299,
+    "value": "õ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 301,
+    "value": "o"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 304,
+    "value": "ọ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 306,
+    "value": "o"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 309,
+    "value": "ô"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 311,
+    "value": "o"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 314,
+    "value": "ồ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 316,
+    "value": "o"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 319,
+    "value": "ố"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 321,
+    "value": "o"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 324,
+    "value": "ổ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 326,
+    "value": "o"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 329,
+    "value": "ỗ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 331,
+    "value": "o"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 334,
+    "value": "ộ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 336,
+    "value": "o"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 339,
+    "value": "ơ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 341,
+    "value": "o"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 344,
+    "value": "ờ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 346,
+    "value": "o"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 349,
+    "value": "ớ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 351,
+    "value": "o"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 354,
+    "value": "ở"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 356,
+    "value": "o"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 359,
+    "value": "ỡ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 361,
+    "value": "o"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 364,
+    "value": "ợ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 366,
+    "value": "o"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 369,
+    "value": "ù"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 371,
+    "value": "u"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 374,
+    "value": "ú"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 376,
+    "value": "u"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 379,
+    "value": "ủ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 381,
+    "value": "u"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 384,
+    "value": "ũ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 386,
+    "value": "u"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 389,
+    "value": "ụ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 391,
+    "value": "u"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 394,
+    "value": "ư"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 396,
+    "value": "u"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 399,
+    "value": "ừ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 401,
+    "value": "u"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 404,
+    "value": "ứ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 406,
+    "value": "u"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 409,
+    "value": "ử"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 411,
+    "value": "u"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 414,
+    "value": "ữ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 416,
+    "value": "u"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 419,
+    "value": "ự"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 421,
+    "value": "u"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 424,
+    "value": "ỳ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 426,
+    "value": "y"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 429,
+    "value": "ý"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 431,
+    "value": "y"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 434,
+    "value": "ỷ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 436,
+    "value": "y"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 439,
+    "value": "ỹ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 441,
+    "value": "y"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 444,
+    "value": "ỵ"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "normalizeForSort",
+    "line": 446,
+    "value": "y"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "lambda$initialize$2",
+    "line": 459,
+    "value": "ProvincesVN"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "initialize",
+    "line": 495,
+    "value": "ProvincesVN"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "initialize",
+    "line": 503,
+    "value": "ProvincesVN"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "initialize",
+    "line": 517,
+    "value": "mCheckBoxLocation"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "showError",
+    "line": 568,
+    "value": "Lỗi"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "setInputsDisabled",
+    "line": 595,
+    "value": "mCheckBoxLocation"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "<clinit>",
+    "line": 729,
+    "value": "@(-?\\d+(?:\\.\\d+)?),(-?\\d+(?:\\.\\d+)?)"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "<clinit>",
+    "line": 733,
+    "value": "[?&]q=(-?\\d+(?:\\.\\d+)?),(-?\\d+(?:\\.\\d+)?)"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "<clinit>",
+    "line": 737,
+    "value": "[?&]ll=(-?\\d+(?:\\.\\d+)?),(-?\\d+(?:\\.\\d+)?)"
+  },
+  {
+    "class": "com.example.fxproject.controller.LocationDialogController",
+    "method": "<clinit>",
+    "line": 741,
+    "value": "[?&]query=(-?\\d+(?:\\.\\d+)?),(-?\\d+(?:\\.\\d+)?)"
+  },
+  {
+    "class": "com.package.t",
+    "method": "anyValidIdentifierName",
+    "line": 85,
+    "value": "itemBtnCopyKey"
+  },
+  {
+    "class": "com.package.t",
+    "method": "anyValidIdentifierName",
+    "line": 92,
+    "value": "itemBtnContactAdmin"
+  },
+  {
+    "class": "com.package.t",
+    "method": "anyValidIdentifierName",
+    "line": 99,
+    "value": "itemStatus"
+  },
+  {
+    "class": "com.package.t",
+    "method": "anyValidIdentifierName",
+    "line": 106,
+    "value": "itemSerial"
+  },
+  {
+    "class": "com.package.t",
+    "method": "anyValidIdentifierName",
+    "line": 115,
+    "value": "https://t.me/nct070797"
+  },
+  {
+    "class": "com.package.t",
+    "method": "anyValidIdentifierName",
+    "line": 138,
+    "value": "Copied!"
+  },
+  {
+    "class": "com.package.t",
+    "method": "anyValidIdentifierName",
+    "line": 142,
+    "value": "-fx-background-color: #288c55"
+  },
+  {
+    "class": "com.package.y",
+    "method": "F",
+    "line": 107,
+    "value": "Key Hết hạn"
+  },
+  {
+    "class": "com.package.y",
+    "method": "c",
+    "line": 116,
+    "value": "itemBtnView"
+  },
+  {
+    "class": "com.package.y",
+    "method": "c",
+    "line": 123,
+    "value": "itemBtnRandom"
+  },
+  {
+    "class": "com.package.y",
+    "method": "c",
+    "line": 130,
+    "value": "itemBtnChange"
+  },
+  {
+    "class": "com.package.y",
+    "method": "c",
+    "line": 137,
+    "value": "itemBtnBackup"
+  },
+  {
+    "class": "com.package.y",
+    "method": "c",
+    "line": 144,
+    "value": "itemBtnRestore"
+  },
+  {
+    "class": "com.package.y",
+    "method": "c",
+    "line": 151,
+    "value": "itemBtnInstallApk"
+  },
+  {
+    "class": "com.package.y",
+    "method": "c",
+    "line": 158,
+    "value": "itemStatus"
+  },
+  {
+    "class": "com.package.y",
+    "method": "c",
+    "line": 165,
+    "value": "itemSerial"
+  },
+  {
+    "class": "com.package.y",
+    "method": "c",
+    "line": 172,
+    "value": "mVbox"
+  },
+  {
+    "class": "com.package.y",
+    "method": "c",
+    "line": 179,
+    "value": "mHboxControl"
+  },
+  {
+    "class": "com.package.y",
+    "method": "anyValidIdentifierName",
+    "line": 201,
+    "value": "-fx-text-fill: #f6719f"
+  },
+  {
+    "class": "com.package.y",
+    "method": "anyValidIdentifierName",
+    "line": 206,
+    "value": "-fx-text-fill: White"
+  },
+  {
+    "class": "com.package.y",
+    "method": "D",
+    "line": 221,
+    "value": "tar -cvf /tmp/wifi.tar.gz data/misc/wifi data/misc/apexdata/com.android.wifi"
+  },
+  {
+    "class": "com.package.y",
+    "method": "D",
+    "line": 226,
+    "value": "tar -xvf /tmp/wifi.tar.gz"
+  },
+  {
+    "class": "com.package.y",
+    "method": "anyValidIdentifierName",
+    "line": 352,
+    "value": "tar -cvf /tmp/telephony.tar.gz data/user_de/0/com.android.providers.telephony/databases"
+  },
+  {
+    "class": "com.package.y",
+    "method": "anyValidIdentifierName",
+    "line": 357,
+    "value": "tar -xvf /tmp/telephony.tar.gz"
+  },
+  {
+    "class": "com.package.y",
+    "method": "D",
+    "line": 444,
+    "value": "Start Backup..."
+  },
+  {
+    "class": "com.package.y",
+    "method": "D",
+    "line": 460,
+    "value": "cat /sdcard/restoreDir"
+  },
+  {
+    "class": "com.package.y",
+    "method": "D",
+    "line": 479,
+    "value": "Hủy Backup"
+  },
+  {
+    "class": "com.package.y",
+    "method": "D",
+    "line": 492,
+    "value": "name"
+  },
+  {
+    "class": "com.package.y",
+    "method": "anyValidIdentifierName",
+    "line": 519,
+    "value": "run"
+  },
+  {
+    "class": "com.package.y",
+    "method": "D",
+    "line": 695,
+    "value": "lat"
+  },
+  {
+    "class": "com.package.y",
+    "method": "D",
+    "line": 702,
+    "value": "lon"
+  },
+  {
+    "class": "com.package.y",
+    "method": "D",
+    "line": 729,
+    "value": "Bắt đầu Change..."
+  },
+  {
+    "class": "com.package.y",
+    "method": "anyValidIdentifierName",
+    "line": 754,
+    "value": "Random thông số"
+  },
+  {
+    "class": "com.package.y",
+    "method": "anyValidIdentifierName",
+    "line": 759,
+    "value": " Thông tin trước khi change "
+  },
+  {
+    "class": "com.package.y",
+    "method": "anyValidIdentifierName",
+    "line": 764,
+    "value": "-fx-background-color: #0975f3"
+  },
+  {
+    "class": "com.package.y",
+    "method": "anyValidIdentifierName",
+    "line": 819,
+    "value": "brand"
+  },
+  {
+    "class": "com.package.y",
+    "method": "anyValidIdentifierName",
+    "line": 825,
+    "value": "model"
+  },
+  {
+    "class": "com.package.y",
+    "method": "anyValidIdentifierName",
+    "line": 1020,
+    "value": "PushFilesThread"
+  },
+  {
+    "class": "com.package.y",
+    "method": "anyValidIdentifierName",
+    "line": 1040,
+    "value": "shopee"
+  },
+  {
+    "class": "com.package.y",
+    "method": "anyValidIdentifierName",
+    "line": 1045,
+    "value": "shp"
+  },
+  {
+    "class": "com.package.y",
+    "method": "anyValidIdentifierName",
+    "line": 1144,
+    "value": "getprop sys.boot_completed"
+  },
+  {
+    "class": "com.package.y",
+    "method": "anyValidIdentifierName",
+    "line": 1147,
+    "value": "1"
+  },
+  {
+    "class": "com.package.y",
+    "method": "anyValidIdentifierName",
+    "line": 1152,
+    "value": "svc wifi disable"
+  },
+  {
+    "class": "com.package.y",
+    "method": "anyValidIdentifierName",
+    "line": 1156,
+    "value": "settings put system screen_brightness 0 && settings put system accelerometer_rotation 0"
+  },
+  {
+    "class": "com.package.y",
+    "method": "anyValidIdentifierName",
+    "line": 1160,
+    "value": "Disable"
+  },
+  {
+    "class": "com.package.y",
+    "method": "anyValidIdentifierName",
+    "line": 1164,
+    "value": "svc data enable"
+  },
+  {
+    "class": "com.package.y",
+    "method": "anyValidIdentifierName",
+    "line": 1168,
+    "value": "cmd overlay enable --user 0 com.android.internal.systemui.navbar.threebutton && cmd overlay disable  --user 0 com.android.internal.systemui.navbar.gestural && cmd notification set_dnd on && cmd netpolicy set restrict-background true"
+  },
+  {
+    "class": "com.package.y",
+    "method": "anyValidIdentifierName",
+    "line": 1231,
+    "value": "Start Restore..."
+  },
+  {
+    "class": "com.package.y",
+    "method": "anyValidIdentifierName",
+    "line": 1249,
+    "value": "name"
+  },
+  {
+    "class": "com.package.y",
+    "method": "D",
+    "line": 1320,
+    "value": "cat /sdcard/restore"
+  },
+  {
+    "class": "com.package.y",
+    "method": "D",
+    "line": 1326,
+    "value": "No such file or directory"
+  },
+  {
+    "class": "com.package.y",
+    "method": "anyValidIdentifierName",
+    "line": 1349,
+    "value": "Đang chạy tác vụ khác, vui lòng chờ..."
+  },
+  {
+    "class": "com.package.y",
+    "method": "anyValidIdentifierName",
+    "line": 1370,
+    "value": "Key Hết hạn"
+  },
+  {
+    "class": "com.package.y",
+    "method": "anyValidIdentifierName",
+    "line": 1399,
+    "value": ".jpg"
+  },
+  {
+    "class": "com.package.y",
+    "method": "anyValidIdentifierName",
+    "line": 1404,
+    "value": ".png"
+  },
+  {
+    "class": "com.package.y",
+    "method": "anyValidIdentifierName",
+    "line": 1409,
+    "value": ".mp4"
+  },
+  {
+    "class": "com.package.y",
+    "method": "anyValidIdentifierName",
+    "line": 1420,
+    "value": "mkdir -p /sdcard/DCIM/Camera/"
+  },
+  {
+    "class": "com.package.y",
+    "method": "anyValidIdentifierName",
+    "line": 1525,
+    "value": "Copied"
+  },
+  {
+    "class": "com.package.S",
+    "method": "F",
+    "line": 13,
+    "value": "GET"
+  },
+  {
+    "class": "com.package.S",
+    "method": "F",
+    "line": 27,
+    "value": "Method Not Allowed"
+  },
+  {
+    "class": "com.package.S",
+    "method": "F",
+    "line": 43,
+    "value": "{\"status\":false,\"note\":\"device busy\"}"
+  },
+  {
+    "class": "com.package.S",
+    "method": "anyValidIdentifierName",
+    "line": 192,
+    "value": "/"
+  },
+  {
+    "class": "com.package.S",
+    "method": "anyValidIdentifierName",
+    "line": 200,
+    "value": "?"
+  },
+  {
+    "class": "com.package.S",
+    "method": "anyValidIdentifierName",
+    "line": 205,
+    "value": "#"
+  },
+  {
+    "class": "com.package.S",
+    "method": "anyValidIdentifierName",
+    "line": 211,
+    "value": "Illegal chars in path"
+  },
+  {
+    "class": "com.package.S",
+    "method": "c",
+    "line": 241,
+    "value": "GET"
+  },
+  {
+    "class": "com.package.S",
+    "method": "c",
+    "line": 255,
+    "value": "Method Not Allowed"
+  },
+  {
+    "class": "com.package.S",
+    "method": "c",
+    "line": 275,
+    "value": "{\"status\":false,\"note\":\"device busy\"}"
+  },
+  {
+    "class": "com.package.S",
+    "method": "L",
+    "line": 292,
+    "value": "GET"
+  },
+  {
+    "class": "com.package.S",
+    "method": "L",
+    "line": 306,
+    "value": "Method Not Allowed"
+  },
+  {
+    "class": "com.package.S",
+    "method": "L",
+    "line": 318,
+    "value": "{\"status\":false,\"note\":\"device busy\"}"
+  },
+  {
+    "class": "com.package.S",
+    "method": "L",
+    "line": 327,
+    "value": "name"
+  },
+  {
+    "class": "com.package.S",
+    "method": "L",
+    "line": 335,
+    "value": "{\"status\":false,\"note\":\"Lỗi kí tự, đừng sử dụng kí tự đặc biệt.\"}"
+  },
+  {
+    "class": "com.package.S",
+    "method": "L",
+    "line": 342,
+    "value": "{\"status\":true,\"note\":\"Waiting for backup\"}"
+  },
+  {
+    "class": "com.package.S",
+    "method": "D",
+    "line": 395,
+    "value": "GET"
+  },
+  {
+    "class": "com.package.S",
+    "method": "D",
+    "line": 409,
+    "value": "Method Not Allowed"
+  },
+  {
+    "class": "com.package.S",
+    "method": "D",
+    "line": 422,
+    "value": "{\"status\":false,\"note\":\"device busy\"}"
+  },
+  {
+    "class": "com.package.S",
+    "method": "D",
+    "line": 436,
+    "value": "status"
+  },
+  {
+    "class": "com.package.S",
+    "method": "D",
+    "line": 438,
+    "value": "true"
+  },
+  {
+    "class": "com.package.S",
+    "method": "D",
+    "line": 442,
+    "value": "adb"
+  },
+  {
+    "class": "com.package.S",
+    "method": "D",
+    "line": 447,
+    "value": "key"
+  },
+  {
+    "class": "com.package.S",
+    "method": "anyValidIdentifierName",
+    "line": 523,
+    "value": "Content-Type"
+  },
+  {
+    "class": "com.package.S",
+    "method": "anyValidIdentifierName",
+    "line": 525,
+    "value": "text/plain; charset=utf-8"
+  },
+  {
+    "class": "com.package.S",
+    "method": "anyValidIdentifierName",
+    "line": 588,
+    "value": "&"
+  },
+  {
+    "class": "com.package.S",
+    "method": "anyValidIdentifierName",
+    "line": 614,
+    "value": "="
+  },
+  {
+    "class": "com.package.S",
+    "method": "anyValidIdentifierName",
+    "line": 674,
+    "value": "GET"
+  },
+  {
+    "class": "com.package.S",
+    "method": "anyValidIdentifierName",
+    "line": 688,
+    "value": "Method Not Allowed"
+  },
+  {
+    "class": "com.package.S",
+    "method": "anyValidIdentifierName",
+    "line": 700,
+    "value": "{\"status\":false,\"note\":\"device busy\"}"
+  },
+  {
+    "class": "com.package.S",
+    "method": "anyValidIdentifierName",
+    "line": 709,
+    "value": "name"
+  },
+  {
+    "class": "com.package.S",
+    "method": "anyValidIdentifierName",
+    "line": 728,
+    "value": "{\"status\":false,\"note\":\"không tìm thấy file\"}"
+  },
+  {
+    "class": "com.package.S",
+    "method": "anyValidIdentifierName",
+    "line": 735,
+    "value": "{\"status\":true,\"note\":\"Waiting for restore\"}"
+  },
+  {
+    "class": "com.package.S",
+    "method": "anyValidIdentifierName",
+    "line": 777,
+    "value": "Content-Type"
+  },
+  {
+    "class": "com.package.S",
+    "method": "anyValidIdentifierName",
+    "line": 779,
+    "value": "application/json; charset=utf-8"
+  },
+  {
+    "class": "com.package.T",
+    "method": "anyValidIdentifierName",
+    "line": 61,
+    "value": "Bắt đầu Restore"
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 84,
+    "value": "Xin chọn tên restore!"
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 124,
+    "value": "Sai Bản TWRP"
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 128,
+    "value": "reboot"
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 143,
+    "value": "Full"
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 150,
+    "value": "twrp format data"
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 174,
+    "value": "toybox tar -xvf /data/backup/file "
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 178,
+    "value": "cat /sdcard/restore"
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 184,
+    "value": "No such file"
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 203,
+    "value": "Clear"
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 213,
+    "value": "--exclude \"data/system/package-cstats.list\" "
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 217,
+    "value": "--exclude \"data/system/package-dcl.list\" "
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 221,
+    "value": "--exclude \"data/system/package-dex-usage.list\" "
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 225,
+    "value": "--exclude \"data/system/package-usage.list\" "
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 229,
+    "value": "--exclude \"data/system/package-watchdog.xml\" "
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 233,
+    "value": "--exclude \"data/system/package_cache\" "
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 237,
+    "value": "--exclude \"data/system/packages-warnings.xml\" "
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 241,
+    "value": "--exclude \"data/system/users/0.xml\" "
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 245,
+    "value": "--exclude \"data/system/users/userlist.xml\" "
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 249,
+    "value": "--exclude \"/data/system/users/0/wallpaper_info*\" "
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 253,
+    "value": "--exclude \"data/system/users/0/package-restrictions.xml\" "
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 257,
+    "value": "--exclude \"data/system/recoverablekeystore\" "
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 261,
+    "value": "--exclude \"data/system/packages.list\" "
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 265,
+    "value": "--exclude \"data/system/packages.xml\" "
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 316,
+    "value": "Đang restore"
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 322,
+    "value": "/data/backup/file"
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 341,
+    "value": "Full"
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 350,
+    "value": "twrp wipe data"
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 361,
+    "value": "Nạp Restore Full"
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 368,
+    "value": "/sdcard/full"
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 380,
+    "value": "Restore Full"
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 384,
+    "value": "toybox tar -xvf /sdcard/full && twrp restore /sdcard/data "
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 393,
+    "value": "/data/misc/adb/adb_keys"
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 413,
+    "value": "rm -rf /sdcard/data* && rm -rf /sdcard/full* && rm -rf /sdcard/TWRP"
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 431,
+    "value": "Chờ thiết bị reboot"
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 435,
+    "value": "reboot"
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 499,
+    "value": "Không tìm thấy thiết bị"
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 513,
+    "value": "Lỗi Code 1"
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 531,
+    "value": "Lỗi Code 2"
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 549,
+    "value": "Lỗi Code 3"
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 567,
+    "value": "Lỗi Code 4"
+  },
+  {
+    "class": "com.package.T",
+    "method": "run",
+    "line": 585,
+    "value": "Lỗi Code 5"
+  },
+  {
+    "class": "com.package.V",
+    "method": "run",
+    "line": 45,
+    "value": "svc wifi disable"
+  },
+  {
+    "class": "com.package.V",
+    "method": "run",
+    "line": 51,
+    "value": "rm -rf /sdcard/data* && rm -rf /sdcard/full* && /sdcard/TWRP"
+  },
+  {
+    "class": "com.package.V",
+    "method": "run",
+    "line": 78,
+    "value": "Không tìm thấy thiết bị"
+  },
+  {
+    "class": "com.package.V",
+    "method": "run",
+    "line": 103,
+    "value": "rm -rf /data/system/graphicsstats/* && rm -rf /data/system/dropbox/* && rm -rf /data/system/netstats/* && rm -rf /data/system/procstats/* && rm -rf /data/system/usagestats/* && rm -rf /data/system/syncmanager-log/* && mkdir /data/backup"
+  },
+  {
+    "class": "com.package.V",
+    "method": "run",
+    "line": 125,
+    "value": "Backup full data"
+  },
+  {
+    "class": "com.package.V",
+    "method": "run",
+    "line": 140,
+    "value": "twrp backup D data"
+  },
+  {
+    "class": "com.package.V",
+    "method": "run",
+    "line": 153,
+    "value": "toybox tar -cf sdcard/data.tar.gz sdcard/data"
+  },
+  {
+    "class": "com.package.V",
+    "method": "run",
+    "line": 158,
+    "value": "/sdcard/data.tar.gz"
+  },
+  {
+    "class": "com.package.V",
+    "method": "run",
+    "line": 168,
+    "value": "rm -rf /sdcard/TWRP && rm -rf /sdcard/data && rm -rf /sdcard/data.tar.gz"
+  },
+  {
+    "class": "com.package.V",
+    "method": "run",
+    "line": 206,
+    "value": "Wait for save file"
+  },
+  {
+    "class": "com.package.V",
+    "method": "run",
+    "line": 214,
+    "value": "/data/backup/file"
+  },
+  {
+    "class": "com.package.V",
+    "method": "run",
+    "line": 224,
+    "value": "rm -rf /data/backup/file && rm -rf /sdcard/data*"
+  },
+  {
+    "class": "com.package.V",
+    "method": "run",
+    "line": 244,
+    "value": "Backup lỗi!"
+  },
+  {
+    "class": "com.package.X",
+    "method": "run",
+    "line": 31,
+    "value": "Chưa random info."
+  },
+  {
+    "class": "com.package.X",
+    "method": "run",
+    "line": 50,
+    "value": "Check BeforeChange!"
+  },
+  {
+    "class": "com.package.X",
+    "method": "run",
+    "line": 72,
+    "value": "Write INFO"
+  },
+  {
+    "class": "com.package.X",
+    "method": "run",
+    "line": 139,
+    "value": "mCheckBoxLocation"
+  },
+  {
+    "class": "com.package.X",
+    "method": "run",
+    "line": 418,
+    "value": "PROPS"
+  },
+  {
+    "class": "com.package.X",
+    "method": "run",
+    "line": 447,
+    "value": "Clear"
+  },
+  {
+    "class": "com.package.X",
+    "method": "run",
+    "line": 470,
+    "value": "Clear 2"
+  },
+  {
+    "class": "com.package.X",
+    "method": "run",
+    "line": 481,
+    "value": "Clear 3"
+  },
+  {
+    "class": "com.package.X",
+    "method": "run",
+    "line": 498,
+    "value": "Clear"
+  },
+  {
+    "class": "com.package.X",
+    "method": "run",
+    "line": 513,
+    "value": "Clear 3"
+  },
+  {
+    "class": "com.package.X",
+    "method": "run",
+    "line": 523,
+    "value": "twrp format data"
+  },
+  {
+    "class": "com.package.X",
+    "method": "run",
+    "line": 536,
+    "value": "Clear 3"
+  },
+  {
+    "class": "com.package.X",
+    "method": "run",
+    "line": 541,
+    "value": "mkdir -p /data/misc/adb"
+  },
+  {
+    "class": "com.package.X",
+    "method": "run",
+    "line": 546,
+    "value": "/data/misc/adb/adb_keys"
+  },
+  {
+    "class": "com.package.X",
+    "method": "run",
+    "line": 554,
+    "value": "system"
+  },
+  {
+    "class": "com.package.X",
+    "method": "run",
+    "line": 567,
+    "value": "Chờ thiết bị!"
+  },
+  {
+    "class": "com.package.X",
+    "method": "run",
+    "line": 628,
+    "value": "Hoàn Tất."
+  },
+  {
+    "class": "com.package.X",
+    "method": "run",
+    "line": 643,
+    "value": "Info Change có lỗi!"
+  },
+  {
+    "class": "com.package.N",
+    "method": "run",
+    "line": 39,
+    "value": "View"
+  },
+  {
+    "class": "com.package.U",
+    "method": "anyValidIdentifierName",
+    "line": 59,
+    "value": "&"
+  },
+  {
+    "class": "com.package.U",
+    "method": "anyValidIdentifierName",
+    "line": 85,
+    "value": "="
+  },
+  {
+    "class": "com.package.U",
+    "method": "D",
+    "line": 143,
+    "value": "GET"
+  },
+  {
+    "class": "com.package.U",
+    "method": "D",
+    "line": 156,
+    "value": "Method Not Allowed"
+  },
+  {
+    "class": "com.package.U",
+    "method": "D",
+    "line": 182,
+    "value": "id"
+  },
+  {
+    "class": "com.package.U",
+    "method": "D",
+    "line": 188,
+    "value": "name"
+  },
+  {
+    "class": "com.package.U",
+    "method": "D",
+    "line": 194,
+    "value": "date_created"
+  },
+  {
+    "class": "com.package.U",
+    "method": "D",
+    "line": 200,
+    "value": "last_restore"
+  },
+  {
+    "class": "com.package.U",
+    "method": "D",
+    "line": 206,
+    "value": "total"
+  },
+  {
+    "class": "com.package.U",
+    "method": "D",
+    "line": 212,
+    "value": "address"
+  },
+  {
+    "class": "com.package.U",
+    "method": "anyValidIdentifierName",
+    "line": 235,
+    "value": "GET"
+  },
+  {
+    "class": "com.package.U",
+    "method": "anyValidIdentifierName",
+    "line": 248,
+    "value": "Method Not Allowed"
+  },
+  {
+    "class": "com.package.U",
+    "method": "anyValidIdentifierName",
+    "line": 273,
+    "value": "key"
+  },
+  {
+    "class": "com.package.U",
+    "method": "anyValidIdentifierName",
+    "line": 280,
+    "value": "serialOnline"
+  },
+  {
+    "class": "com.package.U",
+    "method": "anyValidIdentifierName",
+    "line": 288,
+    "value": "serialTWRP"
+  },
+  {
+    "class": "com.package.U",
+    "method": "anyValidIdentifierName",
+    "line": 295,
+    "value": "state"
+  },
+  {
+    "class": "com.package.U",
+    "method": "anyValidIdentifierName",
+    "line": 303,
+    "value": "Process"
+  },
+  {
+    "class": "com.package.U",
+    "method": "anyValidIdentifierName",
+    "line": 330,
+    "value": "Content-Type"
+  },
+  {
+    "class": "com.package.U",
+    "method": "anyValidIdentifierName",
+    "line": 332,
+    "value": "text/plain; charset=utf-8"
+  },
+  {
+    "class": "com.package.U",
+    "method": "anyValidIdentifierName",
+    "line": 398,
+    "value": "Content-Type"
+  },
+  {
+    "class": "com.package.U",
+    "method": "anyValidIdentifierName",
+    "line": 400,
+    "value": "text/plain; charset=utf-8"
+  },
+  {
+    "class": "com.package.n",
+    "method": "anyValidIdentifierName",
+    "line": 10,
+    "value": "\\"
+  },
+  {
+    "class": "com.package.n",
+    "method": "anyValidIdentifierName",
+    "line": 12,
+    "value": "\\\\"
+  },
+  {
+    "class": "com.package.n",
+    "method": "anyValidIdentifierName",
+    "line": 15,
+    "value": "\""
+  },
+  {
+    "class": "com.package.n",
+    "method": "anyValidIdentifierName",
+    "line": 17,
+    "value": "\\\""
+  },
+  {
+    "class": "com.package.n",
+    "method": "D",
+    "line": 95,
+    "value": "Content-Type"
+  },
+  {
+    "class": "com.package.n",
+    "method": "D",
+    "line": 97,
+    "value": "text/plain; charset=utf-8"
+  },
+  {
+    "class": "com.package.n",
+    "method": "anyValidIdentifierName",
+    "line": 153,
+    "value": "{\n"
+  },
+  {
+    "class": "com.package.n",
+    "method": "anyValidIdentifierName",
+    "line": 179,
+    "value": "  \""
+  },
+  {
+    "class": "com.package.n",
+    "method": "anyValidIdentifierName",
+    "line": 187,
+    "value": "\": ["
+  },
+  {
+    "class": "com.package.n",
+    "method": "anyValidIdentifierName",
+    "line": 207,
+    "value": "\""
+  },
+  {
+    "class": "com.package.n",
+    "method": "anyValidIdentifierName",
+    "line": 216,
+    "value": "\""
+  },
+  {
+    "class": "com.package.n",
+    "method": "anyValidIdentifierName",
+    "line": 232,
+    "value": ", "
+  },
+  {
+    "class": "com.package.n",
+    "method": "anyValidIdentifierName",
+    "line": 241,
+    "value": "]"
+  },
+  {
+    "class": "com.package.n",
+    "method": "anyValidIdentifierName",
+    "line": 249,
+    "value": ","
+  },
+  {
+    "class": "com.package.n",
+    "method": "anyValidIdentifierName",
+    "line": 254,
+    "value": "\n"
+  },
+  {
+    "class": "com.package.n",
+    "method": "anyValidIdentifierName",
+    "line": 262,
+    "value": "}"
+  },
+  {
+    "class": "com.package.n",
+    "method": "anyValidIdentifierName",
+    "line": 292,
+    "value": "OPTIONS"
+  },
+  {
+    "class": "com.package.n",
+    "method": "anyValidIdentifierName",
+    "line": 378,
+    "value": "Content-Type"
+  },
+  {
+    "class": "com.package.n",
+    "method": "anyValidIdentifierName",
+    "line": 380,
+    "value": "application/json; charset=utf-8"
+  },
+  {
+    "class": "com.package.n",
+    "method": "D",
+    "line": 468,
+    "value": "[\n"
+  },
+  {
+    "class": "com.package.n",
+    "method": "D",
+    "line": 484,
+    "value": "  \""
+  },
+  {
+    "class": "com.package.n",
+    "method": "D",
+    "line": 493,
+    "value": "\""
+  },
+  {
+    "class": "com.package.n",
+    "method": "D",
+    "line": 530,
+    "value": "]"
+  },
+  {
+    "class": "com.package.n",
+    "method": "anyValidIdentifierName",
+    "line": 563,
+    "value": "/"
+  },
+  {
+    "class": "com.package.n",
+    "method": "anyValidIdentifierName",
+    "line": 575,
+    "value": "dev"
+  },
+  {
+    "class": "com.package.n",
+    "method": "anyValidIdentifierName",
+    "line": 612,
+    "value": "_global"
+  },
+  {
+    "class": "com.package.n",
+    "method": "anyValidIdentifierName",
+    "line": 640,
+    "value": "Access-Control-Allow-Origin"
+  },
+  {
+    "class": "com.package.n",
+    "method": "anyValidIdentifierName",
+    "line": 642,
+    "value": "*"
+  },
+  {
+    "class": "com.package.n",
+    "method": "anyValidIdentifierName",
+    "line": 646,
+    "value": "GET,OPTIONS"
+  },
+  {
+    "class": "com.package.n",
+    "method": "anyValidIdentifierName",
+    "line": 650,
+    "value": "Content-Type"
+  },
+  {
+    "class": "com.package.n",
+    "method": "anyValidIdentifierName",
+    "line": 660,
+    "value": "=== API by device ==="
+  },
+  {
+    "class": "com.package.n",
+    "method": "anyValidIdentifierName",
+    "line": 678,
+    "value": "/_routes"
+  },
+  {
+    "class": "com.package.n",
+    "method": "anyValidIdentifierName",
+    "line": 683,
+    "value": "/_routes_grouped"
+  },
+  {
+    "class": "com.package.P",
+    "method": "<clinit>",
+    "line": 50,
+    "value": "CHANGE"
+  },
+  {
+    "class": "com.package.P",
+    "method": "<clinit>",
+    "line": 62,
+    "value": "BACKUP"
+  },
+  {
+    "class": "com.package.P",
+    "method": "<clinit>",
+    "line": 74,
+    "value": "RESTORE"
+  },
+  {
+    "class": "com.package.P",
+    "method": "<clinit>",
+    "line": 85,
+    "value": "RANDOM"
+  },
+  {
+    "class": "com.package.P",
+    "method": "<clinit>",
+    "line": 96,
+    "value": "Trang_Thai"
+  },
+  {
+    "class": "com.package.P",
+    "method": "<clinit>",
+    "line": 107,
+    "value": "ListBackup"
+  },
+  {
+    "class": "com.package.P",
+    "method": "<clinit>",
+    "line": 118,
+    "value": "DEVICES"
+  },
+  {
+    "class": "com.package.Ia",
+    "method": "D",
+    "line": 23,
+    "value": "Android Debug Bridge is not connected."
+  },
+  {
+    "class": "com.package.Ia",
+    "method": "bridgeChanged",
+    "line": 76,
+    "value": "bridge"
+  },
+  {
+    "class": "com.package.Ia",
+    "method": "anyValidIdentifierName",
+    "line": 83,
+    "value": "user.home"
+  }
+]

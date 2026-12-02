@@ -1,0 +1,284 @@
+Compiled from "c"
+public final class com.package.Q {
+  public final java.util.concurrent.ScheduledExecutorService anyValidIdentifierName;
+
+  public void anyValidIdentifierName();
+    Code:
+       0: aload_0
+       1: getfield      #10                 // Field anyValidIdentifierName:Ljava/util/concurrent/ScheduledExecutorService;
+       4: invokeinterface #16,  1           // InterfaceMethod java/util/concurrent/ScheduledExecutorService.shutdownNow:()Ljava/util/List;
+       9: pop
+      10: return
+
+  public java.util.concurrent.ScheduledFuture anyValidIdentifierName(com.package.y, java.util.function.BiConsumer, java.util.function.Supplier);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: aload_0
+       5: aload_3
+       6: aload_2
+       7: invokedynamic #35,  0             // InvokeDynamic #0:run:(Lcom/package/y;Ljava/util/function/Supplier;Ljava/util/function/BiConsumer;)Ljava/lang/Runnable;
+      12: astore_0
+      13: aload_1
+      14: aload_0
+      15: invokeinterface #39,  1           // InterfaceMethod java/lang/Runnable.run:()V
+      20: getfield      #10                 // Field anyValidIdentifierName:Ljava/util/concurrent/ScheduledExecutorService;
+      23: aload_0
+      24: ldc2_w        #40                 // long 120l
+      27: ldc2_w        #42                 // long 43200l
+      30: getstatic     #49                 // Field java/util/concurrent/TimeUnit.SECONDS:Ljava/util/concurrent/TimeUnit;
+      33: invokeinterface #53,  7           // InterfaceMethod java/util/concurrent/ScheduledExecutorService.scheduleAtFixedRate:(Ljava/lang/Runnable;JJLjava/util/concurrent/TimeUnit;)Ljava/util/concurrent/ScheduledFuture;
+      38: areturn
+
+  public static java.lang.Thread anyValidIdentifierName(java.lang.Runnable);
+    Code:
+       0: new           #59                 // class java/lang/Thread
+       3: dup
+       4: aload_0
+       5: ldc           #61                 // DECODED "license-guard"
+       7: invokestatic  #66                 // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      10: invokespecial #70                 // Method java/lang/Thread."<init>":(Ljava/lang/Runnable;Ljava/lang/String;)V
+      13: dup
+      14: iconst_3
+      15: iconst_1
+      16: ishr
+      17: dup
+      18: dup
+      19: pop2
+      20: invokevirtual #74                 // Method java/lang/Thread.setDaemon:(Z)V
+      23: areturn
+
+  public com.package.Q();
+    Code:
+       0: iconst_m1
+       1: ineg
+       2: aload_0
+       3: dup_x1
+       4: invokespecial #77                 // Method java/lang/Object."<init>":()V
+       7: iconst_1
+       8: dup
+       9: pop2
+      10: invokedynamic #85,  0             // InvokeDynamic #1:newThread:()Ljava/util/concurrent/ThreadFactory;
+      15: invokestatic  #91                 // Method java/util/concurrent/Executors.newScheduledThreadPool:(ILjava/util/concurrent/ThreadFactory;)Ljava/util/concurrent/ScheduledExecutorService;
+      18: putfield      #10                 // Field anyValidIdentifierName:Ljava/util/concurrent/ScheduledExecutorService;
+      21: return
+
+  public static java.lang.String anyValidIdentifierName(java.lang.Object);
+    Code:
+       0: aload_0
+       1: astore_2
+       2: new           #93                 // class java/lang/StringBuffer
+       5: dup
+       6: new           #95                 // class java/lang/LinkageError
+       9: dup
+      10: invokespecial #96                 // Method java/lang/LinkageError."<init>":()V
+      13: invokevirtual #100                // Method java/lang/LinkageError.getStackTrace:()[Ljava/lang/StackTraceElement;
+      16: iconst_m1
+      17: ineg
+      18: aaload
+      19: dup_x2
+      20: invokevirtual #106                // Method java/lang/StackTraceElement.getClassName:()Ljava/lang/String;
+      23: invokespecial #109                // Method java/lang/StringBuffer."<init>":(Ljava/lang/String;)V
+      26: swap
+      27: invokevirtual #112                // Method java/lang/StackTraceElement.getMethodName:()Ljava/lang/String;
+      30: invokevirtual #116                // Method java/lang/StringBuffer.append:(Ljava/lang/String;)Ljava/lang/StringBuffer;
+      33: invokevirtual #119                // Method java/lang/StringBuffer.toString:()Ljava/lang/String;
+      36: dup
+      37: invokevirtual #125                // Method java/lang/String.length:()I
+      40: iconst_2
+      41: iconst_3
+      42: ixor
+      43: isub
+      44: fconst_2
+      45: fconst_1
+      46: pop
+      47: bipush        -3
+      49: ineg
+      50: bipush        -5
+      52: ineg
+      53: ixor
+      54: bipush        -4
+      56: ineg
+      57: ishl
+      58: iconst_1
+      59: iconst_3
+      60: ixor
+      61: bipush        -5
+      63: ineg
+      64: ixor
+      65: iconst_4
+      66: iconst_5
+      67: ixor
+      68: ishl
+      69: ixor
+      70: bipush        -3
+      72: ineg
+      73: bipush        -5
+      75: ineg
+      76: ixor
+      77: bipush        -4
+      79: ineg
+      80: ishl
+      81: iconst_1
+      82: iconst_3
+      83: ixor
+      84: bipush        -5
+      86: ineg
+      87: ixor
+      88: ixor
+      89: bipush        -4
+      91: ineg
+      92: dup
+      93: ishl
+      94: iconst_1
+      95: iconst_3
+      96: ixor
+      97: bipush        -5
+      99: ineg
+     100: ixor
+     101: ixor
+     102: aload_2
+     103: checkcast     #121                // class java/lang/String
+     106: dup
+     107: astore_2
+     108: invokevirtual #125                // Method java/lang/String.length:()I
+     111: dup
+     112: newarray       char
+     114: iconst_1
+     115: dup
+     116: pop2
+     117: swap
+     118: iconst_m1
+     119: ineg
+     120: isub
+     121: dup_x2
+     122: istore_1
+     123: astore_3
+     124: istore        7
+     126: dup_x2
+     127: pop
+     128: istore        4
+     130: pop
+     131: swap
+     132: pop
+     133: swap
+     134: dup
+     135: istore_0
+     136: istore        5
+     138: swap
+     139: astore        6
+     141: goto          206
+     144: aload_3
+     145: iload         4
+     147: aload_2
+     148: iload_1
+     149: iinc          1, -1
+     152: dup_x2
+     153: invokevirtual #129                // Method java/lang/String.charAt:(I)C
+     156: aload         6
+     158: iload_0
+     159: invokevirtual #129                // Method java/lang/String.charAt:(I)C
+     162: ixor
+     163: ixor
+     164: i2c
+     165: castore
+     166: iload_1
+     167: ifge          173
+     170: goto          209
+     173: aload_3
+     174: iload         7
+     176: aload_2
+     177: iload_1
+     178: dup_x2
+     179: invokevirtual #129                // Method java/lang/String.charAt:(I)C
+     182: aload         6
+     184: iload_0
+     185: invokevirtual #129                // Method java/lang/String.charAt:(I)C
+     188: ixor
+     189: ixor
+     190: i2c
+     191: iinc          1, -1
+     194: iinc          0, -1
+     197: castore
+     198: iload_0
+     199: ifge          205
+     202: iload         5
+     204: istore_0
+     205: iload_1
+     206: ifge          144
+     209: new           #121                // class java/lang/String
+     212: dup
+     213: aload_3
+     214: invokespecial #132                // Method java/lang/String."<init>":([C)V
+     217: areturn
+
+  public static void anyValidIdentifierName(com.package.y, java.util.function.Supplier, java.util.function.BiConsumer);
+    Code:
+       0: aload_0
+       1: astore        4
+       3: aload         4
+       5: invokevirtual #142                // Method com/package/y.anyValidIdentifierName:()Lcom/package/D;
+       8: dup
+       9: astore        5
+      11: invokevirtual #147                // Method com/package/D.anyValidIdentifierName:()Lcom/android/ddmlib/IDevice;
+      14: ldc           #149                // DECODED "getprop sys.boot_completed"
+      16: invokestatic  #66                 // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      19: invokestatic  #154                // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Ljava/lang/String;
+      22: ldc           #156                // DECODED "1"
+      24: invokestatic  #159                // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      27: invokevirtual #163                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      30: ifne          34
+      33: return
+      34: aload         5
+      36: invokevirtual #147                // Method com/package/D.anyValidIdentifierName:()Lcom/android/ddmlib/IDevice;
+      39: ldc           #165                // DECODED "getprop "
+      41: invokestatic  #66                 // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      44: invokestatic  #169                // Method com/package/Ha.L:(Ljava/lang/String;)Ljava/lang/String;
+      47: invokestatic  #174                // Method com/example/fxproject/CryptoUtils.p_r:()Ljava/lang/String;
+      50: invokedynamic #186,  0            // InvokeDynamic #2:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      55: invokestatic  #154                // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Ljava/lang/String;
+      58: invokevirtual #189                // Method java/lang/String.trim:()Ljava/lang/String;
+      61: dup
+      62: astore_0
+      63: invokestatic  #192                // Method com/example/fxproject/CryptoUtils.g:(Ljava/lang/String;)Ljava/lang/String;
+      66: astore_3
+      67: aload_0
+      68: aload_3
+      69: invokestatic  #197                // Method com/package/W.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;)Lcom/package/r;
+      72: dup
+      73: astore_0
+      74: getfield      #203                // Field com/package/r.b:Z
+      77: ifne          139
+      80: aload_0
+      81: getfield      #207                // Field com/package/r.C:Ljava/lang/String;
+      84: ifnull        97
+      87: aload_0
+      88: getfield      #207                // Field com/package/r.C:Ljava/lang/String;
+      91: invokevirtual #210                // Method java/lang/String.toLowerCase:()Ljava/lang/String;
+      94: goto          99
+      97: ldc           #212                // String
+      99: astore_3
+     100: aload_3
+     101: ldc           #214                // DECODED "expired"
+     103: invokestatic  #159                // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     106: invokevirtual #218                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     109: ifeq          139
+     112: aload_1
+     113: invokeinterface #224,  1          // InterfaceMethod java/util/function/Supplier.get:()Ljava/lang/Object;
+     118: checkcast     #226                // class javafx/scene/Node
+     121: astore_1
+     122: aload_2
+     123: aload         5
+     125: invokevirtual #228                // Method com/package/D.anyValidIdentifierName:()I
+     128: invokestatic  #234                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     131: aload_1
+     132: invokeinterface #240,  3          // InterfaceMethod java/util/function/BiConsumer.accept:(Ljava/lang/Object;Ljava/lang/Object;)V
+     137: return
+     138: astore_3
+     139: return
+    Exception table:
+       from    to  target type
+          67   137   138   Class java/lang/Exception
+}

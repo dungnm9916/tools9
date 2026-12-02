@@ -1,0 +1,2 @@
+view=0
+vi-tri=0

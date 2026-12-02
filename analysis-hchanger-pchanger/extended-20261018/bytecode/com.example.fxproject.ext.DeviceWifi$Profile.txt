@@ -1,0 +1,136 @@
+Compiled from "DeviceWifi.java"
+public final class com.example.fxproject.ext.DeviceWifi$Profile {
+  public final java.lang.String ssid;
+
+  public final java.lang.String password;
+
+  public final com.example.fxproject.ext.DeviceWifi$Security security;
+
+  public final boolean automatic;
+
+  public final boolean hidden;
+
+  public com.example.fxproject.ext.DeviceWifi$Profile(java.lang.String, java.lang.String, com.example.fxproject.ext.DeviceWifi$Security, boolean, boolean);
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: aload_1
+       6: invokestatic  #2                  // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+       9: checkcast     #3                  // class java/lang/String
+      12: putfield      #4                  // Field ssid:Ljava/lang/String;
+      15: aload_0
+      16: aload_3
+      17: invokestatic  #2                  // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+      20: checkcast     #5                  // class com/example/fxproject/ext/DeviceWifi$Security
+      23: putfield      #6                  // Field security:Lcom/example/fxproject/ext/DeviceWifi$Security;
+      26: aload_0
+      27: aload_3
+      28: invokevirtual #7                  // Method com/example/fxproject/ext/DeviceWifi$Security.passwordRequired:()Z
+      31: ifeq          44
+      34: aload_2
+      35: invokestatic  #2                  // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+      38: checkcast     #3                  // class java/lang/String
+      41: goto          46
+      44: ldc           #8                  // String
+      46: putfield      #9                  // Field password:Ljava/lang/String;
+      49: aload_0
+      50: iload         4
+      52: putfield      #10                 // Field automatic:Z
+      55: aload_0
+      56: iload         5
+      58: putfield      #11                 // Field hidden:Z
+      61: aload_1
+      62: getstatic     #12                 // Field java/nio/charset/StandardCharsets.UTF_8:Ljava/nio/charset/Charset;
+      65: invokevirtual #13                 // Method java/lang/String.getBytes:(Ljava/nio/charset/Charset;)[B
+      68: arraylength
+      69: istore        6
+      71: iload         6
+      73: ifeq          109
+      76: iload         6
+      78: bipush        32
+      80: if_icmpgt     109
+      83: aload_1
+      84: iconst_0
+      85: invokevirtual #14                 // Method java/lang/String.indexOf:(I)I
+      88: ifge          109
+      91: aload_1
+      92: bipush        10
+      94: invokevirtual #14                 // Method java/lang/String.indexOf:(I)I
+      97: ifge          109
+     100: aload_1
+     101: bipush        13
+     103: invokevirtual #14                 // Method java/lang/String.indexOf:(I)I
+     106: iflt          119
+     109: new           #15                 // class java/lang/IllegalArgumentException
+     112: dup
+     113: ldc           #16                 // String Tên Wi-Fi phải từ 1 đến 32 byte UTF-8, không chứa ký tự xuống dòng.
+     115: invokespecial #17                 // Method java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+     118: athrow
+     119: aload_0
+     120: getfield      #9                  // Field password:Ljava/lang/String;
+     123: iconst_0
+     124: invokevirtual #14                 // Method java/lang/String.indexOf:(I)I
+     127: ifge          154
+     130: aload_0
+     131: getfield      #9                  // Field password:Ljava/lang/String;
+     134: bipush        10
+     136: invokevirtual #14                 // Method java/lang/String.indexOf:(I)I
+     139: ifge          154
+     142: aload_0
+     143: getfield      #9                  // Field password:Ljava/lang/String;
+     146: bipush        13
+     148: invokevirtual #14                 // Method java/lang/String.indexOf:(I)I
+     151: iflt          164
+     154: new           #15                 // class java/lang/IllegalArgumentException
+     157: dup
+     158: ldc           #18                 // String Mật khẩu không được chứa ký tự xuống dòng.
+     160: invokespecial #17                 // Method java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+     163: athrow
+     164: aload_3
+     165: invokevirtual #7                  // Method com/example/fxproject/ext/DeviceWifi$Security.passwordRequired:()Z
+     168: ifeq          191
+     171: aload_0
+     172: getfield      #9                  // Field password:Ljava/lang/String;
+     175: invokevirtual #19                 // Method java/lang/String.isEmpty:()Z
+     178: ifeq          191
+     181: new           #15                 // class java/lang/IllegalArgumentException
+     184: dup
+     185: ldc           #20                 // String Hãy nhập mật khẩu hoặc chọn Không mật khẩu.
+     187: invokespecial #17                 // Method java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+     190: athrow
+     191: aload_3
+     192: getstatic     #21                 // Field com/example/fxproject/ext/DeviceWifi$Security.WPA2:Lcom/example/fxproject/ext/DeviceWifi$Security;
+     195: if_acmpne     232
+     198: aload_0
+     199: getfield      #9                  // Field password:Ljava/lang/String;
+     202: invokevirtual #22                 // Method java/lang/String.length:()I
+     205: bipush        8
+     207: if_icmplt     222
+     210: aload_0
+     211: getfield      #9                  // Field password:Ljava/lang/String;
+     214: invokevirtual #22                 // Method java/lang/String.length:()I
+     217: bipush        63
+     219: if_icmple     232
+     222: new           #15                 // class java/lang/IllegalArgumentException
+     225: dup
+     226: ldc           #23                 // String Mật khẩu WPA/WPA2 phải từ 8 đến 63 ký tự; khóa PSK dạng hex dùng Cài đặt Android.
+     228: invokespecial #17                 // Method java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+     231: athrow
+     232: aload_3
+     233: getstatic     #24                 // Field com/example/fxproject/ext/DeviceWifi$Security.WPA3:Lcom/example/fxproject/ext/DeviceWifi$Security;
+     236: if_acmpne     265
+     239: aload_0
+     240: getfield      #9                  // Field password:Ljava/lang/String;
+     243: getstatic     #12                 // Field java/nio/charset/StandardCharsets.UTF_8:Ljava/nio/charset/Charset;
+     246: invokevirtual #13                 // Method java/lang/String.getBytes:(Ljava/nio/charset/Charset;)[B
+     249: arraylength
+     250: bipush        63
+     252: if_icmple     265
+     255: new           #15                 // class java/lang/IllegalArgumentException
+     258: dup
+     259: ldc           #25                 // String Mật khẩu WPA3 tối đa 63 byte UTF-8.
+     261: invokespecial #17                 // Method java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+     264: athrow
+     265: return
+}

@@ -1,0 +1,656 @@
+Compiled from "AutomaticProfiles.java"
+public final class com.example.fxproject.ext.AutomaticProfiles {
+  private com.example.fxproject.ext.AutomaticProfiles();
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static java.util.Properties defaults(long);
+    Code:
+       0: iconst_1
+       1: bipush        7
+       3: bipush        30
+       5: iconst_1
+       6: sipush        1000
+       9: ldc2_w        #2                  // double 1.2d
+      12: iconst_1
+      13: invokestatic  #4                  // Method java/util/Collections.emptyMap:()Ljava/util/Map;
+      16: lload_0
+      17: invokestatic  #5                  // Method com/example/fxproject/ext/Profiles.create:(ZIIZIDZLjava/util/Map;J)Ljava/util/Properties;
+      20: astore_2
+      21: aload_2
+      22: iconst_1
+      23: iconst_1
+      24: iconst_1
+      25: ldc           #6                  // String 5.4.210
+      27: ldc           #7                  // String #1 SMP PREEMPT
+      29: ldc           #8                  // String android@localhost
+      31: ldc2_w        #9                  // double 24.0d
+      34: iconst_1
+      35: sipush        1080
+      38: sipush        2400
+      41: sipush        420
+      44: invokestatic  #11                 // Method com/example/fxproject/ext/Profiles.configure:(Ljava/util/Properties;ZZZLjava/lang/String;Ljava/lang/String;Ljava/lang/String;DZIII)V
+      47: aload_2
+      48: ldc           #12                 // String changeInfo.randomize
+      50: ldc           #13                 // String true
+      52: invokevirtual #14                 // Method java/util/Properties.setProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+      55: pop
+      56: aload_2
+      57: ldc           #15                 // String changeInfo.templateVersion
+      59: ldc           #16                 // String 2
+      61: invokevirtual #14                 // Method java/util/Properties.setProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+      64: pop
+      65: aload_2
+      66: areturn
+
+  public static java.util.Properties template(java.util.Properties, long);
+    Code:
+       0: lload_1
+       1: invokestatic  #17                 // Method defaults:(J)Ljava/util/Properties;
+       4: astore_3
+       5: aload_0
+       6: ifnull        155
+       9: aload_3
+      10: aload_0
+      11: invokevirtual #18                 // Method java/util/Properties.putAll:(Ljava/util/Map;)V
+      14: ldc           #16                 // String 2
+      16: aload_0
+      17: ldc           #15                 // String changeInfo.templateVersion
+      19: invokevirtual #19                 // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+      22: invokevirtual #20                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      25: ifne          155
+      28: aload_0
+      29: ldc           #21                 // String step.enabled
+      31: ldc           #22                 // String false
+      33: invokevirtual #23                 // Method java/util/Properties.getProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      36: invokestatic  #24                 // Method java/lang/Boolean.parseBoolean:(Ljava/lang/String;)Z
+      39: ifne          60
+      42: aload_3
+      43: ldc           #25                 // String step.base
+      45: ldc           #26                 // String 1000
+      47: invokevirtual #14                 // Method java/util/Properties.setProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+      50: pop
+      51: aload_3
+      52: ldc           #27                 // String step.perSecond
+      54: ldc           #28                 // String 1.2
+      56: invokevirtual #14                 // Method java/util/Properties.setProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+      59: pop
+      60: bipush        8
+      62: anewarray     #29                 // class java/lang/String
+      65: dup
+      66: iconst_0
+      67: ldc           #30                 // String install.enabled
+      69: aastore
+      70: dup
+      71: iconst_1
+      72: ldc           #31                 // String install.perPackage
+      74: aastore
+      75: dup
+      76: iconst_2
+      77: ldc           #21                 // String step.enabled
+      79: aastore
+      80: dup
+      81: iconst_3
+      82: ldc           #32                 // String step.shared
+      84: aastore
+      85: dup
+      86: iconst_4
+      87: ldc           #33                 // String gps.enabled
+      89: aastore
+      90: dup
+      91: iconst_5
+      92: ldc           #34                 // String kernel.enabled
+      94: aastore
+      95: dup
+      96: bipush        6
+      98: ldc           #35                 // String display.enabled
+     100: aastore
+     101: dup
+     102: bipush        7
+     104: ldc           #12                 // String changeInfo.randomize
+     106: aastore
+     107: astore        4
+     109: aload         4
+     111: arraylength
+     112: istore        5
+     114: iconst_0
+     115: istore        6
+     117: iload         6
+     119: iload         5
+     121: if_icmpge     146
+     124: aload         4
+     126: iload         6
+     128: aaload
+     129: astore        7
+     131: aload_3
+     132: aload         7
+     134: ldc           #13                 // String true
+     136: invokevirtual #14                 // Method java/util/Properties.setProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+     139: pop
+     140: iinc          6, 1
+     143: goto          117
+     146: aload_3
+     147: ldc           #15                 // String changeInfo.templateVersion
+     149: ldc           #16                 // String 2
+     151: invokevirtual #14                 // Method java/util/Properties.setProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+     154: pop
+     155: aload_3
+     156: areturn
+
+  private static boolean enabled(java.util.Properties, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: ldc           #13                 // String true
+       4: invokevirtual #23                 // Method java/util/Properties.getProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+       7: invokestatic  #24                 // Method java/lang/Boolean.parseBoolean:(Ljava/lang/String;)Z
+      10: ireturn
+
+  private static double number(java.util.Properties, java.lang.String, double, double, double);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #19                 // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+       5: astore        8
+       7: aload         8
+       9: ifnonnull     14
+      12: dload_2
+      13: dreturn
+      14: aload         8
+      16: invokestatic  #36                 // Method java/lang/Double.parseDouble:(Ljava/lang/String;)D
+      19: dstore        9
+      21: goto          40
+      24: astore        11
+      26: new           #38                 // class java/lang/IllegalArgumentException
+      29: dup
+      30: aload_1
+      31: invokedynamic #39,  0             // InvokeDynamic #0:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      36: invokespecial #40                 // Method java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+      39: athrow
+      40: dload         9
+      42: invokestatic  #41                 // Method java/lang/Double.isFinite:(D)Z
+      45: ifeq          64
+      48: dload         9
+      50: dload         4
+      52: dcmpg
+      53: iflt          64
+      56: dload         9
+      58: dload         6
+      60: dcmpl
+      61: ifle          78
+      64: new           #38                 // class java/lang/IllegalArgumentException
+      67: dup
+      68: aload_1
+      69: invokedynamic #42,  0             // InvokeDynamic #1:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      74: invokespecial #40                 // Method java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+      77: athrow
+      78: dload         9
+      80: dreturn
+    Exception table:
+       from    to  target type
+          14    21    24   Class java/lang/NumberFormatException
+
+  private static double between(double, double);
+    Code:
+       0: dload_0
+       1: dload_2
+       2: dcmpl
+       3: ifne          10
+       6: dload_0
+       7: goto          18
+      10: invokestatic  #43                 // Method java/util/concurrent/ThreadLocalRandom.current:()Ljava/util/concurrent/ThreadLocalRandom;
+      13: dload_0
+      14: dload_2
+      15: invokevirtual #44                 // Method java/util/concurrent/ThreadLocalRandom.nextDouble:(DD)D
+      18: dreturn
+
+  private static java.lang.String decimal(double);
+    Code:
+       0: dload_0
+       1: invokestatic  #45                 // Method java/lang/Double.toString:(D)Ljava/lang/String;
+       4: areturn
+
+  public static java.util.Properties randomize(java.util.Properties, long, java.lang.Double, java.lang.Double);
+    Code:
+       0: aload_0
+       1: lload_1
+       2: invokestatic  #46                 // Method template:(Ljava/util/Properties;J)Ljava/util/Properties;
+       5: astore        5
+       7: aload         5
+       9: ldc           #47                 // String install.minDays
+      11: ldc2_w        #48                 // double 7.0d
+      14: dconst_0
+      15: ldc2_w        #50                 // double 3650.0d
+      18: invokestatic  #52                 // Method number:(Ljava/util/Properties;Ljava/lang/String;DDD)D
+      21: d2i
+      22: istore        6
+      24: aload         5
+      26: ldc           #53                 // String install.maxDays
+      28: ldc2_w        #54                 // double 30.0d
+      31: iload         6
+      33: i2d
+      34: ldc2_w        #50                 // double 3650.0d
+      37: invokestatic  #52                 // Method number:(Ljava/util/Properties;Ljava/lang/String;DDD)D
+      40: d2i
+      41: istore        7
+      43: aload         5
+      45: ldc           #25                 // String step.base
+      47: ldc2_w        #56                 // double 1000.0d
+      50: dconst_0
+      51: ldc2_w        #58                 // double 1.0E7d
+      54: invokestatic  #52                 // Method number:(Ljava/util/Properties;Ljava/lang/String;DDD)D
+      57: d2i
+      58: istore        8
+      60: iload         8
+      62: ifne          69
+      65: iconst_0
+      66: goto          77
+      69: iconst_0
+      70: iload         8
+      72: iconst_4
+      73: idiv
+      74: invokestatic  #60                 // Method java/lang/Math.max:(II)I
+      77: istore        9
+      79: ldc2_w        #61                 // long 10000000l
+      82: iload         8
+      84: i2l
+      85: lconst_1
+      86: ladd
+      87: iload         8
+      89: i2l
+      90: ldc2_w        #63                 // long 4l
+      93: lmul
+      94: invokestatic  #65                 // Method java/lang/Math.max:(JJ)J
+      97: invokestatic  #66                 // Method java/lang/Math.min:(JJ)J
+     100: l2i
+     101: istore        10
+     103: invokestatic  #43                 // Method java/util/concurrent/ThreadLocalRandom.current:()Ljava/util/concurrent/ThreadLocalRandom;
+     106: iload         9
+     108: iload         10
+     110: iconst_1
+     111: iadd
+     112: invokevirtual #67                 // Method java/util/concurrent/ThreadLocalRandom.nextInt:(II)I
+     115: istore        11
+     117: aload         5
+     119: ldc           #27                 // String step.perSecond
+     121: ldc2_w        #2                  // double 1.2d
+     124: dconst_0
+     125: ldc2_w        #68                 // double 10.0d
+     128: invokestatic  #52                 // Method number:(Ljava/util/Properties;Ljava/lang/String;DDD)D
+     131: dstore        12
+     133: dload         12
+     135: ldc2_w        #70                 // double 2.0d
+     138: ddiv
+     139: ldc2_w        #68                 // double 10.0d
+     142: dload         12
+     144: ldc2_w        #72                 // double 1.5d
+     147: dmul
+     148: invokestatic  #74                 // Method java/lang/Math.min:(DD)D
+     151: invokestatic  #75                 // Method between:(DD)D
+     154: dstore        14
+     156: aload         5
+     158: ldc           #33                 // String gps.enabled
+     160: invokestatic  #76                 // Method enabled:(Ljava/util/Properties;Ljava/lang/String;)Z
+     163: istore        16
+     165: new           #77                 // class java/util/LinkedHashMap
+     168: dup
+     169: invokespecial #78                 // Method java/util/LinkedHashMap."<init>":()V
+     172: astore        17
+     174: iload         16
+     176: ifeq          634
+     179: aload_3
+     180: ifnull        419
+     183: aload         4
+     185: ifnull        419
+     188: aload_3
+     189: invokevirtual #79                 // Method java/lang/Double.doubleValue:()D
+     192: invokestatic  #41                 // Method java/lang/Double.isFinite:(D)Z
+     195: ifeq          238
+     198: aload         4
+     200: invokevirtual #79                 // Method java/lang/Double.doubleValue:()D
+     203: invokestatic  #41                 // Method java/lang/Double.isFinite:(D)Z
+     206: ifeq          238
+     209: aload_3
+     210: invokevirtual #79                 // Method java/lang/Double.doubleValue:()D
+     213: invokestatic  #80                 // Method java/lang/Math.abs:(D)D
+     216: ldc2_w        #81                 // double 90.0d
+     219: dcmpl
+     220: ifgt          238
+     223: aload         4
+     225: invokevirtual #79                 // Method java/lang/Double.doubleValue:()D
+     228: invokestatic  #80                 // Method java/lang/Math.abs:(D)D
+     231: ldc2_w        #83                 // double 180.0d
+     234: dcmpl
+     235: ifle          248
+     238: new           #38                 // class java/lang/IllegalArgumentException
+     241: dup
+     242: ldc           #85                 // String Tọa độ tham chiếu không hợp lệ
+     244: invokespecial #40                 // Method java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+     247: athrow
+     248: ldc2_w        #86                 // double 100.0d
+     251: invokestatic  #43                 // Method java/util/concurrent/ThreadLocalRandom.current:()Ljava/util/concurrent/ThreadLocalRandom;
+     254: invokevirtual #88                 // Method java/util/concurrent/ThreadLocalRandom.nextDouble:()D
+     257: invokestatic  #89                 // Method java/lang/Math.sqrt:(D)D
+     260: dmul
+     261: ldc2_w        #90                 // double 6371000.0d
+     264: ddiv
+     265: dstore        18
+     267: dconst_0
+     268: ldc2_w        #93                 // double 6.283185307179586d
+     271: invokestatic  #75                 // Method between:(DD)D
+     274: dstore        20
+     276: aload_3
+     277: invokevirtual #79                 // Method java/lang/Double.doubleValue:()D
+     280: invokestatic  #95                 // Method java/lang/Math.toRadians:(D)D
+     283: dstore        22
+     285: aload         4
+     287: invokevirtual #79                 // Method java/lang/Double.doubleValue:()D
+     290: invokestatic  #95                 // Method java/lang/Math.toRadians:(D)D
+     293: dstore        24
+     295: dload         22
+     297: invokestatic  #96                 // Method java/lang/Math.sin:(D)D
+     300: dload         18
+     302: invokestatic  #97                 // Method java/lang/Math.cos:(D)D
+     305: dmul
+     306: dload         22
+     308: invokestatic  #97                 // Method java/lang/Math.cos:(D)D
+     311: dload         18
+     313: invokestatic  #96                 // Method java/lang/Math.sin:(D)D
+     316: dmul
+     317: dload         20
+     319: invokestatic  #97                 // Method java/lang/Math.cos:(D)D
+     322: dmul
+     323: dadd
+     324: invokestatic  #98                 // Method java/lang/Math.asin:(D)D
+     327: dstore        26
+     329: dload         24
+     331: dload         20
+     333: invokestatic  #96                 // Method java/lang/Math.sin:(D)D
+     336: dload         18
+     338: invokestatic  #96                 // Method java/lang/Math.sin:(D)D
+     341: dmul
+     342: dload         22
+     344: invokestatic  #97                 // Method java/lang/Math.cos:(D)D
+     347: dmul
+     348: dload         18
+     350: invokestatic  #97                 // Method java/lang/Math.cos:(D)D
+     353: dload         22
+     355: invokestatic  #96                 // Method java/lang/Math.sin:(D)D
+     358: dload         26
+     360: invokestatic  #96                 // Method java/lang/Math.sin:(D)D
+     363: dmul
+     364: dsub
+     365: invokestatic  #99                 // Method java/lang/Math.atan2:(DD)D
+     368: dadd
+     369: dstore        28
+     371: aload         17
+     373: ldc           #100                // String latitude
+     375: dload         26
+     377: invokestatic  #101                // Method java/lang/Math.toDegrees:(D)D
+     380: invokestatic  #102                // Method decimal:(D)Ljava/lang/String;
+     383: invokeinterface #103,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     388: pop
+     389: aload         17
+     391: ldc           #104                // String longitude
+     393: dload         28
+     395: invokestatic  #101                // Method java/lang/Math.toDegrees:(D)D
+     398: ldc2_w        #105                // double 540.0d
+     401: dadd
+     402: ldc2_w        #107                // double 360.0d
+     405: drem
+     406: ldc2_w        #83                 // double 180.0d
+     409: dsub
+     410: invokestatic  #102                // Method decimal:(D)Ljava/lang/String;
+     413: invokeinterface #103,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     418: pop
+     419: aload         5
+     421: ldc           #109                // String gps.altitude
+     423: ldc2_w        #68                 // double 10.0d
+     426: ldc2_w        #110                // double -12000.0d
+     429: ldc2_w        #112                // double 100000.0d
+     432: invokestatic  #52                 // Method number:(Ljava/util/Properties;Ljava/lang/String;DDD)D
+     435: dstore        18
+     437: aload         17
+     439: ldc           #114                // String altitude
+     441: ldc2_w        #110                // double -12000.0d
+     444: dload         18
+     446: ldc2_w        #68                 // double 10.0d
+     449: dsub
+     450: invokestatic  #115                // Method java/lang/Math.max:(DD)D
+     453: ldc2_w        #112                // double 100000.0d
+     456: dload         18
+     458: ldc2_w        #68                 // double 10.0d
+     461: dadd
+     462: invokestatic  #74                 // Method java/lang/Math.min:(DD)D
+     465: invokestatic  #75                 // Method between:(DD)D
+     468: invokestatic  #102                // Method decimal:(D)Ljava/lang/String;
+     471: invokeinterface #103,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     476: pop
+     477: aload         5
+     479: ldc           #21                 // String step.enabled
+     481: invokestatic  #76                 // Method enabled:(Ljava/util/Properties;Ljava/lang/String;)Z
+     484: ifeq          502
+     487: dload         14
+     489: ldc2_w        #116                // double 0.55d
+     492: ldc2_w        #118                // double 0.8d
+     495: invokestatic  #75                 // Method between:(DD)D
+     498: dmul
+     499: goto          511
+     502: ldc2_w        #120                // double 0.2d
+     505: ldc2_w        #70                 // double 2.0d
+     508: invokestatic  #75                 // Method between:(DD)D
+     511: dstore        20
+     513: aload         17
+     515: ldc           #122                // String speed
+     517: dload         20
+     519: invokestatic  #102                // Method decimal:(D)Ljava/lang/String;
+     522: invokeinterface #103,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     527: pop
+     528: aload         17
+     530: ldc           #123                // String bearing
+     532: dconst_0
+     533: ldc2_w        #124                // double 359.999999d
+     536: invokestatic  #75                 // Method between:(DD)D
+     539: invokestatic  #102                // Method decimal:(D)Ljava/lang/String;
+     542: invokeinterface #103,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     547: pop
+     548: aload         17
+     550: ldc           #126                // String accuracy
+     552: ldc2_w        #127                // double 3.0d
+     555: ldc2_w        #129                // double 20.0d
+     558: invokestatic  #75                 // Method between:(DD)D
+     561: invokestatic  #102                // Method decimal:(D)Ljava/lang/String;
+     564: invokeinterface #103,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     569: pop
+     570: aload         17
+     572: ldc           #131                // String verticalAccuracy
+     574: ldc2_w        #132                // double 5.0d
+     577: ldc2_w        #54                 // double 30.0d
+     580: invokestatic  #75                 // Method between:(DD)D
+     583: invokestatic  #102                // Method decimal:(D)Ljava/lang/String;
+     586: invokeinterface #103,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     591: pop
+     592: aload         17
+     594: ldc           #134                // String speedAccuracy
+     596: ldc2_w        #135                // double 0.05d
+     599: ldc2_w        #137                // double 0.5d
+     602: invokestatic  #75                 // Method between:(DD)D
+     605: invokestatic  #102                // Method decimal:(D)Ljava/lang/String;
+     608: invokeinterface #103,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     613: pop
+     614: aload         17
+     616: ldc           #139                // String bearingAccuracy
+     618: dconst_1
+     619: ldc2_w        #68                 // double 10.0d
+     622: invokestatic  #75                 // Method between:(DD)D
+     625: invokestatic  #102                // Method decimal:(D)Ljava/lang/String;
+     628: invokeinterface #103,  3          // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     633: pop
+     634: aload         5
+     636: ldc           #30                 // String install.enabled
+     638: invokestatic  #76                 // Method enabled:(Ljava/util/Properties;Ljava/lang/String;)Z
+     641: iload         6
+     643: iload         7
+     645: aload         5
+     647: ldc           #21                 // String step.enabled
+     649: invokestatic  #76                 // Method enabled:(Ljava/util/Properties;Ljava/lang/String;)Z
+     652: iload         11
+     654: dload         14
+     656: iload         16
+     658: aload         17
+     660: lload_1
+     661: invokestatic  #5                  // Method com/example/fxproject/ext/Profiles.create:(ZIIZIDZLjava/util/Map;J)Ljava/util/Properties;
+     664: astore        18
+     666: aload         18
+     668: ldc           #140                // String install.firstMillis
+     670: invokevirtual #19                 // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+     673: invokestatic  #141                // Method java/lang/Long.parseLong:(Ljava/lang/String;)J
+     676: lstore        19
+     678: aload         18
+     680: ldc           #142                // String install.updateMillis
+     682: lload         19
+     684: lload_1
+     685: lcmp
+     686: ifne          693
+     689: lload_1
+     690: goto          704
+     693: invokestatic  #43                 // Method java/util/concurrent/ThreadLocalRandom.current:()Ljava/util/concurrent/ThreadLocalRandom;
+     696: lload         19
+     698: lload_1
+     699: lconst_1
+     700: ladd
+     701: invokevirtual #143                // Method java/util/concurrent/ThreadLocalRandom.nextLong:(JJ)J
+     704: invokestatic  #144                // Method java/lang/Long.toString:(J)Ljava/lang/String;
+     707: invokevirtual #14                 // Method java/util/Properties.setProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+     710: pop
+     711: aload         5
+     713: ldc           #34                 // String kernel.enabled
+     715: invokestatic  #76                 // Method enabled:(Ljava/util/Properties;Ljava/lang/String;)Z
+     718: istore        21
+     720: aload         5
+     722: ldc           #35                 // String display.enabled
+     724: invokestatic  #76                 // Method enabled:(Ljava/util/Properties;Ljava/lang/String;)Z
+     727: istore        22
+     729: aload         5
+     731: ldc           #145                // String kernel.release
+     733: ldc           #6                  // String 5.4.210
+     735: invokevirtual #23                 // Method java/util/Properties.getProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+     738: astore        23
+     740: aload         5
+     742: ldc           #146                // String kernel.version
+     744: ldc           #7                  // String #1 SMP PREEMPT
+     746: invokevirtual #23                 // Method java/util/Properties.getProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+     749: astore        24
+     751: aload         5
+     753: ldc           #147                // String kernel.builder
+     755: ldc           #8                  // String android@localhost
+     757: invokevirtual #23                 // Method java/util/Properties.getProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+     760: astore        25
+     762: aload         5
+     764: ldc           #148                // String kernel.uptimeBaseMillis
+     766: ldc2_w        #149                // double 8.64E7d
+     769: dconst_0
+     770: ldc2_w        #151                // double 3.1536E10d
+     773: invokestatic  #52                 // Method number:(Ljava/util/Properties;Ljava/lang/String;DDD)D
+     776: ldc2_w        #153                // double 3600000.0d
+     779: ddiv
+     780: dstore        26
+     782: iload         21
+     784: ifeq          822
+     787: ldc2_w        #155                // double 2.777777777777778E-4d
+     790: dload         26
+     792: ldc2_w        #157                // double 4.0d
+     795: ddiv
+     796: invokestatic  #115                // Method java/lang/Math.max:(DD)D
+     799: ldc2_w        #155                // double 2.777777777777778E-4d
+     802: ldc2_w        #159                // double 8760.0d
+     805: dload         26
+     807: ldc2_w        #127                // double 3.0d
+     810: dmul
+     811: invokestatic  #74                 // Method java/lang/Math.min:(DD)D
+     814: invokestatic  #115                // Method java/lang/Math.max:(DD)D
+     817: invokestatic  #75                 // Method between:(DD)D
+     820: dstore        26
+     822: aload         5
+     824: ldc           #161                // String display.width
+     826: ldc2_w        #162                // double 1080.0d
+     829: ldc2_w        #164                // double 320.0d
+     832: ldc2_w        #166                // double 3840.0d
+     835: invokestatic  #52                 // Method number:(Ljava/util/Properties;Ljava/lang/String;DDD)D
+     838: d2i
+     839: istore        28
+     841: aload         5
+     843: ldc           #168                // String display.height
+     845: ldc2_w        #169                // double 2400.0d
+     848: ldc2_w        #164                // double 320.0d
+     851: ldc2_w        #166                // double 3840.0d
+     854: invokestatic  #52                 // Method number:(Ljava/util/Properties;Ljava/lang/String;DDD)D
+     857: d2i
+     858: istore        29
+     860: aload         5
+     862: ldc           #171                // String display.dpi
+     864: ldc2_w        #172                // double 420.0d
+     867: ldc2_w        #174                // double 120.0d
+     870: ldc2_w        #176                // double 960.0d
+     873: invokestatic  #52                 // Method number:(Ljava/util/Properties;Ljava/lang/String;DDD)D
+     876: d2i
+     877: istore        30
+     879: aload         18
+     881: aload         5
+     883: ldc           #31                 // String install.perPackage
+     885: invokestatic  #76                 // Method enabled:(Ljava/util/Properties;Ljava/lang/String;)Z
+     888: aload         5
+     890: ldc           #32                 // String step.shared
+     892: invokestatic  #76                 // Method enabled:(Ljava/util/Properties;Ljava/lang/String;)Z
+     895: iload         21
+     897: aload         23
+     899: aload         24
+     901: aload         25
+     903: dload         26
+     905: iload         22
+     907: iload         28
+     909: iload         29
+     911: iload         30
+     913: invokestatic  #11                 // Method com/example/fxproject/ext/Profiles.configure:(Ljava/util/Properties;ZZZLjava/lang/String;Ljava/lang/String;Ljava/lang/String;DZIII)V
+     916: aload         5
+     918: ldc           #178                // String memory.enabled
+     920: invokevirtual #179                // Method java/util/Properties.containsKey:(Ljava/lang/Object;)Z
+     923: ifeq          941
+     926: aload         18
+     928: ldc           #178                // String memory.enabled
+     930: aload         5
+     932: ldc           #178                // String memory.enabled
+     934: invokevirtual #19                 // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+     937: invokevirtual #14                 // Method java/util/Properties.setProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+     940: pop
+     941: aload         5
+     943: ldc           #180                // String cpu.enabled
+     945: invokevirtual #179                // Method java/util/Properties.containsKey:(Ljava/lang/Object;)Z
+     948: ifeq          966
+     951: aload         18
+     953: ldc           #180                // String cpu.enabled
+     955: aload         5
+     957: ldc           #180                // String cpu.enabled
+     959: invokevirtual #19                 // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+     962: invokevirtual #14                 // Method java/util/Properties.setProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+     965: pop
+     966: aload         18
+     968: ldc           #12                 // String changeInfo.randomize
+     970: ldc           #13                 // String true
+     972: invokevirtual #14                 // Method java/util/Properties.setProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+     975: pop
+     976: aload         18
+     978: ldc           #15                 // String changeInfo.templateVersion
+     980: ldc           #16                 // String 2
+     982: invokevirtual #14                 // Method java/util/Properties.setProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+     985: pop
+     986: aload         18
+     988: ldc           #181                // String changeInfo.generated
+     990: ldc           #13                 // String true
+     992: invokevirtual #14                 // Method java/util/Properties.setProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+     995: pop
+     996: aload         18
+     998: areturn
+}

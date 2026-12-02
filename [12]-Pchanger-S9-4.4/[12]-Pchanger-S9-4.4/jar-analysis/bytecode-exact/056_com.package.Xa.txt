@@ -1,0 +1,125 @@
+Compiled from "db"
+public class com.package.Xa extends java.lang.Thread {
+  public final com.package.Oa anyValidIdentifierName;
+
+  public void run();
+    Code:
+       0: iconst_3
+       1: iconst_3
+       2: ixor
+       3: aload_0
+       4: dup
+       5: dup_x2
+       6: aload_0
+       7: dup
+       8: dup_x1
+       9: invokespecial #13                 // Method java/lang/Thread.run:()V
+      12: getfield      #15                 // Field anyValidIdentifierName:Lcom/package/Oa;
+      15: ldc           #17                 // String Vấo8wẂ;\u0005wyoykz\'=<
+      17: invokestatic  #22                 // Method com/package/h.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      20: iconst_3
+      21: iconst_5
+      22: iand
+      23: dup
+      24: dup
+      25: pop2
+      26: invokestatic  #28                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      29: invokevirtual #31                 // Method com/package/Oa.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/Boolean;)V
+      32: invokestatic  #36                 // Method com/package/Ha.D:()V
+      35: invokevirtual #42                 // Method java/lang/Object.getClass:()Ljava/lang/Class;
+      38: invokevirtual #48                 // Method java/lang/Class.getName:()Ljava/lang/String;
+      41: invokestatic  #52                 // Method com/package/Ha.L:(Ljava/lang/String;)V
+      44: getfield      #15                 // Field anyValidIdentifierName:Lcom/package/Oa;
+      47: ldc           #54                 // String cfỿm\nvẍo\u000e\n!\u007f=*\u0004
+      49: invokestatic  #57                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      52: iconst_4
+      53: iconst_5
+      54: ixor
+      55: dup
+      56: dup
+      57: pop2
+      58: invokestatic  #28                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      61: invokevirtual #31                 // Method com/package/Oa.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/Boolean;)V
+      64: invokestatic  #59                 // Method com/package/Ha.anyValidIdentifierName:()V
+      67: getfield      #15                 // Field anyValidIdentifierName:Lcom/package/Oa;
+      70: ldc           #61                 // String Qsệps&ẄK<\\KL&\'=#
+      72: invokestatic  #22                 // Method com/package/h.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      75: iconst_5
+      76: iconst_2
+      77: ishr
+      78: dup
+      79: dup
+      80: pop2
+      81: invokestatic  #28                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      84: invokevirtual #31                 // Method com/package/Oa.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/Boolean;)V
+      87: iconst_1
+      88: dup
+      89: pop2
+      90: invokestatic  #67                 // Method javafx/application/Platform.setImplicitExit:(Z)V
+      93: invokedynamic #80,  0             // InvokeDynamic #0:run:(Lcom/package/Xa;)Ljava/lang/Runnable;
+      98: invokestatic  #84                 // Method javafx/application/Platform.runLater:(Ljava/lang/Runnable;)V
+     101: return
+
+  public void anyValidIdentifierName();
+    Code:
+       0: aload_0
+       1: dup
+       2: dup2
+       3: dup2
+       4: dup2
+       5: getfield      #15                 // Field anyValidIdentifierName:Lcom/package/Oa;
+       8: invokevirtual #89                 // Method com/package/Oa.F:()V
+      11: getfield      #15                 // Field anyValidIdentifierName:Lcom/package/Oa;
+      14: invokevirtual #92                 // Method com/package/Oa.c:()V
+      17: getfield      #15                 // Field anyValidIdentifierName:Lcom/package/Oa;
+      20: ldc           #94                 // String M@ốI$^ảC o\u000f\'\u0013=*\u0018
+      22: invokestatic  #57                 // Method com/package/ea.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      25: iconst_5
+      26: iconst_2
+      27: ishr
+      28: dup
+      29: dup
+      30: pop2
+      31: invokestatic  #28                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      34: invokevirtual #31                 // Method com/package/Oa.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/Boolean;)V
+      37: getfield      #15                 // Field anyValidIdentifierName:Lcom/package/Oa;
+      40: invokevirtual #95                 // Method com/package/Oa.D:()V
+      43: getfield      #15                 // Field anyValidIdentifierName:Lcom/package/Oa;
+      46: ldc           #97                 // String Prị|8mẮa\u0013sX_>?6*
+      48: invokestatic  #22                 // Method com/package/h.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      51: iconst_4
+      52: iconst_5
+      53: ixor
+      54: dup
+      55: dup
+      56: pop2
+      57: invokestatic  #28                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      60: invokevirtual #31                 // Method com/package/Oa.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/Boolean;)V
+      63: getfield      #15                 // Field anyValidIdentifierName:Lcom/package/Oa;
+      66: invokevirtual #100                // Method com/package/Oa.G:()V
+      69: getfield      #15                 // Field anyValidIdentifierName:Lcom/package/Oa;
+      72: ldc           #102                // String
+      74: iconst_3
+      75: iconst_4
+      76: iand
+      77: iconst_1
+      78: dup
+      79: pop2
+      80: invokestatic  #28                 // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      83: invokevirtual #31                 // Method com/package/Oa.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/Boolean;)V
+      86: invokevirtual #105                // Method interrupt:()V
+      89: return
+
+  public com.package.Xa(com.package.Oa);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: aload_1
+       5: dup
+       6: aload_0
+       7: putfield      #15                 // Field anyValidIdentifierName:Lcom/package/Oa;
+      10: invokespecial #109                // Method java/lang/Thread."<init>":()V
+      13: return
+}

@@ -1,0 +1,48 @@
+Compiled from "AdbWifiConnection.java"
+public final class com.example.fxproject.ext.AdbWifiConnection$Session implements com.example.fxproject.ext.DeviceWifi$Channel {
+  public final java.lang.String serial;
+
+  final com.example.fxproject.ext.AdbWifiConnection this$0;
+
+  private com.example.fxproject.ext.AdbWifiConnection$Session(com.example.fxproject.ext.AdbWifiConnection, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #1                  // Field this$0:Lcom/example/fxproject/ext/AdbWifiConnection;
+       5: aload_0
+       6: invokespecial #2                  // Method java/lang/Object."<init>":()V
+       9: aload_0
+      10: aload_2
+      11: putfield      #3                  // Field serial:Ljava/lang/String;
+      14: return
+
+  public java.lang.String shell(java.lang.String) throws java.lang.Exception;
+    Code:
+       0: aload_0
+       1: getfield      #1                  // Field this$0:Lcom/example/fxproject/ext/AdbWifiConnection;
+       4: getfield      #4                  // Field com/example/fxproject/ext/AdbWifiConnection.runner:Lcom/example/fxproject/ext/AdbWifiConnection$Runner;
+       7: iconst_4
+       8: anewarray     #5                  // class java/lang/String
+      11: dup
+      12: iconst_0
+      13: ldc           #6                  // String -s
+      15: aastore
+      16: dup
+      17: iconst_1
+      18: aload_0
+      19: getfield      #3                  // Field serial:Ljava/lang/String;
+      22: aastore
+      23: dup
+      24: iconst_2
+      25: ldc           #7                  // String shell
+      27: aastore
+      28: dup
+      29: iconst_3
+      30: ldc           #8                  // String sh
+      32: aastore
+      33: invokestatic  #9                  // Method java/util/Arrays.asList:([Ljava/lang/Object;)Ljava/util/List;
+      36: aload_1
+      37: invokedynamic #10,  0             // InvokeDynamic #0:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      42: invokeinterface #11,  3           // InterfaceMethod com/example/fxproject/ext/AdbWifiConnection$Runner.run:(Ljava/util/List;Ljava/lang/String;)Ljava/lang/String;
+      47: areturn
+}

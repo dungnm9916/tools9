@@ -1,0 +1,39 @@
+Compiled from "RestoreFlow.java"
+final class com.example.fxproject.ext.RestoreFlow$Context {
+  java.lang.Object worker;
+
+  java.lang.Object ui;
+
+  java.lang.Object record;
+
+  java.lang.String key;
+
+  java.lang.String phase;
+
+  java.nio.file.Path folder;
+
+  java.nio.file.Path log;
+
+  boolean locked;
+
+  boolean failed;
+
+  boolean completed;
+
+  boolean telephonySaved;
+
+  boolean wifiSaved;
+
+  java.lang.Throwable firstFailure;
+
+  java.lang.Object pendingBackup;
+
+  private com.example.fxproject.ext.RestoreFlow$Context();
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: ldc           #2                  // String preflight
+       7: putfield      #3                  // Field phase:Ljava/lang/String;
+      10: return
+}

@@ -1,0 +1,8 @@
+﻿{
+    "Started":  "2026-10-14T23:34:00.3087173+07:00",
+    "ProcessId":  184664,
+    "JarSha256":  "590A226A63DDB206D12DE44C9820D7FDCFDDD490F6E58BBA70BBB55130BB482E",
+    "Stdout":  "D:\\Pchanger-4.4-Extended\\data\\extended\\logs\\launcher-20261014-233400-b02ed87d.stdout.log",
+    "Stderr":  "D:\\Pchanger-4.4-Extended\\data\\extended\\logs\\launcher-20261014-233400-b02ed87d.stderr.log",
+    "JvmError":  "D:\\Pchanger-4.4-Extended\\data\\extended\\logs\\launcher-20261014-233400-b02ed87d.jvm.log"
+}

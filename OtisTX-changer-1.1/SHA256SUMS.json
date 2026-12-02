@@ -1,0 +1,3429 @@
+{
+  "distribution": "OtisTX changer installer + tool",
+  "version": "1.1",
+  "pcJarSha256": "7096eaef9ee367568e49c7274113249a4b7aba042023d408be1ff6134cf584c9",
+  "integratedRomSha256": "22bbb022fa341e9412e04471467118823de6ba856a92c28c032e173ffbf840fa",
+  "bundledJava": true,
+  "files": [
+    {
+      "path": "apk/Shopee Việt Nam_3.61.28_apkcombo.com.xapk",
+      "size": 413153735,
+      "sha256": "c2d639a32f909d508b1729dce5bb5dde428871d265c058f7ad54802ab3529191"
+    },
+    {
+      "path": "apk/socksdroid.apk",
+      "size": 789476,
+      "sha256": "2ab8296bb73bb695e49b3c8bbe206e689f6a28dae7c71f9c3e8e841419c5c8dd"
+    },
+    {
+      "path": "data/adb/adb.exe",
+      "size": 5969000,
+      "sha256": "0e606318957baac81b997ccd8ee4bcdff79964a9921da07c716aea3e8d856af7"
+    },
+    {
+      "path": "data/adb/AdbWinApi.dll",
+      "size": 108136,
+      "sha256": "db92f418f6c384faeebccadbc592fb339af3d51ecfec3ec04bd3572080247bae"
+    },
+    {
+      "path": "data/adb/AdbWinUsbApi.dll",
+      "size": 73320,
+      "sha256": "3ba13420d47c60d958e0d5b333440f9895704879bb7c983b55f195717f621a3e"
+    },
+    {
+      "path": "data/adb/NOTICE.txt",
+      "size": 1089833,
+      "sha256": "51fad5f1496aad5b898f3e2526c433fd6a996d7a11e78a3b35879f4807e3ae00"
+    },
+    {
+      "path": "data/app/OtisTX-changer.jar",
+      "size": 2439168,
+      "sha256": "7096eaef9ee367568e49c7274113249a4b7aba042023d408be1ff6134cf584c9"
+    },
+    {
+      "path": "data/info/config.txt",
+      "size": 15,
+      "sha256": "68f93c758b1526e2da428850f7a7053663c011b64bf816ad7d8efe22827b885f"
+    },
+    {
+      "path": "data/info/locationCountry.json",
+      "size": 68141,
+      "sha256": "4ef281016b4452f6f22e6e89a6189b796813c0c3297530fa631cdbd665b89919"
+    },
+    {
+      "path": "data/info/packageAppBackup",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/info/packageUninstall",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/info/packageWipe",
+      "size": 15,
+      "sha256": "38639fae5cfcd569ce66d91eac5578e780ba38c53d88a3568a8bcd846ae939fc"
+    },
+    {
+      "path": "data/info/update",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/info/version",
+      "size": 5,
+      "sha256": "74b860b3270666137a4d543c3e3d1e4e473d54636f7593d1c17bf693e6540bbe"
+    },
+    {
+      "path": "data/lib/annotations-24.0.1.jar",
+      "size": 30651,
+      "sha256": "61666dbce7e42e6c85b43c04fcfb8293a21dcb55b3c80e869270ce42c01a6b35"
+    },
+    {
+      "path": "data/lib/annotations-31.5.1.jar",
+      "size": 11068,
+      "sha256": "b25995fa7b220d35fbb8e325df071f8291691bfbaff9734c98e38f45ec2a73ee"
+    },
+    {
+      "path": "data/lib/bcpkix-jdk18on-1.78.1.jar",
+      "size": 1125173,
+      "sha256": "4b48ea084e5232b9d79ebca1887b9de037b124931807cd60710748c2aee08cc9"
+    },
+    {
+      "path": "data/lib/bcprov-jdk18on-1.78.1.jar",
+      "size": 8324412,
+      "sha256": "add5915e6acfc6ab5836e1fd8a5e21c6488536a8c1f21f386eeb3bf280b702d7"
+    },
+    {
+      "path": "data/lib/bcutil-jdk18on-1.78.1.jar",
+      "size": 705135,
+      "sha256": "d9fa56f97b0f761ce3bc8d9d74c5d7137a987bf5bd3abfe1003f9bafa45a1d2f"
+    },
+    {
+      "path": "data/lib/checker-qual-3.33.0.jar",
+      "size": 223979,
+      "sha256": "e316255bbfcd9fe50d165314b85abb2b33cb2a66a93c491db648e498a82c2de1"
+    },
+    {
+      "path": "data/lib/common-31.5.1.jar",
+      "size": 578131,
+      "sha256": "064cb2b0ee064d7144d3279a8a38b2b47fa834e1a9fb08aad2b1d215779880b9"
+    },
+    {
+      "path": "data/lib/commons-codec-1.15.jar",
+      "size": 353793,
+      "sha256": "b3e9f6d63a790109bf0d056611fbed1cf69055826defeb9894a71369d246ed63"
+    },
+    {
+      "path": "data/lib/commons-compress-1.26.2.jar",
+      "size": 1083634,
+      "sha256": "9168a03141d8fc7eda21a2360d83cc0412bcbb1d6204d992bd48c2573cb3c6b8"
+    },
+    {
+      "path": "data/lib/commons-io-2.16.1.jar",
+      "size": 508826,
+      "sha256": "f41f7baacd716896447ace9758621f62c1c6b0a91d89acee488da26fc477c84f"
+    },
+    {
+      "path": "data/lib/commons-lang3-3.14.0.jar",
+      "size": 657952,
+      "sha256": "7b96bf3ee68949abb5bc465559ac270e0551596fa34523fddf890ec418dde13c"
+    },
+    {
+      "path": "data/lib/controlsfx-11.1.2.jar",
+      "size": 1378379,
+      "sha256": "779cb5e37cc12273f2992d97d4a63408bed600259a325fe39941e78bbff00f59"
+    },
+    {
+      "path": "data/lib/ddmlib-31.5.1.jar",
+      "size": 671651,
+      "sha256": "c571c0224fe3e7e6607196d95cc3142fdc19f013e8f1510f68c7b4a686c53809"
+    },
+    {
+      "path": "data/lib/error_prone_annotations-2.18.0.jar",
+      "size": 16017,
+      "sha256": "9e6814cb71816988a4fd1b07a993a8f21bb7058d522c162b1de849e19bea54ae"
+    },
+    {
+      "path": "data/lib/failureaccess-1.0.1.jar",
+      "size": 4617,
+      "sha256": "a171ee4c734dd2da837e4b16be9df4661afab72a41adaf31eb84dfdaf936ca26"
+    },
+    {
+      "path": "data/lib/gson-2.10.1.jar",
+      "size": 283367,
+      "sha256": "4241c14a7727c34feea6507ec801318a3d4a90f070e4525681079fb94ee4c593"
+    },
+    {
+      "path": "data/lib/guava-32.0.1-jre.jar",
+      "size": 3037368,
+      "sha256": "bd7fa227591fb8509677d0d1122cf95158f3b8a9f45653f58281d879f6dc48c5"
+    },
+    {
+      "path": "data/lib/http-20070405.jar",
+      "size": 81798,
+      "sha256": "e37f1e91203e4f56d265e66e9eb42f6802e6258bf2860bf48c603175abfdbade"
+    },
+    {
+      "path": "data/lib/j2objc-annotations-2.8.jar",
+      "size": 9301,
+      "sha256": "f02a95fa1a5e95edb3ed859fd0fb7df709d121a35290eff8b74dce2ab7f4d6ed"
+    },
+    {
+      "path": "data/lib/javafx-base-11.0.2-win.jar",
+      "size": 750047,
+      "sha256": "612f5f2e4a683848654f39ab90664770a8d49b3d3ab9c231d47bbcab6a2cce63"
+    },
+    {
+      "path": "data/lib/javafx-base-11.0.2.jar",
+      "size": 302,
+      "sha256": "1f2f88898f54f1a29e2b58caaeb0a11050598a07524f296cd9aef6c00bb93d0f"
+    },
+    {
+      "path": "data/lib/javafx-controls-11.0.2-win.jar",
+      "size": 2511137,
+      "sha256": "2abbc62d9b2830d46997531ec404bb2fae1176604ff2b19eb716a3b33eadc527"
+    },
+    {
+      "path": "data/lib/javafx-controls-11.0.2.jar",
+      "size": 306,
+      "sha256": "60106c2cf52a7f31eca1b8d08a952cf4b93b5b1d85492a755e97a0808a69ff9a"
+    },
+    {
+      "path": "data/lib/javafx-fxml-11.0.2-win.jar",
+      "size": 127395,
+      "sha256": "f46dffcf9ffc477a98cb64954fd906852df2faf3d3b428c06d1396d5c8949707"
+    },
+    {
+      "path": "data/lib/javafx-fxml-11.0.2.jar",
+      "size": 302,
+      "sha256": "ca22d230125e44bbcf98c0c159bd2c6668b1ea4195f233f52621d30013eb2432"
+    },
+    {
+      "path": "data/lib/javafx-graphics-11.0.2-win.jar",
+      "size": 6024207,
+      "sha256": "853109f747709bc31e9298baf531c84dbda1764fe24533390635aa4049cfb29b"
+    },
+    {
+      "path": "data/lib/javafx-graphics-11.0.2.jar",
+      "size": 306,
+      "sha256": "dee900a186a70bae8266845c56b03ad9a24e697cb52ba3da421c6049089b3638"
+    },
+    {
+      "path": "data/lib/javafx-media-11.0.2-win.jar",
+      "size": 1084037,
+      "sha256": "894ed28a5e741c0b452f5994cada93ebead2dc0a66102d02216dc8f7674df211"
+    },
+    {
+      "path": "data/lib/javafx-media-11.0.2.jar",
+      "size": 303,
+      "sha256": "6ee2e8b3c931dbb98d98bb95aa82033fdb6f43cdfd569e60613db5834629d025"
+    },
+    {
+      "path": "data/lib/javafx-web-11.0.2-win.jar",
+      "size": 25451932,
+      "sha256": "19ff409c8ba90c3541e561c8c18257c22df655dab4822083c203a127b4582196"
+    },
+    {
+      "path": "data/lib/javafx-web-11.0.2.jar",
+      "size": 301,
+      "sha256": "0439b4bd6c5e7e1363d08bac447c634e474022b36d24787d53e4ced3023833b9"
+    },
+    {
+      "path": "data/lib/javax.annotation-api-1.2.jar",
+      "size": 26366,
+      "sha256": "5909b396ca3a2be10d0eea32c74ef78d816e1b4ead21de1d78de1f890d033e04"
+    },
+    {
+      "path": "data/lib/jna-5.14.0.jar",
+      "size": 1878533,
+      "sha256": "34ed1e1f27fa896bca50dbc4e99cf3732967cec387a7a0d5e3486c09673fe8c6"
+    },
+    {
+      "path": "data/lib/jna-platform-5.14.0.jar",
+      "size": 1369287,
+      "sha256": "ae4caceb3840730c2537f9b7fb55a01baba580286b4122951488bcee558c2449"
+    },
+    {
+      "path": "data/lib/json-20230227.jar",
+      "size": 72591,
+      "sha256": "9ed26791dc2d8629fdf8a207f1aebadcb50d641be637664310ef51c0f73e269b"
+    },
+    {
+      "path": "data/lib/jsr305-3.0.2.jar",
+      "size": 19936,
+      "sha256": "766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7"
+    },
+    {
+      "path": "data/lib/kotlin-stdlib-1.9.20.jar",
+      "size": 1718949,
+      "sha256": "28a35bcdff46d864f80f346a617e486284b208d17378c41900dfb1de95a90e6c"
+    },
+    {
+      "path": "data/lib/kotlin-stdlib-jdk7-1.9.20.jar",
+      "size": 966,
+      "sha256": "c5451d67a27f33afd09913c67e1ceba3897ae70884b24ef0ff71157e55b60865"
+    },
+    {
+      "path": "data/lib/kotlin-stdlib-jdk8-1.9.20.jar",
+      "size": 972,
+      "sha256": "f833fcc94f0bb1c31b9e78bd4bda7ea23f579ff3408ae1a94e2eb5747086a2ab"
+    },
+    {
+      "path": "data/lib/kxml2-2.3.0.jar",
+      "size": 43858,
+      "sha256": "f264dd9f79a1fde10ce5ecc53221eff24be4c9331c830b7d52f2f08a7b633de2"
+    },
+    {
+      "path": "data/lib/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar",
+      "size": 2199,
+      "sha256": "b372a037d4230aa57fbeffdef30fd6123f9c0c2db85d0aced00c91b974f33f99"
+    },
+    {
+      "path": "data/lib/maven-artifact-3.9.0.jar",
+      "size": 58505,
+      "sha256": "6b9ccefae6a2c56bc296ab22adde7f67c6ad84d664cd8dcd6ecb8d615111c5cc"
+    },
+    {
+      "path": "data/lib/maven-model-3.9.0.jar",
+      "size": 217438,
+      "sha256": "8dd41e5f0a5c97194594d589a0005ae1c6cd827163da396c9fcd1cdcf189c6b1"
+    },
+    {
+      "path": "data/lib/maven-plugin-annotations-3.8.1.jar",
+      "size": 13868,
+      "sha256": "cf8503731d07ce6eeab979441068497b2f8b0d895b38619b4e4c27bfb90ab3c6"
+    },
+    {
+      "path": "data/lib/maven-plugin-api-3.9.0.jar",
+      "size": 47267,
+      "sha256": "9a67d314d17cb9b94e951f6a3514f21b4aa77f614f719fa8a7bd2708c079ba79"
+    },
+    {
+      "path": "data/lib/org.eclipse.sisu.inject-0.3.5.jar",
+      "size": 379348,
+      "sha256": "c5994010bcdce1d2bd603a4d50c47191ddbd7875d1157b23aaa26d33c82fda13"
+    },
+    {
+      "path": "data/lib/org.eclipse.sisu.plexus-0.3.5.jar",
+      "size": 205307,
+      "sha256": "7e4c61096d70826f20f7a7d55c59a5528e7aa5ad247ee2dfe544e4dd25f6a784"
+    },
+    {
+      "path": "data/lib/plexus-classworlds-2.6.0.jar",
+      "size": 52873,
+      "sha256": "52f77c5ec49f787c9c417ebed5d6efd9922f44a202f217376e4f94c0d74f3549"
+    },
+    {
+      "path": "data/lib/plexus-component-annotations-1.5.5.jar",
+      "size": 4211,
+      "sha256": "4df7a6a7be64b35bbccf60b5c115697f9ea3421d22674ae67135dde375fcca1f"
+    },
+    {
+      "path": "data/lib/plexus-utils-3.4.2.jar",
+      "size": 267326,
+      "sha256": "f957f13604ea1686de805801862f339dbbb6eab9a66f9cc7e4a5c5b27e4fcecc"
+    },
+    {
+      "path": "data/lib/protobuf-java-3.22.3.jar",
+      "size": 1676712,
+      "sha256": "59d388ea6a2d2d76ae8efff7fd4d0c60c6f0f464c3d3ab9be8e5add092975708"
+    },
+    {
+      "path": "data/lib/slf4j-api-1.7.36.jar",
+      "size": 41125,
+      "sha256": "d3ef575e3e4979678dc01bf1dcce51021493b4d11fb7f1be8ad982877c16a1c0"
+    },
+    {
+      "path": "data/lib/sqlite-jdbc-3.45.3.0.jar",
+      "size": 13513352,
+      "sha256": "cd55db695548e9b1ba38070109f809052e9ed377256f6218b9e4cd4ee603ab55"
+    },
+    {
+      "path": "data/natives/x64/cryptoutils64.dll",
+      "size": 210944,
+      "sha256": "1ba073999c3d9fe1baea838291951dd4306608dde3ec37d0d500fb1d567a9071"
+    },
+    {
+      "path": "data/natives/x64/libcrypto-3-x64.dll",
+      "size": 5792354,
+      "sha256": "36a6a330e955a1cd54a6efc3a902ef381f58fd55c67c93ea8ce0c6ed705e34c2"
+    },
+    {
+      "path": "data/natives/x64/libwinpthread-1.dll",
+      "size": 64409,
+      "sha256": "6e2fe244110f8c3ba8cfe106c94ac888d09325f179d8527198a2da85497058be"
+    },
+    {
+      "path": "data/natives/x86/cryptoutils32.dll",
+      "size": 270336,
+      "sha256": "ad7a725ff26bba1f92a847fa6652f72cc1465d6955a4d887ca81b0c27ab2b30c"
+    },
+    {
+      "path": "data/natives/x86/libcrypto-3.dll",
+      "size": 5043754,
+      "sha256": "dd98cff559b49af12122fe6c22984efbc9b2b6baee8b205fb7424ab63b821de8"
+    },
+    {
+      "path": "data/natives/x86/libwinpthread-1.dll",
+      "size": 78547,
+      "sha256": "100e4eec208d5bca393eeee90b812208e862998edb51273291686be3b67fa41d"
+    },
+    {
+      "path": "data/vysor/adb.exe",
+      "size": 6641760,
+      "sha256": "1e1c2280b90b3f01ad84cd8df4858b1b1995012814f3ca8893bcc3ba3848edec"
+    },
+    {
+      "path": "data/vysor/AdbWinApi.dll",
+      "size": 108128,
+      "sha256": "9a56e72fe1372cb722a80c00b79dcecf2b37165884e470ed05f00c668c0043b0"
+    },
+    {
+      "path": "data/vysor/AdbWinUsbApi.dll",
+      "size": 73312,
+      "sha256": "5e77ccb2f25cd3a97553745adf1cd28a5fe8137cf64613b7fef9c6f92ff91f37"
+    },
+    {
+      "path": "data/vysor/avcodec-61.dll",
+      "size": 5522432,
+      "sha256": "6fd7e1e916961d77278b55fbcfbf16dd396f5d590b7afdcc45e6e4405d164f76"
+    },
+    {
+      "path": "data/vysor/avformat-61.dll",
+      "size": 629248,
+      "sha256": "61d1853ba4a9426e6df2e0b11a2dd34c8f1712e26c33d343ab17626c8181d2cc"
+    },
+    {
+      "path": "data/vysor/avutil-59.dll",
+      "size": 1031680,
+      "sha256": "e1011f38afc195a766df222bc10a3eda267de28e1761a48408c9a6fc9f74e489"
+    },
+    {
+      "path": "data/vysor/icon.png",
+      "size": 6530,
+      "sha256": "8e8ca237898faa16014cdd118396af53405b423f3db0508c50cc3edce08eb313"
+    },
+    {
+      "path": "data/vysor/libusb-1.0.dll",
+      "size": 215741,
+      "sha256": "c734bfdde719c51a0990a8295310b2d80d5a43b1e0bd655124e55b04ad31168f"
+    },
+    {
+      "path": "data/vysor/scrcpy-server",
+      "size": 90808,
+      "sha256": "2ee5ca0863ef440f5b7c75856bb475c5283d0a8359cb370b1c161314fd29dfd9"
+    },
+    {
+      "path": "data/vysor/scrcpy.exe",
+      "size": 714762,
+      "sha256": "fefff0b7987d53116ad7949908f7d8bbfa4911d58fed841f651398cc78878985"
+    },
+    {
+      "path": "data/vysor/SDL2.dll",
+      "size": 1786368,
+      "sha256": "55da90f05ad4b95c217a86db72a51f4804f56c2a1b3dc21b67c8bcaf043bab15"
+    },
+    {
+      "path": "data/vysor/swresample-5.dll",
+      "size": 123392,
+      "sha256": "32589d2958324a69518f2a6ce6fa66ac00bfebe81ed681837ff829783e67b103"
+    },
+    {
+      "path": "Mo-OtisTX-changer.cmd",
+      "size": 177,
+      "sha256": "c4c418dc1e5557ea6561c0fbf2cbae509e4b17638522a951cd32f7ca22aa0ac6"
+    },
+    {
+      "path": "OtisTX-S9-EXP1/BoCai/adb/adb.exe",
+      "size": 5969000,
+      "sha256": "0e606318957baac81b997ccd8ee4bcdff79964a9921da07c716aea3e8d856af7"
+    },
+    {
+      "path": "OtisTX-S9-EXP1/BoCai/adb/AdbWinApi.dll",
+      "size": 108136,
+      "sha256": "db92f418f6c384faeebccadbc592fb339af3d51ecfec3ec04bd3572080247bae"
+    },
+    {
+      "path": "OtisTX-S9-EXP1/BoCai/adb/AdbWinUsbApi.dll",
+      "size": 73320,
+      "sha256": "3ba13420d47c60d958e0d5b333440f9895704879bb7c983b55f195717f621a3e"
+    },
+    {
+      "path": "OtisTX-S9-EXP1/BoCai/adb/NOTICE.txt",
+      "size": 1089833,
+      "sha256": "51fad5f1496aad5b898f3e2526c433fd6a996d7a11e78a3b35879f4807e3ae00"
+    },
+    {
+      "path": "OtisTX-S9-EXP1/BoCai/adb/source.properties",
+      "size": 38,
+      "sha256": "a2abc4b12c27a0661ff872eb090c23bdc8d3cace2809359d21f30ff247153dfa"
+    },
+    {
+      "path": "OtisTX-S9-EXP1/BoCai/Install-OtisTX.ps1",
+      "size": 42020,
+      "sha256": "29471c6b1c3cf5cb0bbd613dc9169d3b282602fe951f02eeaca3df13b75cacca"
+    },
+    {
+      "path": "OtisTX-S9-EXP1/BoCai/RomInstall/OtisTX.zip",
+      "size": 1501243967,
+      "sha256": "22bbb022fa341e9412e04471467118823de6ba856a92c28c032e173ffbf840fa"
+    },
+    {
+      "path": "OtisTX-S9-EXP1/BoCai/RomInstall/OtisTX.zip.sha256",
+      "size": 78,
+      "sha256": "5e59bfa1bf0515128639994314ac99850615a8eeda8b8418bfd9df70135cfa1a"
+    },
+    {
+      "path": "OtisTX-S9-EXP1/Branding/ASSET-PROMPTS.md",
+      "size": 2856,
+      "sha256": "d6a580e7f1c12d61bfae3b61f2ff12108be9efc889d4dd0e76e6da68a535c2d4"
+    },
+    {
+      "path": "OtisTX-S9-EXP1/Branding/OtisTX-boot-preview.png",
+      "size": 171155,
+      "sha256": "120d84b92fed00100ad0ad5969d1bbbb7267e7f39b4b4d40cf9d948040f9961c"
+    },
+    {
+      "path": "OtisTX-S9-EXP1/Branding/OtisTX-icon.png",
+      "size": 987668,
+      "sha256": "bd4d073908f407ca4db008a6723f92fe0c18934376db79ac2fbf0c84d9cb339c"
+    },
+    {
+      "path": "OtisTX-S9-EXP1/Branding/OtisTX-logo.png",
+      "size": 1101300,
+      "sha256": "538be3f50f122e2882c6dec21cd86040dc828ab5d48213e6293eac3e0e011d46"
+    },
+    {
+      "path": "OtisTX-S9-EXP1/Branding/OtisTX-logo.svg",
+      "size": 1468603,
+      "sha256": "5809796573c8d404b0aaf04adc67a90e436af7afe79575924581bdc48ea2f67b"
+    },
+    {
+      "path": "OtisTX-S9-EXP1/Branding/OtisTX-recovery-design-preview.png",
+      "size": 362164,
+      "sha256": "9d93bcf626510b13462c71f9312b2c86eb8f9d81c5ae924b2c6bf9ced4c5b800"
+    },
+    {
+      "path": "OtisTX-S9-EXP1/Branding/OtisTX-visual-preview.png",
+      "size": 545286,
+      "sha256": "3a16dff0c0906f95da59968fb58aa6fc36ab64785fe95acfc4d2222d83e01af2"
+    },
+    {
+      "path": "OtisTX-S9-EXP1/Branding/OtisTX-wallpaper.png",
+      "size": 5387243,
+      "sha256": "bf19a09a6a8ad232407c8d3291a2a9ffadd08270be2ee03e1007aa5092c11557"
+    },
+    {
+      "path": "OtisTX-S9-EXP1/BUILD-REPORT.json",
+      "size": 9934,
+      "sha256": "3bec185936feda362d0b3f4898eef336b1d53fef461881f504af8a08b81ec843"
+    },
+    {
+      "path": "OtisTX-S9-EXP1/CaiDatSach.bat",
+      "size": 674,
+      "sha256": "2f03b8284b31ab25456044d8e6c233e7a553cfa5d5b3853c2fcebd97de702cae"
+    },
+    {
+      "path": "OtisTX-S9-EXP1/README-CAI-DAT.md",
+      "size": 4898,
+      "sha256": "77fcc5c2503512e6b9ba0b19a4976a93fc20622bcca46c8d82cf3b42baf39d2d"
+    },
+    {
+      "path": "OtisTX-S9-EXP1/ROM-SHA256SUMS.json",
+      "size": 3354,
+      "sha256": "9723aa1868c7efc3aa2c40993518a95488c1daa7139e375a301697074f66c568"
+    },
+    {
+      "path": "README-OtisTX-changer.md",
+      "size": 2708,
+      "sha256": "47600ee2c411adc1b59c34259cec0a2eec808376fd32dfe4eeae94b3790a7e1a"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-core-console-l1-1-0.dll",
+      "size": 22008,
+      "sha256": "cb3f7b194d220004ffa6eef1305849bcef38033c49cb1b16c5ab3c3d60bd9d20"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-core-console-l1-2-0.dll",
+      "size": 21992,
+      "sha256": "10fcfff7576ee04217b535a62c36b7f844e7af1684ab6adfc33112fffc6495b8"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-core-datetime-l1-1-0.dll",
+      "size": 22024,
+      "sha256": "2161c0add0ee0a312e12d0346a1b24b6e5e1356a5a7e264911650a8e1d017e1c"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-core-debug-l1-1-0.dll",
+      "size": 22008,
+      "sha256": "cf7dc6f5abe58e31b41912b4a84cabd106eecf7cad7f5a1942c4befaca703536"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-core-errorhandling-l1-1-0.dll",
+      "size": 22008,
+      "sha256": "41dd8451c6b25a7a924a7a42a3d466350bcd2820fca4177ef5f6305e6eadb97a"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-core-fibers-l1-1-0.dll",
+      "size": 22008,
+      "sha256": "70ea8113b1825f3529b307ce2edb1048ebc60c83c016892b6177f3c8cb56b9bc"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-core-file-l1-1-0.dll",
+      "size": 26120,
+      "sha256": "a198091842029a252e0112120b93bf7323b04ed647a3d2bd27fde72637385a7b"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-core-file-l1-2-0.dll",
+      "size": 22024,
+      "sha256": "68e28b5944193ab45be2cc14e49424ba0c5d8713bb6b027e96ff1c16147f19a3"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-core-file-l2-1-0.dll",
+      "size": 22024,
+      "sha256": "57cb180884f33b064957d9c1dd509bb5e8fd541e9458b84d88e025790c1dc986"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-core-handle-l1-1-0.dll",
+      "size": 22024,
+      "sha256": "39dbe64591ef5d0aa48bd61ab9262bb6ca37a896dd71169aafbf90bba82dea53"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-core-heap-l1-1-0.dll",
+      "size": 21984,
+      "sha256": "9669ee54d953bba692fc6b5e806f7f7645258c5f0618d253f8043e832fe75e2d"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-core-interlocked-l1-1-0.dll",
+      "size": 22008,
+      "sha256": "39883213a6434f6f3a3f6d174630a1286c28ef7f47b7e3e1de4623cd9f3ce270"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-core-libraryloader-l1-1-0.dll",
+      "size": 22024,
+      "sha256": "b942e2a62d69ce41534ca7c9822f672edeb8ff37b8e650001c9432c28b765cd7"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-core-localization-l1-2-0.dll",
+      "size": 22008,
+      "sha256": "361ebbef6e0d77624560b87d888464b331403e09845836a04f5800682aa4ed48"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-core-memory-l1-1-0.dll",
+      "size": 21984,
+      "sha256": "52785bb917c6e38fb69ed5bc1d2bcf01a1c84ec6fb0b94319dde3835cf64fb7c"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-core-namedpipe-l1-1-0.dll",
+      "size": 21984,
+      "sha256": "8019b8c033e5e556c006fefd540a754d85fb4bc68ab851ae78bb4c6fa42f3413"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-core-processenvironment-l1-1-0.dll",
+      "size": 22008,
+      "sha256": "f4d5be821780a3db520258a451b50fa8cde1486b607477a958f6f529dcb74f43"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-core-processthreads-l1-1-0.dll",
+      "size": 22024,
+      "sha256": "ae507dcdd0e6c6bded417a64918ef0cc76e41ffe475f67478b841ba05cc73bbb"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-core-processthreads-l1-1-1.dll",
+      "size": 21984,
+      "sha256": "92bb2dd3172befd83dc039deb83577efc0f4e42390aa3d428d6f296bd3f462fa"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-core-profile-l1-1-0.dll",
+      "size": 21984,
+      "sha256": "f30d1aba7bb55874ab6b91b0d81378face8570420aefcc89f18e420459ca9b7a"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-core-rtlsupport-l1-1-0.dll",
+      "size": 21984,
+      "sha256": "b3237f2efe5e22eb802caded8cc85aeb104192dfdea31cfe7381b58c1b37affe"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-core-string-l1-1-0.dll",
+      "size": 22024,
+      "sha256": "4451084c3993c3a1bd3ec0613005c59ca23c722bbc73da47d64893ee46f22103"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-core-synch-l1-1-0.dll",
+      "size": 22024,
+      "sha256": "347a1267a70015b30d6d5752b7d1b60dd51f2b89b7cdf97c7128444d6af1ffb2"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-core-synch-l1-2-0.dll",
+      "size": 21968,
+      "sha256": "24dd4de212b4b43c2e3d565d0c253509f44edd06e59ed9600db3fcbbf04aedb8"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-core-sysinfo-l1-1-0.dll",
+      "size": 22024,
+      "sha256": "eccae6c70ef79c70dd3eaa6d7ec4e14f8b341169aa772bb0100de550f0a44cb4"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-core-timezone-l1-1-0.dll",
+      "size": 22024,
+      "sha256": "bc0a3295b1e552f47f7034d47dcaa9123caa9423d202df5737b9301d68cb6667"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-core-util-l1-1-0.dll",
+      "size": 21984,
+      "sha256": "222f7e8b5774968ffd899a9ee2139f9934eb5a50b9a9da2cf0592134d3ad54b5"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-crt-conio-l1-1-0.dll",
+      "size": 22024,
+      "sha256": "b33d0e78ff6e9a9bf3bf369942412eb9c85f02b65230e77cb11a99730f6c4030"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-crt-convert-l1-1-0.dll",
+      "size": 26104,
+      "sha256": "43f20e591ae0afece324a2a9636ba557690f0bca29935967a0f33098725c94fb"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-crt-environment-l1-1-0.dll",
+      "size": 21984,
+      "sha256": "41d678da2ed4089e9abd91ce70309d6bfadeeded25b7a96cc9a1071f1efdac12"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-crt-filesystem-l1-1-0.dll",
+      "size": 22024,
+      "sha256": "03f4bffe5e2c273be4ad87cbb84363e80f3d1a63f9e2965045a0922c76cadc69"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-crt-heap-l1-1-0.dll",
+      "size": 21984,
+      "sha256": "8c7d51aa0042969b8f1c99ee7d692a214e5b220b6c59a2016ddf60b030466b2f"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-crt-locale-l1-1-0.dll",
+      "size": 22008,
+      "sha256": "c0225ee09d6779288c86db3bfcbdfbab58e39eb9355844653b5761ca09faf0ed"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-crt-math-l1-1-0.dll",
+      "size": 30176,
+      "sha256": "d4247022622bcecfa9e25c212e8833de1602aab55756eb3d1a54515704984e41"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-crt-multibyte-l1-1-0.dll",
+      "size": 30216,
+      "sha256": "2a563f80714375bf636785848333a54c350d37136773d024722543f93412ae01"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-crt-private-l1-1-0.dll",
+      "size": 75232,
+      "sha256": "285281fcdc0ff9a51b7b503ebb8d6e464cbd6b0ce43553a31ba8d0a9a2ec2216"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-crt-process-l1-1-0.dll",
+      "size": 22008,
+      "sha256": "5e0543b480befd83f440f2a1a30c5b7a9a9f49abd305fe02ed8ca4f156076a09"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-crt-runtime-l1-1-0.dll",
+      "size": 26080,
+      "sha256": "707073941e2b24bd94e7ef11e1fa7aca92fd63fcc6babf42865615ea6bb1f388"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-crt-stdio-l1-1-0.dll",
+      "size": 26120,
+      "sha256": "56f1507c3bcdb39d4db5af07908542486200488bc47927b9724a532e99134b8e"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-crt-string-l1-1-0.dll",
+      "size": 26120,
+      "sha256": "bc0d452a9638c86705d93ef6b8a4dd8912cc6cfda8403dc6c6e9061599d6875e"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-crt-time-l1-1-0.dll",
+      "size": 21984,
+      "sha256": "e748d40325659477feda7e7b4d2d770fb69cbc94c3c28289fa45b60617c413d0"
+    },
+    {
+      "path": "runtime/java/bin/api-ms-win-crt-utility-l1-1-0.dll",
+      "size": 22024,
+      "sha256": "2c9404ea15c37fd0fb6fff964917512c2191c73241cbaa40e056244b265b1171"
+    },
+    {
+      "path": "runtime/java/bin/attach.dll",
+      "size": 28864,
+      "sha256": "7603d188f7e1730d9644624fba2645de83acc32844b5dee5399348efd127bcd5"
+    },
+    {
+      "path": "runtime/java/bin/awt.dll",
+      "size": 1426112,
+      "sha256": "87ae2bf168f835f483cf6740e9718fc4a0f8afcfb6b912b08f084790f524fe63"
+    },
+    {
+      "path": "runtime/java/bin/client/jvm.dll",
+      "size": 7144640,
+      "sha256": "8a004e8ca976292bdd538d1cd2411a913531d05711e28478d637d5d96cc9a67c"
+    },
+    {
+      "path": "runtime/java/bin/concrt140.dll",
+      "size": 316848,
+      "sha256": "377c06ebbcce90edb38d5ffc0e8651761f6459ced378405f293617169622eabe"
+    },
+    {
+      "path": "runtime/java/bin/decora_sse.dll",
+      "size": 90304,
+      "sha256": "14968bc1ac65f98a29ab37fc8cdd28596080019bca6e2dabc1bd48ab5d6199ed"
+    },
+    {
+      "path": "runtime/java/bin/dt_shmem.dll",
+      "size": 36544,
+      "sha256": "3adf17aae47fd1f7d090f0132ea4b94f17dbed7e5be24ace82bebc246b0bf2da"
+    },
+    {
+      "path": "runtime/java/bin/dt_socket.dll",
+      "size": 33472,
+      "sha256": "ed8ef6ae25997a373154d53a87ce794bc5a1394fcb555e3a0d8848ca914e94aa"
+    },
+    {
+      "path": "runtime/java/bin/fontmanager.dll",
+      "size": 910528,
+      "sha256": "5ca4dacbc249e4345923596991110d52a539af4fbfbdf02c82e172be2e20a1a5"
+    },
+    {
+      "path": "runtime/java/bin/freetype.dll",
+      "size": 547520,
+      "sha256": "1cff96c525f48cbcc5cbf0199728031e1699eedcb400b7ed6b13d5cb6dc47dfd"
+    },
+    {
+      "path": "runtime/java/bin/fxplugins.dll",
+      "size": 126144,
+      "sha256": "d326d6feb4b2d48cdd8aaf0374cb4dea67458b49ea1850903ecc14108d13d462"
+    },
+    {
+      "path": "runtime/java/bin/glass.dll",
+      "size": 266944,
+      "sha256": "dedbb42b612ce3e5ceea840ba4e77c32f6bfe5cab0e78c0568978edfd06fecf6"
+    },
+    {
+      "path": "runtime/java/bin/glib-lite.dll",
+      "size": 639168,
+      "sha256": "040c839e94ddfeae62e080f8b82b973281a05f9c2cf06f4b5b09b24580fab506"
+    },
+    {
+      "path": "runtime/java/bin/gstreamer-lite.dll",
+      "size": 964288,
+      "sha256": "52d2d3d330d3ba6ae112caac1e706ce70b8b06e2449dd68a156b83b6d4fdfffd"
+    },
+    {
+      "path": "runtime/java/bin/instrument.dll",
+      "size": 50368,
+      "sha256": "a9070be4d548db50b23028c45e0a806b6890fa2fc6f61d02c9caca1a1d857ef2"
+    },
+    {
+      "path": "runtime/java/bin/j2gss.dll",
+      "size": 50368,
+      "sha256": "e97d8e2e8ab85011e48e025bc569ad1809f932b18fce924568d48a95a41f7bd7"
+    },
+    {
+      "path": "runtime/java/bin/j2pcsc.dll",
+      "size": 25792,
+      "sha256": "a2f1a6f764e31412a22432a006e6f196e0477f8490e4da5443820a9b5b43ab42"
+    },
+    {
+      "path": "runtime/java/bin/j2pkcs11.dll",
+      "size": 78016,
+      "sha256": "e68a01fd41ad31bdfcdd8232b702efc63dc4cc15e118562bbad8ec60ea8e52a1"
+    },
+    {
+      "path": "runtime/java/bin/jaas.dll",
+      "size": 27840,
+      "sha256": "f9f7338faf6a640361f03328271c3524b96f0049de1ee39172c4563c2aa1a388"
+    },
+    {
+      "path": "runtime/java/bin/jabswitch.exe",
+      "size": 44736,
+      "sha256": "51994f207629aeb5cdfe86c0921633acc2e3a4a73c8046a49b2bbbd0dbf1de10"
+    },
+    {
+      "path": "runtime/java/bin/jaccessinspector.exe",
+      "size": 106176,
+      "sha256": "7c66f1ade829843ab0460e708191c4bf5b508ac9e82f7e6c23151070b3d3d488"
+    },
+    {
+      "path": "runtime/java/bin/jaccesswalker.exe",
+      "size": 70336,
+      "sha256": "9147873c403accb694e7fc9330e48f6156ca8641485481672980e188737c50e7"
+    },
+    {
+      "path": "runtime/java/bin/jaotc.exe",
+      "size": 24768,
+      "sha256": "37236f759e8da52f4226e8452be498a77c5000248b22bd084f55081b7bde7beb"
+    },
+    {
+      "path": "runtime/java/bin/jar.exe",
+      "size": 23232,
+      "sha256": "8ac93f7e971bf2eb272d230bb2f6590c82e601a92beba3350e70435fadc249b2"
+    },
+    {
+      "path": "runtime/java/bin/jarsigner.exe",
+      "size": 23232,
+      "sha256": "693885916bc70772a1202f905b000ada104c3869ad719d4bdf997d19d5e877d5"
+    },
+    {
+      "path": "runtime/java/bin/java.dll",
+      "size": 157376,
+      "sha256": "55c9c37d11e6bb2410f2f84b3a1b81a0896148bb251264739e59f83950f5ad0e"
+    },
+    {
+      "path": "runtime/java/bin/java.exe",
+      "size": 49344,
+      "sha256": "8eaa9fe4fde996a9d31efa50ee34f15cf6b1d51245202583a0aa1291891e624f"
+    },
+    {
+      "path": "runtime/java/bin/javaaccessbridge.dll",
+      "size": 157376,
+      "sha256": "f24d0837630e55ce7eb26fbba70b68de2da8ba5a8e476c6d84fbcb7a4237dfbd"
+    },
+    {
+      "path": "runtime/java/bin/javac.exe",
+      "size": 23232,
+      "sha256": "76179024a89187b932621900ef722a6969c81ec656e847870224590f7c277bc0"
+    },
+    {
+      "path": "runtime/java/bin/javadoc.exe",
+      "size": 23232,
+      "sha256": "f6e5971c4b06cb461e51fd93de42ddfb0178c4857c776fcba83f78b176f8b440"
+    },
+    {
+      "path": "runtime/java/bin/javafx_font.dll",
+      "size": 77504,
+      "sha256": "f6776f8726df7e428bae2fcc02c4e8cfa0506d8473388105dbca29ab642a38e8"
+    },
+    {
+      "path": "runtime/java/bin/javafx_iio.dll",
+      "size": 172224,
+      "sha256": "4deb9b5636d311dfbaaaaad26f88b6b7ddbe0913cbef91d5e5b7cf12e101ea6f"
+    },
+    {
+      "path": "runtime/java/bin/javajpeg.dll",
+      "size": 180928,
+      "sha256": "d51fd362d642a7d44f6d0fc5d0d1dcbec5bf6c17251b69c4f19ee65adfd2f3b0"
+    },
+    {
+      "path": "runtime/java/bin/javap.exe",
+      "size": 23232,
+      "sha256": "599367ef214143ec900befaf42055863d87fa7090bc84cc47029ac0b2b906987"
+    },
+    {
+      "path": "runtime/java/bin/javapackager.exe",
+      "size": 562368,
+      "sha256": "231915dbf7a3a0c25d8d291affa585cfa792b77863171c3c70709329fa4619f0"
+    },
+    {
+      "path": "runtime/java/bin/javaw.exe",
+      "size": 49344,
+      "sha256": "e4ad347ddb5c8287ecea8df2b5ce9b0e24e757de3c142f62b09300af184db43c"
+    },
+    {
+      "path": "runtime/java/bin/jawt.dll",
+      "size": 20672,
+      "sha256": "50488adf246ab8dbc9278acab95a2a98936bafe3b75edaad46ea8fcf0ef09a01"
+    },
+    {
+      "path": "runtime/java/bin/jcmd.exe",
+      "size": 23232,
+      "sha256": "371424b9caa7a3827af30bcb583c22acce30dd966fbe71ffbc58290ad9cc1d4a"
+    },
+    {
+      "path": "runtime/java/bin/jconsole.exe",
+      "size": 23232,
+      "sha256": "1fa0b12ca386173ec9836566fbc515cd4df58a06da145fbea7642727397056f0"
+    },
+    {
+      "path": "runtime/java/bin/jdb.exe",
+      "size": 23232,
+      "sha256": "ad710e6c849a0ca4451c253b67095387c671fac1b97ec583a7a16f80afade781"
+    },
+    {
+      "path": "runtime/java/bin/jdeprscan.exe",
+      "size": 23232,
+      "sha256": "9d6132d8109530094537e4496d49b996668357cc5c5831135155b92af648dc42"
+    },
+    {
+      "path": "runtime/java/bin/jdeps.exe",
+      "size": 23232,
+      "sha256": "b73a7b7fbed16c1d83397f3f9fd6c98bf1e00ca7630db6785b60ee480909a5f5"
+    },
+    {
+      "path": "runtime/java/bin/jdwp.dll",
+      "size": 221376,
+      "sha256": "1f05d0dccf88e80d7cfefc84349412677e5786747c14bfef805bffd60a18f52a"
+    },
+    {
+      "path": "runtime/java/bin/jfr.exe",
+      "size": 23232,
+      "sha256": "85df7d3f59d20a97caaff2a7826622d5d92521ecb684a42f3883702341690532"
+    },
+    {
+      "path": "runtime/java/bin/jfxmedia.dll",
+      "size": 137408,
+      "sha256": "24a19ed3df4ea5360de84150f3a73c777be06e1518c4883ad630491292a940ea"
+    },
+    {
+      "path": "runtime/java/bin/jfxwebkit.dll",
+      "size": 78858944,
+      "sha256": "49e67bd04279d4d03a2dd3b273a1dba86c02cb06e2deab2cf30e22e5d6bcad37"
+    },
+    {
+      "path": "runtime/java/bin/jhsdb.exe",
+      "size": 23232,
+      "sha256": "7253bf62f5fbc3ca952869e7a1b17827cb6a11ce1991d822f36feb3913a7614a"
+    },
+    {
+      "path": "runtime/java/bin/jimage.dll",
+      "size": 32960,
+      "sha256": "61c2b06d3fac15757d33d23298c5e5aa42f34966b87895bd4bbcb627fb20016c"
+    },
+    {
+      "path": "runtime/java/bin/jimage.exe",
+      "size": 23232,
+      "sha256": "5c40c3774f68a44e4477ebe9bcedc1f794bb591c0a794244a256e6b9dfbbd5cb"
+    },
+    {
+      "path": "runtime/java/bin/jinfo.exe",
+      "size": 23232,
+      "sha256": "7ad620d856424d2c4c9161a2444417b62c85ab34f43097826c29a402e3fffdc2"
+    },
+    {
+      "path": "runtime/java/bin/jjs.exe",
+      "size": 23232,
+      "sha256": "6da303bed9aaf38ec51f8ceb8922693ead65c84910e7b769f37159cdf98963b0"
+    },
+    {
+      "path": "runtime/java/bin/jli.dll",
+      "size": 88768,
+      "sha256": "2a1700621b38519009f4bbe6b5f94fe121c8215235340740ae15c68e4e870ee2"
+    },
+    {
+      "path": "runtime/java/bin/jlink.exe",
+      "size": 23232,
+      "sha256": "63c9b5bf92949bfb680e5fb600aa6af055aff41aa7d8a1daf1c503d644ba1cb1"
+    },
+    {
+      "path": "runtime/java/bin/jmap.exe",
+      "size": 23232,
+      "sha256": "68c3a07fb2dbb2e3bba59098a9cb3ecf0adc0c07597597d73ea69e97f1892df8"
+    },
+    {
+      "path": "runtime/java/bin/jmod.exe",
+      "size": 23232,
+      "sha256": "5ee3ce00c86f56123357151e654995f748e2670c0ef0977f37960a792f359402"
+    },
+    {
+      "path": "runtime/java/bin/jps.exe",
+      "size": 23232,
+      "sha256": "5eb053447571233e1615b21ce98d2af30a14c3f13d4e7ecc8618e6f1db51fbf2"
+    },
+    {
+      "path": "runtime/java/bin/jrunscript.exe",
+      "size": 23232,
+      "sha256": "15a7a41e1ccbbdb78b1a2e5284a66cb3fd6501a79bd9256f9335f8b36edd0aa5"
+    },
+    {
+      "path": "runtime/java/bin/jshell.exe",
+      "size": 23232,
+      "sha256": "a56572c3f0c89a7918d2381f16368777877887ebfac2ee9a9471fb232c71f6e8"
+    },
+    {
+      "path": "runtime/java/bin/jsound.dll",
+      "size": 61120,
+      "sha256": "1d81c48f15dd0dc0549fddb2123dbe163c33978a7ecaea9224644216140d15f9"
+    },
+    {
+      "path": "runtime/java/bin/jstack.exe",
+      "size": 23232,
+      "sha256": "136c2dcc24a741d67e2ce4810ae88c63b8798014410a74bf9fa5b97623321471"
+    },
+    {
+      "path": "runtime/java/bin/jstat.exe",
+      "size": 23232,
+      "sha256": "7ea024c0086181ade22f0b3c703549d18ddb29b4e6e9c5659913bf9dec6b667a"
+    },
+    {
+      "path": "runtime/java/bin/jstatd.exe",
+      "size": 23232,
+      "sha256": "7a78f71bcdfe643aa8bc621309589e4a37d562ba150c615f346a56def4be6cf2"
+    },
+    {
+      "path": "runtime/java/bin/keytool.exe",
+      "size": 23232,
+      "sha256": "e86e812ee6664b7c7a71c8309196d7b1e4cb82334f8f046221c9bb6e20a4a172"
+    },
+    {
+      "path": "runtime/java/bin/kinit.exe",
+      "size": 23232,
+      "sha256": "4098de691d8921b283e2971d602ae66c0ea2ee684d410b348848bc0e405dc910"
+    },
+    {
+      "path": "runtime/java/bin/klist.exe",
+      "size": 23232,
+      "sha256": "1a9dac2f105bcffb6b34d897da3a0a2d1a67f6f1ac71727717255d282b3abfba"
+    },
+    {
+      "path": "runtime/java/bin/ktab.exe",
+      "size": 23232,
+      "sha256": "3270296305131734255b0bc4f3c6fe5f0c6c0267c96ea6b3e4e974779fe25dd9"
+    },
+    {
+      "path": "runtime/java/bin/lcms.dll",
+      "size": 266944,
+      "sha256": "3800b192808d5dbe66b1a33c3340e8c12be81a2240d66fe08d0f1774156aa0be"
+    },
+    {
+      "path": "runtime/java/bin/le.dll",
+      "size": 35008,
+      "sha256": "3fe49ec997e1f67300c69095cadafb21b996a21ca29ce0398f1786dbffc64aa8"
+    },
+    {
+      "path": "runtime/java/bin/management.dll",
+      "size": 28864,
+      "sha256": "87e08016e233783acd71c8875ad6dac9e32ebad383f18922cc46721f7c4d5db3"
+    },
+    {
+      "path": "runtime/java/bin/management_agent.dll",
+      "size": 24256,
+      "sha256": "5ec05a959dc6e120601fade8b7016df4620de4e3526d0be511a9032210075b9b"
+    },
+    {
+      "path": "runtime/java/bin/management_ext.dll",
+      "size": 35520,
+      "sha256": "efc99c0b6303638881daea1e0384bff5639967e5f7e134753994e7652e3d835d"
+    },
+    {
+      "path": "runtime/java/bin/mlib_image.dll",
+      "size": 510144,
+      "sha256": "b93d3e4e86831d4300f5227ed1ebc55e09cb58991442dfdd67bf7f6358514bfd"
+    },
+    {
+      "path": "runtime/java/bin/msvcp140.dll",
+      "size": 571824,
+      "sha256": "a88b8c1c8f27bf90fe960e0e8bd56984ad48167071af92d96ec1051f89f827fb"
+    },
+    {
+      "path": "runtime/java/bin/msvcp140_1.dll",
+      "size": 24440,
+      "sha256": "09df8a8d74500a21a2a84da237e6a1d2acfb8239e9b0eac150030b8e1f798984"
+    },
+    {
+      "path": "runtime/java/bin/msvcp140_2.dll",
+      "size": 187304,
+      "sha256": "4d764131e6d865dbfebd21ec74de417d231ac16c01e15b4b318a9077a3bb5bca"
+    },
+    {
+      "path": "runtime/java/bin/net.dll",
+      "size": 95424,
+      "sha256": "b31206ca3c10745bcfc4b43c15a48d246cc380abe550a958bcf82484646a9615"
+    },
+    {
+      "path": "runtime/java/bin/nio.dll",
+      "size": 66752,
+      "sha256": "a2fffe3429530bef4f6663504ed63d930b67163aec4d963d3fe862f0ad812699"
+    },
+    {
+      "path": "runtime/java/bin/pack200.exe",
+      "size": 23232,
+      "sha256": "036daf6a3cd5d97e5441fcc09bfe06c4103666babebecdc2eee792aa14f89db2"
+    },
+    {
+      "path": "runtime/java/bin/prefs.dll",
+      "size": 25280,
+      "sha256": "8639c8285c11e36175431635ea6ca1a3f675c23b2464b33b96fd34b7e7b69b4d"
+    },
+    {
+      "path": "runtime/java/bin/prism_common.dll",
+      "size": 65728,
+      "sha256": "579dab55ca6c230388cd893ed21935694577521182ab3c3776222d6ef8c7783a"
+    },
+    {
+      "path": "runtime/java/bin/prism_d3d.dll",
+      "size": 134848,
+      "sha256": "958e4fe7885a21b91745afaada35c7776b978bd991569e8749c68cca7621bf4a"
+    },
+    {
+      "path": "runtime/java/bin/prism_sw.dll",
+      "size": 66240,
+      "sha256": "26e3d23a3b0709c6c03904754ebee22978d66e1a12e4e4811ee1d3cff9430c14"
+    },
+    {
+      "path": "runtime/java/bin/rmi.dll",
+      "size": 20672,
+      "sha256": "3b56ba8a38ffc635efd6f63f96da30994c36d78234feb0bf650764716e9d2731"
+    },
+    {
+      "path": "runtime/java/bin/rmic.exe",
+      "size": 23232,
+      "sha256": "7329bda4e5fa846efc069cbea10f9540691f63e76eaea4bf08dd9bbde13fc649"
+    },
+    {
+      "path": "runtime/java/bin/rmid.exe",
+      "size": 23232,
+      "sha256": "9ea4f13ba0f557d019fe24aa8c132583e5f67efae14e6d4afd8ece40bf88c341"
+    },
+    {
+      "path": "runtime/java/bin/rmiregistry.exe",
+      "size": 23232,
+      "sha256": "dc8868e820e71499b9505d08f76c60f667a9e7d4c4b2c5ceda533a64e76b2b2a"
+    },
+    {
+      "path": "runtime/java/bin/saproc.dll",
+      "size": 38592,
+      "sha256": "fca4605da4816abbba1f9dfaf554a79d5ef3c66fe9533eceb39a0247bf07df18"
+    },
+    {
+      "path": "runtime/java/bin/serialver.exe",
+      "size": 23232,
+      "sha256": "c5612d4ee749ebcf8557e64412e76dc3df249b3ef5c3a37c41f7250ff0796e2a"
+    },
+    {
+      "path": "runtime/java/bin/server/jvm.dll",
+      "size": 12033728,
+      "sha256": "7eef50e21c76deb0918694949cf14ca7aae5002e067d646b6b89c7fefbfb32b4"
+    },
+    {
+      "path": "runtime/java/bin/splashscreen.dll",
+      "size": 221376,
+      "sha256": "5bd08fcefae855f2e7069fea0d1a80fa8407550199a249c854b35ae5447e43e6"
+    },
+    {
+      "path": "runtime/java/bin/sspi_bridge.dll",
+      "size": 44224,
+      "sha256": "712aee36d3b50ff6ebc8f16600d2743b4a4084066458ebc319147422846656d1"
+    },
+    {
+      "path": "runtime/java/bin/sunec.dll",
+      "size": 151232,
+      "sha256": "756ad3d477eac8ff2cb4bf0d1a43c6c851ab2d7d701940b5989529d3c1eadbee"
+    },
+    {
+      "path": "runtime/java/bin/sunmscapi.dll",
+      "size": 46784,
+      "sha256": "c8c1d0bd83161e328e6b4857b7e77f8f0143c2bff97e6321c5c9c40e61032997"
+    },
+    {
+      "path": "runtime/java/bin/ucrtbase.dll",
+      "size": 1123792,
+      "sha256": "903806c8888e3c9ac0212ed50be6889c21cf4fd12f49931da8b548b5326a0bf8"
+    },
+    {
+      "path": "runtime/java/bin/unpack.dll",
+      "size": 87744,
+      "sha256": "a783e3a59826b27c57e8d65ccac1c908cdaf7d1c5103cd56c1f7e519e280b8f6"
+    },
+    {
+      "path": "runtime/java/bin/unpack200.exe",
+      "size": 142016,
+      "sha256": "308dbb7dbe343ccefbc9785881bc395719766932370053d77fc0d0a806ed9d84"
+    },
+    {
+      "path": "runtime/java/bin/vcruntime140.dll",
+      "size": 97656,
+      "sha256": "475ab98b7722e965bd38c8fa6ed23502309582ccf294ff1061cb290c7988f0d1"
+    },
+    {
+      "path": "runtime/java/bin/vcruntime140_1.dll",
+      "size": 37240,
+      "sha256": "0579d460ea1f7e8a815fa55a8821a5ff489c8097f051765e9beaf25d8d0f27d6"
+    },
+    {
+      "path": "runtime/java/bin/verify.dll",
+      "size": 56000,
+      "sha256": "3061288b58fe2f100dda961c0b698914b2488ddfb8ae03d7bbda61d2c3f1da33"
+    },
+    {
+      "path": "runtime/java/bin/w2k_lsa_auth.dll",
+      "size": 30912,
+      "sha256": "a3be7af14ddfc2ecb437ed26158b506d10c4d3cd5954a09ace6449a2e3433a27"
+    },
+    {
+      "path": "runtime/java/bin/windowsaccessbridge-32.dll",
+      "size": 177856,
+      "sha256": "008ee379c533d7f1902291f0e888d3438e672f39f8f585f82e13ad8d53738322"
+    },
+    {
+      "path": "runtime/java/bin/windowsaccessbridge-64.dll",
+      "size": 212672,
+      "sha256": "33201b4ab522c70a4910090f0d1736708a905183672bcb36ea182f1f7b3365c2"
+    },
+    {
+      "path": "runtime/java/bin/zip.dll",
+      "size": 88768,
+      "sha256": "526e61ae1a15127adcc8a275c48dd5220601e3b29403299c280cc329470e05d6"
+    },
+    {
+      "path": "runtime/java/conf/logging.properties",
+      "size": 2731,
+      "sha256": "0b1694de493964ba46593003e5ce0a5e5f8724355cb33cc1bc415f9bdf9b09ac"
+    },
+    {
+      "path": "runtime/java/conf/management/jmxremote.access",
+      "size": 3997,
+      "sha256": "0c25d26ee212ca1e8c33f67c3c460d43fe849c3a1d23dbe341148517602b280c"
+    },
+    {
+      "path": "runtime/java/conf/management/jmxremote.password.template",
+      "size": 5690,
+      "sha256": "0273b6a6b9e20e6ce54c5aee70164028e0395063b2b7d39060a40b6495543dbf"
+    },
+    {
+      "path": "runtime/java/conf/management/management.properties",
+      "size": 14292,
+      "sha256": "50bcb62e166b21be87a5ab2c5180ed73c84c1c55d56bb09362573715d61d8662"
+    },
+    {
+      "path": "runtime/java/conf/net.properties",
+      "size": 6373,
+      "sha256": "69311bd6611556cdf59d3f2f4bff0919520f8fc375f0e7b8a43c41f42daecf10"
+    },
+    {
+      "path": "runtime/java/conf/security/java.policy",
+      "size": 2293,
+      "sha256": "1224c11b69032c80e1493416641c82a37e558913a41f959f83ab2f96f097d6c0"
+    },
+    {
+      "path": "runtime/java/conf/security/java.security",
+      "size": 59892,
+      "sha256": "216d87cd445b7e3dc6891396a494ada67b13bbcc58cdb380600f2704516bba12"
+    },
+    {
+      "path": "runtime/java/conf/security/policy/limited/default_local.policy",
+      "size": 647,
+      "sha256": "2b2627548e61316150d47ffc3e6cad465ca05b3cccd4785eb7d21aa7baa0f441"
+    },
+    {
+      "path": "runtime/java/conf/security/policy/limited/default_US_export.policy",
+      "size": 146,
+      "sha256": "758b930a526fc670ab7537f8c26321527050a31f5f42149a2dda623c56a0a1a9"
+    },
+    {
+      "path": "runtime/java/conf/security/policy/limited/exempt_local.policy",
+      "size": 566,
+      "sha256": "8c3d7648abcd95a272ce12db870082937f4d7f6878d730d83cb7fbb31eb8b2c9"
+    },
+    {
+      "path": "runtime/java/conf/security/policy/README.txt",
+      "size": 2390,
+      "sha256": "6da0747334b0fea7592fd92614b2bbc8b126535e129b1fee483774d914e98eb5"
+    },
+    {
+      "path": "runtime/java/conf/security/policy/unlimited/default_local.policy",
+      "size": 193,
+      "sha256": "8d8a318e6d90dfd7e26612d2b6385aa704f686ca6134c551f8928418d92b851a"
+    },
+    {
+      "path": "runtime/java/conf/security/policy/unlimited/default_US_export.policy",
+      "size": 146,
+      "sha256": "758b930a526fc670ab7537f8c26321527050a31f5f42149a2dda623c56a0a1a9"
+    },
+    {
+      "path": "runtime/java/conf/sound.properties",
+      "size": 1210,
+      "sha256": "299c2360b6155eb28990ec49cd21753f97e43442fe8fab03e04f3e213df43a66"
+    },
+    {
+      "path": "runtime/java/include/classfile_constants.h",
+      "size": 21906,
+      "sha256": "df311c8df73ed572ceb4fce96c8bd1d0ab3022de79eb7bb456d1b46db5a557b4"
+    },
+    {
+      "path": "runtime/java/include/jawt.h",
+      "size": 12458,
+      "sha256": "85101d07928a589accfef9d7c261850faa8d5afc8ef262af7ec9734008f6f2f5"
+    },
+    {
+      "path": "runtime/java/include/jdwpTransport.h",
+      "size": 8151,
+      "sha256": "9b8ccbb57e08fa10c0c183843eca4e57267f4cf65ba3c44f8bfbe694385f0a5a"
+    },
+    {
+      "path": "runtime/java/include/jni.h",
+      "size": 74987,
+      "sha256": "ff6edf23a412719911a58f7d7c317d5d0995e0a40dcfaf441fb7edc5f9ac73f2"
+    },
+    {
+      "path": "runtime/java/include/jvmti.h",
+      "size": 84415,
+      "sha256": "1587fa334454485fc732adae3401e3ef0ba27377fde4767f201bb26c23c40c3c"
+    },
+    {
+      "path": "runtime/java/include/jvmticmlr.h",
+      "size": 4771,
+      "sha256": "6ee3e52d24bdb4f4d0312dfbab3d47bd524cbdac5540a4d790cac0620c59b3c8"
+    },
+    {
+      "path": "runtime/java/include/win32/bridge/AccessBridgeCallbacks.h",
+      "size": 5518,
+      "sha256": "92ecc9dc75d30ebdd6ba6da032f567586d258cdd69ccb04621327b9d388f814f"
+    },
+    {
+      "path": "runtime/java/include/win32/bridge/AccessBridgeCalls.h",
+      "size": 36093,
+      "sha256": "83f2e63299e0620a4b6fec134f53b51aefcf1f4cf56cfc5567c70ed16b959c55"
+    },
+    {
+      "path": "runtime/java/include/win32/bridge/AccessBridgePackages.h",
+      "size": 77582,
+      "sha256": "7b83c19ffe30c3194a82b276c89c776900b6973ddd5d9ed04cf2319866edd36a"
+    },
+    {
+      "path": "runtime/java/include/win32/jawt_md.h",
+      "size": 1895,
+      "sha256": "9c0f6287252019b77a1bac18b92f28153ad46709423fe2cc9e1fa5d16bca38e3"
+    },
+    {
+      "path": "runtime/java/include/win32/jni_md.h",
+      "size": 1553,
+      "sha256": "4c06961075d5e4544892b49061e8674db8663d1757cbb56585ae5e3cc5d2b5e5"
+    },
+    {
+      "path": "runtime/java/jmods/java.base.jmod",
+      "size": 21929092,
+      "sha256": "4351857993757069b129e15eb5619a93dd4641482c7b53a03e93d252c1f63f21"
+    },
+    {
+      "path": "runtime/java/jmods/java.compiler.jmod",
+      "size": 119072,
+      "sha256": "e74eeea083c93656b7346bc1988cdf736305c2e0ce2150ddc8257248780c961f"
+    },
+    {
+      "path": "runtime/java/jmods/java.datatransfer.jmod",
+      "size": 58609,
+      "sha256": "0a77ada310c3584111f188c7c125c1868d50e7aff53df5ef0c70c8498122242e"
+    },
+    {
+      "path": "runtime/java/jmods/java.desktop.jmod",
+      "size": 12369906,
+      "sha256": "4f0f50ca3de7ac7150d366fb801ed5b6b7585779d3d6fa0e843745921b13e455"
+    },
+    {
+      "path": "runtime/java/jmods/java.instrument.jmod",
+      "size": 44062,
+      "sha256": "152fa89459221653e82d8038e8f0ca1ddff4d83bea1e81a095b1f66862a28640"
+    },
+    {
+      "path": "runtime/java/jmods/java.logging.jmod",
+      "size": 126871,
+      "sha256": "e62334a866a7ad98725442be559b9da5d5907d8a93e1ba755b6213b7d03545ad"
+    },
+    {
+      "path": "runtime/java/jmods/java.management.jmod",
+      "size": 890791,
+      "sha256": "2324db620ca1e9c8f16c086d02e36437bf01f9a7d2f17258a4220e0811df43b5"
+    },
+    {
+      "path": "runtime/java/jmods/java.management.rmi.jmod",
+      "size": 96678,
+      "sha256": "c0f8b1f9eedbfc1bfc7b8a345ef396e5cd207ff082811e0f56333cc071f6b065"
+    },
+    {
+      "path": "runtime/java/jmods/java.naming.jmod",
+      "size": 473964,
+      "sha256": "1c05a8ba5244dde37c6fd0b88590b13fb301f62d34914329cdebb8ee4315830a"
+    },
+    {
+      "path": "runtime/java/jmods/java.net.http.jmod",
+      "size": 711427,
+      "sha256": "13c3993dd8861485acedb62f4c6948d06e9ce823f097822f929704a2ee307a00"
+    },
+    {
+      "path": "runtime/java/jmods/java.prefs.jmod",
+      "size": 57421,
+      "sha256": "a3e3ec1eb79303e8b9442270a3f4ea012afc9dd227cdac030022c2e9742d6880"
+    },
+    {
+      "path": "runtime/java/jmods/java.rmi.jmod",
+      "size": 387560,
+      "sha256": "de5137bc010a3ea892db117a9050e745081731e9ac71185c392f530ec56cf799"
+    },
+    {
+      "path": "runtime/java/jmods/java.scripting.jmod",
+      "size": 48336,
+      "sha256": "6d49e23dabe76ce3b401e2456d374fd0e852c5df349390f3dc8aa7b4e0bfb463"
+    },
+    {
+      "path": "runtime/java/jmods/java.se.jmod",
+      "size": 9859,
+      "sha256": "e3636a18810458a228e362bf2f1183f92d3ee28e7619b0c454374712b7296f87"
+    },
+    {
+      "path": "runtime/java/jmods/java.security.jgss.jmod",
+      "size": 677111,
+      "sha256": "06227a99d5cfae9662092aced4fc577664bdbb5d6a9f89e69469ad5f71e0e155"
+    },
+    {
+      "path": "runtime/java/jmods/java.security.sasl.jmod",
+      "size": 89024,
+      "sha256": "3b1c95c6058c29df9a4b5d9f7a75cf9c8a0f1c88a0c2663c8ce5c452e935d1f2"
+    },
+    {
+      "path": "runtime/java/jmods/java.smartcardio.jmod",
+      "size": 61522,
+      "sha256": "b9a09c1e962dc4884de1a45c6594d2838fa2a2e964f55bbfb0c9a6c7e266ed41"
+    },
+    {
+      "path": "runtime/java/jmods/java.sql.jmod",
+      "size": 83208,
+      "sha256": "f81b5cd4616543d4fbbd47c1f623c8d8d7ad100af875214a18474a7d6d7e7823"
+    },
+    {
+      "path": "runtime/java/jmods/java.sql.rowset.jmod",
+      "size": 218730,
+      "sha256": "a46a4524f12d9abf027b3e5a42a52e7ab26a4966ebc1b98956179d52db284daf"
+    },
+    {
+      "path": "runtime/java/jmods/java.transaction.xa.jmod",
+      "size": 11675,
+      "sha256": "dde1e8e1e96f812d669f55c6efc0f8cb689034b739b3987f59a76acb1df3a838"
+    },
+    {
+      "path": "runtime/java/jmods/java.xml.crypto.jmod",
+      "size": 686794,
+      "sha256": "c47feaf010cd14bf8138848c2d749b8c81798bcbde7e54a311ba79f46fd16d24"
+    },
+    {
+      "path": "runtime/java/jmods/java.xml.jmod",
+      "size": 5170290,
+      "sha256": "666aebbd1fdc9e8ee1a04af081e5b609fd1e69a89dd75e47d223adcf276e4f30"
+    },
+    {
+      "path": "runtime/java/jmods/javafx.base.jmod",
+      "size": 874127,
+      "sha256": "0eff1d1af993bd0700af4c43c6dcd5b5c0c2f5fd1399a7afd36291bd54b3d022"
+    },
+    {
+      "path": "runtime/java/jmods/javafx.controls.jmod",
+      "size": 2821510,
+      "sha256": "b01dd8f56ed0ae2f02f1b9122a3a4c49264ed85cf3a2666564cbfee614403652"
+    },
+    {
+      "path": "runtime/java/jmods/javafx.fxml.jmod",
+      "size": 155466,
+      "sha256": "0930719f213b2faa28e4063004a76cf3fd63a2a9d18252d4fc2b9ddc699d384d"
+    },
+    {
+      "path": "runtime/java/jmods/javafx.graphics.jmod",
+      "size": 5672750,
+      "sha256": "d9cc4dc43e1ad4ccee9c05039a0ab6b258e132c31e41fc6c1811ac4c140b7c16"
+    },
+    {
+      "path": "runtime/java/jmods/javafx.media.jmod",
+      "size": 1158793,
+      "sha256": "81d711a7b00c21a49bd7bfe92086c067b48f27ddbebd0b0697456170858e9d12"
+    },
+    {
+      "path": "runtime/java/jmods/javafx.swing.jmod",
+      "size": 146238,
+      "sha256": "f5f45fbf746569716ebda043f8035c5333fbd23337a9f5bc411fa04b1426d060"
+    },
+    {
+      "path": "runtime/java/jmods/javafx.web.jmod",
+      "size": 31905370,
+      "sha256": "3ed982bd4fe7758b0ff0ea63ccf4e589836df9327f434b7aedd49fdd379be1ec"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.accessibility.jmod",
+      "size": 506389,
+      "sha256": "d9bbb61b5851693982483f3c6226084b0702c79a9e50ec2b97ab9ca4c48725d6"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.aot.jmod",
+      "size": 287377,
+      "sha256": "34ba83d1571ff0e0dcb8f748ab13ac4e9822ab5270185f21c8c37114a25c2e18"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.attach.jmod",
+      "size": 41760,
+      "sha256": "8aae8a1bb3ce1bc530465405de34dceddcf0896419cd19a5fc99af1d06a8248c"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.charsets.jmod",
+      "size": 1300769,
+      "sha256": "7c3e8ea66847bc213e3a2c221f3a1fd625c7537bc68f2dc2a3ed702f066039ef"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.compiler.jmod",
+      "size": 6661665,
+      "sha256": "544e8c80ef9c24f931411f144c98c40d987a19bb9bd8fecd87182ccc296253f1"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.crypto.cryptoki.jmod",
+      "size": 365941,
+      "sha256": "d4d6add9f2fc0530f095a37306490bdeddbb62ccbe3f5408b862f458f1f79e7c"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.crypto.ec.jmod",
+      "size": 154216,
+      "sha256": "c6139e258c2942df45f287e7a216375af502eb6b21276aeac2c01087ca692a0c"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.crypto.mscapi.jmod",
+      "size": 84103,
+      "sha256": "dea68a5017cf51dea88077855935705c92f68813e3e27591a4ab4c771cc86b87"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.dynalink.jmod",
+      "size": 170107,
+      "sha256": "c44d3106f097369e9a4f8c15b0d158da3a6c24d5d405eb38b15db37310ef9cb9"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.editpad.jmod",
+      "size": 15254,
+      "sha256": "5f6b13cf26b4bbbe39dc4245bdf33163c6697f6c61f37a762168a6cbd98177b0"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.hotspot.agent.jmod",
+      "size": 2323932,
+      "sha256": "7f5853c7165734762d539848b31a92005d37753c6d953184cd860256b5d6830c"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.httpserver.jmod",
+      "size": 110073,
+      "sha256": "97b7b6f27bd96a076a7a6a5698d04481522c1a6934dbc443443f805f71e3a88a"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.internal.ed.jmod",
+      "size": 15007,
+      "sha256": "ebb69d4c91f938960a37eef7c707a760cee9baa04fa7b5d9a794b8a2e1a78ae7"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.internal.jvmstat.jmod",
+      "size": 98108,
+      "sha256": "fb82810af9fe06469ed2ef3cfa4357bf045fa37d08c0a6ff4543f2bed7f8d282"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.internal.le.jmod",
+      "size": 467701,
+      "sha256": "48b8472756d7fc14774f39ecf82b48253ea766d61991a96c97497373a91f0a8a"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.internal.opt.jmod",
+      "size": 89898,
+      "sha256": "60d28a5c0c08208109750edab33df0bead3a6f805facc0bf54d9bcdff0cc083d"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.internal.vm.ci.jmod",
+      "size": 417340,
+      "sha256": "e3b41b3372a3c86884c3f358e03e210ae24484e0c4de4f012dcaf29d49309223"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.internal.vm.compiler.jmod",
+      "size": 6178706,
+      "sha256": "a65429bd9cfea5f6833519355bf163c85a195de003767d5862dd91bce106a619"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.internal.vm.compiler.management.jmod",
+      "size": 20469,
+      "sha256": "993bd6f11be7699f993837fc5dd9e18da51468312545c06a3134568c8bb3e757"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.jartool.jmod",
+      "size": 256674,
+      "sha256": "8f8d9774e5b5d2c5ed31272bef4e790cf33c102ef14a0c7a1115a6e2ef276f10"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.javadoc.jmod",
+      "size": 1671281,
+      "sha256": "fe9fb4e8188e38ee1e96338f4ad674859ce87498c7427c6efa6e277ab00d251b"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.jcmd.jmod",
+      "size": 129321,
+      "sha256": "6364571a320ed2fa61a05b0837abeb41901bab1a7e5a8249567ee916b7d6aa99"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.jconsole.jmod",
+      "size": 472757,
+      "sha256": "8d2c2180263d67d4d8460c2f70b5a07a2389ecab86b4c8f230d4575078a5e6f8"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.jdeps.jmod",
+      "size": 730397,
+      "sha256": "a9ef5eab4ae97871dd6ef55cc013d32b685c680252bf5cb4d9dd00e581d9159f"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.jdi.jmod",
+      "size": 860032,
+      "sha256": "ed3a7580441c8c73021282fc2a26fca4c5f82424fecc3e0d2be1ed27e0b7f829"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.jdwp.agent.jmod",
+      "size": 124030,
+      "sha256": "5c2dc0b18a0e329cee380b081f97946935550623dda5afbfadf285bcc07f86a1"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.jfr.jmod",
+      "size": 473420,
+      "sha256": "2d1c5cbc2603b2cd7bfd91dffc4dca1fe815ce279464f5507bf3cea55bc24a0d"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.jlink.jmod",
+      "size": 400857,
+      "sha256": "b28f703aeb550be48b047aac327c275b462898a1d360b3c88bb1c86ff410c944"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.jshell.jmod",
+      "size": 654549,
+      "sha256": "7143c935e77ea0ad9fa79b9ec20d60e6e6f68b46b89c7c3b0d92d541446c66cc"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.jsobject.jmod",
+      "size": 13076,
+      "sha256": "3859d3282edef03a41f81d07322405ae2155f0024b5eeffe9e34bda4bb12879a"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.jstatd.jmod",
+      "size": 36744,
+      "sha256": "cb519fc12959abe8763a603a633ca2fa6130bc0cff2d7085c92a1cf9167d4e4e"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.localedata.jmod",
+      "size": 9558221,
+      "sha256": "1d29c1bdba3e87129e9fa7d1efee568e9ae00f0dafcf5010eb9c997ec2d621a3"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.management.agent.jmod",
+      "size": 100685,
+      "sha256": "aee2ebaf0dfd788ef34e5209fc7dde92bfa5e549a53e1d9aac1cc8223e82bc8d"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.management.jfr.jmod",
+      "size": 43093,
+      "sha256": "0442267c8d316ddc68985bb6f576a46592320a35e9775bb229e6156b0b0f07a6"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.management.jmod",
+      "size": 72278,
+      "sha256": "33448bb6bc273d8b843a20811f30bcce26024884bf5b9f65827b2f9a76a5230c"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.naming.dns.jmod",
+      "size": 67823,
+      "sha256": "fe6b38df711920c76c170e506ac47e895f082ce6d67600dcb257e4ba7efc24a5"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.naming.ldap.jmod",
+      "size": 13713,
+      "sha256": "850e3593d1cf0e388a9b68ebb3b75532d194666823bf8b0a016e1c0f42a5f1d7"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.naming.rmi.jmod",
+      "size": 30637,
+      "sha256": "e75188acdd50ec7bfb768e0e3a19d7a866922ecae584601f852d804eb911ca87"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.net.jmod",
+      "size": 28284,
+      "sha256": "d07e0f1a0234a14d1a608411f7ea3312deebd7d1b66b541c210698ec7fe99ff5"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.pack.jmod",
+      "size": 128596,
+      "sha256": "a0b22f431ca55a78eda9080c921354331f3a451ebee800e7d65ec3f5384b8eeb"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.packager.jmod",
+      "size": 1702160,
+      "sha256": "001be88658eb6b05ee3f039d7b5ec3945322407dde9f02afa4a00e470696a8dd"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.packager.services.jmod",
+      "size": 34405,
+      "sha256": "b7523da746e293280fe5ac39489725f03fce45d9413f7ae6afda3280fa0d9cbf"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.rmic.jmod",
+      "size": 530634,
+      "sha256": "2b82ea1b797947e60c274ad5d58b361e07c80a174e27b861e2e61e927e7c02e1"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.scripting.nashorn.jmod",
+      "size": 2210391,
+      "sha256": "2a546a8147f2b41ae2599393ea453becc6331099d3279fbc6761bef725120632"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.scripting.nashorn.shell.jmod",
+      "size": 59011,
+      "sha256": "f586411d284f5555ac556eefaa80ebb3d91943267e960d66bffd9fc70761da27"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.sctp.jmod",
+      "size": 31086,
+      "sha256": "0b30c24ae9c304cb5d5c197d7653b71088ba7eb3335efb0c6ea4c7bca46c8845"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.security.auth.jmod",
+      "size": 79836,
+      "sha256": "71318bf4ae165eda15c294901cccbcb238ec045be5880ef8c50d5794a57fef9a"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.security.jgss.jmod",
+      "size": 32597,
+      "sha256": "96196d0e3621f48dae763c097b0c866c102eaaa4f722f624bf1e2ba0d6692ca0"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.unsupported.desktop.jmod",
+      "size": 21555,
+      "sha256": "0ee2a6b2c70842b0b24c73c708d6782451e115a44fbf019e02bd0eb6d47255ce"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.unsupported.jmod",
+      "size": 25281,
+      "sha256": "18c97b2ed3de7ffdcc31939b0bc51cb4207c2bf5655ff480fa9537a8b8272bea"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.xml.dom.jmod",
+      "size": 50111,
+      "sha256": "5f0aad8f5abed94c66dedf913667d6d9f2924c4ea8e1cab0ee04fcf68c401fb7"
+    },
+    {
+      "path": "runtime/java/jmods/jdk.zipfs.jmod",
+      "size": 105454,
+      "sha256": "176fcb3cca3ae76cffc83d8f783e2ba83180c950155ad9f6433c8fe16f78eb69"
+    },
+    {
+      "path": "runtime/java/legal/java.base/ADDITIONAL_LICENSE_INFO",
+      "size": 2114,
+      "sha256": "a69bce275ba7a3570af6579cb0f55682cd75fedfcd49e0e8e9022270c447c916"
+    },
+    {
+      "path": "runtime/java/legal/java.base/aes.md",
+      "size": 1444,
+      "sha256": "45c6d4da48325edfbff3dcf71c704e504c057904435ed23c6d57046d551eb69d"
+    },
+    {
+      "path": "runtime/java/legal/java.base/asm.md",
+      "size": 1582,
+      "sha256": "a2b58c7fdba022b67a694f56c38157e29d1dfe8e45394b6f74e33d905a5f019c"
+    },
+    {
+      "path": "runtime/java/legal/java.base/ASSEMBLY_EXCEPTION",
+      "size": 1522,
+      "sha256": "a44eb7b5caf5534c6ef536b21edb40b4d6babf91bf97d9d45596868618b2c6fb"
+    },
+    {
+      "path": "runtime/java/legal/java.base/c-libutl.md",
+      "size": 1556,
+      "sha256": "bef40679922d6fdfb7e4ddb223ad6722300f6054ba737bbf6188d60fcec517f9"
+    },
+    {
+      "path": "runtime/java/legal/java.base/cldr.md",
+      "size": 2926,
+      "sha256": "8c9852c0fb411a812383a31e481fe7d1440ec18698681657f0c1fd5c7b5d866c"
+    },
+    {
+      "path": "runtime/java/legal/java.base/icu.md",
+      "size": 2930,
+      "sha256": "8ec7dfc03761f581c0dde060b794bda2c657a9db708abaaf05be48e1889b4674"
+    },
+    {
+      "path": "runtime/java/legal/java.base/LICENSE",
+      "size": 19274,
+      "sha256": "4b9abebc4338048a7c2dc184e9f800deb349366bdf28eb23c2677a77b4c87726"
+    },
+    {
+      "path": "runtime/java/legal/java.base/public_suffix.md",
+      "size": 17785,
+      "sha256": "bc9cd63f7f84684ffd265b3b30ab337c4df39e6550256a604f6b75a51ce1a828"
+    },
+    {
+      "path": "runtime/java/legal/java.base/unicode.md",
+      "size": 2957,
+      "sha256": "b94ac2343c91586806eac816d26407f0c1e3d75abe3dfe6ee19e767542f63824"
+    },
+    {
+      "path": "runtime/java/legal/java.base/zlib.md",
+      "size": 1011,
+      "sha256": "81518ebc49d23a7c77b2e08eff48664ea0c7dd90957a0caf22fd9654985d3285"
+    },
+    {
+      "path": "runtime/java/legal/java.compiler/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/java.compiler/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/java.compiler/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/java.datatransfer/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/java.datatransfer/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/java.datatransfer/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/java.desktop/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/java.desktop/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/java.desktop/colorimaging.md",
+      "size": 167,
+      "sha256": "04d61e3e8e71dd452ebe52008af5378d9f6640d14578aeb515dc5375973b0189"
+    },
+    {
+      "path": "runtime/java/legal/java.desktop/freetype.md",
+      "size": 30422,
+      "sha256": "ea4bec570ed35eb163aff9420f7ce08f6f9378c115bdcf7865dc1cd1d4d4ea48"
+    },
+    {
+      "path": "runtime/java/legal/java.desktop/giflib.md",
+      "size": 1288,
+      "sha256": "c8b99f33890887d27ad56fba9edd8ebbc668cfe0689168505a95613d1d4b32f8"
+    },
+    {
+      "path": "runtime/java/legal/java.desktop/harfbuzz.md",
+      "size": 3627,
+      "sha256": "721d7c5a24bd0c0a59fe5ee1fde1c17541a745c038e3883d4b184a21779f4e48"
+    },
+    {
+      "path": "runtime/java/legal/java.desktop/jpeg.md",
+      "size": 3997,
+      "sha256": "5df42c1063bf600f9f499d99684a06558b4263259ab8f062748d549df25d78b0"
+    },
+    {
+      "path": "runtime/java/legal/java.desktop/lcms.md",
+      "size": 2630,
+      "sha256": "8acf00b5efd25c1c055927222fd3c26b0c9fd02ed02e478c225b64e7a24d9782"
+    },
+    {
+      "path": "runtime/java/legal/java.desktop/libpng.md",
+      "size": 6980,
+      "sha256": "01a09f969c420e0756680aa55beafc13d3c772b0794aec6d1348c8e035439934"
+    },
+    {
+      "path": "runtime/java/legal/java.desktop/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/java.desktop/mesa3d.md",
+      "size": 5732,
+      "sha256": "63f4e6f75caebbccb95d903fb43e46ac7111b3624d0a34f146b276d7d9e7b152"
+    },
+    {
+      "path": "runtime/java/legal/java.instrument/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/java.instrument/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/java.instrument/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/java.logging/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/java.logging/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/java.logging/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/java.management/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/java.management/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/java.management/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/java.management.rmi/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/java.management.rmi/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/java.management.rmi/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/java.naming/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/java.naming/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/java.naming/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/java.net.http/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/java.net.http/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/java.net.http/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/java.prefs/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/java.prefs/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/java.prefs/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/java.rmi/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/java.rmi/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/java.rmi/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/java.scripting/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/java.scripting/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/java.scripting/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/java.se/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/java.se/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/java.se/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/java.security.jgss/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/java.security.jgss/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/java.security.jgss/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/java.security.sasl/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/java.security.sasl/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/java.security.sasl/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/java.smartcardio/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/java.smartcardio/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/java.smartcardio/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/java.sql/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/java.sql/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/java.sql/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/java.sql.rowset/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/java.sql.rowset/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/java.sql.rowset/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/java.transaction.xa/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/java.transaction.xa/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/java.transaction.xa/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/java.xml/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/java.xml/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/java.xml/bcel.md",
+      "size": 11195,
+      "sha256": "853a1e7ce397bb10de0e2b3bde0844bcc651f17d983decd07d2d003c0304c311"
+    },
+    {
+      "path": "runtime/java/legal/java.xml/dom.md",
+      "size": 3761,
+      "sha256": "6686e8877667584a3a7c07344baadca1a03e29f677162d87c3c0811e990d1148"
+    },
+    {
+      "path": "runtime/java/legal/java.xml/jcup.md",
+      "size": 1448,
+      "sha256": "8d5dcfdf50455a3c34c753a98f21e953248af200415a9084e3f102cb6c43b8bf"
+    },
+    {
+      "path": "runtime/java/legal/java.xml/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/java.xml/xalan.md",
+      "size": 13494,
+      "sha256": "ea67226be5cfe19c7e79725c2c24a16676323264d69f9747c528de0b44541b03"
+    },
+    {
+      "path": "runtime/java/legal/java.xml/xerces.md",
+      "size": 11852,
+      "sha256": "472224f99de833f4f4c19f2f8a0317f22114e1c641f5d77ffa3a4280a1b80176"
+    },
+    {
+      "path": "runtime/java/legal/java.xml.crypto/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/java.xml.crypto/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/java.xml.crypto/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/java.xml.crypto/santuario.md",
+      "size": 11499,
+      "sha256": "b7764b61731d4ee9567b090f34d02237afcfb0377e5d1136c7ad3ef345cc4937"
+    },
+    {
+      "path": "runtime/java/legal/javafx.base/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/javafx.base/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/javafx.base/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/javafx.controls/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/javafx.controls/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/javafx.controls/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/javafx.fxml/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/javafx.fxml/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/javafx.fxml/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/javafx.graphics/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/javafx.graphics/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/javafx.graphics/jpeg_fx.md",
+      "size": 2158,
+      "sha256": "a7bb58d9ed7f118480aaad20c318d1e5d4693ba6a4db5101903065ec5552c8b5"
+    },
+    {
+      "path": "runtime/java/legal/javafx.graphics/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/javafx.graphics/mesa3d.md",
+      "size": 38,
+      "sha256": "ba0e04aff069ef13ef7c5cf102939dbc32af572501aee81738fdbbef2e0c3bc9"
+    },
+    {
+      "path": "runtime/java/legal/javafx.media/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/javafx.media/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/javafx.media/directshow.md",
+      "size": 1165,
+      "sha256": "d847da5757a30d093db3f90a0bac9b1699a52965daa3ec5dedf3ebf14c81c698"
+    },
+    {
+      "path": "runtime/java/legal/javafx.media/glib.md",
+      "size": 32158,
+      "sha256": "971f3e6085cbbce9de8431e7e7ac936b76629fd3f67645ed012d6ee3d761ce9a"
+    },
+    {
+      "path": "runtime/java/legal/javafx.media/gstreamer.md",
+      "size": 35125,
+      "sha256": "a3a9449434ce04556d52af99f40f9926e4d3bd38279dd0dee28cf343db4b8a79"
+    },
+    {
+      "path": "runtime/java/legal/javafx.media/libffi.md",
+      "size": 1179,
+      "sha256": "d08fc59b499cb1af49dc5f8274bde07fd87d39d218a634128566c862ac5ba00d"
+    },
+    {
+      "path": "runtime/java/legal/javafx.media/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/javafx.swing/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/javafx.swing/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/javafx.swing/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/javafx.web/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/javafx.web/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/javafx.web/icu_web.md",
+      "size": 24768,
+      "sha256": "01ed0f7aed70a022310c573960324ce6b1dc2e2ca541144e639c9afb5c0483d9"
+    },
+    {
+      "path": "runtime/java/legal/javafx.web/libxml2.md",
+      "size": 3452,
+      "sha256": "7412900159a82d5cebcdf56fe8350ab4607a77b20207579e8097d33d6542ba74"
+    },
+    {
+      "path": "runtime/java/legal/javafx.web/libxslt.md",
+      "size": 3031,
+      "sha256": "e75078aadc6afff34f1ff327a808bceeab3f91b1c717728e4e4de865052f282b"
+    },
+    {
+      "path": "runtime/java/legal/javafx.web/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/javafx.web/webkit.md",
+      "size": 325322,
+      "sha256": "2746ae3481326b955ada1cd46b8fb9fe7f68604be36f60ebb4da5a15d0f0b88a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.accessibility/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.accessibility/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.accessibility/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.aot/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.aot/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.aot/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.attach/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.attach/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.attach/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.charsets/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.charsets/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.charsets/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.compiler/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.compiler/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.compiler/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.crypto.cryptoki/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.crypto.cryptoki/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.crypto.cryptoki/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.crypto.cryptoki/pkcs11cryptotoken.md",
+      "size": 3923,
+      "sha256": "262802e081760b38b3748c8b194353d340e39bc936ac22e17abbb7158d895811"
+    },
+    {
+      "path": "runtime/java/legal/jdk.crypto.cryptoki/pkcs11wrapper.md",
+      "size": 2131,
+      "sha256": "371974b1fca3744a3892c7ee1fcc593b8b4281fc218f4cafd2f709e9df5fd81d"
+    },
+    {
+      "path": "runtime/java/legal/jdk.crypto.ec/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.crypto.ec/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.crypto.ec/ecc.md",
+      "size": 29220,
+      "sha256": "3a804b110161cf6103e1ab8ca2674f7736bb2977dd5c91ebbe7a25d742ca38dc"
+    },
+    {
+      "path": "runtime/java/legal/jdk.crypto.ec/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.crypto.mscapi/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.crypto.mscapi/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.crypto.mscapi/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.dynalink/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.dynalink/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.dynalink/dynalink.md",
+      "size": 1502,
+      "sha256": "17312591cabee3ef6c34ed8897d92e4e361ba9cea41ec00dcd61a322a8fc2cdb"
+    },
+    {
+      "path": "runtime/java/legal/jdk.dynalink/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.editpad/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.editpad/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.editpad/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.hotspot.agent/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.hotspot.agent/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.hotspot.agent/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.httpserver/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.httpserver/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.httpserver/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.internal.ed/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.internal.ed/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.internal.ed/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.internal.jvmstat/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.internal.jvmstat/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.internal.jvmstat/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.internal.le/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.internal.le/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.internal.le/jline.md",
+      "size": 1579,
+      "sha256": "98c30e729469427bee0131c16686d5178694d10487af77ed2b92958f3156e44b"
+    },
+    {
+      "path": "runtime/java/legal/jdk.internal.le/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.internal.opt/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.internal.opt/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.internal.opt/jopt-simple.md",
+      "size": 1122,
+      "sha256": "99bc67f93cf57d6d20e6047731c93fbb267d70fbdd4115d119e0f85c6efe5c05"
+    },
+    {
+      "path": "runtime/java/legal/jdk.internal.opt/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.internal.vm.ci/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.internal.vm.ci/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.internal.vm.ci/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.internal.vm.compiler/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.internal.vm.compiler/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.internal.vm.compiler/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.internal.vm.compiler.management/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.internal.vm.compiler.management/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.internal.vm.compiler.management/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.jartool/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.jartool/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.jartool/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.javadoc/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.javadoc/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.javadoc/jquery.md",
+      "size": 2936,
+      "sha256": "0716943682c624fd2f49b3a718a2ed4d6386e872fe741f1c759573ae24509d3e"
+    },
+    {
+      "path": "runtime/java/legal/jdk.javadoc/jqueryUI.md",
+      "size": 1870,
+      "sha256": "bb0a0e89ebd824df714516bf64b9101c62081e4b376f00f929a58c09555bf111"
+    },
+    {
+      "path": "runtime/java/legal/jdk.javadoc/jszip.md",
+      "size": 33747,
+      "sha256": "9b2de1faba30b40d2ac02d2814ac2955dcfd0168910a7b7aff54278c9ee113b1"
+    },
+    {
+      "path": "runtime/java/legal/jdk.javadoc/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.javadoc/pako.md",
+      "size": 2034,
+      "sha256": "4070e372bb038bf35c1ce84823cefbbac83af730357946dc8fedbbd2b7a6e55c"
+    },
+    {
+      "path": "runtime/java/legal/jdk.jcmd/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.jcmd/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.jcmd/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.jconsole/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.jconsole/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.jconsole/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.jdeps/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.jdeps/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.jdeps/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.jdi/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.jdi/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.jdi/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.jdwp.agent/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.jdwp.agent/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.jdwp.agent/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.jfr/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.jfr/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.jfr/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.jlink/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.jlink/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.jlink/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.jshell/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.jshell/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.jshell/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.jsobject/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.jsobject/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.jsobject/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.jstatd/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.jstatd/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.jstatd/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.localedata/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.localedata/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.localedata/cldr.md",
+      "size": 33,
+      "sha256": "09972449731a1d1a0863af0384aeb7839f84cac74983c96856e6c305e31ed8b2"
+    },
+    {
+      "path": "runtime/java/legal/jdk.localedata/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.localedata/thaidict.md",
+      "size": 1346,
+      "sha256": "c326144a2351c9608fa708b5d7d3c5a3da03e82b66479b128e9db4969539824a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.management/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.management/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.management/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.management.agent/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.management.agent/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.management.agent/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.management.jfr/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.management.jfr/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.management.jfr/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.naming.dns/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.naming.dns/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.naming.dns/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.naming.ldap/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.naming.ldap/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.naming.ldap/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.naming.rmi/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.naming.rmi/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.naming.rmi/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.net/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.net/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.net/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.pack/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.pack/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.pack/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.packager/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.packager/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.packager/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.packager.services/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.packager.services/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.packager.services/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.rmic/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.rmic/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.rmic/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.scripting.nashorn/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.scripting.nashorn/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.scripting.nashorn/double-conversion.md",
+      "size": 1641,
+      "sha256": "7e38e2a81bf398721e734620086ac0db55cd369e51b7ee7357f0f8bf746f343c"
+    },
+    {
+      "path": "runtime/java/legal/jdk.scripting.nashorn/joni.md",
+      "size": 1108,
+      "sha256": "42af97be383c0d60d0104b6385fad7525280eeae3b63a6be34f494f9a5e9b21b"
+    },
+    {
+      "path": "runtime/java/legal/jdk.scripting.nashorn/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.scripting.nashorn.shell/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.scripting.nashorn.shell/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.scripting.nashorn.shell/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.sctp/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.sctp/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.sctp/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.security.auth/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.security.auth/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.security.auth/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.security.jgss/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.security.jgss/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.security.jgss/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.unsupported/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.unsupported/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.unsupported/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.unsupported.desktop/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.unsupported.desktop/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.unsupported.desktop/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.xml.dom/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.xml.dom/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.xml.dom/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/legal/jdk.zipfs/ADDITIONAL_LICENSE_INFO",
+      "size": 49,
+      "sha256": "ebf9777bd307ed789ceabf282a9aca168c391c7f48e15a60939352efb3ea33f9"
+    },
+    {
+      "path": "runtime/java/legal/jdk.zipfs/ASSEMBLY_EXCEPTION",
+      "size": 44,
+      "sha256": "b998cda101e5a1ebcfb5ff9cddd76ed43a2f2169676592d428b7c0d780665f2a"
+    },
+    {
+      "path": "runtime/java/legal/jdk.zipfs/LICENSE",
+      "size": 33,
+      "sha256": "86e0516b888276a492b19f9a84f5a866ed36925fae1510b3a94a0b6213e69192"
+    },
+    {
+      "path": "runtime/java/lib/ant-javafx.jar",
+      "size": 49319,
+      "sha256": "2c7cb5a8d81bd511900500feb4d2cd472ee3326377a758c0b3549ae8cbee6e6f"
+    },
+    {
+      "path": "runtime/java/lib/classlist",
+      "size": 40760,
+      "sha256": "bc16f3377cf500bdc8fcd670e463ceb418fb8444efb357377e78e5b962f38e5a"
+    },
+    {
+      "path": "runtime/java/lib/client/Xusage.txt",
+      "size": 1319,
+      "sha256": "e09a61db6c96a2fc8ffd4d3b16dcbf67c098443542ffdddebbb288a799ac2af8"
+    },
+    {
+      "path": "runtime/java/lib/ct.sym",
+      "size": 4496518,
+      "sha256": "fe98be23bd42304b794fdd2a8b5ed10e765ab569fb722f0ae966e4aa9b36ed00"
+    },
+    {
+      "path": "runtime/java/lib/fontconfig.bfc",
+      "size": 4630,
+      "sha256": "968ac99bbaaf8a49a474c934e73ad58f88c6c7f2a363cb44771e0378444e36ba"
+    },
+    {
+      "path": "runtime/java/lib/fontconfig.properties.src",
+      "size": 12345,
+      "sha256": "b44540473b97364e0f7a8a0002dd21d7a0717028fa1533f139bc98f40c91c0f0"
+    },
+    {
+      "path": "runtime/java/lib/javafx-swt.jar",
+      "size": 42059,
+      "sha256": "58d1556d72645d6bf915de0dd170f48afbbb4416e71fc7ec387d5dec2d05b0f4"
+    },
+    {
+      "path": "runtime/java/lib/javafx.properties",
+      "size": 83,
+      "sha256": "588b36bef3026d73c703e0c400c491b719e8d037c033867a6a6ad827646fe7f3"
+    },
+    {
+      "path": "runtime/java/lib/jawt.lib",
+      "size": 1682,
+      "sha256": "95dfd92f2a34d7453bad76fa97db7f5150ba3b51d8071fda5e99b125d75b9450"
+    },
+    {
+      "path": "runtime/java/lib/jfr/default.jfc",
+      "size": 30757,
+      "sha256": "980ff8065a6a655e5683c111663ec05ef7c442f5e78fd387dbac9040cc0c2122"
+    },
+    {
+      "path": "runtime/java/lib/jfr/profile.jfc",
+      "size": 30715,
+      "sha256": "783249b8f127b23b64bf5e89970d80e2165f11ff2eec289be8d9d51dfc11d614"
+    },
+    {
+      "path": "runtime/java/lib/jrt-fs.jar",
+      "size": 106281,
+      "sha256": "24724ef001651e503ff0b5c26415f9872e2460f483abee2164f99bbdc6da2323"
+    },
+    {
+      "path": "runtime/java/lib/jvm.cfg",
+      "size": 28,
+      "sha256": "54ac5bb838f64585085f6c04b73431a96b9246cc0090943c48b067ab05086180"
+    },
+    {
+      "path": "runtime/java/lib/jvm.lib",
+      "size": 1022614,
+      "sha256": "f5141fb5da5f5901a28b4ebedba88e42effdaf80639371c39740b8474fa3ce19"
+    },
+    {
+      "path": "runtime/java/lib/modules",
+      "size": 165165976,
+      "sha256": "2729ea8e8178d046fe793b076e6e6cc1ea1b9c446e086c7769608c93c2bb2231"
+    },
+    {
+      "path": "runtime/java/lib/psfont.properties.ja",
+      "size": 3793,
+      "sha256": "5a4bd51b969bf187ff86d94f4a71fdfbfa602762975fa3c73d264b4575f7c78f"
+    },
+    {
+      "path": "runtime/java/lib/psfontj2d.properties",
+      "size": 11390,
+      "sha256": "780c565d5af3ee6f68b887b75c041cdf46a0592f67012f12eeb691283e92630a"
+    },
+    {
+      "path": "runtime/java/lib/security/blocked.certs",
+      "size": 2527,
+      "sha256": "583500b76965eb54b03493372989ab4d3426f85462d1db232c5ae6706a4d6c58"
+    },
+    {
+      "path": "runtime/java/lib/security/cacerts",
+      "size": 177496,
+      "sha256": "ae4ae7ec9c0febf11499eac04eaa1737dc2ca9dafc85194630b5beafc2a5ce6a"
+    },
+    {
+      "path": "runtime/java/lib/security/default.policy",
+      "size": 11131,
+      "sha256": "ec71fdd7da6fc43c598b351eeba1abaadd7e589233db2c40396d8dea7ebf5450"
+    },
+    {
+      "path": "runtime/java/lib/security/public_suffix_list.dat",
+      "size": 230480,
+      "sha256": "d5a0e25d7d46039beab0cdb7e6d114a94972b09a75f0e1fbd795d94ad7244a1f"
+    },
+    {
+      "path": "runtime/java/lib/server/Xusage.txt",
+      "size": 1319,
+      "sha256": "e09a61db6c96a2fc8ffd4d3b16dcbf67c098443542ffdddebbb288a799ac2af8"
+    },
+    {
+      "path": "runtime/java/lib/src.zip",
+      "size": 64798678,
+      "sha256": "4d37a2b1e278122e94f6ea43e629a1b59a29e777117fa33dcd622662f4e060ba"
+    },
+    {
+      "path": "runtime/java/lib/tzdb.dat",
+      "size": 104163,
+      "sha256": "108a63fb316b1eaa8949f3ff7265c2af0402c9ff13f360578e658caaafc40faf"
+    },
+    {
+      "path": "runtime/java/lib/tzmappings",
+      "size": 21963,
+      "sha256": "a8c1c6dd37bfee005ab6d1d589cf92f769c36726566afc2493326c444b86684f"
+    },
+    {
+      "path": "runtime/java/LICENSE",
+      "size": 19274,
+      "sha256": "4b9abebc4338048a7c2dc184e9f800deb349366bdf28eb23c2677a77b4c87726"
+    },
+    {
+      "path": "runtime/java/readme.txt",
+      "size": 251,
+      "sha256": "613d31348bb3eeacdfe2783d2f1e25fb75bad8ec44cdc5a6f53077863eb5bbda"
+    },
+    {
+      "path": "runtime/java/release",
+      "size": 1409,
+      "sha256": "f51a1c5e0ba8abc986c75edd74c5df63e7ea7c59a181b106243673e0a5050daa"
+    },
+    {
+      "path": "Thu-Thap-Thong-Tin-May.bat",
+      "size": 425,
+      "sha256": "adb062a0f985b9bbe969d6ad4ade65c0b4109436ef12255a6861cbd48c70d4a1"
+    },
+    {
+      "path": "tools/device-info/Collect-DeviceInfo.ps1",
+      "size": 34319,
+      "sha256": "c85d5adbdeb9a1dfdb8b6551429c9cca1d1799f3eec6767f49a6ad22377724a1"
+    },
+    {
+      "path": "tools/device-info/Device-Research-Probe.apk",
+      "size": 24913,
+      "sha256": "13a5758b1c34aaaaa5a1b81a47bc877db970b5d6f5d2cf96f524d4c7f967729c"
+    },
+    {
+      "path": "tools/device-info/expected-build.json",
+      "size": 1493,
+      "sha256": "f9bca76024c9cdac8343ec42b08fc681780ade57ba5b3221df0a51846946282c"
+    },
+    {
+      "path": "tools/device-info/FingerprintChecks.ps1",
+      "size": 5917,
+      "sha256": "269475b4a5fb7ed430e287298e6fe92a7f4cf559c4ffc3993e6d5468865afcb9"
+    },
+    {
+      "path": "tools/device-info/HUONG-DAN.md",
+      "size": 8755,
+      "sha256": "26d0e12373be8d53a2173b9c38ba79cc7c1a4bcf2005f41be78879fb66b970e9"
+    },
+    {
+      "path": "tools/device-info/probe-manifest.json",
+      "size": 663,
+      "sha256": "ed9ab91bff82dc1538b3c3d4f15f4d256d691eedca0bc7982b301f663ea7f2c7"
+    },
+    {
+      "path": "tools/device-info/ReleaseChecks.ps1",
+      "size": 14918,
+      "sha256": "9090f3ef54bffa427fbbe3e1510074903542fb4c10bcfb568868a3bca9480f8e"
+    },
+    {
+      "path": "tools/rom-properties-fix/Apply-Patch.ps1",
+      "size": 3142,
+      "sha256": "5739f22ee24c21a24b646a76229f059b404b6e127c26ca3467d0ecc5632ec9e1"
+    },
+    {
+      "path": "tools/Start-OtisTX-changer.ps1",
+      "size": 3212,
+      "sha256": "0d1d9e2235302c8a386f98188b8a827846ffed4a3f2880e869c07d1c1d6a4ba9"
+    }
+  ]
+}

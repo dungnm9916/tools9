@@ -1,0 +1,168 @@
+Compiled from "ga"
+public final class com.package.Aa {
+  public final java.security.SecureRandom m;
+
+  public volatile com.package.ma anyValidIdentifierName;
+
+  public long anyValidIdentifierName(long, long);
+    Code:
+       0: lload_3
+       1: lload_1
+       2: lsub
+       3: lconst_1
+       4: ladd
+       5: lstore_3
+       6: aload_0
+       7: getfield      #14                 // Field m:Ljava/security/SecureRandom;
+      10: invokevirtual #20                 // Method java/security/SecureRandom.nextDouble:()D
+      13: lload_3
+      14: l2d
+      15: dmul
+      16: invokestatic  #26                 // Method java/lang/Math.floor:(D)D
+      19: d2l
+      20: lstore_3
+      21: lload_1
+      22: lconst_0
+      23: lload_3
+      24: invokestatic  #29                 // Method java/lang/Math.max:(JJ)J
+      27: ladd
+      28: lreturn
+
+  public com.package.ma anyValidIdentifierName();
+    Code:
+       0: aload_0
+       1: astore_1
+       2: ldc2_w        #34                 // long 86400000l
+       5: pop2
+       6: aload_1
+       7: ldc2_w        #36                 // long 604800000l
+      10: ldc2_w        #38                 // long 2592000000l
+      13: invokevirtual #41                 // Method anyValidIdentifierName:(JJ)J
+      16: aload_1
+      17: dup_x2
+      18: getfield      #14                 // Field m:Ljava/security/SecureRandom;
+      21: sipush        7165
+      24: sipush        26602
+      27: iand
+      28: iconst_1
+      29: dup
+      30: pop2
+      31: invokevirtual #45                 // Method java/security/SecureRandom.nextInt:(I)I
+      34: i2l
+      35: ladd
+      36: dup2
+      37: lstore_2
+      38: aload_1
+      39: getfield      #14                 // Field m:Ljava/security/SecureRandom;
+      42: bipush        -5
+      44: ineg
+      45: iconst_1
+      46: dup
+      47: pop2
+      48: invokevirtual #45                 // Method java/security/SecureRandom.nextInt:(I)I
+      51: i2l
+      52: ladd
+      53: lstore        4
+      55: iconst_1
+      56: dup
+      57: pop2
+      58: invokestatic  #51                 // Method java/lang/Runtime.getRuntime:()Ljava/lang/Runtime;
+      61: invokevirtual #55                 // Method java/lang/Runtime.availableProcessors:()I
+      64: bipush        63
+      66: bipush        80
+      68: iand
+      69: iconst_m1
+      70: ineg
+      71: dup_x2
+      72: dup
+      73: pop2
+      74: invokestatic  #59                 // Method java/lang/Math.min:(II)I
+      77: invokestatic  #61                 // Method java/lang/Math.max:(II)I
+      80: istore_0
+      81: ldc2_w        #62                 // double 0.1d
+      84: ldc2_w        #64                 // double 0.5d
+      87: invokevirtual #68                 // Method anyValidIdentifierName:(DD)D
+      90: dstore        6
+      92: lload_2
+      93: l2d
+      94: ldc2_w        #69                 // double 1000.0d
+      97: ddiv
+      98: dup2
+      99: dstore_2
+     100: iload_0
+     101: i2d
+     102: dmul
+     103: dconst_1
+     104: dload         6
+     106: dsub
+     107: dmul
+     108: dstore        6
+     110: getstatic     #76                 // Field java/util/Locale.US:Ljava/util/Locale;
+     113: ldc           #78                 // String +\u001d\u0000z=5?*\u007f
+     115: invokestatic  #83                 // Method com/package/h.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     118: bipush        -2
+     120: ineg
+     121: iconst_1
+     122: dup
+     123: pop2
+     124: anewarray     #4                  // class java/lang/Object
+     127: iconst_1
+     128: dup
+     129: pop2
+     130: dup
+     131: iconst_2
+     132: iconst_5
+     133: iand
+     134: iconst_1
+     135: dup
+     136: pop2
+     137: dload_2
+     138: invokestatic  #89                 // Method java/lang/Double.valueOf:(D)Ljava/lang/Double;
+     141: aastore
+     142: dup
+     143: iconst_2
+     144: iconst_3
+     145: ixor
+     146: dup
+     147: dup
+     148: pop2
+     149: dload         6
+     151: invokestatic  #89                 // Method java/lang/Double.valueOf:(D)Ljava/lang/Double;
+     154: aastore
+     155: invokestatic  #95                 // Method java/lang/String.format:(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+     158: astore_0
+     159: new           #7                  // class com/package/ma
+     162: dup
+     163: aload_1
+     164: lload         4
+     166: aload_0
+     167: invokespecial #99                 // Method com/package/ma."<init>":(Lcom/package/Aa;JLjava/lang/String;)V
+     170: areturn
+
+  public com.package.Aa();
+    Code:
+       0: aload_0
+       1: invokespecial #102                // Method java/lang/Object."<init>":()V
+       4: new           #16                 // class java/security/SecureRandom
+       7: aload_0
+       8: dup_x1
+       9: dup
+      10: pop2
+      11: dup
+      12: invokespecial #103                // Method java/security/SecureRandom."<init>":()V
+      15: putfield      #14                 // Field m:Ljava/security/SecureRandom;
+      18: return
+
+  public double anyValidIdentifierName(double, double);
+    Code:
+       0: dload_1
+       1: aload_0
+       2: getfield      #14                 // Field m:Ljava/security/SecureRandom;
+       5: invokevirtual #20                 // Method java/security/SecureRandom.nextDouble:()D
+       8: dload_3
+       9: dload_1
+      10: dsub
+      11: dmul
+      12: dadd
+      13: dreturn
+}

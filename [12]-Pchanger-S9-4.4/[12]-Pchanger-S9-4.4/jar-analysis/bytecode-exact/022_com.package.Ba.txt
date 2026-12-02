@@ -1,0 +1,46 @@
+Compiled from "ya"
+public class com.package.Ba extends java.lang.Thread {
+  public final int anyValidIdentifierName;
+
+  public void run();
+    Code:
+       0: aload_0
+       1: astore_1
+       2: aload_1
+       3: invokespecial #15                 // Method java/lang/Thread.run:()V
+       6: aload_1
+       7: getfield      #17                 // Field anyValidIdentifierName:I
+      10: sipush        9210
+      13: sipush        24557
+      16: iand
+      17: iconst_1
+      18: dup
+      19: pop2
+      20: iadd
+      21: i2l
+      22: invokestatic  #21                 // Method sleep:(J)V
+      25: return
+      26: astore_0
+      27: new           #23                 // class java/lang/RuntimeException
+      30: dup
+      31: aload_0
+      32: invokespecial #27                 // Method java/lang/RuntimeException."<init>":(Ljava/lang/Throwable;)V
+      35: athrow
+      36: athrow
+    Exception table:
+       from    to  target type
+           6    25    26   Class java/lang/InterruptedException
+
+  public com.package.Ba(int);
+    Code:
+       0: aload_0
+       1: iload_1
+       2: istore_0
+       3: astore_1
+       4: aload_1
+       5: dup
+       6: iload_0
+       7: putfield      #17                 // Field anyValidIdentifierName:I
+      10: invokespecial #34                 // Method java/lang/Thread."<init>":()V
+      13: return
+}

@@ -1,0 +1,351 @@
+Compiled from "RecoveryTransaction.java"
+public final class com.example.fxproject.ext.RecoveryTransaction {
+  private static final java.lang.ThreadLocal<java.lang.Boolean> active;
+
+  private static final java.lang.ThreadLocal<java.lang.Boolean> changeScope;
+
+  private static final java.lang.String DIR;
+
+  private static final java.lang.String[] PATHS;
+
+  private com.example.fxproject.ext.RecoveryTransaction();
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void enterChange();
+    Code:
+       0: getstatic     #2                  // Field active:Ljava/lang/ThreadLocal;
+       3: invokevirtual #3                  // Method java/lang/ThreadLocal.remove:()V
+       6: getstatic     #4                  // Field changeScope:Ljava/lang/ThreadLocal;
+       9: iconst_1
+      10: invokestatic  #5                  // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+      13: invokevirtual #6                  // Method java/lang/ThreadLocal.set:(Ljava/lang/Object;)V
+      16: return
+
+  public static void exitChange();
+    Code:
+       0: getstatic     #2                  // Field active:Ljava/lang/ThreadLocal;
+       3: invokevirtual #3                  // Method java/lang/ThreadLocal.remove:()V
+       6: getstatic     #4                  // Field changeScope:Ljava/lang/ThreadLocal;
+       9: invokevirtual #3                  // Method java/lang/ThreadLocal.remove:()V
+      12: return
+
+  public static boolean isChangeScoped();
+    Code:
+       0: getstatic     #7                  // Field java/lang/Boolean.TRUE:Ljava/lang/Boolean;
+       3: getstatic     #4                  // Field changeScope:Ljava/lang/ThreadLocal;
+       6: invokevirtual #8                  // Method java/lang/ThreadLocal.get:()Ljava/lang/Object;
+       9: invokevirtual #9                  // Method java/lang/Boolean.equals:(Ljava/lang/Object;)Z
+      12: ireturn
+
+  private static java.lang.String paths();
+    Code:
+       0: ldc           #10                 // String
+       2: getstatic     #11                 // Field PATHS:[Ljava/lang/String;
+       5: invokestatic  #12                 // Method java/lang/String.join:(Ljava/lang/CharSequence;[Ljava/lang/CharSequence;)Ljava/lang/String;
+       8: areturn
+
+  public static java.lang.String rollbackScript();
+    Code:
+       0: ldc           #14                 // String set -e; d=/system_root/system/etc/.pchanger-transaction; [ -f $d/pending ] || { echo PCHANGER_NO_PENDING; exit 0; }; [ -s $d/original.tar ] || exit 1; cd /; rm -rf /system_root/system/Utils; for p in $(cat $d/absent); do rm -f /$p; done; tar -xpf $d/original.tar -C /; while read label path; do chcon $label $path >/dev/null 2>&1 || true; ls -Zd $path | grep -q $label || exit 1; done < $d/labels; sha256sum -c $d/SHA256SUMS; sync; rm -f $d/pending; echo PCHANGER_ROLLBACK_OK
+       2: areturn
+
+  public static java.lang.String beginScript();
+    Code:
+       0: invokestatic  #15                 // Method java/util/UUID.randomUUID:()Ljava/util/UUID;
+       3: invokevirtual #16                 // Method java/util/UUID.toString:()Ljava/lang/String;
+       6: invokestatic  #17                 // Method paths:()Ljava/lang/String;
+       9: invokedynamic #18,  0             // InvokeDynamic #0:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      14: areturn
+
+  private static java.lang.String original(com.android.ddmlib.IDevice, com.android.ddmlib.CollectingOutputReceiver, java.lang.String) throws java.lang.Exception;
+    Code:
+       0: ldc           #19                 // String com.package.Ha
+       2: invokestatic  #20                 // Method java/lang/Class.forName:(Ljava/lang/String;)Ljava/lang/Class;
+       5: ldc           #21                 // String pchangerOriginalShell
+       7: iconst_3
+       8: anewarray     #22                 // class java/lang/Class
+      11: dup
+      12: iconst_0
+      13: ldc           #23                 // class com/android/ddmlib/IDevice
+      15: aastore
+      16: dup
+      17: iconst_1
+      18: ldc           #24                 // class com/android/ddmlib/CollectingOutputReceiver
+      20: aastore
+      21: dup
+      22: iconst_2
+      23: ldc           #25                 // class java/lang/String
+      25: aastore
+      26: invokevirtual #26                 // Method java/lang/Class.getMethod:(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+      29: aconst_null
+      30: iconst_3
+      31: anewarray     #27                 // class java/lang/Object
+      34: dup
+      35: iconst_0
+      36: aload_0
+      37: aastore
+      38: dup
+      39: iconst_1
+      40: aload_1
+      41: aastore
+      42: dup
+      43: iconst_2
+      44: aload_2
+      45: aastore
+      46: invokevirtual #28                 // Method java/lang/reflect/Method.invoke:(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+      49: checkcast     #25                 // class java/lang/String
+      52: areturn
+      53: astore_3
+      54: new           #30                 // class java/lang/IllegalStateException
+      57: dup
+      58: ldc           #31                 // String ADB command failed
+      60: aload_3
+      61: invokevirtual #32                 // Method java/lang/reflect/InvocationTargetException.getCause:()Ljava/lang/Throwable;
+      64: invokespecial #33                 // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;Ljava/lang/Throwable;)V
+      67: athrow
+    Exception table:
+       from    to  target type
+           0    52    53   Class java/lang/reflect/InvocationTargetException
+
+  public static java.lang.String execute(com.android.ddmlib.IDevice, com.android.ddmlib.CollectingOutputReceiver, java.lang.String) throws java.lang.Exception;
+    Code:
+       0: invokestatic  #34                 // Method com/example/fxproject/ext/RestoreFlow.isActive:()Z
+       3: ifeq          13
+       6: aload_0
+       7: aload_1
+       8: aload_2
+       9: invokestatic  #35                 // Method com/example/fxproject/ext/RestoreFlow.shell:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+      12: areturn
+      13: invokestatic  #36                 // Method isChangeScoped:()Z
+      16: ifne          29
+      19: aload_0
+      20: aload_1
+      21: aload_2
+      22: invokestatic  #37                 // Method com/example/fxproject/ext/Consistency.preserveProfile:(Ljava/lang/String;)Ljava/lang/String;
+      25: invokestatic  #38                 // Method original:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+      28: areturn
+      29: aload_2
+      30: ifnull        46
+      33: aload_2
+      34: ldc           #39                 // String (?s)^rm -rf /system_root/system/Utils(?:\\s|$).*
+      36: invokevirtual #40                 // Method java/lang/String.matches:(Ljava/lang/String;)Z
+      39: ifeq          46
+      42: iconst_1
+      43: goto          47
+      46: iconst_0
+      47: istore_3
+      48: iload_3
+      49: ifeq          123
+      52: getstatic     #7                  // Field java/lang/Boolean.TRUE:Ljava/lang/Boolean;
+      55: getstatic     #2                  // Field active:Ljava/lang/ThreadLocal;
+      58: invokevirtual #8                  // Method java/lang/ThreadLocal.get:()Ljava/lang/Object;
+      61: invokevirtual #9                  // Method java/lang/Boolean.equals:(Ljava/lang/Object;)Z
+      64: ifne          123
+      67: aload_0
+      68: new           #24                 // class com/android/ddmlib/CollectingOutputReceiver
+      71: dup
+      72: invokespecial #41                 // Method com/android/ddmlib/CollectingOutputReceiver."<init>":()V
+      75: invokestatic  #42                 // Method beginScript:()Ljava/lang/String;
+      78: invokestatic  #38                 // Method original:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+      81: astore        4
+      83: aload         4
+      85: ifnull        98
+      88: aload         4
+      90: ldc           #43                 // String PCHANGER_SNAPSHOT_OK
+      92: invokevirtual #44                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      95: ifne          113
+      98: new           #30                 // class java/lang/IllegalStateException
+     101: dup
+     102: aload         4
+     104: invokedynamic #45,  0             // InvokeDynamic #1:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     109: invokespecial #46                 // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;)V
+     112: athrow
+     113: getstatic     #2                  // Field active:Ljava/lang/ThreadLocal;
+     116: iconst_1
+     117: invokestatic  #5                  // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+     120: invokevirtual #6                  // Method java/lang/ThreadLocal.set:(Ljava/lang/Object;)V
+     123: aload_2
+     124: invokestatic  #37                 // Method com/example/fxproject/ext/Consistency.preserveProfile:(Ljava/lang/String;)Ljava/lang/String;
+     127: astore_2
+     128: getstatic     #7                  // Field java/lang/Boolean.TRUE:Ljava/lang/Boolean;
+     131: getstatic     #2                  // Field active:Ljava/lang/ThreadLocal;
+     134: invokevirtual #8                  // Method java/lang/ThreadLocal.get:()Ljava/lang/Object;
+     137: invokevirtual #9                  // Method java/lang/Boolean.equals:(Ljava/lang/Object;)Z
+     140: ifne          150
+     143: aload_0
+     144: aload_1
+     145: aload_2
+     146: invokestatic  #38                 // Method original:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+     149: areturn
+     150: invokestatic  #15                 // Method java/util/UUID.randomUUID:()Ljava/util/UUID;
+     153: invokevirtual #16                 // Method java/util/UUID.toString:()Ljava/lang/String;
+     156: ldc           #47                 // String -
+     158: ldc           #48                 // String
+     160: invokevirtual #49                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+     163: invokedynamic #50,  0             // InvokeDynamic #2:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     168: astore        4
+     170: aload_0
+     171: aload_1
+     172: aload_2
+     173: aload         4
+     175: invokedynamic #51,  0             // InvokeDynamic #3:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+     180: invokestatic  #38                 // Method original:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+     183: astore        5
+     185: aload         5
+     187: ifnull        200
+     190: aload         5
+     192: aload         4
+     194: invokevirtual #44                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     197: ifne          215
+     200: new           #30                 // class java/lang/IllegalStateException
+     203: dup
+     204: aload         5
+     206: invokedynamic #52,  0             // InvokeDynamic #4:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     211: invokespecial #46                 // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;)V
+     214: athrow
+     215: aload         5
+     217: aload         4
+     219: ldc           #48                 // String
+     221: invokevirtual #49                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+     224: invokevirtual #53                 // Method java/lang/String.trim:()Ljava/lang/String;
+     227: areturn
+     228: astore        5
+     230: aload_0
+     231: new           #24                 // class com/android/ddmlib/CollectingOutputReceiver
+     234: dup
+     235: invokespecial #41                 // Method com/android/ddmlib/CollectingOutputReceiver."<init>":()V
+     238: invokestatic  #55                 // Method rollbackScript:()Ljava/lang/String;
+     241: invokestatic  #38                 // Method original:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+     244: astore        6
+     246: aload         6
+     248: ifnull        261
+     251: aload         6
+     253: ldc           #56                 // String PCHANGER_ROLLBACK_OK
+     255: invokevirtual #44                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     258: ifne          280
+     261: aload         5
+     263: new           #30                 // class java/lang/IllegalStateException
+     266: dup
+     267: aload         6
+     269: invokedynamic #57,  0             // InvokeDynamic #5:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     274: invokespecial #46                 // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;)V
+     277: invokevirtual #58                 // Method java/lang/Exception.addSuppressed:(Ljava/lang/Throwable;)V
+     280: goto          292
+     283: astore        6
+     285: aload         5
+     287: aload         6
+     289: invokevirtual #58                 // Method java/lang/Exception.addSuppressed:(Ljava/lang/Throwable;)V
+     292: getstatic     #2                  // Field active:Ljava/lang/ThreadLocal;
+     295: invokevirtual #3                  // Method java/lang/ThreadLocal.remove:()V
+     298: aload         5
+     300: athrow
+    Exception table:
+       from    to  target type
+         170   227   228   Class java/lang/Exception
+         230   280   283   Class java/lang/Exception
+
+  public static void commit(com.android.ddmlib.IDevice, java.lang.Object) throws java.lang.Exception;
+    Code:
+       0: getstatic     #7                  // Field java/lang/Boolean.TRUE:Ljava/lang/Boolean;
+       3: getstatic     #2                  // Field active:Ljava/lang/ThreadLocal;
+       6: invokevirtual #8                  // Method java/lang/ThreadLocal.get:()Ljava/lang/Object;
+       9: invokevirtual #9                  // Method java/lang/Boolean.equals:(Ljava/lang/Object;)Z
+      12: ifne          16
+      15: return
+      16: aload_1
+      17: invokevirtual #59                 // Method java/lang/Object.getClass:()Ljava/lang/Class;
+      20: ldc           #60                 // String d
+      22: invokevirtual #61                 // Method java/lang/Class.getField:(Ljava/lang/String;)Ljava/lang/reflect/Field;
+      25: aload_1
+      26: invokevirtual #62                 // Method java/lang/reflect/Field.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      29: checkcast     #25                 // class java/lang/String
+      32: astore_2
+      33: aload_2
+      34: ifnull        62
+      37: aload_2
+      38: invokevirtual #63                 // Method java/lang/String.isEmpty:()Z
+      41: ifne          62
+      44: aload_2
+      45: bipush        10
+      47: invokevirtual #64                 // Method java/lang/String.indexOf:(I)I
+      50: ifge          62
+      53: aload_2
+      54: bipush        13
+      56: invokevirtual #64                 // Method java/lang/String.indexOf:(I)I
+      59: iflt          72
+      62: new           #65                 // class java/lang/IllegalArgumentException
+      65: dup
+      66: ldc           #66                 // String Invalid model for readback
+      68: invokespecial #67                 // Method java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+      71: athrow
+      72: aload_2
+      73: ldc           #68                 // String \'
+      75: ldc           #69                 // String \'\\\'\'
+      77: invokevirtual #49                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+      80: invokedynamic #70,  0             // InvokeDynamic #6:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      85: astore_3
+      86: aload_3
+      87: invokedynamic #71,  0             // InvokeDynamic #7:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      92: astore        4
+      94: aload_0
+      95: new           #24                 // class com/android/ddmlib/CollectingOutputReceiver
+      98: dup
+      99: invokespecial #41                 // Method com/android/ddmlib/CollectingOutputReceiver."<init>":()V
+     102: aload         4
+     104: invokedynamic #72,  0             // InvokeDynamic #8:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     109: invokestatic  #73                 // Method execute:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+     112: pop
+     113: getstatic     #2                  // Field active:Ljava/lang/ThreadLocal;
+     116: invokevirtual #3                  // Method java/lang/ThreadLocal.remove:()V
+     119: return
+
+  static {};
+    Code:
+       0: new           #74                 // class java/lang/ThreadLocal
+       3: dup
+       4: invokespecial #75                 // Method java/lang/ThreadLocal."<init>":()V
+       7: putstatic     #2                  // Field active:Ljava/lang/ThreadLocal;
+      10: new           #74                 // class java/lang/ThreadLocal
+      13: dup
+      14: invokespecial #75                 // Method java/lang/ThreadLocal."<init>":()V
+      17: putstatic     #4                  // Field changeScope:Ljava/lang/ThreadLocal;
+      20: bipush        8
+      22: anewarray     #25                 // class java/lang/String
+      25: dup
+      26: iconst_0
+      27: ldc           #76                 // String system_root/system/build.prop
+      29: aastore
+      30: dup
+      31: iconst_1
+      32: ldc           #77                 // String system_root/system/system_ext/etc/build.prop
+      34: aastore
+      35: dup
+      36: iconst_2
+      37: ldc           #78                 // String vendor/odm/etc/build.prop
+      39: aastore
+      40: dup
+      41: iconst_3
+      42: ldc           #79                 // String vendor/build.prop
+      44: aastore
+      45: dup
+      46: iconst_4
+      47: ldc           #80                 // String vendor/vendor_dlkm/etc/build.prop
+      49: aastore
+      50: dup
+      51: iconst_5
+      52: ldc           #81                 // String system_root/system/Utils
+      54: aastore
+      55: dup
+      56: bipush        6
+      58: ldc           #82                 // String system_root/system/etc/PchangerIdentity.properties
+      60: aastore
+      61: dup
+      62: bipush        7
+      64: ldc           #83                 // String system_root/system/etc/PchangerExtra.properties
+      66: aastore
+      67: putstatic     #11                 // Field PATHS:[Ljava/lang/String;
+      70: return
+}

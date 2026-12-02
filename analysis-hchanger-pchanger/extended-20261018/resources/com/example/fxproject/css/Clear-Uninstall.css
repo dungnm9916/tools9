@@ -1,0 +1,79 @@
+/* Clear-Uninstall.css: Dark-mode styles for Clear & Backup / Uninstall panel */
+
+/* Root container (e.g., AnchorPane or Pane) */
+.clear-uninstall-root {
+    -fx-background-color: #1E1E1E;
+    -fx-border-width: 2px;
+    -fx-border-color: #656565;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+}
+
+/* Get Package button (top-right) */
+.clear-uninstall-root .get-package-button {
+    -fx-background-color: #232323;
+    -fx-text-fill: #FFFFFF;
+    -fx-border-color: #3F3F46;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+}
+.clear-uninstall-root .get-package-button:hover {
+    -fx-background-color: #3F3F46;
+}
+
+/* TextField inputs at bottom */
+.clear-uninstall-root .input-field {
+    -fx-background-color: #2B2B2B;
+    -fx-text-fill: #F3F3F3;
+    -fx-prompt-text-fill: #BBBBBB;
+    -fx-border-color: #3F3F46;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+    -fx-padding: 4 8;
+}
+
+/* ADD buttons */
+.clear-uninstall-root .add-button {
+    -fx-background-color: #0078D7;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+}
+.clear-uninstall-root .add-button:hover {
+    -fx-background-color: #005A9E;
+}
+
+/* SplitPane styling: transparent background and divider */
+.clear-uninstall-root .split-pane {
+    -fx-background-color: transparent;
+}
+.clear-uninstall-root .split-pane .divider {
+    -fx-background-color: transparent;
+    -fx-pref-width: 2px;
+    -fx-cursor: default; /* no resize cursor */
+}
+
+
+.window-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #BBBBBB;
+    -fx-font-size: 12px;
+    -fx-pref-width: 45px;
+    -fx-pref-height: 32px;
+}
+.window-button-close {
+    -fx-background-color: transparent;
+    -fx-text-fill: #BBBBBB;
+    -fx-font-size: 12px;
+    -fx-pref-width: 45px;
+    -fx-pref-height: 32px;
+}
+.window-button:hover {
+    -fx-background-color: #3F3F46;
+}
+.window-button-close:hover {
+    -fx-background-color: #E81123;
+    -fx-text-fill: white;
+}

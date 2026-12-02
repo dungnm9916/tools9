@@ -1,0 +1,133 @@
+Compiled from "ta"
+public class com.package.Ja {
+  public static java.lang.String B;
+
+  public static java.lang.String I;
+
+  public static java.lang.String e;
+
+  public static java.lang.String d;
+
+  public static java.lang.String b;
+
+  public static java.util.List A;
+
+  public static java.lang.String C;
+
+  public static java.lang.String m;
+
+  public static java.util.List anyValidIdentifierName;
+
+  public com.package.Ja();
+    Code:
+       0: aload_0
+       1: invokespecial #20                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static {};
+    Code:
+       0: ldc           #25                 // String Clear Gmail & Apps & Uninstall
+       2: putstatic     #27                 // Field m:Ljava/lang/String;
+       5: ldc           #29                 // String Format Data
+       7: putstatic     #31                 // Field I:Ljava/lang/String;
+      10: ldc           #33                 // String Clear App
+      12: putstatic     #35                 // Field b:Ljava/lang/String;
+      15: ldc           #37                 // String Chỉ Info
+      17: putstatic     #39                 // Field e:Ljava/lang/String;
+      20: ldc           #41                 // String Full Data
+      22: putstatic     #43                 // Field B:Ljava/lang/String;
+      25: ldc           #45                 // String Gmail
+      27: putstatic     #47                 // Field C:Ljava/lang/String;
+      30: ldc           #49                 // String App
+      32: putstatic     #51                 // Field d:Ljava/lang/String;
+      35: new           #53                 // class java/util/ArrayList
+      38: dup
+      39: bipush        -4
+      41: ineg
+      42: iconst_1
+      43: dup
+      44: pop2
+      45: anewarray     #55                 // class java/lang/String
+      48: iconst_1
+      49: dup
+      50: pop2
+      51: dup
+      52: iconst_2
+      53: iconst_5
+      54: iand
+      55: iconst_1
+      56: dup
+      57: pop2
+      58: getstatic     #31                 // Field I:Ljava/lang/String;
+      61: aastore
+      62: dup
+      63: iconst_m1
+      64: ineg
+      65: dup
+      66: dup
+      67: pop2
+      68: getstatic     #27                 // Field m:Ljava/lang/String;
+      71: aastore
+      72: dup
+      73: iconst_1
+      74: iconst_3
+      75: ixor
+      76: iconst_1
+      77: dup
+      78: pop2
+      79: getstatic     #35                 // Field b:Ljava/lang/String;
+      82: aastore
+      83: dup
+      84: bipush        -3
+      86: ineg
+      87: iconst_1
+      88: dup
+      89: pop2
+      90: getstatic     #39                 // Field e:Ljava/lang/String;
+      93: aastore
+      94: invokestatic  #61                 // Method java/util/Arrays.asList:([Ljava/lang/Object;)Ljava/util/List;
+      97: invokespecial #64                 // Method java/util/ArrayList."<init>":(Ljava/util/Collection;)V
+     100: putstatic     #66                 // Field A:Ljava/util/List;
+     103: new           #53                 // class java/util/ArrayList
+     106: dup
+     107: bipush        -3
+     109: ineg
+     110: iconst_1
+     111: dup
+     112: pop2
+     113: anewarray     #55                 // class java/lang/String
+     116: iconst_1
+     117: dup
+     118: pop2
+     119: dup
+     120: iconst_3
+     121: iconst_3
+     122: ixor
+     123: iconst_1
+     124: dup
+     125: pop2
+     126: getstatic     #43                 // Field B:Ljava/lang/String;
+     129: aastore
+     130: dup
+     131: iconst_3
+     132: iconst_1
+     133: ishr
+     134: dup
+     135: dup
+     136: pop2
+     137: getstatic     #47                 // Field C:Ljava/lang/String;
+     140: aastore
+     141: dup
+     142: iconst_5
+     143: iconst_1
+     144: ishr
+     145: iconst_1
+     146: dup
+     147: pop2
+     148: getstatic     #51                 // Field d:Ljava/lang/String;
+     151: aastore
+     152: invokestatic  #61                 // Method java/util/Arrays.asList:([Ljava/lang/Object;)Ljava/util/List;
+     155: invokespecial #64                 // Method java/util/ArrayList."<init>":(Ljava/util/Collection;)V
+     158: putstatic     #68                 // Field anyValidIdentifierName:Ljava/util/List;
+     161: return
+}

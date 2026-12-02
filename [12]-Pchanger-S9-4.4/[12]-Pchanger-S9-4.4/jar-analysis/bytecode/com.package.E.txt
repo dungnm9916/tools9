@@ -1,0 +1,925 @@
+Compiled from "x"
+public class com.package.e {
+  public java.lang.String I;
+
+  public java.lang.String e;
+
+  public java.lang.String d;
+
+  public static final java.util.Map b;
+
+  public java.lang.String A;
+
+  public java.lang.String C;
+
+  public java.lang.String m;
+
+  public java.lang.String anyValidIdentifierName;
+
+  public java.lang.String I();
+    Code:
+       0: aload_0
+       1: getfield      #18                 // Field d:Ljava/lang/String;
+       4: areturn
+
+  public java.lang.String G();
+    Code:
+       0: aload_0
+       1: getfield      #23                 // Field e:Ljava/lang/String;
+       4: areturn
+
+  public java.lang.String F();
+    Code:
+       0: aload_0
+       1: getfield      #26                 // Field anyValidIdentifierName:Ljava/lang/String;
+       4: areturn
+
+  public java.lang.String c();
+    Code:
+       0: aload_0
+       1: getfield      #29                 // Field A:Ljava/lang/String;
+       4: areturn
+
+  public java.lang.String L();
+    Code:
+       0: aload_0
+       1: getfield      #32                 // Field C:Ljava/lang/String;
+       4: areturn
+
+  public java.lang.String D();
+    Code:
+       0: aload_0
+       1: getfield      #35                 // Field I:Ljava/lang/String;
+       4: areturn
+
+  public com.package.e(java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload         7
+       3: astore_0
+       4: astore        7
+       6: aload_0
+       7: aload         7
+       9: dup_x1
+      10: aload         6
+      12: aload         5
+      14: aload         7
+      16: dup_x1
+      17: aload         4
+      19: aload_3
+      20: aload         7
+      22: dup_x1
+      23: aload_2
+      24: aload_1
+      25: aload         7
+      27: dup_x1
+      28: invokespecial #40                 // Method java/lang/Object."<init>":()V
+      31: putfield      #35                 // Field I:Ljava/lang/String;
+      34: putfield      #42                 // Field m:Ljava/lang/String;
+      37: putfield      #29                 // Field A:Ljava/lang/String;
+      40: putfield      #26                 // Field anyValidIdentifierName:Ljava/lang/String;
+      43: putfield      #23                 // Field e:Ljava/lang/String;
+      46: putfield      #32                 // Field C:Ljava/lang/String;
+      49: putfield      #18                 // Field d:Ljava/lang/String;
+      52: return
+
+  public static {};
+    Code:
+       0: bipush        93
+       2: bipush        102
+       4: iand
+       5: iconst_1
+       6: dup
+       7: pop2
+       8: anewarray     #45                 // class java/util/Map$Entry
+      11: iconst_1
+      12: dup
+      13: pop2
+      14: dup
+      15: iconst_3
+      16: iconst_2
+      17: ishr
+      18: iconst_1
+      19: dup
+      20: pop2
+      21: ldc           #47                 // String \u0014(
+      23: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      26: ldc           #54                 // String K4
+      28: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      31: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+      34: aastore
+      35: dup
+      36: iconst_5
+      37: iconst_2
+      38: ishr
+      39: dup
+      40: dup
+      41: pop2
+      42: ldc           #65                 // String \u0015*
+      44: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      47: ldc           #67                 // String J:
+      49: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      52: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+      55: aastore
+      56: dup
+      57: bipush        -2
+      59: ineg
+      60: iconst_1
+      61: dup
+      62: pop2
+      63: ldc           #69                 // String \u001d6
+      65: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      68: ldc           #71                 // String [=
+      70: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      73: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+      76: aastore
+      77: dup
+      78: bipush        -3
+      80: ineg
+      81: iconst_1
+      82: dup
+      83: pop2
+      84: ldc           #73                 // String \n/
+      86: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      89: ldc           #71                 // String [=
+      91: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      94: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+      97: aastore
+      98: dup
+      99: bipush        -4
+     101: ineg
+     102: iconst_1
+     103: dup
+     104: pop2
+     105: ldc           #75                 // String \u00163
+     107: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     110: ldc           #71                 // String [=
+     112: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     115: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     118: aastore
+     119: dup
+     120: bipush        -5
+     122: ineg
+     123: iconst_1
+     124: dup
+     125: pop2
+     126: ldc           #77                 // String \u00137
+     128: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     131: ldc           #71                 // String [=
+     133: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     136: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     139: aastore
+     140: dup
+     141: bipush        103
+     143: bipush        30
+     145: iand
+     146: iconst_1
+     147: dup
+     148: pop2
+     149: ldc           #79                 // String \b6
+     151: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     154: ldc           #81                 // String W<
+     156: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     159: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     162: aastore
+     163: dup
+     164: bipush        71
+     166: bipush        63
+     168: iand
+     169: iconst_1
+     170: dup
+     171: pop2
+     172: ldc           #83                 // String \n0
+     174: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     177: ldc           #85                 // String U=
+     179: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     182: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     185: aastore
+     186: dup
+     187: bipush        47
+     189: bipush        88
+     191: iand
+     192: iconst_1
+     193: dup
+     194: pop2
+     195: ldc           #87                 // String \u00129
+     197: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     200: ldc           #89                 // String M:
+     202: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     205: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     208: aastore
+     209: dup
+     210: bipush        123
+     212: bipush        13
+     214: iand
+     215: iconst_1
+     216: dup
+     217: pop2
+     218: ldc           #91                 // String \u00150
+     220: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     223: ldc           #93                 // String J8
+     225: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     228: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     231: aastore
+     232: dup
+     233: bipush        126
+     235: bipush        11
+     237: iand
+     238: iconst_1
+     239: dup
+     240: pop2
+     241: ldc           #95                 // String \u0013!
+     243: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     246: ldc           #97                 // String L&
+     248: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     251: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     254: aastore
+     255: dup
+     256: bipush        43
+     258: bipush        95
+     260: iand
+     261: iconst_1
+     262: dup
+     263: pop2
+     264: ldc           #99                 // String \r?
+     266: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     269: ldc           #101                // String D;
+     271: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     274: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     277: aastore
+     278: dup
+     279: bipush        110
+     281: bipush        29
+     283: iand
+     284: iconst_1
+     285: dup
+     286: pop2
+     287: ldc           #103                // String \u0017<
+     289: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     292: ldc           #105                // String H1
+     294: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     297: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     300: aastore
+     301: dup
+     302: bipush        63
+     304: bipush        77
+     306: iand
+     307: iconst_1
+     308: dup
+     309: pop2
+     310: ldc           #107                // String \u000e0
+     312: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     315: ldc           #101                // String D;
+     317: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     320: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     323: aastore
+     324: dup
+     325: bipush        14
+     327: bipush        127
+     329: iand
+     330: iconst_1
+     331: dup
+     332: pop2
+     333: ldc           #109                // String \u00135
+     335: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     338: ldc           #111                // String L,
+     340: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     343: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     346: aastore
+     347: dup
+     348: bipush        63
+     350: bipush        79
+     352: iand
+     353: iconst_1
+     354: dup
+     355: pop2
+     356: ldc           #113                // String \u001c6
+     358: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     361: ldc           #97                 // String L&
+     363: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     366: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     369: aastore
+     370: dup
+     371: bipush        54
+     373: bipush        89
+     375: iand
+     376: iconst_1
+     377: dup
+     378: pop2
+     379: ldc           #115                // String \u00176
+     381: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     384: ldc           #117                // String I<
+     386: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     389: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     392: aastore
+     393: dup
+     394: bipush        127
+     396: bipush        17
+     398: iand
+     399: iconst_1
+     400: dup
+     401: pop2
+     402: ldc           #119                // String \u000e3
+     404: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     407: ldc           #121                // String T\'
+     409: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     412: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     415: aastore
+     416: dup
+     417: bipush        87
+     419: bipush        58
+     421: iand
+     422: iconst_1
+     423: dup
+     424: pop2
+     425: ldc           #123                // String \u001c<
+     427: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     430: ldc           #125                // String C;
+     432: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     435: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     438: aastore
+     439: dup
+     440: bipush        23
+     442: bipush        123
+     444: iand
+     445: iconst_1
+     446: dup
+     447: pop2
+     448: ldc           #127                // String \u00123
+     450: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     453: ldc           #129                // String R<
+     455: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     458: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     461: aastore
+     462: dup
+     463: bipush        61
+     465: bipush        86
+     467: iand
+     468: iconst_1
+     469: dup
+     470: pop2
+     471: ldc           #131                // String \u0010(
+     473: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     476: ldc           #133                // String O0
+     478: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     481: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     484: aastore
+     485: dup
+     486: bipush        87
+     488: bipush        61
+     490: iand
+     491: iconst_1
+     492: dup
+     493: pop2
+     494: ldc           #135                // String \u0013.
+     496: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     499: ldc           #137                // String E#
+     501: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     504: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     507: aastore
+     508: dup
+     509: bipush        94
+     511: bipush        55
+     513: iand
+     514: iconst_1
+     515: dup
+     516: pop2
+     517: ldc           #139                // String \u0018*
+     519: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     522: ldc           #141                // String G\'
+     524: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     527: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     530: aastore
+     531: dup
+     532: bipush        87
+     534: bipush        63
+     536: iand
+     537: iconst_1
+     538: dup
+     539: pop2
+     540: ldc           #143                // String \u001a=
+     542: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     545: ldc           #145                // String E0
+     547: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     550: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     553: aastore
+     554: dup
+     555: bipush        95
+     557: bipush        56
+     559: iand
+     560: iconst_1
+     561: dup
+     562: pop2
+     563: ldc           #147                // String \u0017,
+     565: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     568: ldc           #149                // String H!
+     570: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     573: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     576: aastore
+     577: dup
+     578: bipush        89
+     580: bipush        63
+     582: iand
+     583: iconst_1
+     584: dup
+     585: pop2
+     586: ldc           #151                // String \u001b+
+     588: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     591: ldc           #153                // String D&
+     593: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     596: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     599: aastore
+     600: dup
+     601: bipush        62
+     603: bipush        91
+     605: iand
+     606: iconst_1
+     607: dup
+     608: pop2
+     609: ldc           #155                // String \u000e,
+     611: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     614: ldc           #157                // String Q!
+     616: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     619: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     622: aastore
+     623: dup
+     624: bipush        91
+     626: bipush        63
+     628: iand
+     629: iconst_1
+     630: dup
+     631: pop2
+     632: ldc           #159                // String \f-
+     634: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     637: ldc           #161                // String S
+     639: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     642: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     645: aastore
+     646: dup
+     647: bipush        63
+     649: bipush        92
+     651: iand
+     652: iconst_1
+     653: dup
+     654: pop2
+     655: ldc           #163                // String \u000b9
+     657: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     660: ldc           #165                // String T>
+     662: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     665: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     668: aastore
+     669: dup
+     670: bipush        63
+     672: bipush        93
+     674: iand
+     675: iconst_1
+     676: dup
+     677: pop2
+     678: ldc           #167                // String \u000e4
+     680: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     683: ldc           #169                // String Q9
+     685: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     688: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     691: aastore
+     692: dup
+     693: bipush        95
+     695: bipush        62
+     697: iand
+     698: iconst_1
+     699: dup
+     700: pop2
+     701: ldc           #171                // String \u001d\"
+     703: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     706: ldc           #173                // String B&
+     708: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     711: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     714: aastore
+     715: dup
+     716: bipush        127
+     718: bipush        31
+     720: iand
+     721: iconst_1
+     722: dup
+     723: pop2
+     724: ldc           #175                // String \r3
+     726: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     729: ldc           #177                // String R>
+     731: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     734: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     737: aastore
+     738: dup
+     739: bipush        100
+     741: bipush        59
+     743: iand
+     744: iconst_1
+     745: dup
+     746: pop2
+     747: ldc           #179                // String \u0016-
+     749: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     752: ldc           #181                // String I
+     754: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     757: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     760: aastore
+     761: dup
+     762: bipush        117
+     764: bipush        43
+     766: iand
+     767: iconst_1
+     768: dup
+     769: pop2
+     770: ldc           #183                // String \f7
+     772: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     775: ldc           #185                // String S:
+     777: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     780: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     783: aastore
+     784: dup
+     785: bipush        62
+     787: bipush        99
+     789: iand
+     790: iconst_1
+     791: dup
+     792: pop2
+     793: ldc           #187                // String \u00104
+     795: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     798: ldc           #189                // String O9
+     800: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     803: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     806: aastore
+     807: dup
+     808: bipush        47
+     810: bipush        115
+     812: iand
+     813: iconst_1
+     814: dup
+     815: pop2
+     816: ldc           #191                // String \u001c=
+     818: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     821: ldc           #189                // String O9
+     823: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     826: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     829: aastore
+     830: dup
+     831: bipush        100
+     833: bipush        63
+     835: iand
+     836: iconst_1
+     837: dup
+     838: pop2
+     839: ldc           #193                // String \u001d0
+     841: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     844: ldc           #145                // String E0
+     846: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     849: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     852: aastore
+     853: dup
+     854: bipush        37
+     856: iconst_1
+     857: dup
+     858: pop2
+     859: ldc           #195                // String \u001f,
+     861: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     864: ldc           #145                // String E0
+     866: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     869: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     872: aastore
+     873: dup
+     874: bipush        38
+     876: iconst_1
+     877: dup
+     878: pop2
+     879: ldc           #197                // String \r=
+     881: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     884: ldc           #199                // String R#
+     886: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     889: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     892: aastore
+     893: dup
+     894: bipush        39
+     896: iconst_1
+     897: dup
+     898: pop2
+     899: ldc           #201                // String \u00107
+     901: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     904: ldc           #203                // String O:
+     906: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     909: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     912: aastore
+     913: dup
+     914: bipush        40
+     916: iconst_1
+     917: dup
+     918: pop2
+     919: ldc           #205                // String \u001a3
+     921: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     924: ldc           #207                // String E4
+     926: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     929: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     932: aastore
+     933: dup
+     934: bipush        41
+     936: iconst_1
+     937: dup
+     938: pop2
+     939: ldc           #209                // String \u00181
+     941: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     944: ldc           #211                // String G<
+     946: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     949: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     952: aastore
+     953: dup
+     954: bipush        42
+     956: iconst_1
+     957: dup
+     958: pop2
+     959: ldc           #213                // String \u0019*
+     961: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     964: ldc           #215                // String D9
+     966: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     969: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     972: aastore
+     973: dup
+     974: bipush        43
+     976: iconst_1
+     977: dup
+     978: pop2
+     979: ldc           #217                // String \n*
+     981: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     984: ldc           #219                // String U\'
+     986: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     989: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+     992: aastore
+     993: dup
+     994: bipush        44
+     996: iconst_1
+     997: dup
+     998: pop2
+     999: ldc           #221                // String \u0019:
+    1001: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1004: ldc           #101                // String D;
+    1006: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1009: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    1012: aastore
+    1013: dup
+    1014: bipush        45
+    1016: iconst_1
+    1017: dup
+    1018: pop2
+    1019: ldc           #223                // String \u0017=
+    1021: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1024: ldc           #101                // String D;
+    1026: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1029: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    1032: aastore
+    1033: dup
+    1034: bipush        46
+    1036: iconst_1
+    1037: dup
+    1038: pop2
+    1039: ldc           #225                // String \r9
+    1041: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1044: ldc           #227                // String @\'
+    1046: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1049: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    1052: aastore
+    1053: dup
+    1054: bipush        47
+    1056: iconst_1
+    1057: dup
+    1058: pop2
+    1059: ldc           #229                // String \u001f=
+    1061: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1064: ldc           #227                // String @\'
+    1066: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1069: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    1072: aastore
+    1073: dup
+    1074: bipush        48
+    1076: iconst_1
+    1077: dup
+    1078: pop2
+    1079: ldc           #231                // String \u001b?
+    1081: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1084: ldc           #227                // String @\'
+    1086: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1089: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    1092: aastore
+    1093: dup
+    1094: bipush        49
+    1096: iconst_1
+    1097: dup
+    1098: pop2
+    1099: ldc           #233                // String \u0017*
+    1101: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1104: ldc           #235                // String G4
+    1106: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1109: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    1112: aastore
+    1113: dup
+    1114: bipush        50
+    1116: iconst_1
+    1117: dup
+    1118: pop2
+    1119: ldc           #237                // String \u00174
+    1121: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1124: ldc           #239                // String I0
+    1126: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1129: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    1132: aastore
+    1133: dup
+    1134: bipush        51
+    1136: iconst_1
+    1137: dup
+    1138: pop2
+    1139: ldc           #241                // String \u000b+
+    1141: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1144: ldc           #101                // String D;
+    1146: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1149: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    1152: aastore
+    1153: dup
+    1154: bipush        52
+    1156: iconst_1
+    1157: dup
+    1158: pop2
+    1159: ldc           #243                // String \u001d9
+    1161: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1164: ldc           #101                // String D;
+    1166: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1169: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    1172: aastore
+    1173: dup
+    1174: bipush        53
+    1176: iconst_1
+    1177: dup
+    1178: pop2
+    1179: ldc           #245                // String \u0013
+    1181: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1184: ldc           #153                // String D&
+    1186: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1189: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    1192: aastore
+    1193: dup
+    1194: bipush        54
+    1196: iconst_1
+    1197: dup
+    1198: pop2
+    1199: ldc           #247                // String \u001c*
+    1201: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1204: ldc           #157                // String Q!
+    1206: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1209: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    1212: aastore
+    1213: dup
+    1214: bipush        55
+    1216: iconst_1
+    1217: dup
+    1218: pop2
+    1219: ldc           #249                // String \u001f*
+    1221: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1224: ldc           #153                // String D&
+    1226: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1229: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    1232: aastore
+    1233: dup
+    1234: bipush        56
+    1236: iconst_1
+    1237: dup
+    1238: pop2
+    1239: ldc           #251                // String \u001d4
+    1241: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1244: ldc           #153                // String D&
+    1246: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1249: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    1252: aastore
+    1253: dup
+    1254: bipush        57
+    1256: iconst_1
+    1257: dup
+    1258: pop2
+    1259: ldc           #253                // String \u001d7
+    1261: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1264: ldc           #153                // String D&
+    1266: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1269: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    1272: aastore
+    1273: dup
+    1274: bipush        58
+    1276: iconst_1
+    1277: dup
+    1278: pop2
+    1279: ldc           #255                // String \u000e=
+    1281: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1284: ldc           #153                // String D&
+    1286: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1289: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    1292: aastore
+    1293: dup
+    1294: bipush        59
+    1296: iconst_1
+    1297: dup
+    1298: pop2
+    1299: ldc_w         #257                // String \b=
+    1302: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1305: ldc           #153                // String D&
+    1307: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1310: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    1313: aastore
+    1314: dup
+    1315: bipush        60
+    1317: iconst_1
+    1318: dup
+    1319: pop2
+    1320: ldc_w         #259                // String \u00049
+    1323: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1326: ldc           #101                // String D;
+    1328: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1331: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    1334: aastore
+    1335: dup
+    1336: bipush        61
+    1338: iconst_1
+    1339: dup
+    1340: pop2
+    1341: ldc_w         #261                // String \u0010?
+    1344: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1347: ldc           #101                // String D;
+    1349: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1352: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    1355: aastore
+    1356: dup
+    1357: bipush        62
+    1359: iconst_1
+    1360: dup
+    1361: pop2
+    1362: ldc_w         #263                // String \u0015=
+    1365: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1368: ldc           #101                // String D;
+    1370: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1373: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    1376: aastore
+    1377: dup
+    1378: bipush        63
+    1380: iconst_1
+    1381: dup
+    1382: pop2
+    1383: ldc_w         #265                // String \u00190
+    1386: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1389: ldc           #101                // String D;
+    1391: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1394: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    1397: aastore
+    1398: dup
+    1399: bipush        64
+    1401: iconst_1
+    1402: dup
+    1403: pop2
+    1404: ldc_w         #267                // String \u001b,
+    1407: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1410: ldc_w         #269                // String @8
+    1413: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1416: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    1419: aastore
+    1420: dup
+    1421: bipush        65
+    1423: iconst_1
+    1424: dup
+    1425: pop2
+    1426: ldc_w         #271                // String \u001a\"
+    1429: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1432: ldc           #227                // String @\'
+    1434: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1437: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    1440: aastore
+    1441: dup
+    1442: bipush        66
+    1444: iconst_1
+    1445: dup
+    1446: pop2
+    1447: ldc_w         #273                // String \u00139
+    1450: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1453: ldc           #227                // String @\'
+    1455: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1458: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    1461: aastore
+    1462: dup
+    1463: bipush        67
+    1465: iconst_1
+    1466: dup
+    1467: pop2
+    1468: ldc_w         #275                // String \n6
+    1471: invokestatic  #52                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1474: ldc           #227                // String @\'
+    1476: invokestatic  #57                 // Method com/package/b.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+    1479: invokestatic  #63                 // InterfaceMethod java/util/Map.entry:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    1482: aastore
+    1483: invokestatic  #279                // InterfaceMethod java/util/Map.ofEntries:([Ljava/util/Map$Entry;)Ljava/util/Map;
+    1486: putstatic     #281                // Field b:Ljava/util/Map;
+    1489: return
+
+  public java.lang.String anyValidIdentifierName();
+    Code:
+       0: aload_0
+       1: getfield      #42                 // Field m:Ljava/lang/String;
+       4: areturn
+}

@@ -1,0 +1,55 @@
+Compiled from "na"
+public class com.package.ca {
+  public com.package.ca();
+    Code:
+       0: aload_0
+       1: invokespecial #9                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static boolean anyValidIdentifierName();
+    Code:
+       0: ldc           #15                 // String HcCt\'_CtYcMl
+       2: invokestatic  #20                 // Method com/package/Q.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       5: invokestatic  #26                 // Method java/lang/System.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+       8: astore_0
+       9: iconst_3
+      10: iconst_2
+      11: ishr
+      12: iconst_1
+      13: dup
+      14: pop2
+      15: istore_1
+      16: aload_0
+      17: ldc           #28                 // String \u000b6
+      19: invokestatic  #31                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      22: invokevirtual #37                 // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+      25: ifne          78
+      28: new           #39                 // class javafx/scene/control/Alert
+      31: dup
+      32: getstatic     #45                 // Field javafx/scene/control/Alert$AlertType.WARNING:Ljavafx/scene/control/Alert$AlertType;
+      35: invokespecial #48                 // Method javafx/scene/control/Alert."<init>":(Ljavafx/scene/control/Alert$AlertType;)V
+      38: astore_2
+      39: aload_0
+      40: aload_2
+      41: dup_x1
+      42: ldc           #50                 // String `Ạ`F\u0003aÃm\tCwX\u000eeIõ@i\u0002vƅƴgN\u0006rBçAj
+      44: invokestatic  #20                 // Method com/package/Q.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      47: invokevirtual #54                 // Method javafx/scene/control/Alert.setTitle:(Ljava/lang/String;)V
+      50: invokedynamic #65,  0             // InvokeDynamic #0:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      55: invokevirtual #68                 // Method javafx/scene/control/Alert.setHeaderText:(Ljava/lang/String;)V
+      58: aload_2
+      59: dup
+      60: ldc           #70                 // String S[ẩX+Vệ{\u000bUæC\'Hæ^6UẬL$Ucẛ~\rrẠBY#xKq\'\r0\u001e\u0007dz\u0018lCàPd\u001cbÔ`\u001ekWẲY\'\u0012$ẝx\u001eoẟj\u0011nẗun\u0014tGx.\u0007:\u001bėổ\u000bOtÛiY,Gề_+RlÂe]\'@\u007f\u007fK\u001enGỞT)
+      62: invokestatic  #31                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      65: invokevirtual #73                 // Method javafx/scene/control/Alert.setContentText:(Ljava/lang/String;)V
+      68: invokevirtual #77                 // Method javafx/scene/control/Alert.showAndWait:()Ljava/util/Optional;
+      71: iconst_m1
+      72: ineg
+      73: dup
+      74: dup
+      75: pop2
+      76: istore_1
+      77: pop
+      78: iload_1
+      79: ireturn
+}

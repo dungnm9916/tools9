@@ -1,0 +1,32 @@
+Compiled from "g"
+public class com.package.v {
+  public final com.package.D A;
+
+  public final java.lang.String C;
+
+  public final com.example.fxproject.module.NativeCap m;
+
+  public final boolean anyValidIdentifierName;
+
+  public com.package.v(com.package.D, com.example.fxproject.module.NativeCap, boolean, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload         4
+       3: astore_0
+       4: astore        4
+       6: aload_0
+       7: aload         4
+       9: dup_x1
+      10: iload_3
+      11: aload_2
+      12: aload         4
+      14: dup_x1
+      15: aload_1
+      16: aload         4
+      18: invokespecial #18                 // Method java/lang/Object."<init>":()V
+      21: putfield      #20                 // Field A:Lcom/package/D;
+      24: putfield      #22                 // Field m:Lcom/example/fxproject/module/NativeCap;
+      27: putfield      #24                 // Field anyValidIdentifierName:Z
+      30: putfield      #26                 // Field C:Ljava/lang/String;
+      33: return
+}

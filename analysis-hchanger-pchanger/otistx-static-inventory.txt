@@ -1,0 +1,146 @@
+JARS [('OtisTX-changer-1.1\\data\\app\\OtisTX-changer.jar', '7096eaef9ee367568e49c7274113249a4b7aba042023d408be1ff6134cf584c9', 247), ('Pchanger-4.4-Extended\\Pchanger-4.4-Extended.jar', '590a226a63ddb206d12de44c9820d7fdcfddd490f6e58bba70bbb55130bb482e', 178)]
+CHANGED ["META-INF/MANIFEST.MF", "com/example/fxproject/HelloApplication.class", "com/example/fxproject/controller/LocationDialogController.class", "com/example/fxproject/css/css_hello-view.css", "com/example/fxproject/ext/AdbWifiConnection.class", "com/example/fxproject/ext/AutoChange.class", "com/example/fxproject/ext/ChangeDiagnostics.class", "com/example/fxproject/ext/DeviceWifi.class", "com/example/fxproject/ext/DeviceWifiUi.class", "com/example/fxproject/ext/ExtendedUi.class", "com/example/fxproject/ext/FinishSetup.class", "com/example/fxproject/ext/NoKeyMode.class", "com/example/fxproject/ext/OriginalLauncher.class", "com/example/fxproject/ext/PreparedProfile.class", "com/example/fxproject/ext/RecoveryIdentity.class", "com/example/fxproject/ext/RecoveryTransaction.class", "com/example/fxproject/ext/RestoreFlow.class", "com/example/fxproject/fxml/hello-view.fxml", "com/example/fxproject/fxml/images/letter-p.png", "com/example/fxproject/fxml/images/p.png", "com/package/D.class", "com/package/Da.class", "com/package/Ga.class", "com/package/Ha.class", "com/package/J.class", "com/package/M.class", "com/package/Oa.class", "com/package/V.class", "com/package/X.class", "com/package/aa.class", "com/package/b.class", "com/package/ca.class", "com/package/f.class", "com/package/i.class", "com/package/la.class", "com/package/m.class", "com/package/o.class", "com/package/q.class", "com/package/t.class", "com/package/va.class", "com/package/y.class", "pchanger-extra/apply-profile.sh"]
+ADDED ["com/example/fxproject/branding/icon-128.png", "com/example/fxproject/branding/icon-16.png", "com/example/fxproject/branding/icon-256.png", "com/example/fxproject/branding/icon-32.png", "com/example/fxproject/branding/icon-48.png", "com/example/fxproject/branding/icon-64.png", "com/example/fxproject/branding/wordmark.png", "com/example/fxproject/ext/ApkDirectoryInstaller$AppSet.class", "com/example/fxproject/ext/ApkDirectoryInstaller$Prepared.class", "com/example/fxproject/ext/ApkDirectoryInstaller.class", "com/example/fxproject/ext/AsyncProfiles$1.class", "com/example/fxproject/ext/AsyncProfiles$Store.class", "com/example/fxproject/ext/AsyncProfiles.class", "com/example/fxproject/ext/AutomationHooks$Context.class", "com/example/fxproject/ext/AutomationHooks.class", "com/example/fxproject/ext/BackupDialogOwner.class", "com/example/fxproject/ext/BackupOutput.class", "com/example/fxproject/ext/BackupStringGetter.class", "com/example/fxproject/ext/ChangeDiagnostics$Session.class", "com/example/fxproject/ext/ChangeRecovery$Sleeper.class", "com/example/fxproject/ext/ChangeRecovery.class", "com/example/fxproject/ext/CheckedShell$Frame.class", "com/example/fxproject/ext/CheckedShell$Token.class", "com/example/fxproject/ext/CheckedShell.class", "com/example/fxproject/ext/DesktopIdentity.class", "com/example/fxproject/ext/OtisTXBranding.class", "com/example/fxproject/ext/OtisTXLog$1.class", "com/example/fxproject/ext/OtisTXLog.class", "com/example/fxproject/ext/ProfileApplicationReport$1.class", "com/example/fxproject/ext/ProfileApplicationReport$Evidence.class", "com/example/fxproject/ext/ProfileApplicationReport$Plan.class", "com/example/fxproject/ext/ProfileApplicationReport$Reader.class", "com/example/fxproject/ext/ProfileApplicationReport$Report.class", "com/example/fxproject/ext/ProfileApplicationReport$Row.class", "com/example/fxproject/ext/ProfileApplicationReport$State.class", "com/example/fxproject/ext/ProfileApplicationReport.class", "com/example/fxproject/ext/ProfileReportUi$1.class", "com/example/fxproject/ext/ProfileReportUi$2.class", "com/example/fxproject/ext/ProfileReportUi.class", "com/example/fxproject/ext/ShopeeApkCache.class", "com/example/fxproject/ext/ShopeeAutomation$Run.class", "com/example/fxproject/ext/ShopeeAutomation$Services.class", "com/example/fxproject/ext/ShopeeAutomation.class", "com/example/fxproject/ext/ShopeeAutomationUi$Entry.class", "com/example/fxproject/ext/ShopeeAutomationUi.class", "com/example/fxproject/ext/ShopeeDeviceFlow$LauncherShell.class", "com/example/fxproject/ext/ShopeeDeviceFlow$Task.class", "com/example/fxproject/ext/ShopeeDeviceFlow$UiHierarchyBusyException.class", "com/example/fxproject/ext/ShopeeDeviceFlow.class", "com/example/fxproject/ext/ShopeeLink.class", "com/example/fxproject/ext/ShopeeLinkUi$1.class", "com/example/fxproject/ext/ShopeeLinkUi$Launcher.class", "com/example/fxproject/ext/ShopeeLinkUi$Store.class", "com/example/fxproject/ext/ShopeeLinkUi.class", "com/example/fxproject/ext/ShopeeScreen$Target.class", "com/example/fxproject/ext/ShopeeScreen.class", "com/example/fxproject/ext/SyntheticContacts$State.class", "com/example/fxproject/ext/SyntheticContacts.class", "com/example/fxproject/ext/UiRendering.class", "com/example/fxproject/ext/UiTasks$Confirmation.class", "com/example/fxproject/ext/UiTasks$Scan.class", "com/example/fxproject/ext/UiTasks.class", "com/example/fxproject/ext/ViewProcess$LoggedProcess$1.class", "com/example/fxproject/ext/ViewProcess$LoggedProcess.class", "com/example/fxproject/ext/ViewProcess.class", "com/example/fxproject/ext/WorkflowWindows.class", "com/example/fxproject/ext/contacts-helper.apk", "com/example/fxproject/ext/otistx-orbit.css", "com/example/fxproject/ext/workflow-windows.css"]
+ROM SHA 22bbb022fa341e9412e04471467118823de6ba856a92c28c032e173ffbf840fa
+ROM entries ['META-INF/com/android/metadata', 'system.new.dat.br', 'system.patch.dat', 'vendor.new.dat.br', 'vendor.patch.dat', 'META-INF/com/google/android/update-binary.elixir', 'META-INF/com/google/android/updater-script', 'boot.img', 'system.transfer.list', 'vendor.transfer.list', 'META-INF/com/android/otacert', 'META-INF/com/google/android/update-binary', 'otistx-port/payload/system/apex/com.android.runtime/bin/crash_dump32', 'otistx-port/payload/system/apex/com.android.runtime/bin/crash_dump64', 'otistx-port/payload/system/apex/com.android.runtime/bin/linker', 'otistx-port/payload/system/apex/com.android.runtime/bin/linker64', 'otistx-port/payload/system/apex/com.android.runtime/bin/linkerconfig', 'otistx-port/payload/system/apex/com.android.runtime/lib/bionic/libc.so', 'otistx-port/payload/system/apex/com.android.runtime/lib/bionic/libdl.so', 'otistx-port/payload/system/apex/com.android.runtime/lib/bionic/libdl_android.so', 'otistx-port/payload/system/apex/com.android.runtime/lib/bionic/libm.so', 'otistx-port/payload/system/apex/com.android.runtime/lib/libc_malloc_debug.so', 'otistx-port/payload/system/apex/com.android.runtime/lib/libc_malloc_hooks.so', 'otistx-port/payload/system/apex/com.android.runtime/lib64/bionic/libc.so', 'otistx-port/payload/system/apex/com.android.runtime/lib64/bionic/libdl.so', 'otistx-port/payload/system/apex/com.android.runtime/lib64/bionic/libdl_android.so', 'otistx-port/payload/system/apex/com.android.runtime/lib64/bionic/libm.so', 'otistx-port/payload/system/apex/com.android.runtime/lib64/libc_malloc_debug.so', 'otistx-port/payload/system/apex/com.android.runtime/lib64/libc_malloc_hooks.so', 'otistx-port/payload/system/apex/com.android.wifi/javalib/framework-wifi.jar', 'otistx-port/payload/system/bin/bootstrap/linker', 'otistx-port/payload/system/bin/bootstrap/linker64', 'otistx-port/payload/system/bin/bootstrap/linkerconfig', 'otistx-port/payload/system/bin/mdnsd', 'otistx-port/payload/system/bin/snapuserd', 'otistx-port/payload/system/build.prop', 'otistx-port/payload/system/etc/selinux/plat_file_contexts', 'otistx-port/payload/system/etc/selinux/plat_property_contexts', 'otistx-port/payload/system/framework/framework.jar', 'otistx-port/payload/system/framework/services.jar', 'otistx-port/payload/system/framework/telephony-common.jar', 'otistx-port/payload/system/lib/bootstrap/libc.so', 'otistx-port/payload/system/lib/bootstrap/libdl.so', 'otistx-port/payload/system/lib/bootstrap/libdl_android.so', 'otistx-port/payload/system/lib/bootstrap/libm.so', 'otistx-port/payload/system/lib/libin_el.so', 'otistx-port/payload/system/lib/libinput.so', 'otistx-port/payload/system/lib/libinputreader.so', 'otistx-port/payload/system/lib/libpchanger_jni.so', 'otistx-port/payload/system/lib/libpchanger_rt.so', 'otistx-port/payload/system/lib64/bootstrap/libc.so', 'otistx-port/payload/system/lib64/bootstrap/libdl.so', 'otistx-port/payload/system/lib64/bootstrap/libdl_android.so', 'otistx-port/payload/system/lib64/bootstrap/libm.so', 'otistx-port/payload/system/lib64/libin_el.so', 'otistx-port/payload/system/lib64/libinput.so', 'otistx-port/payload/system/lib64/libinputreader.so', 'otistx-port/payload/system/lib64/libpchanger_jni.so', 'otistx-port/payload/system/lib64/libpchanger_rt.so', 'otistx-port/manifest.tsv', 'otistx-port/SHA256SUMS', 'otistx-port/delete-preopt.txt', 'otistx-port/NOTICE.txt', 'otistx-port/HUONG-DAN-EXP1.md', 'otistx-port/payload/system/Utils/PchangerExtra.properties', 'otistx-port/payload/system/etc/PchangerExtra.properties', 'otistx-port/payload/system/lib/libandroid_runtime.so', 'otistx-port/payload/system/lib64/libandroid_runtime.so', 'otistx-port/recovery.img', 'otistx-port/payload/system/product/media/bootanimation.zip', 'otistx-port/payload/system/product/etc/wallpaper.png', 'otistx-port/payload/system/product/etc/otistx/visual-defaults.sh']
+SELECTED HASHES [('boot.img', '4894ce9785c19ae3a3e40c6f06fb53bc7c6c821bd115507a529257ada47a9dcc'), ('otistx-port/payload/system/framework/framework.jar', 'df30e51c7d3142e20c60b024497401a58c928066adaebade3b2c0131b677a91e'), ('otistx-port/payload/system/framework/services.jar', '92518a063045940ef1d6ae375e371578617ea602f241a19dd234da35013d721c'), ('otistx-port/payload/system/lib/libpchanger_rt.so', 'c2cbffbde45e2db6368e65ee42e3ca0be49447d2280602a2ae543eb2835ee157'), ('otistx-port/payload/system/lib64/libpchanger_rt.so', '5dee4f01c3810a8279a59cf84d717cc77bb03908fc0a74fd6263253c977b8e1d')]
+UPDATER #!/sbin/sh
+# Elixir 2.0 starlte + OtisTX EXP1: installs the base block OTA, then overlay.
+set -eu
+API="$1"
+OUTFD="$2"
+ZIP="$3"
+case "$OUTFD" in ''|*[!0-9]*) exit 1 ;; esac
+ui() { printf 'ui_print %s\nui_print\n' "$*" > "/proc/self/fd/$OUTFD"; }
+abort() { ui "ERROR: $*"; exit 1; }
+WORK=/tmp/otistx-exp1
+SMNT=/tmp/otistx-system
+DEV=/dev/block/platform/11120000.ufs/by-name/SYSTEM
+STAGE_FILE=/tmp/otistx-install-stage
+stage() { printf '%s\n' "$1" > "$STAGE_FILE"; ui "OTISTX_STAGE:$1"; }
+stage PREPARE
+cleanup() { umount "$SMNT" 2>/dev/null || true; }
+trap cleanup EXIT
+
+# BusyBox chcon can return failure for an unchanged context without -v.
+# Always read back the real context; never accept a mismatched label.
+file_context() {
+    ls -Zd "$1" 2>/dev/null | awk '{for (i=1;i<=NF;i++) if ($i ~ /^[^:]+:object_r:[^:]+:s0$/) {print $i; exit}}'
+}
+apply_label() {
+    LABEL_EXPECTED="$1"
+    LABEL_PATH="$2"
+    LABEL_RC=0
+    chcon -v "$LABEL_EXPECTED" "$LABEL_PATH" >"$WORK/label-last.log" 2>&1 || LABEL_RC=$?
+    LABEL_ACTUAL="$(file_context "$LABEL_PATH")"
+    if [ "$LABEL_ACTUAL" != "$LABEL_EXPECTED" ]; then
+        cat "$WORK/label-last.log" >&2
+        abort "SELinux label mismatch: $LABEL_PATH expected=$LABEL_EXPECTED actual=$LABEL_ACTUAL chcon_exit=$LABEL_RC"
+    fi
+}
+command -v unzip >/dev/null 2>&1 || abort 'Recovery needs unzip'
+command -v sha256sum >/dev/null 2>&1 || abort 'Recovery needs sha256sum'
+command -v chcon >/dev/null 2>&1 || abort 'Recovery needs chcon'
+[ "$(getprop ro.product.device)" = starlte ] || [ "$(getprop ro.build.product)" = starlte ] || abort 'Only S9 Exynos starlte is supported'
+ui 'Elixir + OtisTX EXP1 R4 Extended: app dates / step counter / GPS'
+mkdir -p "$WORK" "$SMNT"
+stage EXTRACTING
+if ! unzip -o "$ZIP" 'META-INF/com/google/android/update-binary.elixir' 'otistx-port/*' -d "$WORK" >"$WORK/extraction.log" 2>&1; then
+    tail -n 20 "$WORK/extraction.log" >&2
+    abort 'Extraction failed'
+fi
+stage PREFLIGHT
+cd "$WORK/otistx-port"
+sha256sum -c SHA256SUMS >/tmp/otistx-checksums.log 2>&1 || abort 'Payload checksum mismatch'
+
+# OtisTX recovery is installed separately from SYSTEM/BOOT by explicit partition path.
+RECOVERY_DEV=/dev/block/platform/11120000.ufs/by-name/RECOVERY
+RECOVERY_IMAGE="$WORK/otistx-port/recovery.img"
+RECOVERY_SIZE=68149248
+[ -b "$RECOVERY_DEV" ] || abort 'Missing starlte RECOVERY partition'
+[ "$(blockdev --getsize64 "$RECOVERY_DEV")" = "$RECOVERY_SIZE" ] || abort 'Unexpected RECOVERY partition size'
+[ "$(sha256sum "$RECOVERY_IMAGE" | awk '{print $1}')" = '8f32d43cfc9cf327cd185ec516d4942647f4a802a1e6d0fdbe7894e2b3566d2d' ] || abort 'OtisTX recovery checksum mismatch'
+[ "$(wc -c < "$RECOVERY_IMAGE")" -lt "$RECOVERY_SIZE" ] || abort 'Recovery image too large'
+RECOVERY_BACKUP=/sdcard/OtisTX-backups/RECOVERY-before-OtisTX.img
+mkdir -p /sdcard/OtisTX-backups || abort 'Cannot create recovery backup directory'
+# Never overwrite the first recovery backup when the ROM is installed again.
+if [ ! -e "$RECOVERY_BACKUP" ]; then
+    dd if="$RECOVERY_DEV" of="$RECOVERY_BACKUP.tmp" bs=1048576 || abort 'Recovery backup failed'
+    [ "$(wc -c < "$RECOVERY_BACKUP.tmp")" = "$RECOVERY_SIZE" ] || abort 'Incomplete recovery backup'
+    [ "$(sha256sum "$RECOVERY_BACKUP.tmp" | awk '{print $1}')" = "$(sha256sum "$RECOVERY_DEV" | awk '{print $1}')" ] || abort 'Recovery backup verification failed'
+    mv "$RECOVERY_BACKUP.tmp" "$RECOVERY_BACKUP" || abort 'Cannot preserve recovery backup'
+fi
+
+# Refuse unsupported recovery label handling before writing the base ROM.
+: > "$WORK/label-probe"
+awk -F '\t' '{print $5}' manifest.tsv | sort -u > "$WORK/required-contexts"
+while IFS= read -r context; do
+    apply_label "$context" "$WORK/label-probe"
+done < "$WORK/required-contexts"
+chmod 0755 "$WORK/META-INF/com/google/android/update-binary.elixir"
+for point in /system /system_root; do
+    if awk -v p="$point" '$2==p {found=1} END {exit !found}' /proc/mounts; then
+        umount "$point" || abort "Cannot unmount $point before block OTA"
+    fi
+done
+stage BASE_WRITE_STARTED
+ui 'Installing original Elixir block OTA'
+"$WORK/META-INF/com/google/android/update-binary.elixir" "$API" "$OUTFD" "$ZIP" || abort 'Elixir base installation failed'
+for point in /system /system_root; do
+    if awk -v p="$point" '$2==p {found=1} END {exit !found}' /proc/mounts; then
+        umount "$point" || abort "Cannot unmount $point"
+    fi
+done
+mount -t ext4 -o rw "$DEV" "$SMNT" || abort 'Cannot mount installed SYSTEM read/write'
+[ -f "$SMNT/system/build.prop" ] || abort 'Expected system-as-root layout'
+grep -q '^org.elixir.version=2.0$' "$SMNT/system/build.prop" || abort 'Installed base is not Elixir 2.0'
+stage OVERLAY_WRITE_STARTED
+ui 'Applying synchronized framework / JNI / Wi-Fi / Bionic port'
+TAB="$(printf '\t')"
+while IFS="$TAB" read -r path uid gid mode context; do
+    case "$path" in system/*) ;; *) abort 'Invalid payload path' ;; esac
+    dest="$SMNT/$path"
+    [ ! -L "$dest" ] || abort "Unexpected symlink: $path"
+    mkdir -p "$(dirname "$dest")"
+    cp "payload/$path" "$dest" || abort "Copy failed: $path"
+    chown "$uid:$gid" "$dest" || abort "Owner failed: $path"
+    chmod "$mode" "$dest" || abort "Mode failed: $path"
+    apply_label "$context" "$dest"
+done < manifest.tsv
+mkdir -p "$SMNT/system/Utils"
+chown 0:0 "$SMNT/system/Utils"
+chmod 0755 "$SMNT/system/Utils"
+apply_label u:object_r:system_file:s0 "$SMNT/system/Utils"
+while IFS= read -r path; do
+    case "$path" in system/framework/*|system/apex/com.android.art/javalib/*) ;; *) abort 'Invalid preopt path' ;; esac
+    rm -f "$SMNT/$path" || abort "Preopt cleanup failed: $path"
+done < delete-preopt.txt
+# Verify every installed file against the package checksum.
+while read -r hash path; do
+    rel="${path#payload/}"
+    actual="$(sha256sum "$SMNT/$rel")"
+    actual="${actual%% *}"
+    [ "$actual" = "$hash" ] || abort "Installed checksum mismatch: $rel"
+done < SHA256SUMS
+ui 'Installing OtisTX visual defaults'
+sh "$WORK/otistx-port/payload/system/product/etc/otistx/visual-defaults.sh" "$SMNT" || abort 'Visual defaults failed'
+sync
+umount "$SMNT" || abort 'Cannot unmount SYSTEM'
+
+stage RECOVERY_WRITE_STARTED
+ui 'Installing OtisTX Recovery (TWRP / TeamWin)'
+dd if="$RECOVERY_IMAGE" of="$RECOVERY_DEV" bs=4096 conv=fsync || abort 'Recovery write failed'
+RECOVERY_VERIFY=/tmp/otistx-recovery-readback.img
+RECOVERY_BLOCKS=$(( $(wc -c < "$RECOVERY_IMAGE") / 4096 ))
+# Image is page aligned; append padding to a 4096 boundary in the package.
+dd if="$RECOVERY_DEV" of="$RECOVERY_VERIFY" bs=4096 count="$RECOVERY_BLOCKS" || abort 'Recovery readback failed'
+[ "$(sha256sum "$RECOVERY_VERIFY" | awk '{print $1}')" = '8f32d43cfc9cf327cd185ec516d4942647f4a802a1e6d0fdbe7894e2b3566d2d' ] || abort 'Recovery readback checksum mismatch'
+# A stored custom theme can override the image theme. Preserve it outside the active path.
+if [ -f /sdcard/TWRP/theme/ui.zip ]; then
+    mv /sdcard/TWRP/theme/ui.zip "/sdcard/OtisTX-backups/ui-before-OtisTX-$(date +%s).zip" || abort 'Cannot archive old TWRP theme'
+fi
+
+stage COMPLETE
+ui 'OtisTX Extended installed. First boot recompiles ART. Hardware validation is still required.'
+exit 0
+

@@ -1,0 +1,542 @@
+/* Dark-mode theme for P-Changer (Windows-style) */
+.root {
+    -fx-font-family: "Segoe UI Semibold", sans-serif;
+    -fx-background-radius: 10px;
+}
+
+
+#IconPchanger {
+    -fx-font-family: "Segoe UI Bold", sans-serif;
+    -fx-font-size: 18px;
+}
+/* Main background */
+#anchorPaneID {
+    -fx-background-color: #171918;
+}
+/* GLOBAL: ẩn nền của tất cả ScrollPane và viewport */
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-background-radius: 15px;
+}
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+    -fx-padding: 8px;
+}
+
+/* TẤT CẢ ScrollBar (ẩn nền track) */
+.scroll-bar {
+    -fx-background-color: transparent;
+}
+
+/* === Vertical ScrollBar: dày 4px, màu dark thumb === */
+.scroll-bar:vertical {
+    -fx-pref-width: 7px;
+}
+
+/* Ẩn các nút tăng giảm (arrow buttons) */
+.scroll-bar:vertical > .increment-button,
+.scroll-bar:vertical > .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+    -fx-shape: null;
+}
+
+/* Track (nền) */
+.scroll-bar:vertical .track {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+}
+
+/* Thumb */
+.scroll-bar:vertical .thumb {
+    -fx-background-color: #CE93E8;
+    -fx-background-insets: 0;
+    -fx-background-radius: 7px;
+    -fx-padding: 0;
+}
+
+/* Hover / Press */
+.scroll-bar:vertical .thumb:hover {
+    -fx-background-color: #ba5de3;
+}
+.scroll-bar:vertical .thumb:pressed {
+    -fx-background-color: #ba5de3;
+}
+#vItemHolder {
+    -fx-background-color: #3b3b3b;
+    -fx-background-radius: 15px;
+    -fx-padding: 5 0 0 0;
+}
+/* 1. Đặt focus-color trong suốt */
+.tab-pane {
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+/* TabPane styling */
+/* 1. Ẩn background mặc định dưới các tab */
+.tab-pane > .tab-header-area > .tab-header-background {
+    -fx-background-color: transparent;
+}
+
+/* 2. Đặt nền cho vùng header (chứa các tab) và xoá viền */
+.tab-pane > .tab-header-area {
+    -fx-background-radius: 10 10 0 0;
+    -fx-background-color: #232323;  /* màu bạn muốn */
+    -fx-border-color: transparent;
+}
+
+/* 3. Định dạng từng tab: nền, padding, border */
+.tab-pane > .tab-header-area > .headers-region > .tab {
+    -fx-background-color: #232323;
+    -fx-background-insets: 0;
+    -fx-background-radius: 0;
+    -fx-border-color: transparent;
+    -fx-border-insets: 0;
+    -fx-border-width: 0;
+    -fx-padding: 6 12 6 12;
+}
+
+/* 4. Tab đang được chọn giữ nguyên nền cho “liền mạch” */
+.tab-pane > .tab-header-area > .headers-region > .tab:selected {
+    -fx-background-color: #232323;
+}
+
+/* 5. Ẩn thanh gạch dưới (selection-bar) */
+.tab-pane > .tab-header-area > .selection-bar {
+    -fx-background-color: transparent;
+}
+/*Màu nền tab*/
+.tab-pane > .tab-content-area {
+    -fx-background-color: #1D1D1D;
+    -fx-background-radius: 0 0 10 10;
+}
+.custom-tab-pane .tab-header-area {
+    -fx-border-color: transparent transparent black transparent;   /* Chỉ kẻ đáy */
+    -fx-border-width: 0 0 1 0;                                     /* Độ dày 1px */
+}
+
+/*Tab Title Text*/
+.tab-header-area .tab:hover .tab-label {
+    -fx-text-fill: #9e9e9e;
+    -fx-cursor: hand;
+}
+
+.tab-header-area .tab .tab-label {
+    -fx-text-fill: #737171;
+    -fx-font-size: 14px;
+    -fx-transition: all 0.2s ease-in-out;
+    -fx-graphic-text-gap: 10px;
+}
+.tab-header-area .tab:selected .tab-label {
+    -fx-text-fill: #ffffff;
+    -fx-background-color: #2a2a2a;
+}
+
+
+/* 1. Style chung cho vùng hiển thị (bao gồm padding, border, background) */
+.combo-box,
+.choice-box {
+    -fx-pref-width: 150px;
+    -fx-pref-height: 30px;
+    -fx-background-color: #2b2b2b;
+    -fx-background-radius: 6;
+    -fx-border-color: #444;     /* Bạn có thể thay màu border tùy ý */
+    -fx-border-width: 1;
+    -fx-border-radius: 6;
+    -fx-alignment: center-left;
+    -fx-padding: 0 8 0 8;        /* Khoảng cách text ↔ border */
+}
+
+/* 2. Cho ComboBox editable / non-editable */
+.combo-box .text-field {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+    -fx-text-fill: #ddd;        /* Màu chữ bên trong */
+}
+
+/* 3. Nút mũi tên (arrow button) */
+.combo-box .arrow-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0 6 0 6;
+}
+
+/* 4. Hình mũi tên */
+.combo-box .arrow {
+    -fx-translate-x: -2px;
+    -fx-shape: "M0,0 L8,0 L4,5 Z"; /* tam giác nhỏ */
+    -fx-background-color: #918f8f;     /* Màu mũi tên */
+}
+
+/* 5. Popup list: nền + cell */
+.combo-box-popup .list-view {
+    -fx-background-color: #2b2b2b;
+    -fx-control-inner-background: #2b2b2b;
+}
+
+.combo-box-popup .list-cell {
+    -fx-text-fill: #e8e8e8;
+    -fx-padding: 4 8;
+}
+
+.combo-box-popup .list-cell:hover {
+    -fx-background-color: #3c3f41;
+}
+
+/* 6. Khi chọn item xong, reset về màu mặc định */
+.combo-box:selected,
+.combo-box:focused {
+    /* nếu bạn muốn highlight viền khi focus */
+    -fx-border-color: #5a9;
+}
+/* Ẩn hoàn toàn border và background của TextField */
+.combo-box .text-field {
+    -fx-background-color: transparent;   /* Xóa background */
+    -fx-background-insets: 0;             /* Loại bỏ inset mặc định */
+    -fx-background-radius: 0;             /* Loại bỏ bo góc nếu có */
+    -fx-border-width: 0;                  /* Xóa border */
+    -fx-padding: 0 8;                     /* Tùy chỉnh padding ngang */
+}
+
+/* Khi focus hoặc hover vẫn giữ ẩn border */
+.combo-box .text-field:hover,
+.combo-box .text-field:focused,
+.combo-box .text-field:pressed {
+    -fx-border-width: 0;
+    -fx-background-color: transparent;
+}
+
+
+/* TextField styling */
+.text-field, .TextFieldColor {
+    -fx-background-color: #2B2B2B;
+    -fx-text-fill: #F3F3F3;
+    -fx-prompt-text-fill: #BBBBBB;
+    -fx-background-radius: 5px;
+    -fx-border-color: #3F3F46;
+    -fx-border-radius: 5px;
+}
+
+/* Labels */
+.label {
+    -fx-text-fill: #F3F3F3;
+}
+
+/* CheckBoxes */
+.check-box {
+    -fx-text-fill: #F3F3F3;
+}
+.check-box .box {
+    -fx-border-color: #3F3F46;
+}
+.check-box:selected .box {
+    -fx-background-color: #0078D7;
+}
+
+/* Buttons */
+.button {
+    -fx-text-fill: #F3F3F3;
+    -fx-background-color: transparent;
+}
+.button:hover {
+    -fx-background-color: #59595d;
+}
+.button .graphic {
+    -fx-effect: null;
+}
+/* Reload button special */
+.button.ReloadButton {
+    -fx-font-size: 12px;
+}
+.button.ReloadButton:hover {
+    -fx-background-color: #454546;
+}
+
+/* Panels with border */
+.borderPanel {
+    -fx-border-color: #525152;
+    -fx-border-width: 1px;
+    -fx-border-radius: 15px;
+}
+
+/* Titles on panels */
+.borderBackgroundTitle {
+    -fx-background-color: #1D1D1D;
+    -fx-text-fill: #BBBBBB;
+    -fx-padding: 4px 4px;
+}
+
+/* 1. Nền cho toàn bộ MenuBar */
+.menu-bar {
+    -fx-background-color: #232324;
+}
+
+/* 2. Menu (MenuButton) trên thanh MenuBar */
+.menu-bar .menu-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;             /* chữ trắng */
+}
+
+/* 3. Khi rê chuột lên Menu */
+.menu-bar .menu-button:hover {
+    -fx-background-color: #3e576c;    /* màu hover */
+    -fx-background-insets: 0;         /* ép nền trải sát biên */
+    -fx-background-radius: 0;         /* bỏ bo góc nếu có */
+}
+
+/* 4. Menu khi được chọn (đang mở) */
+.menu-bar .menu-button:selected {
+    -fx-background-color: #1a2633;    /* màu cho menu active */
+    -fx-text-fill: white;
+}
+.menu-bar .menu-button:hover .label,
+.menu-bar .menu-button:hover .arrow-button {
+    -fx-background-color: transparent;
+}
+/* 5. Popup chứa MenuItem (ContextMenu/PopupControl) */
+.context-menu, .menu-popup {
+    -fx-background-color: #2b3e50;    /* nền đen xám xanh cho dropdown */
+}
+
+/* 6. MenuItem (dòng trong dropdown) */
+.menu-item {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;             /* chữ trắng */
+    -fx-padding: 6 12;                /* tuỳ chỉnh khoảng cách */
+}
+
+/* 7. MenuItem khi rê chuột (hover) */
+.menu-item:hover {
+    -fx-background-color: #3e576c;    /* nền hover giống menu */
+}
+
+/* 8. MenuItem khi được kích hoạt (armed) */
+.menu-item:armed {
+    -fx-background-color: #1a2633;    /* nền cho item đang click */
+    -fx-text-fill: white;
+}
+
+
+.CustomHBox-Infomation-Device{
+    -fx-pref-width: 240;
+    -fx-pref-height: 30;
+    -fx-padding: 5px;
+}
+
+/* ProgressIndicator container */
+#\#mVboxProgress {
+    -fx-background-color: transparent;
+}
+.check-box .box {
+    -fx-scale-x: 0.8;            /* giảm tỷ lệ ngang */
+    -fx-scale-y: 0.8;
+    -fx-background-color: #656565;
+    -fx-border-color:grey;
+    -fx-border-radius:3px;
+}
+
+.check-box:selected .box {
+    -fx-background-color: #1378c7;
+}
+.check-box:selected > .box > .mark,
+.check-box:indeterminate  > .box > .mark {
+    /* modify mark color */
+    -fx-background-color: #0a0a0a;
+}
+/* Window control buttons */
+.window-controls {
+    -fx-spacing: 0;
+    -fx-alignment: center-right;
+}
+.window-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #BBBBBB;
+    -fx-font-size: 12px;
+    -fx-pref-width: 45px;
+    -fx-pref-height: 32px;
+}
+.window-button-close {
+    -fx-background-color: transparent;
+    -fx-text-fill: #BBBBBB;
+    -fx-font-size: 12px;
+    -fx-pref-width: 45px;
+    -fx-pref-height: 32px;
+}
+.window-button:hover {
+    -fx-background-color: #3F3F46;
+}
+.window-button-close:hover {
+    -fx-background-color: #E81123;
+    -fx-text-fill: white;
+}
+
+/* 1. TableView nền đen */
+.table-view {
+    -fx-background-color: #3B3B3B;
+    -fx-background-radius: 12px;
+}
+/* 1. Nền cho toàn bộ header-area (bao gồm filler nếu nhiều cột) */
+.table-view .column-header-background,
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: #444343;
+    -fx-background-radius: 12px;
+}
+
+/* 2. Chữ trong header (label, sort arrow, close icon nếu có) */
+.table-view .column-header .label,
+.table-view .column-header .arrow,
+.table-view .column-header .tab-close-button {
+    -fx-text-fill: #d2d0d0;
+    -fx-background-color: transparent;
+}
+
+/* 3. Đường phân cách giữa các header-column (tuỳ chỉnh nếu cần) */
+.table-view .column-header-background {
+    -fx-border-color: #333333;   /* màu đường kẻ ngang */
+    -fx-border-width: 0 0 1 0;
+}
+
+/* 4. Cell trong mỗi cột */
+.table-view .cell {
+    -fx-text-fill: #dcdbdb;
+    -fx-font-size: 14px;
+}
+.table-row-cell {
+    -fx-cell-size: 30px;              /* chiều cao dòng tối thiểu (tuỳ chỉnh) */
+}
+.table-row-cell:odd {
+    -fx-background-color: #3B3B3B;   /* màu cho hàng lẻ */
+}
+
+.table-row-cell:even {
+    -fx-background-color: #444444;   /* màu cho hàng chẵn */
+}
+
+/* Khi được chọn vẫn giữ highlight */
+.table-row-cell:selected {
+    -fx-background-color: -fx-selection-bar;
+    -fx-text-fill: -fx-selection-bar-text;
+}
+
+.table-row-cell:filled:selected .cell {
+    -fx-background-color: #9EB9C4;
+    -fx-text-fill: #1f1f1f;
+}
+/* Nếu chỉ muốn nhạt dọc */
+.table-row-cell .table-cell {
+    -fx-border-color: transparent #777777 transparent transparent;
+    -fx-border-width: 0 1px 0 0;   /* đường kẻ dọc mảnh hơn */
+}
+.table-cell {
+    -fx-padding: 4 12 4 12;
+    -fx-alignment: CENTER_LEFT;   /* căn text sang trái, giữa theo chiều dọc */
+}
+/*chuyển màu khi restore*/
+/* tableview-theme.css */
+.table-row-cell.restored {
+    -fx-background-color: #3b4f59;
+    -fx-text-fill: #1f1f1f;
+}
+.table-row-cell.restored:selected {
+    -fx-background-color: derive(-fx-accent, -20%);
+}
+/* 1. Định nghĩa style class cho TextField tìm kiếm */
+.search-field {
+    -fx-background-color: #2b2b2b;        /* nền đen đậm */
+    -fx-text-fill: #eeeeee;              /* chữ nhập sáng */
+    -fx-font-size: 12px;
+    -fx-prompt-text-fill: #9EB9C4;            /* font chữ in nghiêng nếu muốn */
+    -fx-background-radius: 12px;            /* bo góc 6px */
+    -fx-border-radius: 6;                /* bo góc cho viền */
+    -fx-border-color: #444444;               /* độ dày viền */
+    -fx-padding: 6 32 6 12;              /* trên/dưới 6, phải 32 (chừa chỗ icon), trái 12 */
+
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: right 8 center;
+    -fx-background-size: 16 16;
+
+    /* 3. Caret và selection */
+    -fx-highlight-fill: #555555;         /* màu nền khi chọn text */
+    -fx-highlight-text-fill: #ffffff;    /* màu chữ khi chọn text */
+}
+.resize-top {
+    -fx-cursor: n-resize;
+}
+
+.resize-bottom {
+    -fx-cursor: s-resize;
+}
+
+.resize-left {
+    -fx-cursor: w-resize;
+}
+
+.resize-right {
+    -fx-cursor: e-resize;
+}
+.tooltip {
+    -fx-background-color: rgb(230, 210, 152);
+    -fx-background-radius: 6;
+    -fx-text-fill: #000000;
+    -fx-font-size: 12px;
+    -fx-font-family: "Segoe UI", "Roboto", sans-serif;
+    -fx-show-delay: 100ms;
+}
+/* =========================
+   CSS theo id (JavaFX CSS)
+   ========================= */
+
+/* Label: #tvDuongDanBK */
+#tvDuongDanBK {
+    -fx-background-color: #2b2b2b;        /* nền đen đậm */
+    -fx-text-fill: #9EB9C4;              /* chữ nhập sáng */
+    -fx-font-size: 12px;
+    -fx-background-radius: 12px;            /* bo góc 6px */
+    -fx-border-radius: 6;                /* bo góc cho viền */
+    -fx-border-color: #444444;               /* độ dày viền */
+    -fx-padding: 6 32 6 12;              /* trên/dưới 6, phải 32 (chừa chỗ icon), trái 12 */
+
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: right 8 center;
+    -fx-background-size: 16 16;
+
+    /* 3. Caret và selection */
+    -fx-highlight-fill: #555555;         /* màu nền khi chọn text */
+    -fx-highlight-text-fill: #ffffff;    /* màu chữ khi chọn text */
+}
+
+/* Nút: #btnDuongdanBK */
+#btnDuongdanBK {
+    -fx-background-color: #CE93E8;      /* teal-500 */
+    -fx-text-fill: #050404;
+    -fx-font-size: 13px;
+    -fx-padding: 6 10;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(16,185,129,0.25), 10, 0.2, 0, 2);
+}
+
+/* Hover, Pressed, Focus cho nút theo id */
+#btnDuongdanBK:hover {
+    -fx-background-color: #059669;      /* teal-600 */
+}
+
+#btnDuongdanBK:pressed {
+    -fx-background-color: #047857;      /* teal-700 */
+    -fx-translate-y: 0.5;
+}
+
+#btnDuongdanBK:focused {
+    -fx-effect: dropshadow(gaussian, rgba(16,185,129,0.45), 12, 0.25, 0, 0);
+    -fx-background-insets: 0, 1;
+}
+
+/* Disabled state (nếu có dùng) */
+#btnDuongdanBK:disabled {
+    -fx-background-color: #374151;      /* gray-700 */
+    -fx-text-fill: #9ca3af;             /* gray-400 */
+    -fx-effect: none;
+    -fx-cursor: default;
+}

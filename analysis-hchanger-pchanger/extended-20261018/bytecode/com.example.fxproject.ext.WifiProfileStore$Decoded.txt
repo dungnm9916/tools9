@@ -1,0 +1,18 @@
+Compiled from "WifiProfileStore.java"
+public final class com.example.fxproject.ext.WifiProfileStore$Decoded {
+  public final byte[] plain;
+
+  public final boolean legacy;
+
+  com.example.fxproject.ext.WifiProfileStore$Decoded(byte[], boolean);
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: aload_1
+       6: putfield      #2                  // Field plain:[B
+       9: aload_0
+      10: iload_2
+      11: putfield      #3                  // Field legacy:Z
+      14: return
+}

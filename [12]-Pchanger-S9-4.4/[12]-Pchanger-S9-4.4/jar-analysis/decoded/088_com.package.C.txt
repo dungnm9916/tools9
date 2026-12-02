@@ -1,0 +1,4 @@
+Compiled from "j"
+public interface com.package.C {
+  public abstract void anyValidIdentifierName(com.package.D, java.util.Map);
+}

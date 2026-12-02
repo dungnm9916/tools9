@@ -1,0 +1,82 @@
+#!/sbin/sh
+set -eu
+fail() { echo "OtisTX changer: $*" >&2; exit 1; }
+apply_label() {
+ EXPECTED=$1; LABEL_PATH=$2
+ chcon -v "$EXPECTED" "$LABEL_PATH" >/tmp/pchanger-extra-label.log 2>&1 || true
+ ACTUAL_LABEL=$(ls -Zd "$LABEL_PATH" | awk '{for(i=1;i<=NF;i++) if($i ~ /^[^:]+:object_r:[^:]+:s0$/) {print $i; exit}}')
+ [ "$ACTUAL_LABEL" = "$EXPECTED" ] || fail "SELinux label mismatch: $LABEL_PATH"
+}
+[ -n "$(getprop ro.twrp.version)" ] || fail "Requires TWRP"
+case "$(getprop ro.product.device)" in starlte|starltexx) ;; *) fail "Requires S9 starlte recovery" ;; esac
+BLOCK=/dev/block/platform/11120000.ufs/by-name/SYSTEM
+[ -b "$BLOCK" ] || fail "SYSTEM block not found"
+mkdir -p /system_root
+CURRENT=$(awk '$2=="/system_root" {print $1}' /proc/mounts)
+if [ -z "$CURRENT" ]; then mount -t ext4 -o rw "$BLOCK" /system_root || fail "Cannot mount SYSTEM";
+else
+ [ "$(readlink -f "$CURRENT")" = "$(readlink -f "$BLOCK")" ] || fail "Wrong mount source"
+ mount -o remount,rw /system_root || fail "Cannot remount SYSTEM"
+fi
+SYSTEM=/system_root/system
+[ -f "$SYSTEM/build.prop" ] || fail "Missing build.prop"
+grep -q '^ro.build.version.sdk=32$' "$SYSTEM/build.prop" || fail "Requires matching Android 12L API 32 ROM"
+[ "$(sha256sum "$SYSTEM/lib/libandroid_runtime.so" | awk '{print $1}')" = "da780ca2e88d302c06f03c596a00f4b336f328b20b463691759b270e0e11d503" ] || fail "Mismatched GPU runtime: lib/libandroid_runtime.so"
+[ "$(sha256sum "$SYSTEM/lib64/libandroid_runtime.so" | awk '{print $1}')" = "15f71d704ed9dcb9b6f5644dacd1445613cabe3b4ca1d85efdd0d33206363ecb" ] || fail "Mismatched GPU runtime: lib64/libandroid_runtime.so"
+[ "$(sha256sum "$SYSTEM/lib/libpchanger_rt.so" | awk '{print $1}')" = "c2cbffbde45e2db6368e65ee42e3ca0be49447d2280602a2ae543eb2835ee157" ] || fail "Mismatched GPU runtime: lib/libpchanger_rt.so"
+[ "$(sha256sum "$SYSTEM/lib64/libpchanger_rt.so" | awk '{print $1}')" = "5dee4f01c3810a8279a59cf84d717cc77bb03908fc0a74fd6263253c977b8e1d" ] || fail "Mismatched GPU runtime: lib64/libpchanger_rt.so"
+[ "$(sha256sum "$SYSTEM/apex/com.android.wifi/javalib/framework-wifi.jar" | awk '{print $1}')" = "f6e321e02a85d1d2729de4ab3691c5b1a1481656a7f3d59e97cafbd8772455a3" ] || fail "Mismatched Wi-Fi module"
+
+# Verified Extended services, before/after the OtisTX View patch.
+SERVICES_ACTUAL=$(sha256sum "$SYSTEM/framework/services.jar" | awk '{print $1}')
+case "$SERVICES_ACTUAL" in
+ 50189effb34bdb24200b79e5782967c1b3e9b407c653fb53e66118ec59864328|92518a063045940ef1d6ae375e371578617ea602f241a19dd234da35013d721c) ;;
+ *) fail "Install matching Extended services first (services.jar SHA-256: ${SERVICES_ACTUAL:-unavailable})" ;;
+esac
+[ "$(sha256sum "$SYSTEM/framework/framework.jar" | awk '{print $1}')" = "df30e51c7d3142e20c60b024497401a58c928066adaebade3b2c0131b677a91e" ] || fail "Install the matching Extended ROM patch first"
+PROFILE=/tmp/PchangerExtra.properties
+[ -f "$PROFILE" ] || fail "Missing profile"
+grep -qx 'schema=1' "$PROFILE" || fail "Unsupported profile schema"
+mkdir -p "$SYSTEM/Utils"
+chmod 0755 "$SYSTEM/Utils"
+chown 0:0 "$SYSTEM/Utils"
+apply_label u:object_r:system_file:s0 "$SYSTEM/Utils"
+EXPECTED_PROFILE=$(sha256sum "$PROFILE" | awk '{print $1}')
+TX=/tmp/pchanger-extra-profile-transaction
+[ ! -e "$TX" ] || fail "Profile transaction already pending"
+mkdir "$TX"
+for key in primary protected; do
+ if [ "$key" = primary ]; then target="$SYSTEM/Utils/PchangerExtra.properties"; else target="$SYSTEM/etc/PchangerExtra.properties"; fi
+ if [ -f "$target" ]; then cp -p "$target" "$TX/$key"; else touch "$TX/$key.absent"; fi
+done
+rollback_profile() {
+ trap - EXIT HUP INT TERM
+ for key in primary protected; do
+  if [ "$key" = primary ]; then target="$SYSTEM/Utils/PchangerExtra.properties"; else target="$SYSTEM/etc/PchangerExtra.properties"; fi
+  if [ -f "$TX/$key.absent" ]; then rm -f "$target"; else cp -p "$TX/$key" "$target"; fi
+  rm -f "$target.new"
+ done
+ sync
+ echo "Profile apply failed; original copies restored; transaction retained at $TX" >&2
+ exit 1
+}
+trap rollback_profile EXIT HUP INT TERM
+cp "$PROFILE" "$SYSTEM/Utils/PchangerExtra.properties.new"
+chown 0:0 "$SYSTEM/Utils/PchangerExtra.properties.new"
+chmod 0644 "$SYSTEM/Utils/PchangerExtra.properties.new"
+apply_label u:object_r:system_file:s0 "$SYSTEM/Utils/PchangerExtra.properties.new"
+[ "$(sha256sum "$SYSTEM/Utils/PchangerExtra.properties.new" | awk '{print $1}')" = "$EXPECTED_PROFILE" ] || fail "Primary staging checksum"
+cp "$PROFILE" "$SYSTEM/etc/PchangerExtra.properties.new"
+chown 0:0 "$SYSTEM/etc/PchangerExtra.properties.new"
+chmod 0644 "$SYSTEM/etc/PchangerExtra.properties.new"
+apply_label u:object_r:system_file:s0 "$SYSTEM/etc/PchangerExtra.properties.new"
+[ "$(sha256sum "$SYSTEM/etc/PchangerExtra.properties.new" | awk '{print $1}')" = "$EXPECTED_PROFILE" ] || fail "Protected staging checksum"
+mv -f "$SYSTEM/Utils/PchangerExtra.properties.new" "$SYSTEM/Utils/PchangerExtra.properties"
+mv -f "$SYSTEM/etc/PchangerExtra.properties.new" "$SYSTEM/etc/PchangerExtra.properties"
+sync
+[ "$(sha256sum "$SYSTEM/Utils/PchangerExtra.properties" | awk '{print $1}')" = "$EXPECTED_PROFILE" ] || fail "Primary readback checksum"
+[ "$(sha256sum "$SYSTEM/etc/PchangerExtra.properties" | awk '{print $1}')" = "$EXPECTED_PROFILE" ] || fail "Protected readback checksum"
+trap - EXIT HUP INT TERM
+rm -f "$TX/primary" "$TX/protected" "$TX/primary.absent" "$TX/protected.absent"
+rmdir "$TX"
+echo "Profile applied; no data wipe; no reboot."

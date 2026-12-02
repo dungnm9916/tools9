@@ -1,0 +1,717 @@
+Compiled from "ka"
+public final class com.package.ha {
+  public static final java.security.SecureRandom anyValidIdentifierName;
+
+  public static {};
+    Code:
+       0: new           #11                 // class java/security/SecureRandom
+       3: dup
+       4: invokespecial #14                 // Method java/security/SecureRandom."<init>":()V
+       7: putstatic     #16                 // Field anyValidIdentifierName:Ljava/security/SecureRandom;
+      10: return
+
+  public static java.lang.String anyValidIdentifierName(java.lang.String[]);
+    Code:
+       0: getstatic     #16                 // Field anyValidIdentifierName:Ljava/security/SecureRandom;
+       3: aload_0
+       4: dup_x1
+       5: arraylength
+       6: invokevirtual #21                 // Method java/security/SecureRandom.nextInt:(I)I
+       9: aaload
+      10: areturn
+
+  public static int anyValidIdentifierName(int, int);
+    Code:
+       0: iload_0
+       1: iload_1
+       2: istore_0
+       3: istore_1
+       4: getstatic     #16                 // Field anyValidIdentifierName:Ljava/security/SecureRandom;
+       7: iload_0
+       8: iload_1
+       9: dup_x2
+      10: isub
+      11: iconst_3
+      12: iconst_1
+      13: ishr
+      14: dup
+      15: dup
+      16: pop2
+      17: iadd
+      18: invokevirtual #21                 // Method java/security/SecureRandom.nextInt:(I)I
+      21: iadd
+      22: ireturn
+
+  public static java.lang.String anyValidIdentifierName(int);
+    Code:
+       0: iload_0
+       1: istore_1
+       2: iload_1
+       3: newarray       byte
+       5: iconst_1
+       6: dup
+       7: pop2
+       8: astore_0
+       9: getstatic     #16                 // Field anyValidIdentifierName:Ljava/security/SecureRandom;
+      12: aload_0
+      13: invokevirtual #30                 // Method java/security/SecureRandom.nextBytes:([B)V
+      16: new           #32                 // class java/lang/StringBuilder
+      19: dup
+      20: iload_1
+      21: iconst_5
+      22: iconst_1
+      23: ishr
+      24: iconst_1
+      25: dup
+      26: pop2
+      27: imul
+      28: invokespecial #35                 // Method java/lang/StringBuilder."<init>":(I)V
+      31: astore_2
+      32: aload_0
+      33: dup
+      34: astore_0
+      35: arraylength
+      36: istore        4
+      38: iconst_3
+      39: iconst_2
+      40: ishr
+      41: iconst_1
+      42: dup
+      43: pop2
+      44: dup
+      45: istore_3
+      46: iload         4
+      48: if_icmpge     100
+      51: aload_2
+      52: aload_0
+      53: iload_3
+      54: baload
+      55: istore        5
+      57: ldc           #37                 // DECODED "%02x"
+      59: invokestatic  #42                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      62: iconst_m1
+      63: ineg
+      64: dup
+      65: dup
+      66: pop2
+      67: anewarray     #4                  // class java/lang/Object
+      70: iconst_1
+      71: dup
+      72: pop2
+      73: dup
+      74: iconst_3
+      75: iconst_4
+      76: iand
+      77: iconst_1
+      78: dup
+      79: pop2
+      80: iload         5
+      82: invokestatic  #48                 // Method java/lang/Byte.valueOf:(B)Ljava/lang/Byte;
+      85: iinc          3, 1
+      88: aastore
+      89: invokestatic  #54                 // Method java/lang/String.format:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      92: invokevirtual #58                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      95: pop
+      96: iload_3
+      97: goto          46
+     100: aload_2
+     101: invokevirtual #62                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     104: areturn
+
+  public com.package.ha();
+    Code:
+       0: aload_0
+       1: invokespecial #65                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static boolean anyValidIdentifierName(java.lang.String, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: aload_1
+       5: ifnull        23
+       8: aload_1
+       9: aload_0
+      10: invokevirtual #71                 // Method java/lang/String.equalsIgnoreCase:(Ljava/lang/String;)Z
+      13: ifeq          23
+      16: iconst_4
+      17: iconst_5
+      18: ixor
+      19: dup
+      20: dup
+      21: pop2
+      22: ireturn
+      23: iconst_0
+      24: iconst_1
+      25: dup
+      26: pop2
+      27: ireturn
+
+  public static java.lang.String anyValidIdentifierName(java.lang.String);
+    Code:
+       0: aload_0
+       1: astore        4
+       3: bipush        -4
+       5: ineg
+       6: iconst_1
+       7: dup
+       8: pop2
+       9: anewarray     #50                 // class java/lang/String
+      12: iconst_1
+      13: dup
+      14: pop2
+      15: dup
+      16: iconst_3
+      17: iconst_4
+      18: iand
+      19: iconst_1
+      20: dup
+      21: pop2
+      22: ldc           #75                 // DECODED "2.0"
+      24: invokestatic  #42                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      27: aastore
+      28: dup
+      29: iconst_2
+      30: iconst_3
+      31: ixor
+      32: dup
+      33: dup
+      34: pop2
+      35: ldc           #77                 // DECODED "3.0"
+      37: invokestatic  #42                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      40: aastore
+      41: dup
+      42: bipush        -2
+      44: ineg
+      45: iconst_1
+      46: dup
+      47: pop2
+      48: ldc           #79                 // DECODED "3.1"
+      50: invokestatic  #42                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      53: aastore
+      54: dup
+      55: bipush        -3
+      57: ineg
+      58: iconst_1
+      59: dup
+      60: pop2
+      61: ldc           #81                 // DECODED "3.2"
+      63: invokestatic  #42                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      66: aastore
+      67: invokestatic  #83                 // Method anyValidIdentifierName:([Ljava/lang/String;)Ljava/lang/String;
+      70: astore        6
+      72: aload         4
+      74: ifnonnull     133
+      77: bipush        -3
+      79: ineg
+      80: iconst_1
+      81: dup
+      82: pop2
+      83: anewarray     #50                 // class java/lang/String
+      86: iconst_1
+      87: dup
+      88: pop2
+      89: dup
+      90: iconst_3
+      91: iconst_4
+      92: iand
+      93: iconst_1
+      94: dup
+      95: pop2
+      96: ldc           #85                 // DECODED "Mali"
+      98: invokestatic  #42                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     101: aastore
+     102: dup
+     103: iconst_m1
+     104: ineg
+     105: dup
+     106: dup
+     107: pop2
+     108: ldc           #87                 // DECODED "Adreno"
+     110: invokestatic  #42                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     113: aastore
+     114: dup
+     115: iconst_5
+     116: iconst_1
+     117: ishr
+     118: iconst_1
+     119: dup
+     120: pop2
+     121: ldc           #89                 // DECODED "PowerVR"
+     123: invokestatic  #42                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     126: aastore
+     127: invokestatic  #83                 // Method anyValidIdentifierName:([Ljava/lang/String;)Ljava/lang/String;
+     130: goto          138
+     133: aload         4
+     135: invokevirtual #92                 // Method java/lang/String.trim:()Ljava/lang/String;
+     138: astore        5
+     140: aload         5
+     142: ldc           #85                 // DECODED "Mali"
+     144: invokestatic  #42                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     147: invokestatic  #94                 // Method anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;)Z
+     150: ifeq          365
+     153: bipush        31
+     155: bipush        116
+     157: iand
+     158: iconst_1
+     159: dup
+     160: pop2
+     161: bipush        63
+     163: bipush        106
+     165: iand
+     166: iconst_1
+     167: dup
+     168: pop2
+     169: invokestatic  #96                 // Method anyValidIdentifierName:(II)I
+     172: istore_3
+     173: iconst_3
+     174: iconst_2
+     175: ishr
+     176: iconst_1
+     177: dup
+     178: pop2
+     179: bipush        -5
+     181: ineg
+     182: iconst_1
+     183: dup
+     184: pop2
+     185: invokestatic  #96                 // Method anyValidIdentifierName:(II)I
+     188: istore_0
+     189: bipush        127
+     191: bipush        10
+     193: iand
+     194: iconst_1
+     195: dup
+     196: pop2
+     197: bipush        123
+     199: bipush        103
+     201: iand
+     202: iconst_1
+     203: dup
+     204: pop2
+     205: invokestatic  #96                 // Method anyValidIdentifierName:(II)I
+     208: istore_2
+     209: iconst_5
+     210: iconst_3
+     211: ishr
+     212: iconst_1
+     213: dup
+     214: pop2
+     215: bipush        57
+     217: bipush        79
+     219: iand
+     220: iconst_1
+     221: dup
+     222: pop2
+     223: invokestatic  #96                 // Method anyValidIdentifierName:(II)I
+     226: istore_1
+     227: iconst_1
+     228: dup
+     229: pop2
+     230: bipush        -3
+     232: ineg
+     233: iconst_3
+     234: iconst_5
+     235: iand
+     236: dup_x1
+     237: dup
+     238: pop2
+     239: invokestatic  #96                 // Method anyValidIdentifierName:(II)I
+     242: istore        7
+     244: bipush        119
+     246: bipush        15
+     248: iand
+     249: iconst_1
+     250: dup
+     251: pop2
+     252: invokestatic  #98                 // Method anyValidIdentifierName:(I)Ljava/lang/String;
+     255: astore        8
+     257: getstatic     #104                // Field java/util/Locale.US:Ljava/util/Locale;
+     260: ldc           #106                // DECODED "OpenGL ES %s v1.r%dp%d-0%dbet%d.mbs2v%d _0.%s"
+     262: invokestatic  #42                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     265: bipush        111
+     267: bipush        23
+     269: iand
+     270: iconst_1
+     271: dup
+     272: pop2
+     273: anewarray     #4                  // class java/lang/Object
+     276: iconst_1
+     277: dup
+     278: pop2
+     279: dup
+     280: iconst_3
+     281: iconst_4
+     282: iand
+     283: iconst_1
+     284: dup
+     285: pop2
+     286: aload         6
+     288: aastore
+     289: dup
+     290: iconst_m1
+     291: ineg
+     292: dup
+     293: dup
+     294: pop2
+     295: iload_3
+     296: invokestatic  #111                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     299: aastore
+     300: dup
+     301: iconst_5
+     302: iconst_1
+     303: ishr
+     304: iconst_1
+     305: dup
+     306: pop2
+     307: iload_0
+     308: invokestatic  #111                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     311: aastore
+     312: dup
+     313: bipush        -3
+     315: ineg
+     316: iconst_1
+     317: dup
+     318: pop2
+     319: iload_1
+     320: invokestatic  #111                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     323: aastore
+     324: dup
+     325: bipush        -4
+     327: ineg
+     328: iconst_1
+     329: dup
+     330: pop2
+     331: iload         7
+     333: invokestatic  #111                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     336: aastore
+     337: dup
+     338: bipush        -5
+     340: ineg
+     341: iconst_1
+     342: dup
+     343: pop2
+     344: iload_2
+     345: invokestatic  #111                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     348: aastore
+     349: dup
+     350: bipush        111
+     352: bipush        22
+     354: iand
+     355: iconst_1
+     356: dup
+     357: pop2
+     358: aload         8
+     360: aastore
+     361: invokestatic  #114                // Method java/lang/String.format:(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+     364: areturn
+     365: aload         5
+     367: ldc           #87                 // DECODED "Adreno"
+     369: invokestatic  #42                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     372: invokestatic  #94                 // Method anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;)Z
+     375: ifeq          642
+     378: bipush        126
+     380: bipush        121
+     382: iand
+     383: iconst_1
+     384: dup
+     385: pop2
+     386: sipush        26474
+     389: sipush        6653
+     392: iand
+     393: iconst_1
+     394: dup
+     395: pop2
+     396: invokestatic  #96                 // Method anyValidIdentifierName:(II)I
+     399: istore_3
+     400: iconst_3
+     401: iconst_2
+     402: ishr
+     403: iconst_1
+     404: dup
+     405: pop2
+     406: bipush        105
+     408: bipush        31
+     410: iand
+     411: iconst_1
+     412: dup
+     413: pop2
+     414: invokestatic  #96                 // Method anyValidIdentifierName:(II)I
+     417: istore_0
+     418: sipush        10229
+     421: sipush        24559
+     424: iand
+     425: iconst_1
+     426: dup
+     427: pop2
+     428: sipush        24559
+     431: sipush        10233
+     434: iand
+     435: iconst_1
+     436: dup
+     437: pop2
+     438: invokestatic  #96                 // Method anyValidIdentifierName:(II)I
+     441: istore_2
+     442: iconst_1
+     443: dup
+     444: pop2
+     445: bipush        46
+     447: bipush        93
+     449: iand
+     450: iconst_m1
+     451: ineg
+     452: dup_x1
+     453: dup
+     454: pop2
+     455: invokestatic  #96                 // Method anyValidIdentifierName:(II)I
+     458: istore_1
+     459: iconst_1
+     460: dup
+     461: pop2
+     462: bipush        61
+     464: bipush        94
+     466: iand
+     467: iconst_3
+     468: iconst_5
+     469: iand
+     470: dup_x1
+     471: dup
+     472: pop2
+     473: invokestatic  #96                 // Method anyValidIdentifierName:(II)I
+     476: istore        7
+     478: bipush        95
+     480: bipush        39
+     482: iand
+     483: iconst_1
+     484: dup
+     485: pop2
+     486: invokestatic  #98                 // Method anyValidIdentifierName:(I)Ljava/lang/String;
+     489: astore        8
+     491: bipush        63
+     493: bipush        72
+     495: iand
+     496: iconst_1
+     497: dup
+     498: pop2
+     499: invokestatic  #98                 // Method anyValidIdentifierName:(I)Ljava/lang/String;
+     502: iconst_3
+     503: iconst_3
+     504: ixor
+     505: iconst_1
+     506: dup
+     507: pop2
+     508: bipush        63
+     510: bipush        71
+     512: iand
+     513: iconst_1
+     514: dup
+     515: pop2
+     516: invokevirtual #118                // Method java/lang/String.substring:(II)Ljava/lang/String;
+     519: astore        5
+     521: getstatic     #104                // Field java/util/Locale.US:Ljava/util/Locale;
+     524: ldc           #120                // DECODED "OpenGL ES %s V@%d.%d (GIT@%s, I%s) (Date %04d.%02d.%02d)"
+     526: invokestatic  #42                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     529: bipush        59
+     531: bipush        76
+     533: iand
+     534: iconst_1
+     535: dup
+     536: pop2
+     537: anewarray     #4                  // class java/lang/Object
+     540: iconst_1
+     541: dup
+     542: pop2
+     543: dup
+     544: iconst_3
+     545: iconst_2
+     546: ishr
+     547: iconst_1
+     548: dup
+     549: pop2
+     550: aload         6
+     552: aastore
+     553: dup
+     554: iconst_5
+     555: iconst_2
+     556: ishr
+     557: dup
+     558: dup
+     559: pop2
+     560: iload_3
+     561: invokestatic  #111                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     564: aastore
+     565: dup
+     566: iconst_5
+     567: iconst_1
+     568: ishr
+     569: iconst_1
+     570: dup
+     571: pop2
+     572: iload_0
+     573: invokestatic  #111                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     576: aastore
+     577: dup
+     578: bipush        -3
+     580: ineg
+     581: iconst_1
+     582: dup
+     583: pop2
+     584: aload         8
+     586: aastore
+     587: dup
+     588: bipush        -4
+     590: ineg
+     591: iconst_1
+     592: dup
+     593: pop2
+     594: aload         5
+     596: aastore
+     597: dup
+     598: bipush        -5
+     600: ineg
+     601: iconst_1
+     602: dup
+     603: pop2
+     604: iload_2
+     605: invokestatic  #111                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     608: aastore
+     609: dup
+     610: bipush        55
+     612: bipush        78
+     614: iand
+     615: iconst_1
+     616: dup
+     617: pop2
+     618: iload_1
+     619: invokestatic  #111                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     622: aastore
+     623: dup
+     624: bipush        71
+     626: bipush        63
+     628: iand
+     629: iconst_1
+     630: dup
+     631: pop2
+     632: iload         7
+     634: invokestatic  #111                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     637: aastore
+     638: invokestatic  #114                // Method java/lang/String.format:(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+     641: areturn
+     642: iconst_1
+     643: dup
+     644: dup
+     645: pop2
+     646: bipush        -3
+     648: ineg
+     649: iconst_1
+     650: dup
+     651: pop2
+     652: invokestatic  #96                 // Method anyValidIdentifierName:(II)I
+     655: istore_3
+     656: bipush        42
+     658: bipush        95
+     660: iand
+     661: iconst_1
+     662: dup
+     663: pop2
+     664: bipush        25
+     666: bipush        127
+     668: iand
+     669: iconst_1
+     670: dup
+     671: pop2
+     672: invokestatic  #96                 // Method anyValidIdentifierName:(II)I
+     675: istore_0
+     676: ldc           #121                // int 1000000
+     678: ldc           #122                // int 9999999
+     680: invokestatic  #96                 // Method anyValidIdentifierName:(II)I
+     683: istore_2
+     684: bipush        92
+     686: bipush        47
+     688: iand
+     689: iconst_1
+     690: dup
+     691: pop2
+     692: invokestatic  #98                 // Method anyValidIdentifierName:(I)Ljava/lang/String;
+     695: iconst_3
+     696: iconst_4
+     697: iand
+     698: iconst_1
+     699: dup
+     700: pop2
+     701: bipush        106
+     703: bipush        31
+     705: iand
+     706: iconst_1
+     707: dup
+     708: pop2
+     709: invokevirtual #118                // Method java/lang/String.substring:(II)Ljava/lang/String;
+     712: astore_1
+     713: getstatic     #104                // Field java/util/Locale.US:Ljava/util/Locale;
+     716: ldc           #124                // DECODED "OpenGL ES %s build %d.%d@%d hash:%s"
+     718: invokestatic  #42                 // Method com/package/la.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     721: bipush        -5
+     723: ineg
+     724: iconst_1
+     725: dup
+     726: pop2
+     727: anewarray     #4                  // class java/lang/Object
+     730: iconst_1
+     731: dup
+     732: pop2
+     733: dup
+     734: iconst_3
+     735: iconst_2
+     736: ishr
+     737: iconst_1
+     738: dup
+     739: pop2
+     740: aload         6
+     742: aastore
+     743: dup
+     744: iconst_2
+     745: iconst_3
+     746: ixor
+     747: dup
+     748: dup
+     749: pop2
+     750: iload_3
+     751: invokestatic  #111                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     754: aastore
+     755: dup
+     756: bipush        -2
+     758: ineg
+     759: iconst_1
+     760: dup
+     761: pop2
+     762: iload_0
+     763: invokestatic  #111                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     766: aastore
+     767: dup
+     768: bipush        -3
+     770: ineg
+     771: iconst_1
+     772: dup
+     773: pop2
+     774: iload_2
+     775: invokestatic  #111                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     778: aastore
+     779: dup
+     780: bipush        -4
+     782: ineg
+     783: iconst_1
+     784: dup
+     785: pop2
+     786: aload_1
+     787: aastore
+     788: invokestatic  #114                // Method java/lang/String.format:(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+     791: areturn
+
+  public static java.lang.String anyValidIdentifierName();
+    Code:
+       0: aconst_null
+       1: invokestatic  #126                // Method anyValidIdentifierName:(Ljava/lang/String;)Ljava/lang/String;
+       4: areturn
+}

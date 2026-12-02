@@ -1,0 +1,33 @@
+Manifest-Version: 1.0
+Created-By: Maven JAR Plugin 3.2.2
+Build-Jdk-Spec: 11
+Class-Path: data/lib/json-20230227.jar data/lib/javafx-controls-11.0.2.j
+ ar data/lib/javafx-controls-11.0.2-win.jar data/lib/javafx-base-11.0.2.
+ jar data/lib/javafx-base-11.0.2-win.jar data/lib/javafx-graphics-11.0.2
+ .jar data/lib/javafx-graphics-11.0.2-win.jar data/lib/javafx-web-11.0.2
+ .jar data/lib/javafx-web-11.0.2-win.jar data/lib/javafx-media-11.0.2.ja
+ r data/lib/javafx-media-11.0.2-win.jar data/lib/javafx-fxml-11.0.2.jar 
+ data/lib/javafx-fxml-11.0.2-win.jar data/lib/maven-plugin-api-3.9.0.jar
+  data/lib/maven-model-3.9.0.jar data/lib/maven-artifact-3.9.0.jar data/
+ lib/org.eclipse.sisu.plexus-0.3.5.jar data/lib/javax.annotation-api-1.2
+ .jar data/lib/org.eclipse.sisu.inject-0.3.5.jar data/lib/plexus-compone
+ nt-annotations-1.5.5.jar data/lib/plexus-utils-3.4.2.jar data/lib/plexu
+ s-classworlds-2.6.0.jar data/lib/maven-plugin-annotations-3.8.1.jar dat
+ a/lib/commons-io-2.16.1.jar data/lib/commons-codec-1.15.jar data/lib/an
+ notations-24.0.1.jar data/lib/ddmlib-31.5.1.jar data/lib/common-31.5.1.
+ jar data/lib/annotations-31.5.1.jar data/lib/guava-32.0.1-jre.jar data/
+ lib/failureaccess-1.0.1.jar data/lib/listenablefuture-9999.0-empty-to-a
+ void-conflict-with-guava.jar data/lib/jsr305-3.0.2.jar data/lib/checker
+ -qual-3.33.0.jar data/lib/error_prone_annotations-2.18.0.jar data/lib/j
+ 2objc-annotations-2.8.jar data/lib/kotlin-stdlib-jdk8-1.9.20.jar data/l
+ ib/kotlin-stdlib-1.9.20.jar data/lib/kotlin-stdlib-jdk7-1.9.20.jar data
+ /lib/protobuf-java-3.22.3.jar data/lib/kxml2-2.3.0.jar data/lib/control
+ sfx-11.1.2.jar data/lib/http-20070405.jar data/lib/bcprov-jdk18on-1.78.
+ 1.jar data/lib/bcpkix-jdk18on-1.78.1.jar data/lib/bcutil-jdk18on-1.78.1
+ .jar data/lib/gson-2.10.1.jar data/lib/jna-5.14.0.jar data/lib/jna-plat
+ form-5.14.0.jar data/lib/sqlite-jdbc-3.45.3.0.jar data/lib/slf4j-api-1.
+ 7.36.jar data/lib/commons-compress-1.26.2.jar data/lib/commons-lang3-3.
+ 14.0.jar
+Main-Class: com.example.fxproject.HelloApplication
+Built-By: boonb
+

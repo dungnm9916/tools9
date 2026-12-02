@@ -1,0 +1,650 @@
+Compiled from "DeviceWifi.java"
+public final class com.example.fxproject.ext.DeviceWifi {
+  private com.example.fxproject.ext.DeviceWifi();
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static java.lang.String quote(java.lang.String);
+    Code:
+       0: aload_0
+       1: ldc           #2                  // String \'
+       3: ldc           #3                  // String \'\"\'\"\'
+       5: invokevirtual #4                  // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+       8: invokedynamic #5,  0              // InvokeDynamic #0:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      13: areturn
+
+  public static java.lang.String command(com.example.fxproject.ext.DeviceWifi$Profile);
+    Code:
+       0: aload_0
+       1: getfield      #6                  // Field com/example/fxproject/ext/DeviceWifi$Profile.ssid:Ljava/lang/String;
+       4: invokestatic  #7                  // Method quote:(Ljava/lang/String;)Ljava/lang/String;
+       7: aload_0
+       8: getfield      #8                  // Field com/example/fxproject/ext/DeviceWifi$Profile.security:Lcom/example/fxproject/ext/DeviceWifi$Security;
+      11: getfield      #9                  // Field com/example/fxproject/ext/DeviceWifi$Security.argument:Ljava/lang/String;
+      14: aload_0
+      15: getfield      #8                  // Field com/example/fxproject/ext/DeviceWifi$Profile.security:Lcom/example/fxproject/ext/DeviceWifi$Security;
+      18: invokevirtual #10                 // Method com/example/fxproject/ext/DeviceWifi$Security.passwordRequired:()Z
+      21: ifeq          39
+      24: aload_0
+      25: getfield      #11                 // Field com/example/fxproject/ext/DeviceWifi$Profile.password:Ljava/lang/String;
+      28: invokestatic  #7                  // Method quote:(Ljava/lang/String;)Ljava/lang/String;
+      31: invokedynamic #12,  0             // InvokeDynamic #1:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      36: goto          41
+      39: ldc           #13                 // String
+      41: aload_0
+      42: getfield      #14                 // Field com/example/fxproject/ext/DeviceWifi$Profile.hidden:Z
+      45: ifeq          53
+      48: ldc           #15                 // String  -h
+      50: goto          55
+      53: ldc           #13                 // String
+      55: invokedynamic #16,  0             // InvokeDynamic #2:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      60: areturn
+
+  public static java.lang.String shell(com.android.ddmlib.IDevice, java.lang.String) throws java.lang.Exception;
+    Code:
+       0: aload_0
+       1: ifnull        13
+       4: aload_0
+       5: invokeinterface #17,  1           // InterfaceMethod com/android/ddmlib/IDevice.isOnline:()Z
+      10: ifne          23
+      13: new           #18                 // class java/io/IOException
+      16: dup
+      17: ldc           #19                 // String Thiết bị chưa kết nối ADB.
+      19: invokespecial #20                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+      22: athrow
+      23: new           #21                 // class com/android/ddmlib/CollectingOutputReceiver
+      26: dup
+      27: invokespecial #22                 // Method com/android/ddmlib/CollectingOutputReceiver."<init>":()V
+      30: astore_2
+      31: aload_0
+      32: aload_1
+      33: aload_2
+      34: sipush        15000
+      37: invokeinterface #23,  4           // InterfaceMethod com/android/ddmlib/IDevice.executeShellCommand:(Ljava/lang/String;Lcom/android/ddmlib/IShellOutputReceiver;I)V
+      42: aload_2
+      43: invokevirtual #24                 // Method com/android/ddmlib/CollectingOutputReceiver.getOutput:()Ljava/lang/String;
+      46: areturn
+
+  private static java.lang.String checkedShell(com.example.fxproject.ext.DeviceWifi$Channel, java.lang.String) throws java.lang.Exception;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokedynamic #25,  0             // InvokeDynamic #3:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+       7: invokeinterface #26,  2           // InterfaceMethod com/example/fxproject/ext/DeviceWifi$Channel.shell:(Ljava/lang/String;)Ljava/lang/String;
+      12: astore_2
+      13: aload_2
+      14: ldc           #27                 // String PCHANGER_WIFI_EXIT_0
+      16: invokevirtual #28                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      19: ifeq          40
+      22: aload_2
+      23: ldc           #29                 // String Exception
+      25: invokevirtual #28                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      28: ifne          40
+      31: aload_2
+      32: ldc           #30                 // String Connection failed
+      34: invokevirtual #28                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      37: ifeq          50
+      40: new           #18                 // class java/io/IOException
+      43: dup
+      44: ldc           #31                 // String Android từ chối lệnh Wi-Fi. Kiểm tra loại bảo mật/quyền ADB hoặc dùng Cài đặt Android.
+      46: invokespecial #20                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+      49: athrow
+      50: aload_2
+      51: areturn
+
+  public static java.lang.String connect(com.android.ddmlib.IDevice, com.example.fxproject.ext.DeviceWifi$Profile) throws java.lang.Exception;
+    Code:
+       0: aload_0
+       1: invokedynamic #32,  0             // InvokeDynamic #4:shell:(Lcom/android/ddmlib/IDevice;)Lcom/example/fxproject/ext/DeviceWifi$Channel;
+       6: aload_1
+       7: invokestatic  #33                 // Method connect:(Lcom/example/fxproject/ext/DeviceWifi$Channel;Lcom/example/fxproject/ext/DeviceWifi$Profile;)Ljava/lang/String;
+      10: areturn
+
+  public static java.lang.String connect(com.example.fxproject.ext.DeviceWifi$Channel, com.example.fxproject.ext.DeviceWifi$Profile) throws java.lang.Exception;
+    Code:
+       0: aload_0
+       1: ldc           #34                 // String getprop ro.twrp.version
+       3: invokeinterface #26,  2           // InterfaceMethod com/example/fxproject/ext/DeviceWifi$Channel.shell:(Ljava/lang/String;)Ljava/lang/String;
+       8: invokevirtual #35                 // Method java/lang/String.trim:()Ljava/lang/String;
+      11: invokevirtual #36                 // Method java/lang/String.isEmpty:()Z
+      14: ifeq          36
+      17: aload_0
+      18: ldc           #37                 // String getprop sys.boot_completed
+      20: invokeinterface #26,  2           // InterfaceMethod com/example/fxproject/ext/DeviceWifi$Channel.shell:(Ljava/lang/String;)Ljava/lang/String;
+      25: invokevirtual #35                 // Method java/lang/String.trim:()Ljava/lang/String;
+      28: ldc           #38                 // String 1
+      30: invokevirtual #39                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      33: ifne          46
+      36: new           #18                 // class java/io/IOException
+      39: dup
+      40: ldc           #40                 // String Chờ Android khởi động xong; Wi-Fi không chạy trong recovery.
+      42: invokespecial #20                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+      45: athrow
+      46: aload_0
+      47: ldc           #41                 // String cmd wifi help
+      49: invokeinterface #26,  2           // InterfaceMethod com/example/fxproject/ext/DeviceWifi$Channel.shell:(Ljava/lang/String;)Ljava/lang/String;
+      54: astore_2
+      55: aload_2
+      56: ldc           #42                 // String \\R
+      58: invokevirtual #43                 // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+      61: invokestatic  #44                 // Method java/util/Arrays.stream:([Ljava/lang/Object;)Ljava/util/stream/Stream;
+      64: invokedynamic #45,  0             // InvokeDynamic #5:test:()Ljava/util/function/Predicate;
+      69: invokeinterface #46,  2           // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+      74: invokeinterface #47,  1           // InterfaceMethod java/util/stream/Stream.findFirst:()Ljava/util/Optional;
+      79: ldc           #13                 // String
+      81: invokevirtual #48                 // Method java/util/Optional.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+      84: checkcast     #49                 // class java/lang/String
+      87: astore_3
+      88: aload_3
+      89: aload_1
+      90: getfield      #8                  // Field com/example/fxproject/ext/DeviceWifi$Profile.security:Lcom/example/fxproject/ext/DeviceWifi$Security;
+      93: getfield      #9                  // Field com/example/fxproject/ext/DeviceWifi$Security.argument:Ljava/lang/String;
+      96: invokevirtual #28                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      99: ifeq          118
+     102: aload_1
+     103: getfield      #14                 // Field com/example/fxproject/ext/DeviceWifi$Profile.hidden:Z
+     106: ifeq          128
+     109: aload_2
+     110: ldc           #50                 // String -h - Mark the network hidden
+     112: invokevirtual #28                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     115: ifne          128
+     118: new           #18                 // class java/io/IOException
+     121: dup
+     122: ldc           #51                 // String Android này chưa hỗ trợ kiểu mạng đã chọn qua ADB. Dùng Cài đặt Android trên điện thoại.
+     124: invokespecial #20                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+     127: athrow
+     128: aload_0
+     129: ldc           #52                 // String cmd wifi set-wifi-enabled enabled
+     131: invokestatic  #53                 // Method checkedShell:(Lcom/example/fxproject/ext/DeviceWifi$Channel;Ljava/lang/String;)Ljava/lang/String;
+     134: pop
+     135: aload_0
+     136: aload_1
+     137: invokestatic  #54                 // Method command:(Lcom/example/fxproject/ext/DeviceWifi$Profile;)Ljava/lang/String;
+     140: invokestatic  #53                 // Method checkedShell:(Lcom/example/fxproject/ext/DeviceWifi$Channel;Ljava/lang/String;)Ljava/lang/String;
+     143: pop
+     144: iconst_0
+     145: istore        4
+     147: iload         4
+     149: bipush        15
+     151: if_icmpge     198
+     154: aload_0
+     155: ldc           #55                 // String cmd wifi status
+     157: invokeinterface #26,  2           // InterfaceMethod com/example/fxproject/ext/DeviceWifi$Channel.shell:(Ljava/lang/String;)Ljava/lang/String;
+     162: astore        5
+     164: aload         5
+     166: aload_1
+     167: getfield      #6                  // Field com/example/fxproject/ext/DeviceWifi$Profile.ssid:Ljava/lang/String;
+     170: invokestatic  #56                 // Method connected:(Ljava/lang/String;Ljava/lang/String;)Z
+     173: ifeq          186
+     176: aload_1
+     177: getfield      #6                  // Field com/example/fxproject/ext/DeviceWifi$Profile.ssid:Ljava/lang/String;
+     180: invokedynamic #57,  0             // InvokeDynamic #6:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     185: areturn
+     186: ldc2_w        #58                 // long 2000l
+     189: invokestatic  #60                 // Method java/lang/Thread.sleep:(J)V
+     192: iinc          4, 1
+     195: goto          147
+     198: new           #18                 // class java/io/IOException
+     201: dup
+     202: ldc           #61                 // String Chưa xác nhận kết nối sau 30 giây. Kiểm tra tên mạng, mật khẩu, sóng và loại bảo mật.
+     204: invokespecial #20                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+     207: athrow
+
+  public static boolean connected(java.lang.String, java.lang.String);
+    Code:
+       0: aload_0
+       1: ldc           #42                 // String \\R
+       3: invokevirtual #43                 // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+       6: astore_2
+       7: aload_2
+       8: arraylength
+       9: istore_3
+      10: iconst_0
+      11: istore        4
+      13: iload         4
+      15: iload_3
+      16: if_icmpge     169
+      19: aload_2
+      20: iload         4
+      22: aaload
+      23: astore        5
+      25: ldc           #62                 // String Wifi is connected to
+      27: astore        6
+      29: aload         5
+      31: aload         6
+      33: invokevirtual #63                 // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+      36: ifeq          80
+      39: aload         5
+      41: aload         6
+      43: invokevirtual #64                 // Method java/lang/String.length:()I
+      46: invokevirtual #65                 // Method java/lang/String.substring:(I)Ljava/lang/String;
+      49: aload_1
+      50: invokevirtual #39                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      53: ifne          78
+      56: aload         5
+      58: aload         6
+      60: invokevirtual #64                 // Method java/lang/String.length:()I
+      63: invokevirtual #65                 // Method java/lang/String.substring:(I)Ljava/lang/String;
+      66: aload_1
+      67: invokedynamic #66,  0             // InvokeDynamic #7:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      72: invokevirtual #39                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      75: ifeq          80
+      78: iconst_1
+      79: ireturn
+      80: aload         5
+      82: ldc           #67                 // String SSID:
+      84: invokevirtual #68                 // Method java/lang/String.indexOf:(Ljava/lang/String;)I
+      87: istore        7
+      89: iload         7
+      91: iflt          163
+      94: aload         5
+      96: ldc           #69                 // String , BSSID:
+      98: iload         7
+     100: invokevirtual #70                 // Method java/lang/String.indexOf:(Ljava/lang/String;I)I
+     103: iload         7
+     105: if_icmple     163
+     108: aload         5
+     110: iload         7
+     112: bipush        6
+     114: iadd
+     115: aload         5
+     117: ldc           #69                 // String , BSSID:
+     119: iload         7
+     121: invokevirtual #70                 // Method java/lang/String.indexOf:(Ljava/lang/String;I)I
+     124: invokevirtual #71                 // Method java/lang/String.substring:(II)Ljava/lang/String;
+     127: astore        8
+     129: aload         8
+     131: aload_1
+     132: invokevirtual #39                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     135: ifne          152
+     138: aload         8
+     140: aload_1
+     141: invokedynamic #66,  0             // InvokeDynamic #7:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     146: invokevirtual #39                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     149: ifeq          163
+     152: aload_0
+     153: ldc           #72                 // String COMPLETED
+     155: invokevirtual #28                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     158: ifeq          163
+     161: iconst_1
+     162: ireturn
+     163: iinc          4, 1
+     166: goto          13
+     169: iconst_0
+     170: ireturn
+
+  private static java.nio.file.Path file(java.nio.file.Path, java.lang.String) throws java.lang.Exception;
+    Code:
+       0: ldc           #73                 // String SHA-256
+       2: invokestatic  #74                 // Method java/security/MessageDigest.getInstance:(Ljava/lang/String;)Ljava/security/MessageDigest;
+       5: aload_1
+       6: getstatic     #75                 // Field java/nio/charset/StandardCharsets.UTF_8:Ljava/nio/charset/Charset;
+       9: invokevirtual #76                 // Method java/lang/String.getBytes:(Ljava/nio/charset/Charset;)[B
+      12: invokevirtual #77                 // Method java/security/MessageDigest.digest:([B)[B
+      15: astore_2
+      16: new           #78                 // class java/lang/StringBuilder
+      19: dup
+      20: invokespecial #79                 // Method java/lang/StringBuilder."<init>":()V
+      23: astore_3
+      24: aload_2
+      25: astore        4
+      27: aload         4
+      29: arraylength
+      30: istore        5
+      32: iconst_0
+      33: istore        6
+      35: iload         6
+      37: iload         5
+      39: if_icmpge     81
+      42: aload         4
+      44: iload         6
+      46: baload
+      47: istore        7
+      49: aload_3
+      50: ldc           #80                 // String %02x
+      52: iconst_1
+      53: anewarray     #81                 // class java/lang/Object
+      56: dup
+      57: iconst_0
+      58: iload         7
+      60: sipush        255
+      63: iand
+      64: invokestatic  #82                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      67: aastore
+      68: invokestatic  #83                 // Method java/lang/String.format:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      71: invokevirtual #84                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      74: pop
+      75: iinc          6, 1
+      78: goto          35
+      81: aload_0
+      82: ldc           #85                 // String data/extended/wifi
+      84: invokeinterface #86,  2           // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+      89: aload_3
+      90: invokedynamic #87,  0             // InvokeDynamic #8:makeConcatWithConstants:(Ljava/lang/StringBuilder;)Ljava/lang/String;
+      95: invokeinterface #86,  2           // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+     100: areturn
+
+  public static void save(java.nio.file.Path, java.lang.String, com.example.fxproject.ext.DeviceWifi$Profile) throws java.lang.Exception;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #88                 // Method file:(Ljava/nio/file/Path;Ljava/lang/String;)Ljava/nio/file/Path;
+       5: aload_2
+       6: invokestatic  #89                 // Method saveTo:(Ljava/nio/file/Path;Lcom/example/fxproject/ext/DeviceWifi$Profile;)V
+       9: return
+
+  public static void saveDefault(java.nio.file.Path, com.example.fxproject.ext.DeviceWifi$Profile) throws java.lang.Exception;
+    Code:
+       0: aload_0
+       1: ldc           #90                 // String data/extended/wifi/default.dpapi
+       3: invokeinterface #86,  2           // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+       8: aload_1
+       9: invokestatic  #89                 // Method saveTo:(Ljava/nio/file/Path;Lcom/example/fxproject/ext/DeviceWifi$Profile;)V
+      12: return
+
+  public static com.example.fxproject.ext.DeviceWifi$Profile loadDefault(java.nio.file.Path) throws java.lang.Exception;
+    Code:
+       0: aload_0
+       1: ldc           #90                 // String data/extended/wifi/default.dpapi
+       3: invokeinterface #86,  2           // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+       8: invokestatic  #91                 // Method loadFrom:(Ljava/nio/file/Path;)Lcom/example/fxproject/ext/DeviceWifi$Profile;
+      11: areturn
+
+  public static com.example.fxproject.ext.DeviceWifi$Profile loadEffective(java.nio.file.Path, java.lang.String) throws java.lang.Exception;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #92                 // Method load:(Ljava/nio/file/Path;Ljava/lang/String;)Lcom/example/fxproject/ext/DeviceWifi$Profile;
+       5: astore_2
+       6: aload_2
+       7: ifnull        14
+      10: aload_2
+      11: goto          18
+      14: aload_0
+      15: invokestatic  #93                 // Method loadDefault:(Ljava/nio/file/Path;)Lcom/example/fxproject/ext/DeviceWifi$Profile;
+      18: areturn
+
+  public static com.example.fxproject.ext.DeviceWifi$Profile loadOwn(java.nio.file.Path, java.lang.String, java.lang.String, java.lang.String) throws java.lang.Exception;
+    Code:
+       0: new           #94                 // class java/util/LinkedHashSet
+       3: dup
+       4: iconst_3
+       5: anewarray     #49                 // class java/lang/String
+       8: dup
+       9: iconst_0
+      10: aload_1
+      11: aastore
+      12: dup
+      13: iconst_1
+      14: aload_2
+      15: aastore
+      16: dup
+      17: iconst_2
+      18: aload_3
+      19: aastore
+      20: invokestatic  #95                 // Method java/util/Arrays.asList:([Ljava/lang/Object;)Ljava/util/List;
+      23: invokespecial #96                 // Method java/util/LinkedHashSet."<init>":(Ljava/util/Collection;)V
+      26: astore        4
+      28: aload         4
+      30: invokeinterface #97,  1           // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+      35: astore        5
+      37: aload         5
+      39: invokeinterface #98,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+      44: ifeq          91
+      47: aload         5
+      49: invokeinterface #99,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      54: checkcast     #49                 // class java/lang/String
+      57: astore        6
+      59: aload         6
+      61: ifnull        88
+      64: aload         6
+      66: invokevirtual #36                 // Method java/lang/String.isEmpty:()Z
+      69: ifne          88
+      72: aload_0
+      73: aload         6
+      75: invokestatic  #92                 // Method load:(Ljava/nio/file/Path;Ljava/lang/String;)Lcom/example/fxproject/ext/DeviceWifi$Profile;
+      78: astore        7
+      80: aload         7
+      82: ifnull        88
+      85: aload         7
+      87: areturn
+      88: goto          37
+      91: aconst_null
+      92: areturn
+
+  public static void useDefault(java.nio.file.Path, java.lang.String) throws java.lang.Exception;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #88                 // Method file:(Ljava/nio/file/Path;Ljava/lang/String;)Ljava/nio/file/Path;
+       5: invokestatic  #100                // Method java/nio/file/Files.deleteIfExists:(Ljava/nio/file/Path;)Z
+       8: pop
+       9: return
+
+  public static int migrateForPortability(java.nio.file.Path) throws java.lang.Exception;
+    Code:
+       0: aload_0
+       1: ldc           #85                 // String data/extended/wifi
+       3: invokeinterface #86,  2           // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+       8: astore_1
+       9: aload_1
+      10: iconst_0
+      11: anewarray     #101                // class java/nio/file/LinkOption
+      14: invokestatic  #102                // Method java/nio/file/Files.isDirectory:(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+      17: ifne          22
+      20: iconst_0
+      21: ireturn
+      22: iconst_0
+      23: istore_2
+      24: aload_1
+      25: ldc           #103                // String *.dpapi
+      27: invokestatic  #104                // Method java/nio/file/Files.newDirectoryStream:(Ljava/nio/file/Path;Ljava/lang/String;)Ljava/nio/file/DirectoryStream;
+      30: astore_3
+      31: aload_3
+      32: invokeinterface #105,  1          // InterfaceMethod java/nio/file/DirectoryStream.iterator:()Ljava/util/Iterator;
+      37: astore        4
+      39: aload         4
+      41: invokeinterface #98,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+      46: ifeq          81
+      49: aload         4
+      51: invokeinterface #99,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      56: checkcast     #106                // class java/nio/file/Path
+      59: astore        5
+      61: aload         5
+      63: invokestatic  #107                // Method com/example/fxproject/ext/WifiProfileStore.isPortable:(Ljava/nio/file/Path;)Z
+      66: ifne          78
+      69: aload         5
+      71: invokestatic  #91                 // Method loadFrom:(Ljava/nio/file/Path;)Lcom/example/fxproject/ext/DeviceWifi$Profile;
+      74: pop
+      75: iinc          2, 1
+      78: goto          39
+      81: aload_3
+      82: ifnull        121
+      85: aload_3
+      86: invokeinterface #108,  1          // InterfaceMethod java/nio/file/DirectoryStream.close:()V
+      91: goto          121
+      94: astore        4
+      96: aload_3
+      97: ifnull        118
+     100: aload_3
+     101: invokeinterface #108,  1          // InterfaceMethod java/nio/file/DirectoryStream.close:()V
+     106: goto          118
+     109: astore        5
+     111: aload         4
+     113: aload         5
+     115: invokevirtual #110                // Method java/lang/Throwable.addSuppressed:(Ljava/lang/Throwable;)V
+     118: aload         4
+     120: athrow
+     121: iload_2
+     122: ireturn
+    Exception table:
+       from    to  target type
+          31    81    94   Class java/lang/Throwable
+         100   106   109   Class java/lang/Throwable
+
+  private static void saveTo(java.nio.file.Path, com.example.fxproject.ext.DeviceWifi$Profile) throws java.lang.Exception;
+    Code:
+       0: new           #111                // class java/util/Properties
+       3: dup
+       4: invokespecial #112                // Method java/util/Properties."<init>":()V
+       7: astore_2
+       8: aload_2
+       9: ldc           #113                // String ssid
+      11: aload_1
+      12: getfield      #6                  // Field com/example/fxproject/ext/DeviceWifi$Profile.ssid:Ljava/lang/String;
+      15: invokevirtual #114                // Method java/util/Properties.setProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+      18: pop
+      19: aload_2
+      20: ldc           #115                // String password
+      22: aload_1
+      23: getfield      #11                 // Field com/example/fxproject/ext/DeviceWifi$Profile.password:Ljava/lang/String;
+      26: invokevirtual #114                // Method java/util/Properties.setProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+      29: pop
+      30: aload_2
+      31: ldc           #116                // String security
+      33: aload_1
+      34: getfield      #8                  // Field com/example/fxproject/ext/DeviceWifi$Profile.security:Lcom/example/fxproject/ext/DeviceWifi$Security;
+      37: invokevirtual #117                // Method com/example/fxproject/ext/DeviceWifi$Security.name:()Ljava/lang/String;
+      40: invokevirtual #114                // Method java/util/Properties.setProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+      43: pop
+      44: aload_2
+      45: ldc           #118                // String automatic
+      47: aload_1
+      48: getfield      #119                // Field com/example/fxproject/ext/DeviceWifi$Profile.automatic:Z
+      51: invokestatic  #120                // Method java/lang/Boolean.toString:(Z)Ljava/lang/String;
+      54: invokevirtual #114                // Method java/util/Properties.setProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+      57: pop
+      58: aload_2
+      59: ldc           #121                // String hidden
+      61: aload_1
+      62: getfield      #14                 // Field com/example/fxproject/ext/DeviceWifi$Profile.hidden:Z
+      65: invokestatic  #120                // Method java/lang/Boolean.toString:(Z)Ljava/lang/String;
+      68: invokevirtual #114                // Method java/util/Properties.setProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+      71: pop
+      72: new           #122                // class java/io/ByteArrayOutputStream
+      75: dup
+      76: invokespecial #123                // Method java/io/ByteArrayOutputStream."<init>":()V
+      79: astore_3
+      80: aload_2
+      81: aload_3
+      82: ldc           #124                // String Pchanger Wi-Fi
+      84: invokevirtual #125                // Method java/util/Properties.store:(Ljava/io/OutputStream;Ljava/lang/String;)V
+      87: aload_3
+      88: invokevirtual #126                // Method java/io/ByteArrayOutputStream.toByteArray:()[B
+      91: astore        4
+      93: aload_0
+      94: aload         4
+      96: invokestatic  #127                // Method com/example/fxproject/ext/WifiProfileStore.save:(Ljava/nio/file/Path;[B)V
+      99: aload         4
+     101: iconst_0
+     102: invokestatic  #128                // Method java/util/Arrays.fill:([BB)V
+     105: goto          119
+     108: astore        5
+     110: aload         4
+     112: iconst_0
+     113: invokestatic  #128                // Method java/util/Arrays.fill:([BB)V
+     116: aload         5
+     118: athrow
+     119: return
+    Exception table:
+       from    to  target type
+          93    99   108   any
+         108   110   108   any
+
+  public static com.example.fxproject.ext.DeviceWifi$Profile load(java.nio.file.Path, java.lang.String) throws java.lang.Exception;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #88                 // Method file:(Ljava/nio/file/Path;Ljava/lang/String;)Ljava/nio/file/Path;
+       5: invokestatic  #91                 // Method loadFrom:(Ljava/nio/file/Path;)Lcom/example/fxproject/ext/DeviceWifi$Profile;
+       8: areturn
+
+  private static com.example.fxproject.ext.DeviceWifi$Profile loadFrom(java.nio.file.Path) throws java.lang.Exception;
+    Code:
+       0: aload_0
+       1: iconst_0
+       2: anewarray     #101                // class java/nio/file/LinkOption
+       5: invokestatic  #129                // Method java/nio/file/Files.isRegularFile:(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+       8: ifne          13
+      11: aconst_null
+      12: areturn
+      13: aload_0
+      14: invokestatic  #130                // Method com/example/fxproject/ext/WifiProfileStore.read:(Ljava/nio/file/Path;)Lcom/example/fxproject/ext/WifiProfileStore$Decoded;
+      17: astore_1
+      18: new           #111                // class java/util/Properties
+      21: dup
+      22: invokespecial #112                // Method java/util/Properties."<init>":()V
+      25: astore_2
+      26: aload_2
+      27: new           #131                // class java/io/ByteArrayInputStream
+      30: dup
+      31: aload_1
+      32: getfield      #132                // Field com/example/fxproject/ext/WifiProfileStore$Decoded.plain:[B
+      35: invokespecial #133                // Method java/io/ByteArrayInputStream."<init>":([B)V
+      38: invokevirtual #134                // Method java/util/Properties.load:(Ljava/io/InputStream;)V
+      41: new           #135                // class com/example/fxproject/ext/DeviceWifi$Profile
+      44: dup
+      45: aload_2
+      46: ldc           #113                // String ssid
+      48: invokevirtual #136                // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+      51: aload_2
+      52: ldc           #115                // String password
+      54: invokevirtual #136                // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+      57: aload_2
+      58: ldc           #116                // String security
+      60: invokevirtual #136                // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+      63: invokestatic  #137                // Method com/example/fxproject/ext/DeviceWifi$Security.valueOf:(Ljava/lang/String;)Lcom/example/fxproject/ext/DeviceWifi$Security;
+      66: aload_2
+      67: ldc           #118                // String automatic
+      69: invokevirtual #136                // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+      72: invokestatic  #138                // Method java/lang/Boolean.parseBoolean:(Ljava/lang/String;)Z
+      75: aload_2
+      76: ldc           #121                // String hidden
+      78: invokevirtual #136                // Method java/util/Properties.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+      81: invokestatic  #138                // Method java/lang/Boolean.parseBoolean:(Ljava/lang/String;)Z
+      84: invokespecial #139                // Method com/example/fxproject/ext/DeviceWifi$Profile."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/example/fxproject/ext/DeviceWifi$Security;ZZ)V
+      87: astore_3
+      88: aload_1
+      89: getfield      #140                // Field com/example/fxproject/ext/WifiProfileStore$Decoded.legacy:Z
+      92: ifeq          103
+      95: aload_0
+      96: aload_1
+      97: getfield      #132                // Field com/example/fxproject/ext/WifiProfileStore$Decoded.plain:[B
+     100: invokestatic  #127                // Method com/example/fxproject/ext/WifiProfileStore.save:(Ljava/nio/file/Path;[B)V
+     103: aload_3
+     104: astore        4
+     106: aload_1
+     107: getfield      #132                // Field com/example/fxproject/ext/WifiProfileStore$Decoded.plain:[B
+     110: iconst_0
+     111: invokestatic  #128                // Method java/util/Arrays.fill:([BB)V
+     114: aload         4
+     116: areturn
+     117: astore        5
+     119: aload_1
+     120: getfield      #132                // Field com/example/fxproject/ext/WifiProfileStore$Decoded.plain:[B
+     123: iconst_0
+     124: invokestatic  #128                // Method java/util/Arrays.fill:([BB)V
+     127: aload         5
+     129: athrow
+    Exception table:
+       from    to  target type
+          18   106   117   any
+         117   119   117   any
+
+  private static boolean lambda$connect$1(java.lang.String);
+    Code:
+       0: aload_0
+       1: invokevirtual #35                 // Method java/lang/String.trim:()Ljava/lang/String;
+       4: ldc           #141                // String connect-network
+       6: invokevirtual #63                 // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+       9: ireturn
+
+  private static java.lang.String lambda$connect$0(com.android.ddmlib.IDevice, java.lang.String) throws java.lang.Exception;
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #142                // Method shell:(Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Ljava/lang/String;
+       5: areturn
+}

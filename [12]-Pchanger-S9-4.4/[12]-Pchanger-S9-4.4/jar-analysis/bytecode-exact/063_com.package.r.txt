@@ -1,0 +1,79 @@
+Compiled from "s"
+public final class com.package.r {
+  public final boolean b;
+
+  public final java.lang.String A;
+
+  public final java.lang.String C;
+
+  public final java.lang.String m;
+
+  public final java.lang.String anyValidIdentifierName;
+
+  public static com.package.r anyValidIdentifierName(java.lang.String, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: new           #2                  // class com/package/r
+       7: dup
+       8: iconst_5
+       9: iconst_3
+      10: ishr
+      11: iconst_1
+      12: dup
+      13: pop2
+      14: aload_0
+      15: aconst_null
+      16: dup_x1
+      17: aload_1
+      18: invokespecial #19                 // Method "<init>":(ZLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+      21: areturn
+
+  public com.package.r(boolean, java.lang.String, java.lang.String, java.lang.String, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload         5
+       3: astore_0
+       4: astore        5
+       6: aload_0
+       7: aload         5
+       9: dup_x1
+      10: aload         4
+      12: aload_3
+      13: aload         5
+      15: dup_x1
+      16: aload_2
+      17: iload_1
+      18: aload         5
+      20: dup_x1
+      21: invokespecial #23                 // Method java/lang/Object."<init>":()V
+      24: putfield      #25                 // Field b:Z
+      27: putfield      #27                 // Field m:Ljava/lang/String;
+      30: putfield      #29                 // Field anyValidIdentifierName:Ljava/lang/String;
+      33: putfield      #31                 // Field A:Ljava/lang/String;
+      36: putfield      #33                 // Field C:Ljava/lang/String;
+      39: return
+
+  public static com.package.r anyValidIdentifierName(java.lang.String, java.lang.String, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_2
+       2: astore_0
+       3: astore_2
+       4: new           #2                  // class com/package/r
+       7: dup
+       8: iconst_4
+       9: iconst_5
+      10: ixor
+      11: dup
+      12: dup
+      13: pop2
+      14: aload_2
+      15: aload_1
+      16: aload_0
+      17: aconst_null
+      18: invokespecial #19                 // Method "<init>":(ZLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+      21: areturn
+}

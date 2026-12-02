@@ -1,0 +1,1217 @@
+Compiled from "va"
+public final class com.package.x {
+  public static final int A = 53;
+
+  public static final int[] C;
+
+  public static final int m = 90;
+
+  public static final int[] anyValidIdentifierName;
+
+  public static java.lang.String anyValidIdentifierName(java.lang.String, java.lang.String, long);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: aload_1
+       5: aload_0
+       6: lload_2
+       7: invokedynamic #25,  0             // InvokeDynamic #0:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;J)Ljava/lang/String;
+      12: areturn
+
+  public static java.lang.String anyValidIdentifierName(int[], int);
+    Code:
+       0: aload_0
+       1: astore_3
+       2: aload_3
+       3: arraylength
+       4: newarray       char
+       6: iconst_1
+       7: dup
+       8: pop2
+       9: astore_2
+      10: iconst_3
+      11: iconst_3
+      12: ixor
+      13: iconst_1
+      14: dup
+      15: pop2
+      16: dup
+      17: istore_0
+      18: aload_3
+      19: arraylength
+      20: if_icmpge     39
+      23: aload_2
+      24: aload_3
+      25: iload_0
+      26: dup_x1
+      27: iaload
+      28: iload_1
+      29: ixor
+      30: i2c
+      31: iinc          0, 1
+      34: castore
+      35: iload_0
+      36: goto          18
+      39: new           #31                 // class java/lang/String
+      42: dup
+      43: aload_2
+      44: invokespecial #35                 // Method java/lang/String."<init>":([C)V
+      47: areturn
+
+  public static java.lang.String D();
+    Code:
+       0: ldc           #62                 // String MCowBQYDK2VwAyEAuvv1zSb9wuG/WS4Fyf336zOhx9SXcVHd7byuVBLOefg=
+       2: areturn
+
+  public com.package.x();
+    Code:
+       0: aload_0
+       1: invokespecial #47                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static {};
+    Code:
+       0: bipush        111
+       2: bipush        59
+       4: iand
+       5: iconst_1
+       6: dup
+       7: pop2
+       8: newarray       int
+      10: iconst_1
+      11: dup
+      12: pop2
+      13: dup
+      14: iconst_5
+      15: iconst_3
+      16: ishr
+      17: iconst_1
+      18: dup
+      19: pop2
+      20: bipush        59
+      22: bipush        118
+      24: iand
+      25: iconst_1
+      26: dup
+      27: pop2
+      28: iastore
+      29: dup
+      30: iconst_1
+      31: dup
+      32: pop2
+      33: bipush        62
+      35: bipush        111
+      37: iand
+      38: iconst_2
+      39: iconst_3
+      40: ixor
+      41: dup_x1
+      42: dup
+      43: pop2
+      44: iastore
+      45: dup
+      46: iconst_1
+      47: iconst_3
+      48: ixor
+      49: iconst_1
+      50: dup
+      51: pop2
+      52: bipush        63
+      54: bipush        110
+      56: iand
+      57: iconst_1
+      58: dup
+      59: pop2
+      60: iastore
+      61: dup
+      62: bipush        -3
+      64: ineg
+      65: iconst_1
+      66: dup
+      67: pop2
+      68: bipush        126
+      70: bipush        43
+      72: iand
+      73: iconst_1
+      74: dup
+      75: pop2
+      76: iastore
+      77: dup
+      78: bipush        -4
+      80: ineg
+      81: iconst_1
+      82: dup
+      83: pop2
+      84: bipush        126
+      86: bipush        97
+      88: iand
+      89: iconst_1
+      90: dup
+      91: pop2
+      92: iastore
+      93: dup
+      94: bipush        -5
+      96: ineg
+      97: iconst_1
+      98: dup
+      99: pop2
+     100: bipush        119
+     102: bipush        125
+     104: iand
+     105: iconst_1
+     106: dup
+     107: pop2
+     108: iastore
+     109: dup
+     110: bipush        102
+     112: bipush        31
+     114: iand
+     115: iconst_1
+     116: dup
+     117: pop2
+     118: bipush        127
+     120: bipush        117
+     122: iand
+     123: iconst_1
+     124: dup
+     125: pop2
+     126: iastore
+     127: dup
+     128: bipush        87
+     130: bipush        47
+     132: iand
+     133: iconst_1
+     134: dup
+     135: pop2
+     136: bipush        123
+     138: bipush        63
+     140: iand
+     141: iconst_1
+     142: dup
+     143: pop2
+     144: iastore
+     145: dup
+     146: bipush        72
+     148: bipush        63
+     150: iand
+     151: iconst_1
+     152: dup
+     153: pop2
+     154: bipush        62
+     156: bipush        107
+     158: iand
+     159: iconst_1
+     160: dup
+     161: pop2
+     162: iastore
+     163: dup
+     164: bipush        13
+     166: bipush        123
+     168: iand
+     169: iconst_1
+     170: dup
+     171: pop2
+     172: bipush        115
+     174: bipush        63
+     176: iand
+     177: iconst_1
+     178: dup
+     179: pop2
+     180: iastore
+     181: dup
+     182: bipush        62
+     184: bipush        75
+     186: iand
+     187: iconst_1
+     188: dup
+     189: pop2
+     190: bipush        125
+     192: bipush        118
+     194: iand
+     195: iconst_1
+     196: dup
+     197: pop2
+     198: iastore
+     199: dup
+     200: bipush        123
+     202: bipush        15
+     204: iand
+     205: iconst_1
+     206: dup
+     207: pop2
+     208: bipush        63
+     210: bipush        106
+     212: iand
+     213: iconst_1
+     214: dup
+     215: pop2
+     216: iastore
+     217: dup
+     218: bipush        78
+     220: bipush        61
+     222: iand
+     223: iconst_1
+     224: dup
+     225: pop2
+     226: bipush        61
+     228: bipush        123
+     230: iand
+     231: iconst_1
+     232: dup
+     233: pop2
+     234: iastore
+     235: dup
+     236: bipush        109
+     238: bipush        31
+     240: iand
+     241: iconst_1
+     242: dup
+     243: pop2
+     244: bipush        126
+     246: bipush        51
+     248: iand
+     249: iconst_1
+     250: dup
+     251: pop2
+     252: iastore
+     253: dup
+     254: bipush        78
+     256: bipush        63
+     258: iand
+     259: iconst_1
+     260: dup
+     261: pop2
+     262: bipush        59
+     264: bipush        127
+     266: iand
+     267: iconst_1
+     268: dup
+     269: pop2
+     270: iastore
+     271: dup
+     272: bipush        127
+     274: bipush        15
+     276: iand
+     277: iconst_1
+     278: dup
+     279: pop2
+     280: bipush        61
+     282: bipush        118
+     284: iand
+     285: iconst_1
+     286: dup
+     287: pop2
+     288: iastore
+     289: dup
+     290: bipush        123
+     292: bipush        20
+     294: iand
+     295: iconst_1
+     296: dup
+     297: pop2
+     298: bipush        61
+     300: bipush        127
+     302: iand
+     303: iconst_1
+     304: dup
+     305: pop2
+     306: iastore
+     307: dup
+     308: bipush        61
+     310: bipush        83
+     312: iand
+     313: iconst_1
+     314: dup
+     315: pop2
+     316: bipush        63
+     318: bipush        127
+     320: iand
+     321: iconst_1
+     322: dup
+     323: pop2
+     324: iastore
+     325: dup
+     326: bipush        123
+     328: bipush        22
+     330: iand
+     331: iconst_1
+     332: dup
+     333: pop2
+     334: bipush        40
+     336: iconst_1
+     337: dup
+     338: pop2
+     339: iastore
+     340: dup
+     341: bipush        19
+     343: iconst_1
+     344: dup
+     345: pop2
+     346: bipush        116
+     348: iconst_1
+     349: dup
+     350: pop2
+     351: iastore
+     352: dup
+     353: bipush        20
+     355: iconst_1
+     356: dup
+     357: pop2
+     358: bipush        51
+     360: iconst_1
+     361: dup
+     362: pop2
+     363: iastore
+     364: dup
+     365: bipush        21
+     367: iconst_1
+     368: dup
+     369: pop2
+     370: bipush        52
+     372: iconst_1
+     373: dup
+     374: pop2
+     375: iastore
+     376: dup
+     377: bipush        22
+     379: iconst_1
+     380: dup
+     381: pop2
+     382: bipush        60
+     384: iconst_1
+     385: dup
+     386: pop2
+     387: iastore
+     388: dup
+     389: bipush        23
+     391: iconst_1
+     392: dup
+     393: pop2
+     394: bipush        53
+     396: iconst_1
+     397: dup
+     398: pop2
+     399: iastore
+     400: dup
+     401: bipush        24
+     403: iconst_1
+     404: dup
+     405: pop2
+     406: bipush        117
+     408: iconst_1
+     409: dup
+     410: pop2
+     411: iastore
+     412: dup
+     413: bipush        25
+     415: iconst_1
+     416: dup
+     417: pop2
+     418: bipush        42
+     420: iconst_1
+     421: dup
+     422: pop2
+     423: iastore
+     424: dup
+     425: bipush        26
+     427: iconst_1
+     428: dup
+     429: pop2
+     430: bipush        40
+     432: iconst_1
+     433: dup
+     434: pop2
+     435: iastore
+     436: dup
+     437: bipush        27
+     439: iconst_1
+     440: dup
+     441: pop2
+     442: bipush        51
+     444: iconst_1
+     445: dup
+     446: pop2
+     447: iastore
+     448: dup
+     449: bipush        28
+     451: iconst_1
+     452: dup
+     453: pop2
+     454: bipush        44
+     456: iconst_1
+     457: dup
+     458: pop2
+     459: iastore
+     460: dup
+     461: bipush        29
+     463: iconst_1
+     464: dup
+     465: pop2
+     466: bipush        59
+     468: iconst_1
+     469: dup
+     470: pop2
+     471: iastore
+     472: dup
+     473: bipush        30
+     475: iconst_1
+     476: dup
+     477: pop2
+     478: bipush        46
+     480: iconst_1
+     481: dup
+     482: pop2
+     483: iastore
+     484: dup
+     485: bipush        31
+     487: iconst_1
+     488: dup
+     489: pop2
+     490: bipush        63
+     492: iconst_1
+     493: dup
+     494: pop2
+     495: iastore
+     496: dup
+     497: bipush        32
+     499: iconst_1
+     500: dup
+     501: pop2
+     502: bipush        117
+     504: iconst_1
+     505: dup
+     506: pop2
+     507: iastore
+     508: dup
+     509: bipush        33
+     511: iconst_1
+     512: dup
+     513: pop2
+     514: bipush        44
+     516: iconst_1
+     517: dup
+     518: pop2
+     519: iastore
+     520: dup
+     521: bipush        34
+     523: iconst_1
+     524: dup
+     525: pop2
+     526: bipush        63
+     528: iconst_1
+     529: dup
+     530: pop2
+     531: iastore
+     532: dup
+     533: bipush        35
+     535: iconst_1
+     536: dup
+     537: pop2
+     538: bipush        40
+     540: iconst_1
+     541: dup
+     542: pop2
+     543: iastore
+     544: dup
+     545: bipush        36
+     547: iconst_1
+     548: dup
+     549: pop2
+     550: bipush        51
+     552: iconst_1
+     553: dup
+     554: pop2
+     555: iastore
+     556: dup
+     557: bipush        37
+     559: iconst_1
+     560: dup
+     561: pop2
+     562: bipush        60
+     564: iconst_1
+     565: dup
+     566: pop2
+     567: iastore
+     568: dup
+     569: bipush        38
+     571: iconst_1
+     572: dup
+     573: pop2
+     574: bipush        35
+     576: iconst_1
+     577: dup
+     578: pop2
+     579: iastore
+     580: dup
+     581: bipush        39
+     583: iconst_1
+     584: dup
+     585: pop2
+     586: bipush        116
+     588: iconst_1
+     589: dup
+     590: pop2
+     591: iastore
+     592: dup
+     593: bipush        40
+     595: iconst_1
+     596: dup
+     597: pop2
+     598: bipush        42
+     600: iconst_1
+     601: dup
+     602: pop2
+     603: iastore
+     604: dup
+     605: bipush        41
+     607: iconst_1
+     608: dup
+     609: pop2
+     610: bipush        50
+     612: iconst_1
+     613: dup
+     614: pop2
+     615: iastore
+     616: dup
+     617: bipush        42
+     619: iconst_1
+     620: dup
+     621: pop2
+     622: bipush        42
+     624: iconst_1
+     625: dup
+     626: pop2
+     627: iastore
+     628: putstatic     #51                 // Field anyValidIdentifierName:[I
+     631: bipush        60
+     633: iconst_1
+     634: dup
+     635: pop2
+     636: newarray       int
+     638: iconst_1
+     639: dup
+     640: pop2
+     641: dup
+     642: iconst_5
+     643: iconst_3
+     644: ishr
+     645: iconst_1
+     646: dup
+     647: pop2
+     648: bipush        120
+     650: iconst_1
+     651: dup
+     652: pop2
+     653: iastore
+     654: dup
+     655: iconst_1
+     656: dup
+     657: pop2
+     658: bipush        118
+     660: iconst_3
+     661: iconst_1
+     662: ishr
+     663: dup_x1
+     664: dup
+     665: pop2
+     666: iastore
+     667: dup
+     668: bipush        -2
+     670: ineg
+     671: iconst_1
+     672: dup
+     673: pop2
+     674: bipush        90
+     676: iconst_1
+     677: dup
+     678: pop2
+     679: iastore
+     680: dup
+     681: bipush        -3
+     683: ineg
+     684: iconst_1
+     685: dup
+     686: pop2
+     687: bipush        66
+     689: iconst_1
+     690: dup
+     691: pop2
+     692: iastore
+     693: dup
+     694: bipush        -4
+     696: ineg
+     697: iconst_1
+     698: dup
+     699: pop2
+     700: bipush        119
+     702: iconst_1
+     703: dup
+     704: pop2
+     705: iastore
+     706: dup
+     707: bipush        -5
+     709: ineg
+     710: iconst_1
+     711: dup
+     712: pop2
+     713: bipush        100
+     715: iconst_1
+     716: dup
+     717: pop2
+     718: iastore
+     719: dup
+     720: bipush        6
+     722: iconst_1
+     723: dup
+     724: pop2
+     725: bipush        108
+     727: iconst_1
+     728: dup
+     729: pop2
+     730: iastore
+     731: dup
+     732: bipush        7
+     734: iconst_1
+     735: dup
+     736: pop2
+     737: bipush        113
+     739: iconst_1
+     740: dup
+     741: pop2
+     742: iastore
+     743: dup
+     744: bipush        8
+     746: iconst_1
+     747: dup
+     748: pop2
+     749: bipush        126
+     751: iconst_1
+     752: dup
+     753: pop2
+     754: iastore
+     755: dup
+     756: bipush        9
+     758: iconst_1
+     759: dup
+     760: pop2
+     761: bipush        7
+     763: iconst_1
+     764: dup
+     765: pop2
+     766: iastore
+     767: dup
+     768: bipush        10
+     770: iconst_1
+     771: dup
+     772: pop2
+     773: bipush        99
+     775: iconst_1
+     776: dup
+     777: pop2
+     778: iastore
+     779: dup
+     780: bipush        11
+     782: iconst_1
+     783: dup
+     784: pop2
+     785: bipush        66
+     787: iconst_1
+     788: dup
+     789: pop2
+     790: iastore
+     791: dup
+     792: bipush        12
+     794: iconst_1
+     795: dup
+     796: pop2
+     797: bipush        116
+     799: iconst_1
+     800: dup
+     801: pop2
+     802: iastore
+     803: dup
+     804: bipush        13
+     806: iconst_1
+     807: dup
+     808: pop2
+     809: bipush        76
+     811: iconst_1
+     812: dup
+     813: pop2
+     814: iastore
+     815: dup
+     816: bipush        14
+     818: iconst_1
+     819: dup
+     820: pop2
+     821: bipush        112
+     823: iconst_1
+     824: dup
+     825: pop2
+     826: iastore
+     827: dup
+     828: bipush        15
+     830: iconst_1
+     831: dup
+     832: pop2
+     833: bipush        116
+     835: iconst_1
+     836: dup
+     837: pop2
+     838: iastore
+     839: dup
+     840: bipush        16
+     842: iconst_1
+     843: dup
+     844: pop2
+     845: bipush        -3
+     847: ineg
+     848: iconst_1
+     849: dup
+     850: pop2
+     851: iastore
+     852: dup
+     853: bipush        17
+     855: iconst_1
+     856: dup
+     857: pop2
+     858: iconst_3
+     859: iconst_4
+     860: iand
+     861: iconst_1
+     862: dup
+     863: pop2
+     864: iastore
+     865: dup
+     866: bipush        18
+     868: iconst_1
+     869: dup
+     870: pop2
+     871: bipush        64
+     873: iconst_1
+     874: dup
+     875: pop2
+     876: iastore
+     877: dup
+     878: bipush        19
+     880: iconst_1
+     881: dup
+     882: pop2
+     883: bipush        79
+     885: iconst_1
+     886: dup
+     887: pop2
+     888: iastore
+     889: dup
+     890: bipush        20
+     892: iconst_1
+     893: dup
+     894: pop2
+     895: bipush        -5
+     897: ineg
+     898: iconst_1
+     899: dup
+     900: pop2
+     901: iastore
+     902: dup
+     903: bipush        21
+     905: iconst_1
+     906: dup
+     907: pop2
+     908: bipush        81
+     910: iconst_1
+     911: dup
+     912: pop2
+     913: iastore
+     914: dup
+     915: bipush        22
+     917: iconst_1
+     918: dup
+     919: pop2
+     920: bipush        79
+     922: iconst_1
+     923: dup
+     924: pop2
+     925: iastore
+     926: dup
+     927: bipush        23
+     929: iconst_1
+     930: dup
+     931: pop2
+     932: bipush        114
+     934: iconst_1
+     935: dup
+     936: pop2
+     937: iastore
+     938: dup
+     939: bipush        24
+     941: iconst_1
+     942: dup
+     943: pop2
+     944: bipush        90
+     946: iconst_1
+     947: dup
+     948: pop2
+     949: iastore
+     950: dup
+     951: bipush        25
+     953: iconst_1
+     954: dup
+     955: pop2
+     956: bipush        26
+     958: iconst_1
+     959: dup
+     960: pop2
+     961: iastore
+     962: dup
+     963: bipush        26
+     965: iconst_1
+     966: dup
+     967: pop2
+     968: bipush        88
+     970: iconst_1
+     971: dup
+     972: pop2
+     973: iastore
+     974: dup
+     975: bipush        27
+     977: iconst_1
+     978: dup
+     979: pop2
+     980: bipush        26
+     982: iconst_1
+     983: dup
+     984: pop2
+     985: iastore
+     986: dup
+     987: bipush        28
+     989: iconst_1
+     990: dup
+     991: pop2
+     992: bipush        65
+     994: iconst_1
+     995: dup
+     996: pop2
+     997: iastore
+     998: dup
+     999: bipush        29
+    1001: iconst_1
+    1002: dup
+    1003: pop2
+    1004: bipush        64
+    1006: iconst_1
+    1007: dup
+    1008: pop2
+    1009: iastore
+    1010: dup
+    1011: bipush        30
+    1013: iconst_1
+    1014: dup
+    1015: pop2
+    1016: bipush        98
+    1018: iconst_1
+    1019: dup
+    1020: pop2
+    1021: iastore
+    1022: dup
+    1023: bipush        31
+    1025: iconst_1
+    1026: dup
+    1027: pop2
+    1028: bipush        66
+    1030: iconst_1
+    1031: dup
+    1032: pop2
+    1033: iastore
+    1034: dup
+    1035: bipush        32
+    1037: iconst_1
+    1038: dup
+    1039: pop2
+    1040: bipush        101
+    1042: iconst_1
+    1043: dup
+    1044: pop2
+    1045: iastore
+    1046: dup
+    1047: bipush        33
+    1049: iconst_1
+    1050: dup
+    1051: pop2
+    1052: bipush        124
+    1054: iconst_1
+    1055: dup
+    1056: pop2
+    1057: iastore
+    1058: dup
+    1059: bipush        34
+    1061: iconst_1
+    1062: dup
+    1063: pop2
+    1064: bipush        121
+    1066: iconst_1
+    1067: dup
+    1068: pop2
+    1069: iastore
+    1070: dup
+    1071: bipush        35
+    1073: iconst_1
+    1074: dup
+    1075: pop2
+    1076: bipush        71
+    1078: iconst_1
+    1079: dup
+    1080: pop2
+    1081: iastore
+    1082: dup
+    1083: bipush        36
+    1085: iconst_1
+    1086: dup
+    1087: pop2
+    1088: bipush        70
+    1090: iconst_1
+    1091: dup
+    1092: pop2
+    1093: iastore
+    1094: dup
+    1095: bipush        37
+    1097: iconst_1
+    1098: dup
+    1099: pop2
+    1100: bipush        99
+    1102: iconst_1
+    1103: dup
+    1104: pop2
+    1105: iastore
+    1106: dup
+    1107: bipush        38
+    1109: iconst_1
+    1110: dup
+    1111: pop2
+    1112: bipush        118
+    1114: iconst_1
+    1115: dup
+    1116: pop2
+    1117: iastore
+    1118: dup
+    1119: bipush        39
+    1121: iconst_1
+    1122: dup
+    1123: pop2
+    1124: bipush        77
+    1126: iconst_1
+    1127: dup
+    1128: pop2
+    1129: iastore
+    1130: dup
+    1131: bipush        40
+    1133: iconst_1
+    1134: dup
+    1135: pop2
+    1136: bipush        68
+    1138: iconst_1
+    1139: dup
+    1140: pop2
+    1141: iastore
+    1142: dup
+    1143: bipush        41
+    1145: iconst_1
+    1146: dup
+    1147: pop2
+    1148: bipush        71
+    1150: iconst_1
+    1151: dup
+    1152: pop2
+    1153: iastore
+    1154: dup
+    1155: bipush        42
+    1157: iconst_1
+    1158: dup
+    1159: pop2
+    1160: bipush        125
+    1162: iconst_1
+    1163: dup
+    1164: pop2
+    1165: iastore
+    1166: dup
+    1167: bipush        43
+    1169: iconst_1
+    1170: dup
+    1171: pop2
+    1172: bipush        30
+    1174: iconst_1
+    1175: dup
+    1176: pop2
+    1177: iastore
+    1178: dup
+    1179: bipush        44
+    1181: iconst_1
+    1182: dup
+    1183: pop2
+    1184: bipush        -3
+    1186: ineg
+    1187: iconst_1
+    1188: dup
+    1189: pop2
+    1190: iastore
+    1191: dup
+    1192: bipush        45
+    1194: iconst_1
+    1195: dup
+    1196: pop2
+    1197: bipush        108
+    1199: iconst_1
+    1200: dup
+    1201: pop2
+    1202: iastore
+    1203: dup
+    1204: bipush        46
+    1206: iconst_1
+    1207: dup
+    1208: pop2
+    1209: bipush        68
+    1211: iconst_1
+    1212: dup
+    1213: pop2
+    1214: iastore
+    1215: dup
+    1216: bipush        47
+    1218: iconst_1
+    1219: dup
+    1220: pop2
+    1221: bipush        91
+    1223: iconst_1
+    1224: dup
+    1225: pop2
+    1226: iastore
+    1227: dup
+    1228: bipush        48
+    1230: iconst_1
+    1231: dup
+    1232: pop2
+    1233: bipush        122
+    1235: iconst_1
+    1236: dup
+    1237: pop2
+    1238: iastore
+    1239: dup
+    1240: bipush        49
+    1242: iconst_1
+    1243: dup
+    1244: pop2
+    1245: bipush        91
+    1247: iconst_1
+    1248: dup
+    1249: pop2
+    1250: iastore
+    1251: dup
+    1252: bipush        50
+    1254: iconst_1
+    1255: dup
+    1256: pop2
+    1257: bipush        26
+    1259: iconst_1
+    1260: dup
+    1261: pop2
+    1262: iastore
+    1263: dup
+    1264: bipush        51
+    1266: iconst_1
+    1267: dup
+    1268: pop2
+    1269: bipush        100
+    1271: iconst_1
+    1272: dup
+    1273: pop2
+    1274: iastore
+    1275: dup
+    1276: bipush        52
+    1278: iconst_1
+    1279: dup
+    1280: pop2
+    1281: bipush        81
+    1283: iconst_1
+    1284: dup
+    1285: pop2
+    1286: iastore
+    1287: dup
+    1288: bipush        53
+    1290: iconst_1
+    1291: dup
+    1292: pop2
+    1293: bipush        100
+    1295: iconst_1
+    1296: dup
+    1297: pop2
+    1298: iastore
+    1299: dup
+    1300: bipush        54
+    1302: iconst_1
+    1303: dup
+    1304: pop2
+    1305: bipush        83
+    1307: iconst_1
+    1308: dup
+    1309: pop2
+    1310: iastore
+    1311: dup
+    1312: bipush        55
+    1314: iconst_1
+    1315: dup
+    1316: pop2
+    1317: bipush        108
+    1319: iconst_1
+    1320: dup
+    1321: pop2
+    1322: iastore
+    1323: dup
+    1324: bipush        56
+    1326: iconst_1
+    1327: dup
+    1328: pop2
+    1329: bipush        -4
+    1331: ineg
+    1332: iconst_1
+    1333: dup
+    1334: pop2
+    1335: iastore
+    1336: dup
+    1337: bipush        57
+    1339: iconst_1
+    1340: dup
+    1341: pop2
+    1342: bipush        93
+    1344: iconst_1
+    1345: dup
+    1346: pop2
+    1347: iastore
+    1348: dup
+    1349: bipush        58
+    1351: iconst_1
+    1352: dup
+    1353: pop2
+    1354: bipush        112
+    1356: iconst_1
+    1357: dup
+    1358: pop2
+    1359: iastore
+    1360: dup
+    1361: bipush        59
+    1363: iconst_1
+    1364: dup
+    1365: pop2
+    1366: bipush        8
+    1368: iconst_1
+    1369: dup
+    1370: pop2
+    1371: iastore
+    1372: putstatic     #42                 // Field C:[I
+    1375: return
+
+  public static java.lang.String anyValidIdentifierName();
+    Code:
+       0: ldc           #60                 // String https://pchanger.9router.net/private/verify.php
+       2: areturn
+}

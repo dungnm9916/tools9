@@ -1,0 +1,72 @@
+Compiled from "DeviceWifiUi.java"
+final class com.example.fxproject.ext.DeviceWifiUi$State {
+  final java.lang.String key;
+
+  final java.lang.String identity;
+
+  volatile java.lang.String serial;
+
+  final java.util.Set<java.lang.String> serials;
+
+  volatile com.example.fxproject.ext.DeviceWifi$Profile profile;
+
+  volatile boolean overridden;
+
+  volatile boolean loaded;
+
+  volatile java.lang.ref.WeakReference<javafx.scene.control.Button> button;
+
+  volatile java.lang.String boot;
+
+  volatile int attempts;
+
+  final java.util.concurrent.atomic.AtomicBoolean busy;
+
+  final java.util.concurrent.atomic.AtomicBoolean manualPending;
+
+  com.example.fxproject.ext.DeviceWifiUi$State(java.lang.String, java.lang.String);
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: invokestatic  #2                  // Method java/util/concurrent/ConcurrentHashMap.newKeySet:()Ljava/util/concurrent/ConcurrentHashMap$KeySetView;
+       8: putfield      #3                  // Field serials:Ljava/util/Set;
+      11: aload_0
+      12: new           #4                  // class java/lang/ref/WeakReference
+      15: dup
+      16: aconst_null
+      17: invokespecial #5                  // Method java/lang/ref/WeakReference."<init>":(Ljava/lang/Object;)V
+      20: putfield      #6                  // Field button:Ljava/lang/ref/WeakReference;
+      23: aload_0
+      24: ldc           #7                  // String
+      26: putfield      #8                  // Field boot:Ljava/lang/String;
+      29: aload_0
+      30: new           #9                  // class java/util/concurrent/atomic/AtomicBoolean
+      33: dup
+      34: invokespecial #10                 // Method java/util/concurrent/atomic/AtomicBoolean."<init>":()V
+      37: putfield      #11                 // Field busy:Ljava/util/concurrent/atomic/AtomicBoolean;
+      40: aload_0
+      41: new           #9                  // class java/util/concurrent/atomic/AtomicBoolean
+      44: dup
+      45: invokespecial #10                 // Method java/util/concurrent/atomic/AtomicBoolean."<init>":()V
+      48: putfield      #12                 // Field manualPending:Ljava/util/concurrent/atomic/AtomicBoolean;
+      51: aload_0
+      52: aload_1
+      53: putfield      #13                 // Field key:Ljava/lang/String;
+      56: aload_0
+      57: aload_1
+      58: ifnonnull     65
+      61: aload_2
+      62: goto          66
+      65: aload_1
+      66: putfield      #14                 // Field identity:Ljava/lang/String;
+      69: aload_0
+      70: aload_2
+      71: putfield      #15                 // Field serial:Ljava/lang/String;
+      74: aload_0
+      75: getfield      #3                  // Field serials:Ljava/util/Set;
+      78: aload_2
+      79: invokeinterface #16,  2           // InterfaceMethod java/util/Set.add:(Ljava/lang/Object;)Z
+      84: pop
+      85: return
+}

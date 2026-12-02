@@ -1,0 +1,66 @@
+Compiled from "qa"
+public class com.package.Ma {
+  public static final int[] anyValidIdentifierName;
+
+  public static {};
+    Code:
+       0: invokestatic  #19                 // Method com/package/La.values:()[Lcom/package/La;
+       3: arraylength
+       4: newarray       int
+       6: iconst_1
+       7: dup
+       8: pop2
+       9: putstatic     #21                 // Field anyValidIdentifierName:[I
+      12: getstatic     #21                 // Field anyValidIdentifierName:[I
+      15: getstatic     #25                 // Field com/package/La.A:Lcom/package/La;
+      18: invokevirtual #29                 // Method com/package/La.ordinal:()I
+      21: iconst_m1
+      22: ineg
+      23: dup
+      24: dup
+      25: pop2
+      26: iastore
+      27: goto          31
+      30: astore_0
+      31: getstatic     #21                 // Field anyValidIdentifierName:[I
+      34: getstatic     #31                 // Field com/package/La.anyValidIdentifierName:Lcom/package/La;
+      37: invokevirtual #29                 // Method com/package/La.ordinal:()I
+      40: iconst_5
+      41: iconst_1
+      42: ishr
+      43: iconst_1
+      44: dup
+      45: pop2
+      46: iastore
+      47: goto          51
+      50: astore_0
+      51: getstatic     #21                 // Field anyValidIdentifierName:[I
+      54: getstatic     #34                 // Field com/package/La.b:Lcom/package/La;
+      57: invokevirtual #29                 // Method com/package/La.ordinal:()I
+      60: bipush        -3
+      62: ineg
+      63: iconst_1
+      64: dup
+      65: pop2
+      66: iastore
+      67: goto          71
+      70: astore_0
+      71: getstatic     #21                 // Field anyValidIdentifierName:[I
+      74: getstatic     #37                 // Field com/package/La.C:Lcom/package/La;
+      77: invokevirtual #29                 // Method com/package/La.ordinal:()I
+      80: bipush        -4
+      82: ineg
+      83: iconst_1
+      84: dup
+      85: pop2
+      86: iastore
+      87: return
+      88: astore_0
+      89: return
+    Exception table:
+       from    to  target type
+          12    27    30   Class java/lang/NoSuchFieldError
+          31    47    50   Class java/lang/NoSuchFieldError
+          51    67    70   Class java/lang/NoSuchFieldError
+          71    87    88   Class java/lang/NoSuchFieldError
+}

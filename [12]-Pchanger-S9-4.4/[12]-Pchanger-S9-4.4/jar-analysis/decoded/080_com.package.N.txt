@@ -1,0 +1,44 @@
+Compiled from "k"
+public class com.package.N extends java.lang.Thread {
+  public final com.package.D m;
+
+  public final com.package.y anyValidIdentifierName;
+
+  public com.package.N(com.package.y, com.package.D);
+    Code:
+       0: aload_0
+       1: aload_2
+       2: astore_0
+       3: astore_2
+       4: aload_0
+       5: aload_2
+       6: dup_x1
+       7: dup_x2
+       8: aload_1
+       9: putfield      #15                 // Field anyValidIdentifierName:Lcom/package/y;
+      12: putfield      #17                 // Field m:Lcom/package/D;
+      15: invokespecial #20                 // Method java/lang/Thread."<init>":()V
+      18: return
+
+  public void run();
+    Code:
+       0: aload_0
+       1: invokespecial #25                 // Method java/lang/Thread.run:()V
+       4: invokestatic  #30                 // Method com/package/h.anyValidIdentifierName:()Lcom/package/h;
+       7: aload_0
+       8: getfield      #17                 // Field m:Lcom/package/D;
+      11: invokevirtual #33                 // Method com/package/h.anyValidIdentifierName:(Lcom/package/D;)Ljava/lang/Process;
+      14: aload_0
+      15: getfield      #15                 // Field anyValidIdentifierName:Lcom/package/y;
+      18: iconst_2
+      19: iconst_3
+      20: ixor
+      21: dup
+      22: dup
+      23: pop2
+      24: ldc           #35                 // DECODED "View"
+      26: invokestatic  #40                 // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      29: invokevirtual #43                 // Method com/package/y.anyValidIdentifierName:(ZLjava/lang/String;)V
+      32: pop
+      33: return
+}

@@ -1,0 +1,72 @@
+Compiled from "k"
+public class com.package.O extends java.lang.Thread {
+  public final com.package.y m;
+
+  public final com.package.D anyValidIdentifierName;
+
+  public com.package.O(com.package.y, com.package.D);
+    Code:
+       0: aload_0
+       1: aload_2
+       2: astore_0
+       3: astore_2
+       4: aload_0
+       5: aload_2
+       6: dup_x1
+       7: dup_x2
+       8: aload_1
+       9: putfield      #15                 // Field m:Lcom/package/y;
+      12: putfield      #17                 // Field anyValidIdentifierName:Lcom/package/D;
+      15: invokespecial #20                 // Method java/lang/Thread."<init>":()V
+      18: return
+
+  public void run();
+    Code:
+       0: aload_0
+       1: dup
+       2: dup_x1
+       3: invokespecial #25                 // Method java/lang/Thread.run:()V
+       6: getfield      #15                 // Field m:Lcom/package/y;
+       9: getfield      #28                 // Field com/package/y.anyValidIdentifierName:Ljavafx/scene/control/Button;
+      12: iconst_3
+      13: iconst_1
+      14: ishr
+      15: dup
+      16: dup
+      17: pop2
+      18: invokevirtual #34                 // Method javafx/scene/control/Button.setDisable:(Z)V
+      21: getfield      #17                 // Field anyValidIdentifierName:Lcom/package/D;
+      24: aload_0
+      25: invokedynamic #52,  0             // InvokeDynamic #0:accept:(Lcom/package/O;)Ljava/util/function/BiConsumer;
+      30: invokestatic  #57                 // Method com/package/Wa.anyValidIdentifierName:(Lcom/package/D;Ljava/util/function/BiConsumer;)Z
+      33: aload_0
+      34: getfield      #15                 // Field m:Lcom/package/y;
+      37: getfield      #28                 // Field com/package/y.anyValidIdentifierName:Ljavafx/scene/control/Button;
+      40: iconst_3
+      41: iconst_2
+      42: ishr
+      43: iconst_1
+      44: dup
+      45: pop2
+      46: invokevirtual #34                 // Method javafx/scene/control/Button.setDisable:(Z)V
+      49: pop
+      50: return
+
+  public void anyValidIdentifierName(java.lang.Boolean, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_2
+       2: astore_0
+       3: astore_2
+       4: aload_2
+       5: getfield      #15                 // Field m:Lcom/package/y;
+       8: iconst_5
+       9: iconst_3
+      10: ishr
+      11: iconst_1
+      12: dup
+      13: pop2
+      14: aload_0
+      15: invokevirtual #60                 // Method com/package/y.anyValidIdentifierName:(ZLjava/lang/String;)V
+      18: return
+}

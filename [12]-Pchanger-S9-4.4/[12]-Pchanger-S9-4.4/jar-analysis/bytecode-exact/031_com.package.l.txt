@@ -1,0 +1,27 @@
+Compiled from "p"
+public interface com.package.l extends com.sun.jna.platform.win32.User32 {
+  public static final com.package.l anyValidIdentifierName;
+
+  public abstract boolean GetWindowRect(com.sun.jna.platform.win32.WinDef$HWND, com.sun.jna.platform.win32.WinDef$RECT);
+
+  public static {};
+    Code:
+       0: ldc           #17                 // String aflzpp
+       2: invokestatic  #22                 // Method com/package/h.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       5: ldc           #2                  // class com/package/l
+       7: getstatic     #28                 // Field com/sun/jna/win32/W32APIOptions.DEFAULT_OPTIONS:Ljava/util/Map;
+      10: invokestatic  #34                 // Method com/sun/jna/Native.load:(Ljava/lang/String;Ljava/lang/Class;Ljava/util/Map;)Lcom/sun/jna/Library;
+      13: checkcast     #2                  // class com/package/l
+      16: putstatic     #36                 // Field anyValidIdentifierName:Lcom/package/l;
+      19: return
+
+  public abstract boolean IsWindowVisible(com.sun.jna.platform.win32.WinDef$HWND);
+
+  public abstract int anyValidIdentifierName(com.sun.jna.platform.win32.WinDef$HWND, char[], int);
+
+  public abstract boolean IsWindow(com.sun.jna.platform.win32.WinDef$HWND);
+
+  public abstract int anyValidIdentifierName(com.sun.jna.platform.win32.WinDef$HWND);
+
+  public abstract boolean EnumWindows(com.sun.jna.platform.win32.WinUser$WNDENUMPROC, com.sun.jna.Pointer);
+}

@@ -1,0 +1,53 @@
+# Archives
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Android packages
+*.apk
+*.xapk
+*.aab
+
+# Binary executables & libraries
+*.exe
+*.dll
+*.so
+*.dylib
+*.bin
+*.msi
+
+# Java runtime (bundled JRE/JDK)
+**/runtime/java/
+**/.pchanger-java11/
+**/.hchanger-deps/
+**/.codex-remote-attachments/
+
+# Sensitive / session data
+cookies.txt
+*.cookies
+
+# Large backup files
+Pchanger-4.4-Extended/backup/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user

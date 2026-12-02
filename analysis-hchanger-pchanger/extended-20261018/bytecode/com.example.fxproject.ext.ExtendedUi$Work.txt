@@ -1,0 +1,4 @@
+Compiled from "ExtendedUi.java"
+interface com.example.fxproject.ext.ExtendedUi$Work {
+  public abstract void run() throws java.lang.Exception;
+}

@@ -1,0 +1,9 @@
+{
+    "schema":  1,
+    "stage":  "RomInstalled",
+    "serial":  "2280ee2635027ece",
+    "rom_sha256":  "4e82708a355c67f89634d9b733a75bfcbd1610b3af7274c21e468b1796ba360a",
+    "recovery_boot_id":  "",
+    "updated":  "2026-10-12T21:33:33.7948586+07:00",
+    "source_log":  "20261012-212901-021-CleanInstall.log"
+}

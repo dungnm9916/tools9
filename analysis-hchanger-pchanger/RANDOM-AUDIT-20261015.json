@@ -1,0 +1,46 @@
+{
+  "offline_only": true,
+  "rounds": 10000,
+  "failures": [],
+  "input_catalog_unchanged": true,
+  "model_counts": {
+    "2107113SG": 826,
+    "SM-G991B": 834,
+    "SM-G960F": 878,
+    "SM-A125F": 844,
+    "CPH2449": 849,
+    "Pixel 7": 806,
+    "2201122G": 822,
+    "Pixel 6": 780,
+    "SM-G973F": 857,
+    "AC2001": 850,
+    "CPH2001": 809,
+    "Pixel 8": 845
+  },
+  "country_counts": {
+    "SG": 1242,
+    "TH": 1244,
+    "US": 1269,
+    "JP": 1231,
+    "KR": 1294,
+    "VN": 1201,
+    "DE": 1308,
+    "GB": 1211
+  },
+  "bundled_profiles": 14,
+  "changeable_bundled_profiles": 12,
+  "reference_profiles": 1135,
+  "changeable_reference_profiles": 0,
+  "reference_only_random_blocked": true,
+  "full_pchanger_parity": false,
+  "pchanger_jar_sha256": "44aaf6b3ec44b624482268ac3dca45437132d120c9b906dca5104aa76b2b769f",
+  "pchanger_main_build_matchers": 38,
+  "known_logic_gaps": [
+    "Pchanger writes 38 main build property matchers plus vendor rules; HChanger only implements its explicit small Build allowlist.",
+    "Pchanger Country includes locale/timezone; HChanger Country currently only chooses GPS coordinates.",
+    "Pchanger writes encoded legacy Utils identity files through CryptoUtils.e; HChanger uses Extended properties instead.",
+    "HChanger Random restricts CPU to 8 cores and complete reviewed Build profiles; this is a deliberate implementation difference.",
+    "HChanger does not implement original Clear App / Gmail / Format Data branches inside Change.",
+    "No live A/B against Pchanger: user says it is not running or activation status is unknown."
+  ]
+}

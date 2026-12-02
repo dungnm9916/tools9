@@ -1,0 +1,17 @@
+{
+  "unverified_and_component_mismatch_accepted": true,
+  "empty_identity_writes": [
+    "Utils/PchangerExtra.properties",
+    "etc/PchangerExtra.properties"
+  ],
+  "empty_identity_clears_previous_file": false,
+  "stream_timeout_queue_executed_serials": [
+    "a",
+    "b"
+  ],
+  "stream_timeout_queue_results": [
+    "failed",
+    "complete"
+  ],
+  "unsupported_board_passes_profile_validation": true
+}

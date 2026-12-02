@@ -1,0 +1,2093 @@
+Compiled from "DeviceWifiUi.java"
+public final class com.example.fxproject.ext.DeviceWifiUi {
+  private static final java.util.Map<java.lang.String, com.example.fxproject.ext.DeviceWifiUi$State> states;
+
+  private static final java.lang.Object profilesLock;
+
+  private static final java.util.concurrent.atomic.AtomicBoolean sharedBusy;
+
+  private static volatile com.example.fxproject.ext.DeviceWifi$Profile sharedProfile;
+
+  private static volatile java.lang.ref.WeakReference<javafx.scene.control.Button> reloadButton;
+
+  private static java.util.function.Function<java.nio.file.Path, com.example.fxproject.ext.AdbWifiConnection> connections;
+
+  private static final java.util.concurrent.ScheduledExecutorService workers;
+
+  private static final java.lang.String ROUND;
+
+  public com.example.fxproject.ext.DeviceWifiUi();
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  private static java.nio.file.Path root();
+    Code:
+       0: ldc           #2                  // String pchanger.root
+       2: ldc           #3                  // String user.dir
+       4: invokestatic  #4                  // Method java/lang/System.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+       7: invokestatic  #5                  // Method java/lang/System.getProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      10: iconst_0
+      11: anewarray     #6                  // class java/lang/String
+      14: invokestatic  #7                  // Method java/nio/file/Paths.get:(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;
+      17: areturn
+
+  public static javafx.scene.Node icon();
+    Code:
+       0: new           #8                  // class javafx/scene/layout/Pane
+       3: dup
+       4: invokespecial #9                  // Method javafx/scene/layout/Pane."<init>":()V
+       7: astore_0
+       8: aload_0
+       9: ldc2_w        #10                 // double 24.0d
+      12: ldc2_w        #10                 // double 24.0d
+      15: invokevirtual #12                 // Method javafx/scene/layout/Pane.setMinSize:(DD)V
+      18: aload_0
+      19: ldc2_w        #10                 // double 24.0d
+      22: ldc2_w        #10                 // double 24.0d
+      25: invokevirtual #13                 // Method javafx/scene/layout/Pane.setPrefSize:(DD)V
+      28: aload_0
+      29: ldc2_w        #10                 // double 24.0d
+      32: ldc2_w        #10                 // double 24.0d
+      35: invokevirtual #14                 // Method javafx/scene/layout/Pane.setMaxSize:(DD)V
+      38: iconst_2
+      39: newarray       int
+      41: dup
+      42: iconst_0
+      43: bipush        6
+      45: iastore
+      46: dup
+      47: iconst_1
+      48: bipush        10
+      50: iastore
+      51: astore_1
+      52: aload_1
+      53: arraylength
+      54: istore_2
+      55: iconst_0
+      56: istore_3
+      57: iload_3
+      58: iload_2
+      59: if_icmpge     144
+      62: aload_1
+      63: iload_3
+      64: iaload
+      65: istore        4
+      67: new           #15                 // class javafx/scene/shape/Arc
+      70: dup
+      71: ldc2_w        #16                 // double 12.0d
+      74: ldc2_w        #18                 // double 19.0d
+      77: iload         4
+      79: i2d
+      80: iload         4
+      82: i2d
+      83: ldc2_w        #20                 // double 45.0d
+      86: ldc2_w        #22                 // double 90.0d
+      89: invokespecial #24                 // Method javafx/scene/shape/Arc."<init>":(DDDDDD)V
+      92: astore        5
+      94: aload         5
+      96: getstatic     #25                 // Field javafx/scene/shape/ArcType.OPEN:Ljavafx/scene/shape/ArcType;
+      99: invokevirtual #26                 // Method javafx/scene/shape/Arc.setType:(Ljavafx/scene/shape/ArcType;)V
+     102: aload         5
+     104: getstatic     #27                 // Field javafx/scene/paint/Color.TRANSPARENT:Ljavafx/scene/paint/Color;
+     107: invokevirtual #28                 // Method javafx/scene/shape/Arc.setFill:(Ljavafx/scene/paint/Paint;)V
+     110: aload         5
+     112: getstatic     #29                 // Field javafx/scene/paint/Color.WHITE:Ljavafx/scene/paint/Color;
+     115: invokevirtual #30                 // Method javafx/scene/shape/Arc.setStroke:(Ljavafx/scene/paint/Paint;)V
+     118: aload         5
+     120: ldc2_w        #31                 // double 2.2d
+     123: invokevirtual #33                 // Method javafx/scene/shape/Arc.setStrokeWidth:(D)V
+     126: aload_0
+     127: invokevirtual #34                 // Method javafx/scene/layout/Pane.getChildren:()Ljavafx/collections/ObservableList;
+     130: aload         5
+     132: invokeinterface #35,  2           // InterfaceMethod javafx/collections/ObservableList.add:(Ljava/lang/Object;)Z
+     137: pop
+     138: iinc          3, 1
+     141: goto          57
+     144: new           #36                 // class javafx/scene/shape/Circle
+     147: dup
+     148: ldc2_w        #16                 // double 12.0d
+     151: ldc2_w        #37                 // double 18.0d
+     154: ldc2_w        #39                 // double 2.0d
+     157: getstatic     #29                 // Field javafx/scene/paint/Color.WHITE:Ljavafx/scene/paint/Color;
+     160: invokespecial #41                 // Method javafx/scene/shape/Circle."<init>":(DDDLjavafx/scene/paint/Paint;)V
+     163: astore_1
+     164: aload_0
+     165: invokevirtual #34                 // Method javafx/scene/layout/Pane.getChildren:()Ljavafx/collections/ObservableList;
+     168: aload_1
+     169: invokeinterface #35,  2           // InterfaceMethod javafx/collections/ObservableList.add:(Ljava/lang/Object;)Z
+     174: pop
+     175: aload_0
+     176: areturn
+
+  public static void attach(javafx.scene.layout.VBox, com.android.ddmlib.IDevice);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aconst_null
+       3: invokestatic  #42                 // Method attach:(Ljavafx/scene/layout/VBox;Lcom/android/ddmlib/IDevice;Ljava/lang/String;)V
+       6: return
+
+  public static void attach(javafx.scene.layout.VBox, com.android.ddmlib.IDevice, java.lang.String);
+    Code:
+       0: invokestatic  #43                 // Method javafx/application/Platform.isFxApplicationThread:()Z
+       3: ifne          18
+       6: aload_0
+       7: aload_1
+       8: aload_2
+       9: invokedynamic #44,  0             // InvokeDynamic #0:run:(Ljavafx/scene/layout/VBox;Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Ljava/lang/Runnable;
+      14: invokestatic  #45                 // Method javafx/application/Platform.runLater:(Ljava/lang/Runnable;)V
+      17: return
+      18: aload_0
+      19: ifnull        35
+      22: aload_1
+      23: ifnull        35
+      26: aload_0
+      27: ldc           #46                 // String #pchangerWifiButton
+      29: invokevirtual #47                 // Method javafx/scene/layout/VBox.lookup:(Ljava/lang/String;)Ljavafx/scene/Node;
+      32: ifnull        36
+      35: return
+      36: aload_0
+      37: invokevirtual #48                 // Method javafx/scene/layout/VBox.getChildren:()Ljavafx/collections/ObservableList;
+      40: invokeinterface #49,  1           // InterfaceMethod javafx/collections/ObservableList.stream:()Ljava/util/stream/Stream;
+      45: invokedynamic #50,  0             // InvokeDynamic #1:test:()Ljava/util/function/Predicate;
+      50: invokeinterface #51,  2           // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+      55: invokedynamic #52,  0             // InvokeDynamic #2:apply:()Ljava/util/function/Function;
+      60: invokeinterface #53,  2           // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      65: invokeinterface #54,  1           // InterfaceMethod java/util/stream/Stream.findFirst:()Ljava/util/Optional;
+      70: aconst_null
+      71: invokevirtual #55                 // Method java/util/Optional.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+      74: checkcast     #56                 // class javafx/scene/layout/HBox
+      77: astore_3
+      78: aload_3
+      79: ifnonnull     92
+      82: new           #57                 // class java/lang/IllegalStateException
+      85: dup
+      86: ldc           #58                 // String Không tìm thấy hàng nút thiết bị.
+      88: invokespecial #59                 // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;)V
+      91: athrow
+      92: new           #60                 // class java/util/ArrayList
+      95: dup
+      96: aload_3
+      97: invokevirtual #61                 // Method javafx/scene/layout/HBox.getChildren:()Ljavafx/collections/ObservableList;
+     100: invokespecial #62                 // Method java/util/ArrayList."<init>":(Ljava/util/Collection;)V
+     103: astore        4
+     105: aload_3
+     106: invokevirtual #61                 // Method javafx/scene/layout/HBox.getChildren:()Ljavafx/collections/ObservableList;
+     109: invokeinterface #63,  1           // InterfaceMethod javafx/collections/ObservableList.clear:()V
+     114: aload_3
+     115: ldc2_w        #16                 // double 12.0d
+     118: invokevirtual #64                 // Method javafx/scene/layout/HBox.setSpacing:(D)V
+     121: aload_3
+     122: ldc2_w        #65                 // double 276.0d
+     125: invokevirtual #67                 // Method javafx/scene/layout/HBox.setPrefWidth:(D)V
+     128: aload_3
+     129: ldc2_w        #68                 // double 42.0d
+     132: invokevirtual #70                 // Method javafx/scene/layout/HBox.setPrefHeight:(D)V
+     135: aload_3
+     136: invokevirtual #61                 // Method javafx/scene/layout/HBox.getChildren:()Ljavafx/collections/ObservableList;
+     139: aload         4
+     141: iconst_0
+     142: iconst_3
+     143: invokeinterface #71,  3           // InterfaceMethod java/util/List.subList:(II)Ljava/util/List;
+     148: invokeinterface #72,  2           // InterfaceMethod javafx/collections/ObservableList.addAll:(Ljava/util/Collection;)Z
+     153: pop
+     154: new           #56                 // class javafx/scene/layout/HBox
+     157: dup
+     158: ldc2_w        #16                 // double 12.0d
+     161: invokespecial #73                 // Method javafx/scene/layout/HBox."<init>":(D)V
+     164: astore        5
+     166: aload         5
+     168: ldc2_w        #68                 // double 42.0d
+     171: invokevirtual #70                 // Method javafx/scene/layout/HBox.setPrefHeight:(D)V
+     174: aload         5
+     176: invokevirtual #61                 // Method javafx/scene/layout/HBox.getChildren:()Ljavafx/collections/ObservableList;
+     179: aload         4
+     181: iconst_3
+     182: bipush        6
+     184: invokeinterface #71,  3           // InterfaceMethod java/util/List.subList:(II)Ljava/util/List;
+     189: invokeinterface #72,  2           // InterfaceMethod javafx/collections/ObservableList.addAll:(Ljava/util/Collection;)Z
+     194: pop
+     195: new           #74                 // class javafx/scene/control/Button
+     198: dup
+     199: invokespecial #75                 // Method javafx/scene/control/Button."<init>":()V
+     202: astore        6
+     204: aload         6
+     206: ldc           #76                 // String pchangerWifiButton
+     208: invokevirtual #77                 // Method javafx/scene/control/Button.setId:(Ljava/lang/String;)V
+     211: aload         6
+     213: invokestatic  #78                 // Method icon:()Ljavafx/scene/Node;
+     216: invokevirtual #79                 // Method javafx/scene/control/Button.setGraphic:(Ljavafx/scene/Node;)V
+     219: aload         6
+     221: ldc           #80                 // String Kết nối Wi-Fi; chuột phải để cài đặt
+     223: invokevirtual #81                 // Method javafx/scene/control/Button.setAccessibleText:(Ljava/lang/String;)V
+     226: aload         6
+     228: ldc2_w        #82                 // double 40.0d
+     231: ldc2_w        #82                 // double 40.0d
+     234: invokevirtual #84                 // Method javafx/scene/control/Button.setMinSize:(DD)V
+     237: aload         6
+     239: ldc2_w        #82                 // double 40.0d
+     242: ldc2_w        #82                 // double 40.0d
+     245: invokevirtual #85                 // Method javafx/scene/control/Button.setPrefSize:(DD)V
+     248: aload         6
+     250: ldc2_w        #82                 // double 40.0d
+     253: ldc2_w        #82                 // double 40.0d
+     256: invokevirtual #86                 // Method javafx/scene/control/Button.setMaxSize:(DD)V
+     259: aload         6
+     261: ldc           #88                 // String -fx-background-color: %s; -fx-background-radius: 50; -fx-text-fill: white;
+     263: iconst_1
+     264: anewarray     #89                 // class java/lang/Object
+     267: dup
+     268: iconst_0
+     269: ldc           #90                 // String #52616b
+     271: aastore
+     272: invokestatic  #91                 // Method java/lang/String.format:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+     275: invokevirtual #92                 // Method javafx/scene/control/Button.setStyle:(Ljava/lang/String;)V
+     278: aload         6
+     280: new           #93                 // class javafx/scene/control/Tooltip
+     283: dup
+     284: ldc           #94                 // String Wi-Fi: bấm để kết nối; chuột phải để cài đặt
+     286: invokespecial #95                 // Method javafx/scene/control/Tooltip."<init>":(Ljava/lang/String;)V
+     289: invokevirtual #96                 // Method javafx/scene/control/Button.setTooltip:(Ljavafx/scene/control/Tooltip;)V
+     292: aload         5
+     294: invokevirtual #61                 // Method javafx/scene/layout/HBox.getChildren:()Ljavafx/collections/ObservableList;
+     297: aload         6
+     299: invokeinterface #35,  2           // InterfaceMethod javafx/collections/ObservableList.add:(Ljava/lang/Object;)Z
+     304: pop
+     305: aload_0
+     306: invokevirtual #48                 // Method javafx/scene/layout/VBox.getChildren:()Ljavafx/collections/ObservableList;
+     309: aload_0
+     310: invokevirtual #48                 // Method javafx/scene/layout/VBox.getChildren:()Ljavafx/collections/ObservableList;
+     313: aload_3
+     314: invokeinterface #97,  2           // InterfaceMethod javafx/collections/ObservableList.indexOf:(Ljava/lang/Object;)I
+     319: iconst_1
+     320: iadd
+     321: aload         5
+     323: invokeinterface #98,  3           // InterfaceMethod javafx/collections/ObservableList.add:(ILjava/lang/Object;)V
+     328: aload_0
+     329: ldc2_w        #99                 // double 8.0d
+     332: invokevirtual #101                // Method javafx/scene/layout/VBox.setSpacing:(D)V
+     335: aload_0
+     336: ldc2_w        #102                // double 134.0d
+     339: invokevirtual #104                // Method javafx/scene/layout/VBox.setPrefHeight:(D)V
+     342: aload_0
+     343: ldc2_w        #102                // double 134.0d
+     346: invokevirtual #105                // Method javafx/scene/layout/VBox.setMinHeight:(D)V
+     349: aload_2
+     350: ifnull        360
+     353: aload_2
+     354: invokevirtual #106                // Method java/lang/String.isEmpty:()Z
+     357: ifeq          364
+     360: aconst_null
+     361: goto          365
+     364: aload_2
+     365: astore        7
+     367: aload_1
+     368: invokeinterface #107,  1          // InterfaceMethod com/android/ddmlib/IDevice.getSerialNumber:()Ljava/lang/String;
+     373: astore        8
+     375: aload         7
+     377: ifnonnull     385
+     380: aload         8
+     382: goto          387
+     385: aload         7
+     387: astore        9
+     389: getstatic     #108                // Field states:Ljava/util/Map;
+     392: aload         9
+     394: aload         7
+     396: aload         8
+     398: invokedynamic #109,  0            // InvokeDynamic #3:apply:(Ljava/lang/String;Ljava/lang/String;)Ljava/util/function/Function;
+     403: invokeinterface #110,  3          // InterfaceMethod java/util/Map.computeIfAbsent:(Ljava/lang/Object;Ljava/util/function/Function;)Ljava/lang/Object;
+     408: checkcast     #111                // class com/example/fxproject/ext/DeviceWifiUi$State
+     411: astore        10
+     413: aload         10
+     415: aload         8
+     417: putfield      #112                // Field com/example/fxproject/ext/DeviceWifiUi$State.serial:Ljava/lang/String;
+     420: aload         10
+     422: getfield      #113                // Field com/example/fxproject/ext/DeviceWifiUi$State.serials:Ljava/util/Set;
+     425: aload         8
+     427: invokeinterface #114,  2          // InterfaceMethod java/util/Set.add:(Ljava/lang/Object;)Z
+     432: pop
+     433: aload         10
+     435: new           #115                // class java/lang/ref/WeakReference
+     438: dup
+     439: aload         6
+     441: invokespecial #116                // Method java/lang/ref/WeakReference."<init>":(Ljava/lang/Object;)V
+     444: putfield      #117                // Field com/example/fxproject/ext/DeviceWifiUi$State.button:Ljava/lang/ref/WeakReference;
+     447: new           #118                // class javafx/scene/control/MenuItem
+     450: dup
+     451: ldc           #119                // String Wi-Fi chung cho mọi máy…
+     453: invokespecial #120                // Method javafx/scene/control/MenuItem."<init>":(Ljava/lang/String;)V
+     456: astore        11
+     458: aload         11
+     460: invokedynamic #121,  0            // InvokeDynamic #4:handle:()Ljavafx/event/EventHandler;
+     465: invokevirtual #122                // Method javafx/scene/control/MenuItem.setOnAction:(Ljavafx/event/EventHandler;)V
+     468: new           #118                // class javafx/scene/control/MenuItem
+     471: dup
+     472: ldc           #123                // String Wi-Fi riêng cho máy này…
+     474: invokespecial #120                // Method javafx/scene/control/MenuItem."<init>":(Ljava/lang/String;)V
+     477: astore        12
+     479: aload         12
+     481: aload         10
+     483: invokedynamic #124,  0            // InvokeDynamic #5:handle:(Lcom/example/fxproject/ext/DeviceWifiUi$State;)Ljavafx/event/EventHandler;
+     488: invokevirtual #122                // Method javafx/scene/control/MenuItem.setOnAction:(Ljavafx/event/EventHandler;)V
+     491: new           #118                // class javafx/scene/control/MenuItem
+     494: dup
+     495: ldc           #125                // String Dùng Wi-Fi chung
+     497: invokespecial #120                // Method javafx/scene/control/MenuItem."<init>":(Ljava/lang/String;)V
+     500: astore        13
+     502: aload         13
+     504: aload         10
+     506: invokedynamic #126,  0            // InvokeDynamic #6:handle:(Lcom/example/fxproject/ext/DeviceWifiUi$State;)Ljavafx/event/EventHandler;
+     511: invokevirtual #122                // Method javafx/scene/control/MenuItem.setOnAction:(Ljavafx/event/EventHandler;)V
+     514: aload         6
+     516: new           #127                // class javafx/scene/control/ContextMenu
+     519: dup
+     520: iconst_3
+     521: anewarray     #118                // class javafx/scene/control/MenuItem
+     524: dup
+     525: iconst_0
+     526: aload         11
+     528: aastore
+     529: dup
+     530: iconst_1
+     531: aload         12
+     533: aastore
+     534: dup
+     535: iconst_2
+     536: aload         13
+     538: aastore
+     539: invokespecial #128                // Method javafx/scene/control/ContextMenu."<init>":([Ljavafx/scene/control/MenuItem;)V
+     542: invokevirtual #129                // Method javafx/scene/control/Button.setContextMenu:(Ljavafx/scene/control/ContextMenu;)V
+     545: aload         6
+     547: aload         10
+     549: invokedynamic #130,  0            // InvokeDynamic #7:handle:(Lcom/example/fxproject/ext/DeviceWifiUi$State;)Ljavafx/event/EventHandler;
+     554: invokevirtual #131                // Method javafx/scene/control/Button.setOnAction:(Ljavafx/event/EventHandler;)V
+     557: getstatic     #132                // Field workers:Ljava/util/concurrent/ScheduledExecutorService;
+     560: aload         10
+     562: invokedynamic #133,  0            // InvokeDynamic #8:run:(Lcom/example/fxproject/ext/DeviceWifiUi$State;)Ljava/lang/Runnable;
+     567: invokeinterface #134,  2          // InterfaceMethod java/util/concurrent/ScheduledExecutorService.execute:(Ljava/lang/Runnable;)V
+     572: return
+
+  public static void install(javafx.stage.Stage);
+    Code:
+       0: aload_0
+       1: invokevirtual #135                // Method javafx/stage/Stage.getScene:()Ljavafx/scene/Scene;
+       4: ifnonnull     8
+       7: return
+       8: aload_0
+       9: invokevirtual #135                // Method javafx/stage/Stage.getScene:()Ljavafx/scene/Scene;
+      12: invokevirtual #136                // Method javafx/scene/Scene.getRoot:()Ljavafx/scene/Parent;
+      15: ldc           #137                // String #mBtnReloadDevices
+      17: invokevirtual #138                // Method javafx/scene/Parent.lookup:(Ljava/lang/String;)Ljavafx/scene/Node;
+      20: astore_1
+      21: aload_1
+      22: instanceof    #74                 // class javafx/scene/control/Button
+      25: ifeq          42
+      28: new           #115                // class java/lang/ref/WeakReference
+      31: dup
+      32: aload_1
+      33: checkcast     #74                 // class javafx/scene/control/Button
+      36: invokespecial #116                // Method java/lang/ref/WeakReference."<init>":(Ljava/lang/Object;)V
+      39: putstatic     #139                // Field reloadButton:Ljava/lang/ref/WeakReference;
+      42: aload_0
+      43: invokevirtual #135                // Method javafx/stage/Stage.getScene:()Ljavafx/scene/Scene;
+      46: invokevirtual #136                // Method javafx/scene/Scene.getRoot:()Ljavafx/scene/Parent;
+      49: ldc           #140                // String .menu-bar
+      51: invokevirtual #141                // Method javafx/scene/Parent.lookupAll:(Ljava/lang/String;)Ljava/util/Set;
+      54: invokeinterface #142,  1          // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+      59: astore_2
+      60: aload_2
+      61: invokeinterface #143,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      66: ifeq          209
+      69: aload_2
+      70: invokeinterface #144,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      75: checkcast     #145                // class javafx/scene/Node
+      78: astore_3
+      79: aload_3
+      80: instanceof    #146                // class javafx/scene/control/MenuBar
+      83: ifeq          206
+      86: aload_3
+      87: checkcast     #146                // class javafx/scene/control/MenuBar
+      90: astore        4
+      92: aload         4
+      94: invokevirtual #147                // Method javafx/scene/control/MenuBar.getMenus:()Ljavafx/collections/ObservableList;
+      97: invokeinterface #148,  1          // InterfaceMethod javafx/collections/ObservableList.iterator:()Ljava/util/Iterator;
+     102: astore        5
+     104: aload         5
+     106: invokeinterface #143,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     111: ifeq          206
+     114: aload         5
+     116: invokeinterface #144,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     121: checkcast     #149                // class javafx/scene/control/Menu
+     124: astore        6
+     126: ldc           #150                // String Options
+     128: aload         6
+     130: invokevirtual #151                // Method javafx/scene/control/Menu.getText:()Ljava/lang/String;
+     133: invokevirtual #152                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     136: ifeq          203
+     139: aload         6
+     141: invokevirtual #153                // Method javafx/scene/control/Menu.getItems:()Ljavafx/collections/ObservableList;
+     144: invokeinterface #49,  1           // InterfaceMethod javafx/collections/ObservableList.stream:()Ljava/util/stream/Stream;
+     149: invokedynamic #154,  0            // InvokeDynamic #9:test:()Ljava/util/function/Predicate;
+     154: invokeinterface #155,  2          // InterfaceMethod java/util/stream/Stream.noneMatch:(Ljava/util/function/Predicate;)Z
+     159: ifeq          203
+     162: new           #118                // class javafx/scene/control/MenuItem
+     165: dup
+     166: ldc           #119                // String Wi-Fi chung cho mọi máy…
+     168: invokespecial #120                // Method javafx/scene/control/MenuItem."<init>":(Ljava/lang/String;)V
+     171: astore        7
+     173: aload         7
+     175: ldc           #156                // String pchangerWifiSettings
+     177: invokevirtual #157                // Method javafx/scene/control/MenuItem.setId:(Ljava/lang/String;)V
+     180: aload         7
+     182: invokedynamic #158,  0            // InvokeDynamic #10:handle:()Ljavafx/event/EventHandler;
+     187: invokevirtual #122                // Method javafx/scene/control/MenuItem.setOnAction:(Ljavafx/event/EventHandler;)V
+     190: aload         6
+     192: invokevirtual #153                // Method javafx/scene/control/Menu.getItems:()Ljavafx/collections/ObservableList;
+     195: aload         7
+     197: invokeinterface #35,  2           // InterfaceMethod javafx/collections/ObservableList.add:(Ljava/lang/Object;)Z
+     202: pop
+     203: goto          104
+     206: goto          60
+     209: return
+
+  private static void paint(com.example.fxproject.ext.DeviceWifiUi$State, java.lang.String, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokedynamic #159,  0            // InvokeDynamic #11:run:(Lcom/example/fxproject/ext/DeviceWifiUi$State;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Runnable;
+       8: invokestatic  #45                 // Method javafx/application/Platform.runLater:(Ljava/lang/Runnable;)V
+      11: return
+
+  private static void alert(java.lang.String);
+    Code:
+       0: new           #160                // class javafx/scene/control/Alert
+       3: dup
+       4: getstatic     #161                // Field javafx/scene/control/Alert$AlertType.INFORMATION:Ljavafx/scene/control/Alert$AlertType;
+       7: aload_0
+       8: iconst_1
+       9: anewarray     #162                // class javafx/scene/control/ButtonType
+      12: dup
+      13: iconst_0
+      14: getstatic     #163                // Field javafx/scene/control/ButtonType.OK:Ljavafx/scene/control/ButtonType;
+      17: aastore
+      18: invokespecial #164                // Method javafx/scene/control/Alert."<init>":(Ljavafx/scene/control/Alert$AlertType;Ljava/lang/String;[Ljavafx/scene/control/ButtonType;)V
+      21: astore_1
+      22: aload_1
+      23: ldc           #165                // String Wi-Fi
+      25: invokevirtual #166                // Method javafx/scene/control/Alert.setHeaderText:(Ljava/lang/String;)V
+      28: aload_1
+      29: invokevirtual #167                // Method javafx/scene/control/Alert.show:()V
+      32: return
+
+  private static void connect(com.example.fxproject.ext.DeviceWifiUi$State);
+    Code:
+       0: aload_0
+       1: iconst_0
+       2: invokestatic  #168                // Method connect:(Lcom/example/fxproject/ext/DeviceWifiUi$State;Z)V
+       5: return
+
+  private static void connect(com.example.fxproject.ext.DeviceWifiUi$State, boolean);
+    Code:
+       0: iload_1
+       1: ifeq          17
+       4: aload_0
+       5: getfield      #169                // Field com/example/fxproject/ext/DeviceWifiUi$State.manualPending:Ljava/util/concurrent/atomic/AtomicBoolean;
+       8: iconst_0
+       9: iconst_1
+      10: invokevirtual #170                // Method java/util/concurrent/atomic/AtomicBoolean.compareAndSet:(ZZ)Z
+      13: ifne          30
+      16: return
+      17: aload_0
+      18: getfield      #171                // Field com/example/fxproject/ext/DeviceWifiUi$State.busy:Ljava/util/concurrent/atomic/AtomicBoolean;
+      21: iconst_0
+      22: iconst_1
+      23: invokevirtual #170                // Method java/util/concurrent/atomic/AtomicBoolean.compareAndSet:(ZZ)Z
+      26: ifne          30
+      29: return
+      30: aload_0
+      31: ldc           #172                // String #bd8623
+      33: ldc           #173                // String Đang làm mới ADB và nạp Wi-Fi đã lưu…
+      35: invokestatic  #174                // Method paint:(Lcom/example/fxproject/ext/DeviceWifiUi$State;Ljava/lang/String;Ljava/lang/String;)V
+      38: getstatic     #132                // Field workers:Ljava/util/concurrent/ScheduledExecutorService;
+      41: iload_1
+      42: aload_0
+      43: invokedynamic #175,  0            // InvokeDynamic #12:run:(ZLcom/example/fxproject/ext/DeviceWifiUi$State;)Ljava/lang/Runnable;
+      48: invokeinterface #134,  2          // InterfaceMethod java/util/concurrent/ScheduledExecutorService.execute:(Ljava/lang/Runnable;)V
+      53: return
+
+  private static void perform(com.example.fxproject.ext.DeviceWifiUi$State) throws java.lang.Exception;
+    Code:
+       0: aload_0
+       1: ldc           #172                // String #bd8623
+       3: ldc           #176                // String Đang kết nối Wi-Fi…
+       5: invokestatic  #174                // Method paint:(Lcom/example/fxproject/ext/DeviceWifiUi$State;Ljava/lang/String;Ljava/lang/String;)V
+       8: getstatic     #177                // Field connections:Ljava/util/function/Function;
+      11: invokestatic  #178                // Method root:()Ljava/nio/file/Path;
+      14: invokeinterface #179,  2          // InterfaceMethod java/util/function/Function.apply:(Ljava/lang/Object;)Ljava/lang/Object;
+      19: checkcast     #180                // class com/example/fxproject/ext/AdbWifiConnection
+      22: invokestatic  #178                // Method root:()Ljava/nio/file/Path;
+      25: aload_0
+      26: getfield      #181                // Field com/example/fxproject/ext/DeviceWifiUi$State.key:Ljava/lang/String;
+      29: aload_0
+      30: getfield      #112                // Field com/example/fxproject/ext/DeviceWifiUi$State.serial:Ljava/lang/String;
+      33: invokevirtual #182                // Method com/example/fxproject/ext/AdbWifiConnection.connectSavedForKey:(Ljava/nio/file/Path;Ljava/lang/String;Ljava/lang/String;)Lcom/example/fxproject/ext/AdbWifiConnection$Result;
+      36: astore_1
+      37: aload_0
+      38: aload_1
+      39: getfield      #183                // Field com/example/fxproject/ext/AdbWifiConnection$Result.serial:Ljava/lang/String;
+      42: putfield      #112                // Field com/example/fxproject/ext/DeviceWifiUi$State.serial:Ljava/lang/String;
+      45: aload_0
+      46: getfield      #113                // Field com/example/fxproject/ext/DeviceWifiUi$State.serials:Ljava/util/Set;
+      49: aload_1
+      50: getfield      #183                // Field com/example/fxproject/ext/AdbWifiConnection$Result.serial:Ljava/lang/String;
+      53: invokeinterface #114,  2          // InterfaceMethod java/util/Set.add:(Ljava/lang/Object;)Z
+      58: pop
+      59: aload_0
+      60: aload_1
+      61: getfield      #184                // Field com/example/fxproject/ext/AdbWifiConnection$Result.profile:Lcom/example/fxproject/ext/DeviceWifi$Profile;
+      64: putfield      #185                // Field com/example/fxproject/ext/DeviceWifiUi$State.profile:Lcom/example/fxproject/ext/DeviceWifi$Profile;
+      67: aload_0
+      68: ldc           #186                // String #23875b
+      70: aload_1
+      71: getfield      #187                // Field com/example/fxproject/ext/AdbWifiConnection$Result.message:Ljava/lang/String;
+      74: invokestatic  #174                // Method paint:(Lcom/example/fxproject/ext/DeviceWifiUi$State;Ljava/lang/String;Ljava/lang/String;)V
+      77: return
+
+  private static void useDefault(com.example.fxproject.ext.DeviceWifiUi$State);
+    Code:
+       0: aload_0
+       1: getfield      #171                // Field com/example/fxproject/ext/DeviceWifiUi$State.busy:Ljava/util/concurrent/atomic/AtomicBoolean;
+       4: iconst_0
+       5: iconst_1
+       6: invokevirtual #170                // Method java/util/concurrent/atomic/AtomicBoolean.compareAndSet:(ZZ)Z
+       9: ifne          13
+      12: return
+      13: getstatic     #132                // Field workers:Ljava/util/concurrent/ScheduledExecutorService;
+      16: aload_0
+      17: invokedynamic #188,  0            // InvokeDynamic #13:run:(Lcom/example/fxproject/ext/DeviceWifiUi$State;)Ljava/lang/Runnable;
+      22: invokeinterface #134,  2          // InterfaceMethod java/util/concurrent/ScheduledExecutorService.execute:(Ljava/lang/Runnable;)V
+      27: return
+
+  private static void autoConnect(com.example.fxproject.ext.DeviceWifiUi$State);
+    Code:
+       0: aload_0
+       1: getfield      #171                // Field com/example/fxproject/ext/DeviceWifiUi$State.busy:Ljava/util/concurrent/atomic/AtomicBoolean;
+       4: iconst_0
+       5: iconst_1
+       6: invokevirtual #170                // Method java/util/concurrent/atomic/AtomicBoolean.compareAndSet:(ZZ)Z
+       9: ifne          13
+      12: return
+      13: getstatic     #177                // Field connections:Ljava/util/function/Function;
+      16: invokestatic  #178                // Method root:()Ljava/nio/file/Path;
+      19: invokeinterface #179,  2          // InterfaceMethod java/util/function/Function.apply:(Ljava/lang/Object;)Ljava/lang/Object;
+      24: checkcast     #180                // class com/example/fxproject/ext/AdbWifiConnection
+      27: aload_0
+      28: getfield      #181                // Field com/example/fxproject/ext/DeviceWifiUi$State.key:Ljava/lang/String;
+      31: aload_0
+      32: getfield      #112                // Field com/example/fxproject/ext/DeviceWifiUi$State.serial:Ljava/lang/String;
+      35: invokevirtual #189                // Method com/example/fxproject/ext/AdbWifiConnection.openForKey:(Ljava/lang/String;Ljava/lang/String;)Lcom/example/fxproject/ext/AdbWifiConnection$Session;
+      38: astore_1
+      39: aload_0
+      40: aload_1
+      41: getfield      #190                // Field com/example/fxproject/ext/AdbWifiConnection$Session.serial:Ljava/lang/String;
+      44: putfield      #112                // Field com/example/fxproject/ext/DeviceWifiUi$State.serial:Ljava/lang/String;
+      47: aload_0
+      48: getfield      #113                // Field com/example/fxproject/ext/DeviceWifiUi$State.serials:Ljava/util/Set;
+      51: aload_1
+      52: getfield      #190                // Field com/example/fxproject/ext/AdbWifiConnection$Session.serial:Ljava/lang/String;
+      55: invokeinterface #114,  2          // InterfaceMethod java/util/Set.add:(Ljava/lang/Object;)Z
+      60: pop
+      61: aload_1
+      62: ldc           #191                // String getprop sys.boot_completed
+      64: invokevirtual #192                // Method com/example/fxproject/ext/AdbWifiConnection$Session.shell:(Ljava/lang/String;)Ljava/lang/String;
+      67: invokevirtual #193                // Method java/lang/String.trim:()Ljava/lang/String;
+      70: ldc           #194                // String 1
+      72: invokevirtual #152                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      75: ifne          87
+      78: aload_0
+      79: getfield      #171                // Field com/example/fxproject/ext/DeviceWifiUi$State.busy:Ljava/util/concurrent/atomic/AtomicBoolean;
+      82: iconst_0
+      83: invokevirtual #195                // Method java/util/concurrent/atomic/AtomicBoolean.set:(Z)V
+      86: return
+      87: aload_1
+      88: ldc           #196                // String cat /proc/sys/kernel/random/boot_id
+      90: invokevirtual #192                // Method com/example/fxproject/ext/AdbWifiConnection$Session.shell:(Ljava/lang/String;)Ljava/lang/String;
+      93: invokevirtual #193                // Method java/lang/String.trim:()Ljava/lang/String;
+      96: astore_2
+      97: aload_2
+      98: invokevirtual #106                // Method java/lang/String.isEmpty:()Z
+     101: ifeq          113
+     104: aload_0
+     105: getfield      #171                // Field com/example/fxproject/ext/DeviceWifiUi$State.busy:Ljava/util/concurrent/atomic/AtomicBoolean;
+     108: iconst_0
+     109: invokevirtual #195                // Method java/util/concurrent/atomic/AtomicBoolean.set:(Z)V
+     112: return
+     113: aload_2
+     114: aload_0
+     115: getfield      #197                // Field com/example/fxproject/ext/DeviceWifiUi$State.boot:Ljava/lang/String;
+     118: invokevirtual #152                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     121: ifne          134
+     124: aload_0
+     125: aload_2
+     126: putfield      #197                // Field com/example/fxproject/ext/DeviceWifiUi$State.boot:Ljava/lang/String;
+     129: aload_0
+     130: iconst_0
+     131: putfield      #198                // Field com/example/fxproject/ext/DeviceWifiUi$State.attempts:I
+     134: aload_1
+     135: ldc           #199                // String cmd wifi status
+     137: invokevirtual #192                // Method com/example/fxproject/ext/AdbWifiConnection$Session.shell:(Ljava/lang/String;)Ljava/lang/String;
+     140: aload_0
+     141: getfield      #185                // Field com/example/fxproject/ext/DeviceWifiUi$State.profile:Lcom/example/fxproject/ext/DeviceWifi$Profile;
+     144: getfield      #200                // Field com/example/fxproject/ext/DeviceWifi$Profile.ssid:Ljava/lang/String;
+     147: invokestatic  #201                // Method com/example/fxproject/ext/DeviceWifi.connected:(Ljava/lang/String;Ljava/lang/String;)Z
+     150: ifeq          185
+     153: aload_0
+     154: iconst_3
+     155: putfield      #198                // Field com/example/fxproject/ext/DeviceWifiUi$State.attempts:I
+     158: aload_0
+     159: ldc           #186                // String #23875b
+     161: aload_0
+     162: getfield      #185                // Field com/example/fxproject/ext/DeviceWifiUi$State.profile:Lcom/example/fxproject/ext/DeviceWifi$Profile;
+     165: getfield      #200                // Field com/example/fxproject/ext/DeviceWifi$Profile.ssid:Ljava/lang/String;
+     168: invokedynamic #202,  0            // InvokeDynamic #14:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     173: invokestatic  #174                // Method paint:(Lcom/example/fxproject/ext/DeviceWifiUi$State;Ljava/lang/String;Ljava/lang/String;)V
+     176: aload_0
+     177: getfield      #171                // Field com/example/fxproject/ext/DeviceWifiUi$State.busy:Ljava/util/concurrent/atomic/AtomicBoolean;
+     180: iconst_0
+     181: invokevirtual #195                // Method java/util/concurrent/atomic/AtomicBoolean.set:(Z)V
+     184: return
+     185: aload_0
+     186: ldc           #90                 // String #52616b
+     188: aload_0
+     189: getfield      #185                // Field com/example/fxproject/ext/DeviceWifiUi$State.profile:Lcom/example/fxproject/ext/DeviceWifi$Profile;
+     192: getfield      #200                // Field com/example/fxproject/ext/DeviceWifi$Profile.ssid:Ljava/lang/String;
+     195: invokedynamic #203,  0            // InvokeDynamic #15:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     200: invokestatic  #174                // Method paint:(Lcom/example/fxproject/ext/DeviceWifiUi$State;Ljava/lang/String;Ljava/lang/String;)V
+     203: aload_0
+     204: getfield      #185                // Field com/example/fxproject/ext/DeviceWifiUi$State.profile:Lcom/example/fxproject/ext/DeviceWifi$Profile;
+     207: getfield      #204                // Field com/example/fxproject/ext/DeviceWifi$Profile.automatic:Z
+     210: ifeq          221
+     213: aload_0
+     214: getfield      #198                // Field com/example/fxproject/ext/DeviceWifiUi$State.attempts:I
+     217: iconst_3
+     218: if_icmplt     230
+     221: aload_0
+     222: getfield      #171                // Field com/example/fxproject/ext/DeviceWifiUi$State.busy:Ljava/util/concurrent/atomic/AtomicBoolean;
+     225: iconst_0
+     226: invokevirtual #195                // Method java/util/concurrent/atomic/AtomicBoolean.set:(Z)V
+     229: return
+     230: aload_0
+     231: dup
+     232: getfield      #198                // Field com/example/fxproject/ext/DeviceWifiUi$State.attempts:I
+     235: iconst_1
+     236: iadd
+     237: putfield      #198                // Field com/example/fxproject/ext/DeviceWifiUi$State.attempts:I
+     240: aload_0
+     241: invokestatic  #205                // Method perform:(Lcom/example/fxproject/ext/DeviceWifiUi$State;)V
+     244: aload_0
+     245: getfield      #171                // Field com/example/fxproject/ext/DeviceWifiUi$State.busy:Ljava/util/concurrent/atomic/AtomicBoolean;
+     248: iconst_0
+     249: invokevirtual #195                // Method java/util/concurrent/atomic/AtomicBoolean.set:(Z)V
+     252: goto          288
+     255: astore_1
+     256: aload_0
+     257: ldc           #207                // String #ad3947
+     259: aload_1
+     260: invokevirtual #208                // Method java/lang/Exception.getMessage:()Ljava/lang/String;
+     263: invokestatic  #174                // Method paint:(Lcom/example/fxproject/ext/DeviceWifiUi$State;Ljava/lang/String;Ljava/lang/String;)V
+     266: aload_0
+     267: getfield      #171                // Field com/example/fxproject/ext/DeviceWifiUi$State.busy:Ljava/util/concurrent/atomic/AtomicBoolean;
+     270: iconst_0
+     271: invokevirtual #195                // Method java/util/concurrent/atomic/AtomicBoolean.set:(Z)V
+     274: goto          288
+     277: astore_3
+     278: aload_0
+     279: getfield      #171                // Field com/example/fxproject/ext/DeviceWifiUi$State.busy:Ljava/util/concurrent/atomic/AtomicBoolean;
+     282: iconst_0
+     283: invokevirtual #195                // Method java/util/concurrent/atomic/AtomicBoolean.set:(Z)V
+     286: aload_3
+     287: athrow
+     288: return
+    Exception table:
+       from    to  target type
+          13    78   255   Class java/lang/Exception
+          87   104   255   Class java/lang/Exception
+         113   176   255   Class java/lang/Exception
+         185   221   255   Class java/lang/Exception
+         230   244   255   Class java/lang/Exception
+          13    78   277   any
+          87   104   277   any
+         113   176   277   any
+         185   221   277   any
+         230   244   277   any
+         255   266   277   any
+
+  private static void settings(com.example.fxproject.ext.DeviceWifiUi$State);
+    Code:
+       0: getstatic     #132                // Field workers:Ljava/util/concurrent/ScheduledExecutorService;
+       3: aload_0
+       4: invokedynamic #209,  0            // InvokeDynamic #16:run:(Lcom/example/fxproject/ext/DeviceWifiUi$State;)Ljava/lang/Runnable;
+       9: invokeinterface #134,  2          // InterfaceMethod java/util/concurrent/ScheduledExecutorService.execute:(Ljava/lang/Runnable;)V
+      14: return
+
+  private static void showSettings(com.example.fxproject.ext.DeviceWifiUi$State, com.example.fxproject.ext.DeviceWifi$Profile, java.lang.String);
+    Code:
+       0: aload_0
+       1: ifnonnull     8
+       4: iconst_1
+       5: goto          9
+       8: iconst_0
+       9: istore_3
+      10: new           #210                // class javafx/stage/Stage
+      13: dup
+      14: invokespecial #211                // Method javafx/stage/Stage."<init>":()V
+      17: astore        4
+      19: iload_3
+      20: ifeq          27
+      23: aconst_null
+      24: goto          37
+      27: aload_0
+      28: getfield      #117                // Field com/example/fxproject/ext/DeviceWifiUi$State.button:Ljava/lang/ref/WeakReference;
+      31: invokevirtual #212                // Method java/lang/ref/WeakReference.get:()Ljava/lang/Object;
+      34: checkcast     #74                 // class javafx/scene/control/Button
+      37: astore        5
+      39: aload         5
+      41: ifnull        65
+      44: aload         5
+      46: invokevirtual #213                // Method javafx/scene/control/Button.getScene:()Ljavafx/scene/Scene;
+      49: ifnull        65
+      52: aload         4
+      54: aload         5
+      56: invokevirtual #213                // Method javafx/scene/control/Button.getScene:()Ljavafx/scene/Scene;
+      59: invokevirtual #214                // Method javafx/scene/Scene.getWindow:()Ljavafx/stage/Window;
+      62: invokevirtual #215                // Method javafx/stage/Stage.initOwner:(Ljavafx/stage/Window;)V
+      65: aload         4
+      67: iload_3
+      68: ifeq          76
+      71: ldc           #216                // String Chung cho mọi máy
+      73: goto          80
+      76: aload_0
+      77: getfield      #217                // Field com/example/fxproject/ext/DeviceWifiUi$State.identity:Ljava/lang/String;
+      80: invokedynamic #218,  0            // InvokeDynamic #17:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      85: invokevirtual #219                // Method javafx/stage/Stage.setTitle:(Ljava/lang/String;)V
+      88: new           #220                // class javafx/scene/layout/VBox
+      91: dup
+      92: ldc2_w        #16                 // double 12.0d
+      95: invokespecial #221                // Method javafx/scene/layout/VBox."<init>":(D)V
+      98: astore        6
+     100: aload         6
+     102: new           #222                // class javafx/geometry/Insets
+     105: dup
+     106: ldc2_w        #223                // double 20.0d
+     109: invokespecial #225                // Method javafx/geometry/Insets."<init>":(D)V
+     112: invokevirtual #226                // Method javafx/scene/layout/VBox.setPadding:(Ljavafx/geometry/Insets;)V
+     115: aload         6
+     117: ldc           #227                // String -fx-background-color: #232323; -fx-base: #303030; -fx-control-inner-background: #303030; -fx-text-background-color: white;
+     119: invokevirtual #228                // Method javafx/scene/layout/VBox.setStyle:(Ljava/lang/String;)V
+     122: new           #229                // class javafx/scene/control/Label
+     125: dup
+     126: iload_3
+     127: ifeq          135
+     130: ldc           #230                // String Wi-Fi chung cho mọi máy
+     132: goto          144
+     135: aload_0
+     136: getfield      #217                // Field com/example/fxproject/ext/DeviceWifiUi$State.identity:Ljava/lang/String;
+     139: invokedynamic #231,  0            // InvokeDynamic #18:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     144: invokespecial #232                // Method javafx/scene/control/Label."<init>":(Ljava/lang/String;)V
+     147: astore        7
+     149: aload         7
+     151: ldc           #233                // String -fx-font-size: 18; -fx-font-weight: bold;
+     153: invokevirtual #234                // Method javafx/scene/control/Label.setStyle:(Ljava/lang/String;)V
+     156: new           #235                // class javafx/scene/control/TextField
+     159: dup
+     160: invokespecial #236                // Method javafx/scene/control/TextField."<init>":()V
+     163: astore        8
+     165: aload         8
+     167: ldc           #237                // String Ví dụ: WiFi Phòng 1
+     169: invokevirtual #238                // Method javafx/scene/control/TextField.setPromptText:(Ljava/lang/String;)V
+     172: aload         8
+     174: ldc           #239                // String -fx-text-fill: white; -fx-prompt-text-fill: #a8a8a8;
+     176: invokevirtual #240                // Method javafx/scene/control/TextField.setStyle:(Ljava/lang/String;)V
+     179: new           #241                // class javafx/scene/control/ComboBox
+     182: dup
+     183: invokespecial #242                // Method javafx/scene/control/ComboBox."<init>":()V
+     186: astore        9
+     188: aload         9
+     190: invokevirtual #243                // Method javafx/scene/control/ComboBox.getItems:()Ljavafx/collections/ObservableList;
+     193: invokestatic  #244                // Method com/example/fxproject/ext/DeviceWifi$Security.values:()[Lcom/example/fxproject/ext/DeviceWifi$Security;
+     196: invokeinterface #245,  2          // InterfaceMethod javafx/collections/ObservableList.setAll:([Ljava/lang/Object;)Z
+     201: pop
+     202: aload         9
+     204: getstatic     #246                // Field com/example/fxproject/ext/DeviceWifi$Security.WPA2:Lcom/example/fxproject/ext/DeviceWifi$Security;
+     207: invokevirtual #247                // Method javafx/scene/control/ComboBox.setValue:(Ljava/lang/Object;)V
+     210: new           #248                // class javafx/scene/control/PasswordField
+     213: dup
+     214: invokespecial #249                // Method javafx/scene/control/PasswordField."<init>":()V
+     217: astore        10
+     219: aload         10
+     221: ldc           #250                // String Nhập đúng mật khẩu, giữ nguyên dấu cách
+     223: invokevirtual #251                // Method javafx/scene/control/PasswordField.setPromptText:(Ljava/lang/String;)V
+     226: aload         10
+     228: ldc           #239                // String -fx-text-fill: white; -fx-prompt-text-fill: #a8a8a8;
+     230: invokevirtual #252                // Method javafx/scene/control/PasswordField.setStyle:(Ljava/lang/String;)V
+     233: new           #235                // class javafx/scene/control/TextField
+     236: dup
+     237: invokespecial #236                // Method javafx/scene/control/TextField."<init>":()V
+     240: astore        11
+     242: aload         11
+     244: invokevirtual #253                // Method javafx/scene/control/TextField.textProperty:()Ljavafx/beans/property/StringProperty;
+     247: aload         10
+     249: invokevirtual #254                // Method javafx/scene/control/PasswordField.textProperty:()Ljavafx/beans/property/StringProperty;
+     252: invokevirtual #255                // Method javafx/beans/property/StringProperty.bindBidirectional:(Ljavafx/beans/property/Property;)V
+     255: aload         11
+     257: iconst_0
+     258: invokevirtual #256                // Method javafx/scene/control/TextField.setVisible:(Z)V
+     261: aload         11
+     263: iconst_0
+     264: invokevirtual #257                // Method javafx/scene/control/TextField.setManaged:(Z)V
+     267: new           #258                // class javafx/scene/control/CheckBox
+     270: dup
+     271: ldc_w         #259                // String Hiện mật khẩu
+     274: invokespecial #260                // Method javafx/scene/control/CheckBox."<init>":(Ljava/lang/String;)V
+     277: astore        12
+     279: aload         12
+     281: invokevirtual #261                // Method javafx/scene/control/CheckBox.selectedProperty:()Ljavafx/beans/property/BooleanProperty;
+     284: aload         10
+     286: aload         11
+     288: invokedynamic #262,  0            // InvokeDynamic #19:changed:(Ljavafx/scene/control/PasswordField;Ljavafx/scene/control/TextField;)Ljavafx/beans/value/ChangeListener;
+     293: invokevirtual #263                // Method javafx/beans/property/BooleanProperty.addListener:(Ljavafx/beans/value/ChangeListener;)V
+     296: new           #258                // class javafx/scene/control/CheckBox
+     299: dup
+     300: ldc_w         #264                // String Tự kết nối khi Android khởi động và có kết nối ADB
+     303: invokespecial #260                // Method javafx/scene/control/CheckBox."<init>":(Ljava/lang/String;)V
+     306: astore        13
+     308: aload         13
+     310: iconst_1
+     311: invokevirtual #265                // Method javafx/scene/control/CheckBox.setSelected:(Z)V
+     314: new           #258                // class javafx/scene/control/CheckBox
+     317: dup
+     318: ldc_w         #266                // String Mạng ẩn (không phát tên Wi-Fi)
+     321: invokespecial #260                // Method javafx/scene/control/CheckBox."<init>":(Ljava/lang/String;)V
+     324: astore        14
+     326: aload_1
+     327: ifnull        375
+     330: aload         8
+     332: aload_1
+     333: getfield      #200                // Field com/example/fxproject/ext/DeviceWifi$Profile.ssid:Ljava/lang/String;
+     336: invokevirtual #267                // Method javafx/scene/control/TextField.setText:(Ljava/lang/String;)V
+     339: aload         10
+     341: aload_1
+     342: getfield      #268                // Field com/example/fxproject/ext/DeviceWifi$Profile.password:Ljava/lang/String;
+     345: invokevirtual #269                // Method javafx/scene/control/PasswordField.setText:(Ljava/lang/String;)V
+     348: aload         9
+     350: aload_1
+     351: getfield      #270                // Field com/example/fxproject/ext/DeviceWifi$Profile.security:Lcom/example/fxproject/ext/DeviceWifi$Security;
+     354: invokevirtual #247                // Method javafx/scene/control/ComboBox.setValue:(Ljava/lang/Object;)V
+     357: aload         13
+     359: aload_1
+     360: getfield      #204                // Field com/example/fxproject/ext/DeviceWifi$Profile.automatic:Z
+     363: invokevirtual #265                // Method javafx/scene/control/CheckBox.setSelected:(Z)V
+     366: aload         14
+     368: aload_1
+     369: getfield      #271                // Field com/example/fxproject/ext/DeviceWifi$Profile.hidden:Z
+     372: invokevirtual #265                // Method javafx/scene/control/CheckBox.setSelected:(Z)V
+     375: aload         9
+     377: aload         10
+     379: aload         11
+     381: aload         12
+     383: invokedynamic #272,  0            // InvokeDynamic #20:run:(Ljavafx/scene/control/ComboBox;Ljavafx/scene/control/PasswordField;Ljavafx/scene/control/TextField;Ljavafx/scene/control/CheckBox;)Ljava/lang/Runnable;
+     388: astore        15
+     390: aload         9
+     392: invokevirtual #273                // Method javafx/scene/control/ComboBox.valueProperty:()Ljavafx/beans/property/ObjectProperty;
+     395: aload         15
+     397: invokedynamic #274,  0            // InvokeDynamic #21:changed:(Ljava/lang/Runnable;)Ljavafx/beans/value/ChangeListener;
+     402: invokevirtual #275                // Method javafx/beans/property/ObjectProperty.addListener:(Ljavafx/beans/value/ChangeListener;)V
+     405: aload         15
+     407: invokeinterface #276,  1          // InterfaceMethod java/lang/Runnable.run:()V
+     412: new           #229                // class javafx/scene/control/Label
+     415: dup
+     416: ldc_w         #277                // String Giữ nguyên dấu cách và tiếng Việt trong tên mạng. Mạng không mật khẩu: chọn Không mật khẩu. Android lưu mạng để tự kết nối lại; sau Format Data, cần mở tool và nối ADB để khôi phục. Mạng công ty/EAP, chứng chỉ hoặc đăng nhập web: dùng Cài đặt Android.
+     419: invokespecial #232                // Method javafx/scene/control/Label."<init>":(Ljava/lang/String;)V
+     422: astore        16
+     424: aload         16
+     426: iconst_1
+     427: invokevirtual #278                // Method javafx/scene/control/Label.setWrapText:(Z)V
+     430: new           #229                // class javafx/scene/control/Label
+     433: dup
+     434: iload_3
+     435: ifeq          444
+     438: ldc_w         #279                // String Nhập một lần. Máy mới tự dùng Wi-Fi này. Máy đã đặt Wi-Fi riêng vẫn giữ mạng riêng.
+     441: goto          447
+     444: ldc_w         #280                // String Chỉ áp dụng cho máy này. Chuột phải nút Wi-Fi → Dùng Wi-Fi chung để bỏ cấu hình riêng.
+     447: invokespecial #232                // Method javafx/scene/control/Label."<init>":(Ljava/lang/String;)V
+     450: astore        17
+     452: aload         17
+     454: iconst_1
+     455: invokevirtual #278                // Method javafx/scene/control/Label.setWrapText:(Z)V
+     458: new           #229                // class javafx/scene/control/Label
+     461: dup
+     462: aload_2
+     463: invokespecial #232                // Method javafx/scene/control/Label."<init>":(Ljava/lang/String;)V
+     466: astore        18
+     468: aload         18
+     470: iconst_1
+     471: invokevirtual #278                // Method javafx/scene/control/Label.setWrapText:(Z)V
+     474: new           #74                 // class javafx/scene/control/Button
+     477: dup
+     478: iload_3
+     479: ifeq          488
+     482: ldc_w         #281                // String Lưu Wi-Fi chung
+     485: goto          491
+     488: ldc_w         #282                // String Lưu riêng
+     491: invokespecial #283                // Method javafx/scene/control/Button."<init>":(Ljava/lang/String;)V
+     494: astore        19
+     496: new           #74                 // class javafx/scene/control/Button
+     499: dup
+     500: iload_3
+     501: ifeq          510
+     504: ldc_w         #284                // String Lưu và kết nối các máy
+     507: goto          513
+     510: ldc_w         #285                // String Lưu và kết nối
+     513: invokespecial #283                // Method javafx/scene/control/Button."<init>":(Ljava/lang/String;)V
+     516: astore        20
+     518: new           #74                 // class javafx/scene/control/Button
+     521: dup
+     522: ldc_w         #286                // String Cài đặt Android
+     525: invokespecial #283                // Method javafx/scene/control/Button."<init>":(Ljava/lang/String;)V
+     528: astore        21
+     530: aload         8
+     532: aload         10
+     534: aload         9
+     536: aload         13
+     538: aload         14
+     540: aload         18
+     542: iload_3
+     543: aload_0
+     544: aload         19
+     546: aload         20
+     548: invokedynamic #287,  0            // InvokeDynamic #22:accept:(Ljavafx/scene/control/TextField;Ljavafx/scene/control/PasswordField;Ljavafx/scene/control/ComboBox;Ljavafx/scene/control/CheckBox;Ljavafx/scene/control/CheckBox;Ljavafx/scene/control/Label;ZLcom/example/fxproject/ext/DeviceWifiUi$State;Ljavafx/scene/control/Button;Ljavafx/scene/control/Button;)Ljava/util/function/Consumer;
+     553: astore        22
+     555: aload         19
+     557: aload         22
+     559: invokedynamic #288,  0            // InvokeDynamic #23:handle:(Ljava/util/function/Consumer;)Ljavafx/event/EventHandler;
+     564: invokevirtual #131                // Method javafx/scene/control/Button.setOnAction:(Ljavafx/event/EventHandler;)V
+     567: aload         20
+     569: aload         22
+     571: invokedynamic #289,  0            // InvokeDynamic #24:handle:(Ljava/util/function/Consumer;)Ljavafx/event/EventHandler;
+     576: invokevirtual #131                // Method javafx/scene/control/Button.setOnAction:(Ljavafx/event/EventHandler;)V
+     579: aload         21
+     581: aload_0
+     582: aload         18
+     584: invokedynamic #290,  0            // InvokeDynamic #25:handle:(Lcom/example/fxproject/ext/DeviceWifiUi$State;Ljavafx/scene/control/Label;)Ljavafx/event/EventHandler;
+     589: invokevirtual #131                // Method javafx/scene/control/Button.setOnAction:(Ljavafx/event/EventHandler;)V
+     592: aload         6
+     594: invokevirtual #48                 // Method javafx/scene/layout/VBox.getChildren:()Ljavafx/collections/ObservableList;
+     597: bipush        15
+     599: anewarray     #145                // class javafx/scene/Node
+     602: dup
+     603: iconst_0
+     604: aload         7
+     606: aastore
+     607: dup
+     608: iconst_1
+     609: aload         17
+     611: aastore
+     612: dup
+     613: iconst_2
+     614: new           #229                // class javafx/scene/control/Label
+     617: dup
+     618: ldc_w         #291                // String Tên mạng (SSID)
+     621: invokespecial #232                // Method javafx/scene/control/Label."<init>":(Ljava/lang/String;)V
+     624: aastore
+     625: dup
+     626: iconst_3
+     627: aload         8
+     629: aastore
+     630: dup
+     631: iconst_4
+     632: new           #229                // class javafx/scene/control/Label
+     635: dup
+     636: ldc_w         #292                // String Bảo mật
+     639: invokespecial #232                // Method javafx/scene/control/Label."<init>":(Ljava/lang/String;)V
+     642: aastore
+     643: dup
+     644: iconst_5
+     645: aload         9
+     647: aastore
+     648: dup
+     649: bipush        6
+     651: new           #229                // class javafx/scene/control/Label
+     654: dup
+     655: ldc_w         #293                // String Mật khẩu
+     658: invokespecial #232                // Method javafx/scene/control/Label."<init>":(Ljava/lang/String;)V
+     661: aastore
+     662: dup
+     663: bipush        7
+     665: aload         10
+     667: aastore
+     668: dup
+     669: bipush        8
+     671: aload         11
+     673: aastore
+     674: dup
+     675: bipush        9
+     677: aload         12
+     679: aastore
+     680: dup
+     681: bipush        10
+     683: aload         14
+     685: aastore
+     686: dup
+     687: bipush        11
+     689: aload         13
+     691: aastore
+     692: dup
+     693: bipush        12
+     695: aload         16
+     697: aastore
+     698: dup
+     699: bipush        13
+     701: new           #56                 // class javafx/scene/layout/HBox
+     704: dup
+     705: ldc2_w        #294                // double 10.0d
+     708: iconst_3
+     709: anewarray     #145                // class javafx/scene/Node
+     712: dup
+     713: iconst_0
+     714: aload         19
+     716: aastore
+     717: dup
+     718: iconst_1
+     719: aload         20
+     721: aastore
+     722: dup
+     723: iconst_2
+     724: aload         21
+     726: aastore
+     727: invokespecial #296                // Method javafx/scene/layout/HBox."<init>":(D[Ljavafx/scene/Node;)V
+     730: aastore
+     731: dup
+     732: bipush        14
+     734: aload         18
+     736: aastore
+     737: invokeinterface #297,  2          // InterfaceMethod javafx/collections/ObservableList.addAll:([Ljava/lang/Object;)Z
+     742: pop
+     743: aload         21
+     745: iload_3
+     746: ifne          753
+     749: iconst_1
+     750: goto          754
+     753: iconst_0
+     754: invokevirtual #298                // Method javafx/scene/control/Button.setVisible:(Z)V
+     757: aload         21
+     759: iload_3
+     760: ifne          767
+     763: iconst_1
+     764: goto          768
+     767: iconst_0
+     768: invokevirtual #299                // Method javafx/scene/control/Button.setManaged:(Z)V
+     771: aload         4
+     773: new           #300                // class javafx/scene/Scene
+     776: dup
+     777: aload         6
+     779: ldc2_w        #301                // double 550.0d
+     782: ldc2_w        #303                // double 630.0d
+     785: invokespecial #305                // Method javafx/scene/Scene."<init>":(Ljavafx/scene/Parent;DD)V
+     788: invokevirtual #306                // Method javafx/stage/Stage.setScene:(Ljavafx/scene/Scene;)V
+     791: aload         4
+     793: invokevirtual #307                // Method javafx/stage/Stage.show:()V
+     796: return
+
+  private static void lambda$showSettings$35(com.example.fxproject.ext.DeviceWifiUi$State, javafx.scene.control.Label, javafx.event.ActionEvent);
+    Code:
+       0: getstatic     #132                // Field workers:Ljava/util/concurrent/ScheduledExecutorService;
+       3: aload_0
+       4: aload_1
+       5: invokedynamic #308,  0            // InvokeDynamic #26:run:(Lcom/example/fxproject/ext/DeviceWifiUi$State;Ljavafx/scene/control/Label;)Ljava/lang/Runnable;
+      10: invokeinterface #134,  2          // InterfaceMethod java/util/concurrent/ScheduledExecutorService.execute:(Ljava/lang/Runnable;)V
+      15: return
+
+  private static void lambda$showSettings$34(com.example.fxproject.ext.DeviceWifiUi$State, javafx.scene.control.Label);
+    Code:
+       0: getstatic     #177                // Field connections:Ljava/util/function/Function;
+       3: invokestatic  #178                // Method root:()Ljava/nio/file/Path;
+       6: invokeinterface #179,  2          // InterfaceMethod java/util/function/Function.apply:(Ljava/lang/Object;)Ljava/lang/Object;
+      11: checkcast     #180                // class com/example/fxproject/ext/AdbWifiConnection
+      14: aload_0
+      15: getfield      #181                // Field com/example/fxproject/ext/DeviceWifiUi$State.key:Ljava/lang/String;
+      18: aload_0
+      19: getfield      #112                // Field com/example/fxproject/ext/DeviceWifiUi$State.serial:Ljava/lang/String;
+      22: invokevirtual #189                // Method com/example/fxproject/ext/AdbWifiConnection.openForKey:(Ljava/lang/String;Ljava/lang/String;)Lcom/example/fxproject/ext/AdbWifiConnection$Session;
+      25: ldc_w         #309                // String am start -a android.settings.WIFI_SETTINGS
+      28: invokevirtual #192                // Method com/example/fxproject/ext/AdbWifiConnection$Session.shell:(Ljava/lang/String;)Ljava/lang/String;
+      31: pop
+      32: goto          46
+      35: astore_2
+      36: aload_1
+      37: aload_2
+      38: invokedynamic #310,  0            // InvokeDynamic #27:run:(Ljavafx/scene/control/Label;Ljava/lang/Exception;)Ljava/lang/Runnable;
+      43: invokestatic  #45                 // Method javafx/application/Platform.runLater:(Ljava/lang/Runnable;)V
+      46: return
+    Exception table:
+       from    to  target type
+           0    32    35   Class java/lang/Exception
+
+  private static void lambda$showSettings$33(javafx.scene.control.Label, java.lang.Exception);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #208                // Method java/lang/Exception.getMessage:()Ljava/lang/String;
+       5: invokevirtual #311                // Method javafx/scene/control/Label.setText:(Ljava/lang/String;)V
+       8: return
+
+  private static void lambda$showSettings$32(java.util.function.Consumer, javafx.event.ActionEvent);
+    Code:
+       0: aload_0
+       1: iconst_1
+       2: invokestatic  #312                // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+       5: invokeinterface #313,  2          // InterfaceMethod java/util/function/Consumer.accept:(Ljava/lang/Object;)V
+      10: return
+
+  private static void lambda$showSettings$31(java.util.function.Consumer, javafx.event.ActionEvent);
+    Code:
+       0: aload_0
+       1: iconst_0
+       2: invokestatic  #312                // Method java/lang/Boolean.valueOf:(Z)Ljava/lang/Boolean;
+       5: invokeinterface #313,  2          // InterfaceMethod java/util/function/Consumer.accept:(Ljava/lang/Object;)V
+      10: return
+
+  private static void lambda$showSettings$30(javafx.scene.control.TextField, javafx.scene.control.PasswordField, javafx.scene.control.ComboBox, javafx.scene.control.CheckBox, javafx.scene.control.CheckBox, javafx.scene.control.Label, boolean, com.example.fxproject.ext.DeviceWifiUi$State, javafx.scene.control.Button, javafx.scene.control.Button, java.lang.Boolean);
+    Code:
+       0: new           #314                // class com/example/fxproject/ext/DeviceWifi$Profile
+       3: dup
+       4: aload_0
+       5: invokevirtual #315                // Method javafx/scene/control/TextField.getText:()Ljava/lang/String;
+       8: aload_1
+       9: invokevirtual #316                // Method javafx/scene/control/PasswordField.getText:()Ljava/lang/String;
+      12: aload_2
+      13: invokevirtual #317                // Method javafx/scene/control/ComboBox.getValue:()Ljava/lang/Object;
+      16: checkcast     #318                // class com/example/fxproject/ext/DeviceWifi$Security
+      19: aload_3
+      20: invokevirtual #319                // Method javafx/scene/control/CheckBox.isSelected:()Z
+      23: aload         4
+      25: invokevirtual #319                // Method javafx/scene/control/CheckBox.isSelected:()Z
+      28: invokespecial #320                // Method com/example/fxproject/ext/DeviceWifi$Profile."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/example/fxproject/ext/DeviceWifi$Security;ZZ)V
+      31: astore        11
+      33: goto          49
+      36: astore        12
+      38: aload         5
+      40: aload         12
+      42: invokevirtual #208                // Method java/lang/Exception.getMessage:()Ljava/lang/String;
+      45: invokevirtual #311                // Method javafx/scene/control/Label.setText:(Ljava/lang/String;)V
+      48: return
+      49: iload         6
+      51: ifeq          60
+      54: getstatic     #321                // Field sharedBusy:Ljava/util/concurrent/atomic/AtomicBoolean;
+      57: goto          65
+      60: aload         7
+      62: getfield      #171                // Field com/example/fxproject/ext/DeviceWifiUi$State.busy:Ljava/util/concurrent/atomic/AtomicBoolean;
+      65: astore        12
+      67: aload         12
+      69: iconst_0
+      70: iconst_1
+      71: invokevirtual #170                // Method java/util/concurrent/atomic/AtomicBoolean.compareAndSet:(ZZ)Z
+      74: ifne          86
+      77: aload         5
+      79: ldc_w         #322                // String Đang xử lý, vui lòng chờ.
+      82: invokevirtual #311                // Method javafx/scene/control/Label.setText:(Ljava/lang/String;)V
+      85: return
+      86: aload         8
+      88: iconst_1
+      89: invokevirtual #323                // Method javafx/scene/control/Button.setDisable:(Z)V
+      92: aload         9
+      94: iconst_1
+      95: invokevirtual #323                // Method javafx/scene/control/Button.setDisable:(Z)V
+      98: aload         5
+     100: ldc_w         #324                // String Đang lưu…
+     103: invokevirtual #311                // Method javafx/scene/control/Label.setText:(Ljava/lang/String;)V
+     106: getstatic     #132                // Field workers:Ljava/util/concurrent/ScheduledExecutorService;
+     109: iload         6
+     111: aload         11
+     113: aload         7
+     115: aload         10
+     117: aload         12
+     119: aload         8
+     121: aload         9
+     123: aload         5
+     125: invokedynamic #325,  0            // InvokeDynamic #28:run:(ZLcom/example/fxproject/ext/DeviceWifi$Profile;Lcom/example/fxproject/ext/DeviceWifiUi$State;Ljava/lang/Boolean;Ljava/util/concurrent/atomic/AtomicBoolean;Ljavafx/scene/control/Button;Ljavafx/scene/control/Button;Ljavafx/scene/control/Label;)Ljava/lang/Runnable;
+     130: invokeinterface #134,  2          // InterfaceMethod java/util/concurrent/ScheduledExecutorService.execute:(Ljava/lang/Runnable;)V
+     135: return
+    Exception table:
+       from    to  target type
+           0    33    36   Class java/lang/Exception
+
+  private static void lambda$showSettings$29(boolean, com.example.fxproject.ext.DeviceWifi$Profile, com.example.fxproject.ext.DeviceWifiUi$State, java.lang.Boolean, java.util.concurrent.atomic.AtomicBoolean, javafx.scene.control.Button, javafx.scene.control.Button, javafx.scene.control.Label);
+    Code:
+       0: getstatic     #326                // Field profilesLock:Ljava/lang/Object;
+       3: dup
+       4: astore        9
+       6: monitorenter
+       7: iload_0
+       8: ifeq          101
+      11: invokestatic  #178                // Method root:()Ljava/nio/file/Path;
+      14: aload_1
+      15: invokestatic  #327                // Method com/example/fxproject/ext/DeviceWifi.saveDefault:(Ljava/nio/file/Path;Lcom/example/fxproject/ext/DeviceWifi$Profile;)V
+      18: aload_1
+      19: putstatic     #328                // Field sharedProfile:Lcom/example/fxproject/ext/DeviceWifi$Profile;
+      22: getstatic     #108                // Field states:Ljava/util/Map;
+      25: invokeinterface #329,  1          // InterfaceMethod java/util/Map.values:()Ljava/util/Collection;
+      30: invokeinterface #330,  1          // InterfaceMethod java/util/Collection.iterator:()Ljava/util/Iterator;
+      35: astore        10
+      37: aload         10
+      39: invokeinterface #143,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      44: ifeq          98
+      47: aload         10
+      49: invokeinterface #144,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      54: checkcast     #111                // class com/example/fxproject/ext/DeviceWifiUi$State
+      57: astore        11
+      59: aload         11
+      61: getfield      #331                // Field com/example/fxproject/ext/DeviceWifiUi$State.loaded:Z
+      64: ifeq          95
+      67: aload         11
+      69: getfield      #332                // Field com/example/fxproject/ext/DeviceWifiUi$State.overridden:Z
+      72: ifne          95
+      75: aload         11
+      77: aload_1
+      78: putfield      #185                // Field com/example/fxproject/ext/DeviceWifiUi$State.profile:Lcom/example/fxproject/ext/DeviceWifi$Profile;
+      81: aload         11
+      83: ldc_w         #333                // String
+      86: putfield      #197                // Field com/example/fxproject/ext/DeviceWifiUi$State.boot:Ljava/lang/String;
+      89: aload         11
+      91: iconst_0
+      92: putfield      #198                // Field com/example/fxproject/ext/DeviceWifiUi$State.attempts:I
+      95: goto          37
+      98: goto          134
+     101: invokestatic  #178                // Method root:()Ljava/nio/file/Path;
+     104: aload_2
+     105: getfield      #217                // Field com/example/fxproject/ext/DeviceWifiUi$State.identity:Ljava/lang/String;
+     108: aload_1
+     109: invokestatic  #334                // Method com/example/fxproject/ext/DeviceWifi.save:(Ljava/nio/file/Path;Ljava/lang/String;Lcom/example/fxproject/ext/DeviceWifi$Profile;)V
+     112: aload_2
+     113: iconst_1
+     114: putfield      #332                // Field com/example/fxproject/ext/DeviceWifiUi$State.overridden:Z
+     117: aload_2
+     118: aload_1
+     119: putfield      #185                // Field com/example/fxproject/ext/DeviceWifiUi$State.profile:Lcom/example/fxproject/ext/DeviceWifi$Profile;
+     122: aload_2
+     123: ldc_w         #333                // String
+     126: putfield      #197                // Field com/example/fxproject/ext/DeviceWifiUi$State.boot:Ljava/lang/String;
+     129: aload_2
+     130: iconst_0
+     131: putfield      #198                // Field com/example/fxproject/ext/DeviceWifiUi$State.attempts:I
+     134: aload         9
+     136: monitorexit
+     137: goto          148
+     140: astore        12
+     142: aload         9
+     144: monitorexit
+     145: aload         12
+     147: athrow
+     148: iload_0
+     149: ifeq          241
+     152: aload_3
+     153: invokevirtual #335                // Method java/lang/Boolean.booleanValue:()Z
+     156: ifeq          220
+     159: getstatic     #108                // Field states:Ljava/util/Map;
+     162: invokeinterface #329,  1          // InterfaceMethod java/util/Map.values:()Ljava/util/Collection;
+     167: invokeinterface #330,  1          // InterfaceMethod java/util/Collection.iterator:()Ljava/util/Iterator;
+     172: astore        9
+     174: aload         9
+     176: invokeinterface #143,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     181: ifeq          220
+     184: aload         9
+     186: invokeinterface #144,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     191: checkcast     #111                // class com/example/fxproject/ext/DeviceWifiUi$State
+     194: astore        10
+     196: aload         10
+     198: getfield      #331                // Field com/example/fxproject/ext/DeviceWifiUi$State.loaded:Z
+     201: ifeq          217
+     204: aload         10
+     206: getfield      #332                // Field com/example/fxproject/ext/DeviceWifiUi$State.overridden:Z
+     209: ifne          217
+     212: aload         10
+     214: invokestatic  #336                // Method connect:(Lcom/example/fxproject/ext/DeviceWifiUi$State;)V
+     217: goto          174
+     220: aload_3
+     221: invokevirtual #335                // Method java/lang/Boolean.booleanValue:()Z
+     224: ifeq          233
+     227: ldc_w         #337                // String Đã lưu Wi-Fi chung; đang kết nối các máy dùng chung. Xem trạng thái ở biểu tượng Wi-Fi.
+     230: goto          236
+     233: ldc_w         #338                // String Đã lưu Wi-Fi chung. Máy mới sẽ tự dùng cấu hình này.
+     236: astore        8
+     238: goto          271
+     241: aload_3
+     242: invokevirtual #335                // Method java/lang/Boolean.booleanValue:()Z
+     245: ifeq          266
+     248: aload_2
+     249: invokestatic  #205                // Method perform:(Lcom/example/fxproject/ext/DeviceWifiUi$State;)V
+     252: aload_1
+     253: getfield      #200                // Field com/example/fxproject/ext/DeviceWifi$Profile.ssid:Ljava/lang/String;
+     256: invokedynamic #339,  0            // InvokeDynamic #29:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     261: astore        8
+     263: goto          271
+     266: ldc_w         #340                // String Đã lưu cấu hình Wi-Fi riêng cho điện thoại này.
+     269: astore        8
+     271: aload         4
+     273: iconst_0
+     274: invokevirtual #195                // Method java/util/concurrent/atomic/AtomicBoolean.set:(Z)V
+     277: goto          321
+     280: astore        9
+     282: aload         9
+     284: invokevirtual #208                // Method java/lang/Exception.getMessage:()Ljava/lang/String;
+     287: astore        8
+     289: aload_2
+     290: ifnull        301
+     293: aload_2
+     294: ldc           #207                // String #ad3947
+     296: aload         8
+     298: invokestatic  #174                // Method paint:(Lcom/example/fxproject/ext/DeviceWifiUi$State;Ljava/lang/String;Ljava/lang/String;)V
+     301: aload         4
+     303: iconst_0
+     304: invokevirtual #195                // Method java/util/concurrent/atomic/AtomicBoolean.set:(Z)V
+     307: goto          321
+     310: astore        13
+     312: aload         4
+     314: iconst_0
+     315: invokevirtual #195                // Method java/util/concurrent/atomic/AtomicBoolean.set:(Z)V
+     318: aload         13
+     320: athrow
+     321: aload         8
+     323: astore        9
+     325: aload         5
+     327: aload         6
+     329: aload         7
+     331: aload         9
+     333: invokedynamic #341,  0            // InvokeDynamic #30:run:(Ljavafx/scene/control/Button;Ljavafx/scene/control/Button;Ljavafx/scene/control/Label;Ljava/lang/String;)Ljava/lang/Runnable;
+     338: invokestatic  #45                 // Method javafx/application/Platform.runLater:(Ljava/lang/Runnable;)V
+     341: return
+    Exception table:
+       from    to  target type
+           7   137   140   any
+         140   145   140   any
+           0   271   280   Class java/lang/Exception
+           0   271   310   any
+         280   301   310   any
+         310   312   310   any
+
+  private static void lambda$showSettings$28(javafx.scene.control.Button, javafx.scene.control.Button, javafx.scene.control.Label, java.lang.String);
+    Code:
+       0: aload_0
+       1: iconst_0
+       2: invokevirtual #323                // Method javafx/scene/control/Button.setDisable:(Z)V
+       5: aload_1
+       6: iconst_0
+       7: invokevirtual #323                // Method javafx/scene/control/Button.setDisable:(Z)V
+      10: aload_2
+      11: aload_3
+      12: invokevirtual #311                // Method javafx/scene/control/Label.setText:(Ljava/lang/String;)V
+      15: return
+
+  private static void lambda$showSettings$27(java.lang.Runnable, javafx.beans.value.ObservableValue, com.example.fxproject.ext.DeviceWifi$Security, com.example.fxproject.ext.DeviceWifi$Security);
+    Code:
+       0: aload_0
+       1: invokeinterface #276,  1          // InterfaceMethod java/lang/Runnable.run:()V
+       6: return
+
+  private static void lambda$showSettings$26(javafx.scene.control.ComboBox, javafx.scene.control.PasswordField, javafx.scene.control.TextField, javafx.scene.control.CheckBox);
+    Code:
+       0: aload_0
+       1: invokevirtual #317                // Method javafx/scene/control/ComboBox.getValue:()Ljava/lang/Object;
+       4: checkcast     #318                // class com/example/fxproject/ext/DeviceWifi$Security
+       7: invokevirtual #342                // Method com/example/fxproject/ext/DeviceWifi$Security.passwordRequired:()Z
+      10: ifne          17
+      13: iconst_1
+      14: goto          18
+      17: iconst_0
+      18: istore        4
+      20: aload_1
+      21: iload         4
+      23: invokevirtual #343                // Method javafx/scene/control/PasswordField.setDisable:(Z)V
+      26: aload_2
+      27: iload         4
+      29: invokevirtual #344                // Method javafx/scene/control/TextField.setDisable:(Z)V
+      32: aload_3
+      33: iload         4
+      35: invokevirtual #345                // Method javafx/scene/control/CheckBox.setDisable:(Z)V
+      38: return
+
+  private static void lambda$showSettings$25(javafx.scene.control.PasswordField, javafx.scene.control.TextField, javafx.beans.value.ObservableValue, java.lang.Boolean, java.lang.Boolean);
+    Code:
+       0: aload_0
+       1: aload         4
+       3: invokevirtual #335                // Method java/lang/Boolean.booleanValue:()Z
+       6: ifne          13
+       9: iconst_1
+      10: goto          14
+      13: iconst_0
+      14: invokevirtual #346                // Method javafx/scene/control/PasswordField.setVisible:(Z)V
+      17: aload_0
+      18: aload         4
+      20: invokevirtual #335                // Method java/lang/Boolean.booleanValue:()Z
+      23: ifne          30
+      26: iconst_1
+      27: goto          31
+      30: iconst_0
+      31: invokevirtual #347                // Method javafx/scene/control/PasswordField.setManaged:(Z)V
+      34: aload_1
+      35: aload         4
+      37: invokevirtual #335                // Method java/lang/Boolean.booleanValue:()Z
+      40: invokevirtual #256                // Method javafx/scene/control/TextField.setVisible:(Z)V
+      43: aload_1
+      44: aload         4
+      46: invokevirtual #335                // Method java/lang/Boolean.booleanValue:()Z
+      49: invokevirtual #257                // Method javafx/scene/control/TextField.setManaged:(Z)V
+      52: return
+
+  private static void lambda$settings$24(com.example.fxproject.ext.DeviceWifiUi$State);
+    Code:
+       0: aconst_null
+       1: astore_1
+       2: ldc_w         #333                // String
+       5: astore_2
+       6: getstatic     #326                // Field profilesLock:Ljava/lang/Object;
+       9: dup
+      10: astore_3
+      11: monitorenter
+      12: invokestatic  #178                // Method root:()Ljava/nio/file/Path;
+      15: invokestatic  #348                // Method com/example/fxproject/ext/DeviceWifi.loadDefault:(Ljava/nio/file/Path;)Lcom/example/fxproject/ext/DeviceWifi$Profile;
+      18: astore        4
+      20: aload_0
+      21: ifnonnull     28
+      24: aconst_null
+      25: goto          43
+      28: invokestatic  #178                // Method root:()Ljava/nio/file/Path;
+      31: aload_0
+      32: getfield      #181                // Field com/example/fxproject/ext/DeviceWifiUi$State.key:Ljava/lang/String;
+      35: aload_0
+      36: getfield      #112                // Field com/example/fxproject/ext/DeviceWifiUi$State.serial:Ljava/lang/String;
+      39: aconst_null
+      40: invokestatic  #349                // Method com/example/fxproject/ext/DeviceWifi.loadOwn:(Ljava/nio/file/Path;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lcom/example/fxproject/ext/DeviceWifi$Profile;
+      43: astore        5
+      45: aload         5
+      47: ifnull        55
+      50: aload         5
+      52: goto          121
+      55: aload         4
+      57: ifnull        65
+      60: aload         4
+      62: goto          121
+      65: aload_0
+      66: ifnull        76
+      69: aload_0
+      70: getfield      #185                // Field com/example/fxproject/ext/DeviceWifiUi$State.profile:Lcom/example/fxproject/ext/DeviceWifi$Profile;
+      73: goto          121
+      76: getstatic     #108                // Field states:Ljava/util/Map;
+      79: invokeinterface #329,  1          // InterfaceMethod java/util/Map.values:()Ljava/util/Collection;
+      84: invokeinterface #350,  1          // InterfaceMethod java/util/Collection.stream:()Ljava/util/stream/Stream;
+      89: invokedynamic #351,  0            // InvokeDynamic #31:apply:()Ljava/util/function/Function;
+      94: invokeinterface #53,  2           // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      99: invokedynamic #352,  0            // InvokeDynamic #32:test:()Ljava/util/function/Predicate;
+     104: invokeinterface #51,  2           // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+     109: invokeinterface #54,  1           // InterfaceMethod java/util/stream/Stream.findFirst:()Ljava/util/Optional;
+     114: aconst_null
+     115: invokevirtual #55                 // Method java/util/Optional.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+     118: checkcast     #314                // class com/example/fxproject/ext/DeviceWifi$Profile
+     121: astore_1
+     122: aload_3
+     123: monitorexit
+     124: goto          134
+     127: astore        6
+     129: aload_3
+     130: monitorexit
+     131: aload         6
+     133: athrow
+     134: goto          148
+     137: astore_3
+     138: aload_3
+     139: invokevirtual #208                // Method java/lang/Exception.getMessage:()Ljava/lang/String;
+     142: invokedynamic #353,  0            // InvokeDynamic #33:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     147: astore_2
+     148: aload_1
+     149: astore_3
+     150: aload_2
+     151: astore        4
+     153: aload_0
+     154: aload_3
+     155: aload         4
+     157: invokedynamic #354,  0            // InvokeDynamic #34:run:(Lcom/example/fxproject/ext/DeviceWifiUi$State;Lcom/example/fxproject/ext/DeviceWifi$Profile;Ljava/lang/String;)Ljava/lang/Runnable;
+     162: invokestatic  #45                 // Method javafx/application/Platform.runLater:(Ljava/lang/Runnable;)V
+     165: return
+    Exception table:
+       from    to  target type
+          12   124   127   any
+         127   131   127   any
+           6   134   137   Class java/lang/Exception
+
+  private static void lambda$settings$23(com.example.fxproject.ext.DeviceWifiUi$State, com.example.fxproject.ext.DeviceWifi$Profile, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokestatic  #355                // Method showSettings:(Lcom/example/fxproject/ext/DeviceWifiUi$State;Lcom/example/fxproject/ext/DeviceWifi$Profile;Ljava/lang/String;)V
+       6: return
+
+  private static com.example.fxproject.ext.DeviceWifi$Profile lambda$settings$22(com.example.fxproject.ext.DeviceWifiUi$State);
+    Code:
+       0: aload_0
+       1: getfield      #185                // Field com/example/fxproject/ext/DeviceWifiUi$State.profile:Lcom/example/fxproject/ext/DeviceWifi$Profile;
+       4: areturn
+
+  private static void lambda$useDefault$21(com.example.fxproject.ext.DeviceWifiUi$State);
+    Code:
+       0: getstatic     #326                // Field profilesLock:Ljava/lang/Object;
+       3: dup
+       4: astore_1
+       5: monitorenter
+       6: invokestatic  #178                // Method root:()Ljava/nio/file/Path;
+       9: aload_0
+      10: getfield      #217                // Field com/example/fxproject/ext/DeviceWifiUi$State.identity:Ljava/lang/String;
+      13: invokestatic  #356                // Method com/example/fxproject/ext/DeviceWifi.useDefault:(Ljava/nio/file/Path;Ljava/lang/String;)V
+      16: aload_0
+      17: getfield      #113                // Field com/example/fxproject/ext/DeviceWifiUi$State.serials:Ljava/util/Set;
+      20: invokeinterface #142,  1          // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+      25: astore_2
+      26: aload_2
+      27: invokeinterface #143,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      32: ifeq          55
+      35: aload_2
+      36: invokeinterface #144,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      41: checkcast     #6                  // class java/lang/String
+      44: astore_3
+      45: invokestatic  #178                // Method root:()Ljava/nio/file/Path;
+      48: aload_3
+      49: invokestatic  #356                // Method com/example/fxproject/ext/DeviceWifi.useDefault:(Ljava/nio/file/Path;Ljava/lang/String;)V
+      52: goto          26
+      55: invokestatic  #178                // Method root:()Ljava/nio/file/Path;
+      58: invokestatic  #348                // Method com/example/fxproject/ext/DeviceWifi.loadDefault:(Ljava/nio/file/Path;)Lcom/example/fxproject/ext/DeviceWifi$Profile;
+      61: putstatic     #328                // Field sharedProfile:Lcom/example/fxproject/ext/DeviceWifi$Profile;
+      64: aload_0
+      65: iconst_0
+      66: putfield      #332                // Field com/example/fxproject/ext/DeviceWifiUi$State.overridden:Z
+      69: aload_0
+      70: getstatic     #328                // Field sharedProfile:Lcom/example/fxproject/ext/DeviceWifi$Profile;
+      73: putfield      #185                // Field com/example/fxproject/ext/DeviceWifiUi$State.profile:Lcom/example/fxproject/ext/DeviceWifi$Profile;
+      76: aload_0
+      77: ldc_w         #333                // String
+      80: putfield      #197                // Field com/example/fxproject/ext/DeviceWifiUi$State.boot:Ljava/lang/String;
+      83: aload_0
+      84: iconst_0
+      85: putfield      #198                // Field com/example/fxproject/ext/DeviceWifiUi$State.attempts:I
+      88: aload_1
+      89: monitorexit
+      90: goto          100
+      93: astore        4
+      95: aload_1
+      96: monitorexit
+      97: aload         4
+      99: athrow
+     100: aload_0
+     101: ldc           #90                 // String #52616b
+     103: aload_0
+     104: getfield      #185                // Field com/example/fxproject/ext/DeviceWifiUi$State.profile:Lcom/example/fxproject/ext/DeviceWifi$Profile;
+     107: ifnonnull     116
+     110: ldc_w         #357                // String Chưa có Wi-Fi chung; bấm để cài đặt.
+     113: goto          128
+     116: aload_0
+     117: getfield      #185                // Field com/example/fxproject/ext/DeviceWifiUi$State.profile:Lcom/example/fxproject/ext/DeviceWifi$Profile;
+     120: getfield      #200                // Field com/example/fxproject/ext/DeviceWifi$Profile.ssid:Ljava/lang/String;
+     123: invokedynamic #358,  0            // InvokeDynamic #35:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     128: invokestatic  #174                // Method paint:(Lcom/example/fxproject/ext/DeviceWifiUi$State;Ljava/lang/String;Ljava/lang/String;)V
+     131: aload_0
+     132: getfield      #171                // Field com/example/fxproject/ext/DeviceWifiUi$State.busy:Ljava/util/concurrent/atomic/AtomicBoolean;
+     135: iconst_0
+     136: invokevirtual #195                // Method java/util/concurrent/atomic/AtomicBoolean.set:(Z)V
+     139: goto          176
+     142: astore_1
+     143: aload_1
+     144: invokedynamic #359,  0            // InvokeDynamic #36:run:(Ljava/lang/Exception;)Ljava/lang/Runnable;
+     149: invokestatic  #45                 // Method javafx/application/Platform.runLater:(Ljava/lang/Runnable;)V
+     152: aload_0
+     153: getfield      #171                // Field com/example/fxproject/ext/DeviceWifiUi$State.busy:Ljava/util/concurrent/atomic/AtomicBoolean;
+     156: iconst_0
+     157: invokevirtual #195                // Method java/util/concurrent/atomic/AtomicBoolean.set:(Z)V
+     160: goto          176
+     163: astore        5
+     165: aload_0
+     166: getfield      #171                // Field com/example/fxproject/ext/DeviceWifiUi$State.busy:Ljava/util/concurrent/atomic/AtomicBoolean;
+     169: iconst_0
+     170: invokevirtual #195                // Method java/util/concurrent/atomic/AtomicBoolean.set:(Z)V
+     173: aload         5
+     175: athrow
+     176: return
+    Exception table:
+       from    to  target type
+           6    90    93   any
+          93    97    93   any
+           0   131   142   Class java/lang/Exception
+           0   131   163   any
+         142   152   163   any
+         163   165   163   any
+
+  private static void lambda$useDefault$20(java.lang.Exception);
+    Code:
+       0: aload_0
+       1: invokevirtual #208                // Method java/lang/Exception.getMessage:()Ljava/lang/String;
+       4: invokestatic  #360                // Method alert:(Ljava/lang/String;)V
+       7: return
+
+  private static void lambda$connect$19(boolean, com.example.fxproject.ext.DeviceWifiUi$State);
+    Code:
+       0: iload_0
+       1: ifne          8
+       4: iconst_1
+       5: goto          9
+       8: iconst_0
+       9: istore_2
+      10: iload_0
+      11: ifeq          101
+      14: invokestatic  #361                // Method java/lang/System.nanoTime:()J
+      17: getstatic     #362                // Field java/util/concurrent/TimeUnit.SECONDS:Ljava/util/concurrent/TimeUnit;
+      20: ldc2_w        #363                // long 45l
+      23: invokevirtual #365                // Method java/util/concurrent/TimeUnit.toNanos:(J)J
+      26: ladd
+      27: lstore_3
+      28: aload_1
+      29: getfield      #171                // Field com/example/fxproject/ext/DeviceWifiUi$State.busy:Ljava/util/concurrent/atomic/AtomicBoolean;
+      32: iconst_0
+      33: iconst_1
+      34: invokevirtual #170                // Method java/util/concurrent/atomic/AtomicBoolean.compareAndSet:(ZZ)Z
+      37: ifne          68
+      40: invokestatic  #361                // Method java/lang/System.nanoTime:()J
+      43: lload_3
+      44: lcmp
+      45: ifle          59
+      48: new           #366                // class java/io/IOException
+      51: dup
+      52: ldc_w         #367                // String Thiết bị vẫn đang xử lý tác vụ trước; hãy thử lại sau.
+      55: invokespecial #368                // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+      58: athrow
+      59: ldc2_w        #369                // long 100l
+      62: invokestatic  #371                // Method java/lang/Thread.sleep:(J)V
+      65: goto          28
+      68: iconst_1
+      69: istore_2
+      70: new           #372                // class java/util/concurrent/CompletableFuture
+      73: dup
+      74: invokespecial #373                // Method java/util/concurrent/CompletableFuture."<init>":()V
+      77: astore        5
+      79: aload         5
+      81: invokedynamic #374,  0            // InvokeDynamic #37:run:(Ljava/util/concurrent/CompletableFuture;)Ljava/lang/Runnable;
+      86: invokestatic  #45                 // Method javafx/application/Platform.runLater:(Ljava/lang/Runnable;)V
+      89: aload         5
+      91: ldc2_w        #375                // long 5l
+      94: getstatic     #362                // Field java/util/concurrent/TimeUnit.SECONDS:Ljava/util/concurrent/TimeUnit;
+      97: invokevirtual #377                // Method java/util/concurrent/CompletableFuture.get:(JLjava/util/concurrent/TimeUnit;)Ljava/lang/Object;
+     100: pop
+     101: getstatic     #177                // Field connections:Ljava/util/function/Function;
+     104: invokestatic  #178                // Method root:()Ljava/nio/file/Path;
+     107: invokeinterface #179,  2          // InterfaceMethod java/util/function/Function.apply:(Ljava/lang/Object;)Ljava/lang/Object;
+     112: checkcast     #180                // class com/example/fxproject/ext/AdbWifiConnection
+     115: invokestatic  #178                // Method root:()Ljava/nio/file/Path;
+     118: aload_1
+     119: getfield      #181                // Field com/example/fxproject/ext/DeviceWifiUi$State.key:Ljava/lang/String;
+     122: aload_1
+     123: getfield      #112                // Field com/example/fxproject/ext/DeviceWifiUi$State.serial:Ljava/lang/String;
+     126: invokevirtual #182                // Method com/example/fxproject/ext/AdbWifiConnection.connectSavedForKey:(Ljava/nio/file/Path;Ljava/lang/String;Ljava/lang/String;)Lcom/example/fxproject/ext/AdbWifiConnection$Result;
+     129: astore_3
+     130: aload_1
+     131: aload_3
+     132: getfield      #183                // Field com/example/fxproject/ext/AdbWifiConnection$Result.serial:Ljava/lang/String;
+     135: putfield      #112                // Field com/example/fxproject/ext/DeviceWifiUi$State.serial:Ljava/lang/String;
+     138: aload_1
+     139: getfield      #113                // Field com/example/fxproject/ext/DeviceWifiUi$State.serials:Ljava/util/Set;
+     142: aload_3
+     143: getfield      #183                // Field com/example/fxproject/ext/AdbWifiConnection$Result.serial:Ljava/lang/String;
+     146: invokeinterface #114,  2          // InterfaceMethod java/util/Set.add:(Ljava/lang/Object;)Z
+     151: pop
+     152: aload_1
+     153: aload_3
+     154: getfield      #184                // Field com/example/fxproject/ext/AdbWifiConnection$Result.profile:Lcom/example/fxproject/ext/DeviceWifi$Profile;
+     157: putfield      #185                // Field com/example/fxproject/ext/DeviceWifiUi$State.profile:Lcom/example/fxproject/ext/DeviceWifi$Profile;
+     160: aload_1
+     161: iconst_1
+     162: putfield      #331                // Field com/example/fxproject/ext/DeviceWifiUi$State.loaded:Z
+     165: aload_1
+     166: ldc           #186                // String #23875b
+     168: aload_3
+     169: getfield      #187                // Field com/example/fxproject/ext/AdbWifiConnection$Result.message:Ljava/lang/String;
+     172: invokestatic  #174                // Method paint:(Lcom/example/fxproject/ext/DeviceWifiUi$State;Ljava/lang/String;Ljava/lang/String;)V
+     175: iload_2
+     176: ifeq          187
+     179: aload_1
+     180: getfield      #171                // Field com/example/fxproject/ext/DeviceWifiUi$State.busy:Ljava/util/concurrent/atomic/AtomicBoolean;
+     183: iconst_0
+     184: invokevirtual #195                // Method java/util/concurrent/atomic/AtomicBoolean.set:(Z)V
+     187: iload_0
+     188: ifeq          324
+     191: aload_1
+     192: getfield      #169                // Field com/example/fxproject/ext/DeviceWifiUi$State.manualPending:Ljava/util/concurrent/atomic/AtomicBoolean;
+     195: iconst_0
+     196: invokevirtual #195                // Method java/util/concurrent/atomic/AtomicBoolean.set:(Z)V
+     199: goto          324
+     202: astore_3
+     203: aload_1
+     204: ldc           #90                 // String #52616b
+     206: aload_3
+     207: invokevirtual #379                // Method com/example/fxproject/ext/AdbWifiConnection$MissingProfile.getMessage:()Ljava/lang/String;
+     210: invokestatic  #174                // Method paint:(Lcom/example/fxproject/ext/DeviceWifiUi$State;Ljava/lang/String;Ljava/lang/String;)V
+     213: invokedynamic #380,  0            // InvokeDynamic #38:run:()Ljava/lang/Runnable;
+     218: invokestatic  #45                 // Method javafx/application/Platform.runLater:(Ljava/lang/Runnable;)V
+     221: iload_2
+     222: ifeq          233
+     225: aload_1
+     226: getfield      #171                // Field com/example/fxproject/ext/DeviceWifiUi$State.busy:Ljava/util/concurrent/atomic/AtomicBoolean;
+     229: iconst_0
+     230: invokevirtual #195                // Method java/util/concurrent/atomic/AtomicBoolean.set:(Z)V
+     233: iload_0
+     234: ifeq          324
+     237: aload_1
+     238: getfield      #169                // Field com/example/fxproject/ext/DeviceWifiUi$State.manualPending:Ljava/util/concurrent/atomic/AtomicBoolean;
+     241: iconst_0
+     242: invokevirtual #195                // Method java/util/concurrent/atomic/AtomicBoolean.set:(Z)V
+     245: goto          324
+     248: astore_3
+     249: aload_1
+     250: ldc           #207                // String #ad3947
+     252: aload_3
+     253: invokevirtual #208                // Method java/lang/Exception.getMessage:()Ljava/lang/String;
+     256: invokestatic  #174                // Method paint:(Lcom/example/fxproject/ext/DeviceWifiUi$State;Ljava/lang/String;Ljava/lang/String;)V
+     259: aload_3
+     260: invokedynamic #381,  0            // InvokeDynamic #39:run:(Ljava/lang/Exception;)Ljava/lang/Runnable;
+     265: invokestatic  #45                 // Method javafx/application/Platform.runLater:(Ljava/lang/Runnable;)V
+     268: iload_2
+     269: ifeq          280
+     272: aload_1
+     273: getfield      #171                // Field com/example/fxproject/ext/DeviceWifiUi$State.busy:Ljava/util/concurrent/atomic/AtomicBoolean;
+     276: iconst_0
+     277: invokevirtual #195                // Method java/util/concurrent/atomic/AtomicBoolean.set:(Z)V
+     280: iload_0
+     281: ifeq          324
+     284: aload_1
+     285: getfield      #169                // Field com/example/fxproject/ext/DeviceWifiUi$State.manualPending:Ljava/util/concurrent/atomic/AtomicBoolean;
+     288: iconst_0
+     289: invokevirtual #195                // Method java/util/concurrent/atomic/AtomicBoolean.set:(Z)V
+     292: goto          324
+     295: astore        6
+     297: iload_2
+     298: ifeq          309
+     301: aload_1
+     302: getfield      #171                // Field com/example/fxproject/ext/DeviceWifiUi$State.busy:Ljava/util/concurrent/atomic/AtomicBoolean;
+     305: iconst_0
+     306: invokevirtual #195                // Method java/util/concurrent/atomic/AtomicBoolean.set:(Z)V
+     309: iload_0
+     310: ifeq          321
+     313: aload_1
+     314: getfield      #169                // Field com/example/fxproject/ext/DeviceWifiUi$State.manualPending:Ljava/util/concurrent/atomic/AtomicBoolean;
+     317: iconst_0
+     318: invokevirtual #195                // Method java/util/concurrent/atomic/AtomicBoolean.set:(Z)V
+     321: aload         6
+     323: athrow
+     324: return
+    Exception table:
+       from    to  target type
+          10   175   202   Class com/example/fxproject/ext/AdbWifiConnection$MissingProfile
+          10   175   248   Class java/lang/Exception
+          10   175   295   any
+         202   221   295   any
+         248   268   295   any
+         295   297   295   any
+
+  private static void lambda$connect$18(java.lang.Exception);
+    Code:
+       0: aload_0
+       1: invokevirtual #208                // Method java/lang/Exception.getMessage:()Ljava/lang/String;
+       4: invokestatic  #360                // Method alert:(Ljava/lang/String;)V
+       7: return
+
+  private static void lambda$connect$17();
+    Code:
+       0: aconst_null
+       1: invokestatic  #382                // Method settings:(Lcom/example/fxproject/ext/DeviceWifiUi$State;)V
+       4: return
+
+  private static void lambda$connect$16(java.util.concurrent.CompletableFuture);
+    Code:
+       0: getstatic     #139                // Field reloadButton:Ljava/lang/ref/WeakReference;
+       3: invokevirtual #212                // Method java/lang/ref/WeakReference.get:()Ljava/lang/Object;
+       6: checkcast     #74                 // class javafx/scene/control/Button
+       9: astore_1
+      10: aload_1
+      11: ifnull        25
+      14: aload_1
+      15: invokevirtual #383                // Method javafx/scene/control/Button.isDisabled:()Z
+      18: ifne          25
+      21: aload_1
+      22: invokevirtual #384                // Method javafx/scene/control/Button.fire:()V
+      25: aload_0
+      26: aconst_null
+      27: invokevirtual #385                // Method java/util/concurrent/CompletableFuture.complete:(Ljava/lang/Object;)Z
+      30: pop
+      31: goto          43
+      34: astore_2
+      35: aload_0
+      36: aconst_null
+      37: invokevirtual #385                // Method java/util/concurrent/CompletableFuture.complete:(Ljava/lang/Object;)Z
+      40: pop
+      41: aload_2
+      42: athrow
+      43: return
+    Exception table:
+       from    to  target type
+           0    25    34   any
+
+  private static void lambda$paint$15(com.example.fxproject.ext.DeviceWifiUi$State, java.lang.String, java.lang.String);
+    Code:
+       0: aload_0
+       1: getfield      #117                // Field com/example/fxproject/ext/DeviceWifiUi$State.button:Ljava/lang/ref/WeakReference;
+       4: invokevirtual #212                // Method java/lang/ref/WeakReference.get:()Ljava/lang/Object;
+       7: checkcast     #74                 // class javafx/scene/control/Button
+      10: astore_3
+      11: aload_3
+      12: ifnull        40
+      15: aload_3
+      16: ldc           #88                 // String -fx-background-color: %s; -fx-background-radius: 50; -fx-text-fill: white;
+      18: iconst_1
+      19: anewarray     #89                 // class java/lang/Object
+      22: dup
+      23: iconst_0
+      24: aload_1
+      25: aastore
+      26: invokestatic  #91                 // Method java/lang/String.format:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      29: invokevirtual #92                 // Method javafx/scene/control/Button.setStyle:(Ljava/lang/String;)V
+      32: aload_3
+      33: invokevirtual #386                // Method javafx/scene/control/Button.getTooltip:()Ljavafx/scene/control/Tooltip;
+      36: aload_2
+      37: invokevirtual #387                // Method javafx/scene/control/Tooltip.setText:(Ljava/lang/String;)V
+      40: return
+
+  private static void lambda$install$14(javafx.event.ActionEvent);
+    Code:
+       0: aconst_null
+       1: invokestatic  #382                // Method settings:(Lcom/example/fxproject/ext/DeviceWifiUi$State;)V
+       4: return
+
+  private static boolean lambda$install$13(javafx.scene.control.MenuItem);
+    Code:
+       0: ldc           #156                // String pchangerWifiSettings
+       2: aload_0
+       3: invokevirtual #388                // Method javafx/scene/control/MenuItem.getId:()Ljava/lang/String;
+       6: invokevirtual #152                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+       9: ireturn
+
+  private static void lambda$attach$12(com.example.fxproject.ext.DeviceWifiUi$State);
+    Code:
+       0: getstatic     #326                // Field profilesLock:Ljava/lang/Object;
+       3: dup
+       4: astore_1
+       5: monitorenter
+       6: invokestatic  #178                // Method root:()Ljava/nio/file/Path;
+       9: aload_0
+      10: getfield      #181                // Field com/example/fxproject/ext/DeviceWifiUi$State.key:Ljava/lang/String;
+      13: aload_0
+      14: getfield      #112                // Field com/example/fxproject/ext/DeviceWifiUi$State.serial:Ljava/lang/String;
+      17: aconst_null
+      18: invokestatic  #349                // Method com/example/fxproject/ext/DeviceWifi.loadOwn:(Ljava/nio/file/Path;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lcom/example/fxproject/ext/DeviceWifi$Profile;
+      21: astore_2
+      22: invokestatic  #178                // Method root:()Ljava/nio/file/Path;
+      25: invokestatic  #348                // Method com/example/fxproject/ext/DeviceWifi.loadDefault:(Ljava/nio/file/Path;)Lcom/example/fxproject/ext/DeviceWifi$Profile;
+      28: putstatic     #328                // Field sharedProfile:Lcom/example/fxproject/ext/DeviceWifi$Profile;
+      31: aload_0
+      32: aload_2
+      33: ifnull        40
+      36: iconst_1
+      37: goto          41
+      40: iconst_0
+      41: putfield      #332                // Field com/example/fxproject/ext/DeviceWifiUi$State.overridden:Z
+      44: aload_0
+      45: aload_2
+      46: ifnull        53
+      49: aload_2
+      50: goto          56
+      53: getstatic     #328                // Field sharedProfile:Lcom/example/fxproject/ext/DeviceWifi$Profile;
+      56: putfield      #185                // Field com/example/fxproject/ext/DeviceWifiUi$State.profile:Lcom/example/fxproject/ext/DeviceWifi$Profile;
+      59: aload_0
+      60: iconst_1
+      61: putfield      #331                // Field com/example/fxproject/ext/DeviceWifiUi$State.loaded:Z
+      64: aload_1
+      65: monitorexit
+      66: goto          74
+      69: astore_3
+      70: aload_1
+      71: monitorexit
+      72: aload_3
+      73: athrow
+      74: goto          87
+      77: astore_1
+      78: aload_0
+      79: ldc           #207                // String #ad3947
+      81: ldc_w         #389                // String Không đọc được cấu hình Wi-Fi; chuột phải để cài đặt lại.
+      84: invokestatic  #174                // Method paint:(Lcom/example/fxproject/ext/DeviceWifiUi$State;Ljava/lang/String;Ljava/lang/String;)V
+      87: return
+    Exception table:
+       from    to  target type
+           6    66    69   any
+          69    72    69   any
+           0    74    77   Class java/lang/Exception
+
+  private static void lambda$attach$11(com.example.fxproject.ext.DeviceWifiUi$State, javafx.event.ActionEvent);
+    Code:
+       0: aload_0
+       1: iconst_1
+       2: invokestatic  #168                // Method connect:(Lcom/example/fxproject/ext/DeviceWifiUi$State;Z)V
+       5: return
+
+  private static void lambda$attach$10(com.example.fxproject.ext.DeviceWifiUi$State, javafx.event.ActionEvent);
+    Code:
+       0: aload_0
+       1: invokestatic  #390                // Method useDefault:(Lcom/example/fxproject/ext/DeviceWifiUi$State;)V
+       4: return
+
+  private static void lambda$attach$9(com.example.fxproject.ext.DeviceWifiUi$State, javafx.event.ActionEvent);
+    Code:
+       0: aload_0
+       1: invokestatic  #382                // Method settings:(Lcom/example/fxproject/ext/DeviceWifiUi$State;)V
+       4: return
+
+  private static void lambda$attach$8(javafx.event.ActionEvent);
+    Code:
+       0: aconst_null
+       1: invokestatic  #382                // Method settings:(Lcom/example/fxproject/ext/DeviceWifiUi$State;)V
+       4: return
+
+  private static com.example.fxproject.ext.DeviceWifiUi$State lambda$attach$7(java.lang.String, java.lang.String, java.lang.String);
+    Code:
+       0: new           #111                // class com/example/fxproject/ext/DeviceWifiUi$State
+       3: dup
+       4: aload_0
+       5: aload_1
+       6: invokespecial #391                // Method com/example/fxproject/ext/DeviceWifiUi$State."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+       9: areturn
+
+  private static javafx.scene.layout.HBox lambda$attach$6(javafx.scene.Node);
+    Code:
+       0: aload_0
+       1: checkcast     #56                 // class javafx/scene/layout/HBox
+       4: areturn
+
+  private static boolean lambda$attach$5(javafx.scene.Node);
+    Code:
+       0: aload_0
+       1: instanceof    #56                 // class javafx/scene/layout/HBox
+       4: ifeq          45
+       7: aload_0
+       8: checkcast     #56                 // class javafx/scene/layout/HBox
+      11: invokevirtual #61                 // Method javafx/scene/layout/HBox.getChildren:()Ljavafx/collections/ObservableList;
+      14: invokeinterface #49,  1           // InterfaceMethod javafx/collections/ObservableList.stream:()Ljava/util/stream/Stream;
+      19: invokedynamic #392,  0            // InvokeDynamic #40:test:()Ljava/util/function/Predicate;
+      24: invokeinterface #51,  2           // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+      29: invokeinterface #393,  1          // InterfaceMethod java/util/stream/Stream.count:()J
+      34: ldc2_w        #394                // long 6l
+      37: lcmp
+      38: ifne          45
+      41: iconst_1
+      42: goto          46
+      45: iconst_0
+      46: ireturn
+
+  private static boolean lambda$attach$4(javafx.scene.Node);
+    Code:
+       0: aload_0
+       1: instanceof    #74                 // class javafx/scene/control/Button
+       4: ireturn
+
+  private static void lambda$attach$3(javafx.scene.layout.VBox, com.android.ddmlib.IDevice, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokestatic  #42                 // Method attach:(Ljavafx/scene/layout/VBox;Lcom/android/ddmlib/IDevice;Ljava/lang/String;)V
+       6: return
+
+  private static void lambda$static$2();
+    Code:
+       0: getstatic     #108                // Field states:Ljava/util/Map;
+       3: invokeinterface #329,  1          // InterfaceMethod java/util/Map.values:()Ljava/util/Collection;
+       8: invokeinterface #330,  1          // InterfaceMethod java/util/Collection.iterator:()Ljava/util/Iterator;
+      13: astore_0
+      14: aload_0
+      15: invokeinterface #143,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      20: ifeq          64
+      23: aload_0
+      24: invokeinterface #144,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      29: checkcast     #111                // class com/example/fxproject/ext/DeviceWifiUi$State
+      32: astore_1
+      33: aload_1
+      34: getfield      #331                // Field com/example/fxproject/ext/DeviceWifiUi$State.loaded:Z
+      37: ifeq          61
+      40: aload_1
+      41: getfield      #185                // Field com/example/fxproject/ext/DeviceWifiUi$State.profile:Lcom/example/fxproject/ext/DeviceWifi$Profile;
+      44: ifnull        61
+      47: getstatic     #132                // Field workers:Ljava/util/concurrent/ScheduledExecutorService;
+      50: aload_1
+      51: invokedynamic #396,  0            // InvokeDynamic #41:run:(Lcom/example/fxproject/ext/DeviceWifiUi$State;)Ljava/lang/Runnable;
+      56: invokeinterface #134,  2          // InterfaceMethod java/util/concurrent/ScheduledExecutorService.execute:(Ljava/lang/Runnable;)V
+      61: goto          14
+      64: return
+
+  private static void lambda$static$1(com.example.fxproject.ext.DeviceWifiUi$State);
+    Code:
+       0: aload_0
+       1: invokestatic  #397                // Method autoConnect:(Lcom/example/fxproject/ext/DeviceWifiUi$State;)V
+       4: return
+
+  private static java.lang.Thread lambda$static$0(java.lang.Runnable);
+    Code:
+       0: new           #398                // class java/lang/Thread
+       3: dup
+       4: aload_0
+       5: ldc_w         #399                // String pchanger-device-wifi
+       8: invokespecial #400                // Method java/lang/Thread."<init>":(Ljava/lang/Runnable;Ljava/lang/String;)V
+      11: astore_1
+      12: aload_1
+      13: iconst_1
+      14: invokevirtual #401                // Method java/lang/Thread.setDaemon:(Z)V
+      17: aload_1
+      18: areturn
+
+  static {};
+    Code:
+       0: new           #402                // class java/util/concurrent/ConcurrentHashMap
+       3: dup
+       4: invokespecial #403                // Method java/util/concurrent/ConcurrentHashMap."<init>":()V
+       7: putstatic     #108                // Field states:Ljava/util/Map;
+      10: new           #89                 // class java/lang/Object
+      13: dup
+      14: invokespecial #1                  // Method java/lang/Object."<init>":()V
+      17: putstatic     #326                // Field profilesLock:Ljava/lang/Object;
+      20: new           #404                // class java/util/concurrent/atomic/AtomicBoolean
+      23: dup
+      24: invokespecial #405                // Method java/util/concurrent/atomic/AtomicBoolean."<init>":()V
+      27: putstatic     #321                // Field sharedBusy:Ljava/util/concurrent/atomic/AtomicBoolean;
+      30: new           #115                // class java/lang/ref/WeakReference
+      33: dup
+      34: aconst_null
+      35: invokespecial #116                // Method java/lang/ref/WeakReference."<init>":(Ljava/lang/Object;)V
+      38: putstatic     #139                // Field reloadButton:Ljava/lang/ref/WeakReference;
+      41: invokedynamic #406,  0            // InvokeDynamic #42:apply:()Ljava/util/function/Function;
+      46: putstatic     #177                // Field connections:Ljava/util/function/Function;
+      49: iconst_2
+      50: invokedynamic #407,  0            // InvokeDynamic #43:newThread:()Ljava/util/concurrent/ThreadFactory;
+      55: invokestatic  #408                // Method java/util/concurrent/Executors.newScheduledThreadPool:(ILjava/util/concurrent/ThreadFactory;)Ljava/util/concurrent/ScheduledExecutorService;
+      58: putstatic     #132                // Field workers:Ljava/util/concurrent/ScheduledExecutorService;
+      61: getstatic     #132                // Field workers:Ljava/util/concurrent/ScheduledExecutorService;
+      64: invokedynamic #409,  0            // InvokeDynamic #44:run:()Ljava/lang/Runnable;
+      69: ldc2_w        #410                // long 12l
+      72: ldc2_w        #410                // long 12l
+      75: getstatic     #362                // Field java/util/concurrent/TimeUnit.SECONDS:Ljava/util/concurrent/TimeUnit;
+      78: invokeinterface #412,  7          // InterfaceMethod java/util/concurrent/ScheduledExecutorService.scheduleWithFixedDelay:(Ljava/lang/Runnable;JJLjava/util/concurrent/TimeUnit;)Ljava/util/concurrent/ScheduledFuture;
+      83: pop
+      84: return
+}

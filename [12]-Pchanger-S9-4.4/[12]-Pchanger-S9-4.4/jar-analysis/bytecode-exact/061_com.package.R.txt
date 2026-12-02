@@ -1,0 +1,108 @@
+Compiled from "f"
+public final class com.package.R {
+  public final java.lang.String A;
+
+  public final java.lang.String C;
+
+  public final byte[] m;
+
+  public final boolean anyValidIdentifierName;
+
+  public java.lang.String D();
+    Code:
+       0: aload_0
+       1: getfield      #16                 // Field A:Ljava/lang/String;
+       4: areturn
+
+  public com.package.R(boolean, java.lang.String, java.lang.String, byte[]);
+    Code:
+       0: aload_0
+       1: aload         4
+       3: astore_0
+       4: astore        4
+       6: aload_0
+       7: aload         4
+       9: dup_x1
+      10: aload_3
+      11: aload_2
+      12: aload         4
+      14: dup_x1
+      15: iload_1
+      16: aload         4
+      18: invokespecial #23                 // Method java/lang/Object."<init>":()V
+      21: putfield      #25                 // Field anyValidIdentifierName:Z
+      24: putfield      #27                 // Field C:Ljava/lang/String;
+      27: putfield      #16                 // Field A:Ljava/lang/String;
+      30: putfield      #29                 // Field m:[B
+      33: return
+
+  public static com.package.R anyValidIdentifierName(java.lang.String, byte[]);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: new           #2                  // class com/package/R
+       7: dup
+       8: iconst_5
+       9: iconst_2
+      10: ishr
+      11: dup
+      12: dup
+      13: pop2
+      14: aload_1
+      15: aconst_null
+      16: aload_0
+      17: invokespecial #33                 // Method "<init>":(ZLjava/lang/String;Ljava/lang/String;[B)V
+      20: areturn
+
+  public byte[] anyValidIdentifierName();
+    Code:
+       0: aload_0
+       1: getfield      #29                 // Field m:[B
+       4: areturn
+
+  public java.lang.String anyValidIdentifierName();
+    Code:
+       0: aload_0
+       1: getfield      #27                 // Field C:Ljava/lang/String;
+       4: areturn
+
+  public static com.package.R D(java.lang.String);
+    Code:
+       0: new           #2                  // class com/package/R
+       3: dup
+       4: iconst_5
+       5: iconst_3
+       6: ishr
+       7: iconst_1
+       8: dup
+       9: pop2
+      10: aload_0
+      11: aconst_null
+      12: dup_x1
+      13: invokespecial #33                 // Method "<init>":(ZLjava/lang/String;Ljava/lang/String;[B)V
+      16: areturn
+
+  public boolean anyValidIdentifierName();
+    Code:
+       0: aload_0
+       1: getfield      #25                 // Field anyValidIdentifierName:Z
+       4: ireturn
+
+  public static com.package.R anyValidIdentifierName(java.lang.String);
+    Code:
+       0: new           #2                  // class com/package/R
+       3: dup
+       4: iconst_5
+       5: iconst_3
+       6: ishr
+       7: iconst_1
+       8: dup
+       9: pop2
+      10: aload_0
+      11: aconst_null
+      12: dup_x1
+      13: invokespecial #33                 // Method "<init>":(ZLjava/lang/String;Ljava/lang/String;[B)V
+      16: areturn
+}

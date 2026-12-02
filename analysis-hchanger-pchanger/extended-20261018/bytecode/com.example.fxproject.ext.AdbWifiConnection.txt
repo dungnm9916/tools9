@@ -1,0 +1,603 @@
+Compiled from "AdbWifiConnection.java"
+public final class com.example.fxproject.ext.AdbWifiConnection {
+  private final com.example.fxproject.ext.AdbWifiConnection$Runner runner;
+
+  private final com.example.fxproject.ext.AdbWifiConnection$KeyResolver keys;
+
+  public static boolean successfulExit(int, java.util.List<java.lang.String>, java.lang.String, java.lang.String);
+    Code:
+       0: iload_0
+       1: ifeq          52
+       4: iload_0
+       5: sipush        255
+       8: if_icmpne     56
+      11: aload_1
+      12: ldc           #1                  // String shell
+      14: invokeinterface #2,  2            // InterfaceMethod java/util/List.contains:(Ljava/lang/Object;)Z
+      19: ifeq          56
+      22: aload_2
+      23: invokevirtual #3                  // Method java/lang/String.trim:()Ljava/lang/String;
+      26: ldc           #4                  // String cmd wifi help
+      28: invokevirtual #5                  // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      31: ifeq          56
+      34: aload_3
+      35: ldc           #6                  // String Wi-Fi (wifi) commands:
+      37: invokevirtual #7                  // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      40: ifeq          56
+      43: aload_3
+      44: ldc           #8                  // String connect-network
+      46: invokevirtual #7                  // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      49: ifeq          56
+      52: iconst_1
+      53: goto          57
+      56: iconst_0
+      57: ireturn
+
+  public com.example.fxproject.ext.AdbWifiConnection(java.nio.file.Path);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokedynamic #9,  0              // InvokeDynamic #0:run:(Ljava/nio/file/Path;)Lcom/example/fxproject/ext/AdbWifiConnection$Runner;
+       7: invokespecial #10                 // Method "<init>":(Lcom/example/fxproject/ext/AdbWifiConnection$Runner;)V
+      10: return
+
+  public com.example.fxproject.ext.AdbWifiConnection(com.example.fxproject.ext.AdbWifiConnection$Runner);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokedynamic #11,  0             // InvokeDynamic #1:currentAdb:()Lcom/example/fxproject/ext/AdbWifiConnection$KeyResolver;
+       7: invokespecial #12                 // Method "<init>":(Lcom/example/fxproject/ext/AdbWifiConnection$Runner;Lcom/example/fxproject/ext/AdbWifiConnection$KeyResolver;)V
+      10: return
+
+  public com.example.fxproject.ext.AdbWifiConnection(com.example.fxproject.ext.AdbWifiConnection$Runner, com.example.fxproject.ext.AdbWifiConnection$KeyResolver);
+    Code:
+       0: aload_0
+       1: invokespecial #13                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: aload_1
+       6: invokestatic  #14                 // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+       9: checkcast     #15                 // class com/example/fxproject/ext/AdbWifiConnection$Runner
+      12: putfield      #16                 // Field runner:Lcom/example/fxproject/ext/AdbWifiConnection$Runner;
+      15: aload_0
+      16: aload_2
+      17: invokestatic  #14                 // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+      20: checkcast     #17                 // class com/example/fxproject/ext/AdbWifiConnection$KeyResolver
+      23: putfield      #18                 // Field keys:Lcom/example/fxproject/ext/AdbWifiConnection$KeyResolver;
+      26: return
+
+  public static java.lang.String select(java.lang.String, java.lang.String, boolean) throws java.io.IOException;
+    Code:
+       0: new           #19                 // class java/util/LinkedHashMap
+       3: dup
+       4: invokespecial #20                 // Method java/util/LinkedHashMap."<init>":()V
+       7: astore_3
+       8: aload_0
+       9: ldc           #21                 // String \\R
+      11: invokevirtual #22                 // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+      14: astore        4
+      16: aload         4
+      18: arraylength
+      19: istore        5
+      21: iconst_0
+      22: istore        6
+      24: iload         6
+      26: iload         5
+      28: if_icmpge     128
+      31: aload         4
+      33: iload         6
+      35: aaload
+      36: astore        7
+      38: aload         7
+      40: invokevirtual #3                  // Method java/lang/String.trim:()Ljava/lang/String;
+      43: ldc           #23                 // String \\s+
+      45: invokevirtual #22                 // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+      48: astore        8
+      50: aload         8
+      52: arraylength
+      53: iconst_2
+      54: if_icmplt     122
+      57: bipush        6
+      59: anewarray     #24                 // class java/lang/String
+      62: dup
+      63: iconst_0
+      64: ldc           #25                 // String device
+      66: aastore
+      67: dup
+      68: iconst_1
+      69: ldc           #26                 // String offline
+      71: aastore
+      72: dup
+      73: iconst_2
+      74: ldc           #27                 // String unauthorized
+      76: aastore
+      77: dup
+      78: iconst_3
+      79: ldc           #28                 // String recovery
+      81: aastore
+      82: dup
+      83: iconst_4
+      84: ldc           #29                 // String sideload
+      86: aastore
+      87: dup
+      88: iconst_5
+      89: ldc           #30                 // String bootloader
+      91: aastore
+      92: invokestatic  #31                 // Method java/util/Arrays.asList:([Ljava/lang/Object;)Ljava/util/List;
+      95: aload         8
+      97: iconst_1
+      98: aaload
+      99: invokeinterface #2,  2            // InterfaceMethod java/util/List.contains:(Ljava/lang/Object;)Z
+     104: ifeq          122
+     107: aload_3
+     108: aload         8
+     110: iconst_0
+     111: aaload
+     112: aload         8
+     114: iconst_1
+     115: aaload
+     116: invokeinterface #32,  3           // InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+     121: pop
+     122: iinc          6, 1
+     125: goto          24
+     128: aload_3
+     129: aload_1
+     130: invokeinterface #33,  2           // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+     135: checkcast     #24                 // class java/lang/String
+     138: astore        4
+     140: ldc           #25                 // String device
+     142: aload         4
+     144: invokevirtual #5                  // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     147: ifeq          152
+     150: aload_1
+     151: areturn
+     152: ldc           #27                 // String unauthorized
+     154: aload         4
+     156: invokevirtual #5                  // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     159: ifeq          172
+     162: new           #34                 // class java/io/IOException
+     165: dup
+     166: ldc           #35                 // String Hãy mở khóa điện thoại và cho phép USB debugging (ADB).
+     168: invokespecial #36                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+     171: athrow
+     172: aload         4
+     174: ifnull        197
+     177: ldc           #26                 // String offline
+     179: aload         4
+     181: invokevirtual #5                  // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     184: ifne          197
+     187: new           #34                 // class java/io/IOException
+     190: dup
+     191: ldc           #37                 // String Điện thoại đang trong recovery/bootloader; hãy khởi động Android.
+     193: invokespecial #36                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+     196: athrow
+     197: aload         4
+     199: ifnull        204
+     202: aconst_null
+     203: areturn
+     204: new           #38                 // class java/util/ArrayList
+     207: dup
+     208: invokespecial #39                 // Method java/util/ArrayList."<init>":()V
+     211: astore        5
+     213: aload_3
+     214: aload         5
+     216: invokedynamic #40,  0             // InvokeDynamic #2:accept:(Ljava/util/List;)Ljava/util/function/BiConsumer;
+     221: invokeinterface #41,  2           // InterfaceMethod java/util/Map.forEach:(Ljava/util/function/BiConsumer;)V
+     226: iload_2
+     227: ifeq          253
+     230: aload         5
+     232: invokeinterface #42,  1           // InterfaceMethod java/util/List.size:()I
+     237: iconst_1
+     238: if_icmpne     253
+     241: aload         5
+     243: iconst_0
+     244: invokeinterface #43,  2           // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+     249: checkcast     #24                 // class java/lang/String
+     252: areturn
+     253: iload_2
+     254: ifeq          278
+     257: aload         5
+     259: invokeinterface #42,  1           // InterfaceMethod java/util/List.size:()I
+     264: iconst_1
+     265: if_icmple     278
+     268: new           #34                 // class java/io/IOException
+     271: dup
+     272: ldc           #44                 // String Serial cũ không còn và có nhiều máy ADB. Bấm Wi-Fi trên đúng thẻ máy vừa được làm mới.
+     274: invokespecial #36                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+     277: athrow
+     278: aload_3
+     279: invokeinterface #45,  1           // InterfaceMethod java/util/Map.size:()I
+     284: iconst_1
+     285: if_icmpne     309
+     288: aload_3
+     289: ldc           #27                 // String unauthorized
+     291: invokeinterface #46,  2           // InterfaceMethod java/util/Map.containsValue:(Ljava/lang/Object;)Z
+     296: ifeq          309
+     299: new           #34                 // class java/io/IOException
+     302: dup
+     303: ldc           #35                 // String Hãy mở khóa điện thoại và cho phép USB debugging (ADB).
+     305: invokespecial #36                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+     308: athrow
+     309: aconst_null
+     310: areturn
+
+  public com.example.fxproject.ext.AdbWifiConnection$Session open(java.lang.String, boolean) throws java.lang.Exception;
+    Code:
+       0: invokestatic  #47                 // Method java/lang/System.nanoTime:()J
+       3: getstatic     #48                 // Field java/util/concurrent/TimeUnit.SECONDS:Ljava/util/concurrent/TimeUnit;
+       6: ldc2_w        #49                 // long 15l
+       9: invokevirtual #51                 // Method java/util/concurrent/TimeUnit.toNanos:(J)J
+      12: ladd
+      13: lstore_3
+      14: aload_0
+      15: getfield      #16                 // Field runner:Lcom/example/fxproject/ext/AdbWifiConnection$Runner;
+      18: ldc           #52                 // String devices
+      20: invokestatic  #53                 // Method java/util/Collections.singletonList:(Ljava/lang/Object;)Ljava/util/List;
+      23: ldc           #54                 // String
+      25: invokeinterface #55,  3           // InterfaceMethod com/example/fxproject/ext/AdbWifiConnection$Runner.run:(Ljava/util/List;Ljava/lang/String;)Ljava/lang/String;
+      30: aload_1
+      31: iload_2
+      32: invokestatic  #56                 // Method select:(Ljava/lang/String;Ljava/lang/String;Z)Ljava/lang/String;
+      35: astore        5
+      37: aload         5
+      39: ifnull        53
+      42: new           #57                 // class com/example/fxproject/ext/AdbWifiConnection$Session
+      45: dup
+      46: aload_0
+      47: aload         5
+      49: invokespecial #58                 // Method com/example/fxproject/ext/AdbWifiConnection$Session."<init>":(Lcom/example/fxproject/ext/AdbWifiConnection;Ljava/lang/String;)V
+      52: areturn
+      53: ldc2_w        #59                 // long 500l
+      56: invokestatic  #61                 // Method java/lang/Thread.sleep:(J)V
+      59: invokestatic  #47                 // Method java/lang/System.nanoTime:()J
+      62: lload_3
+      63: lcmp
+      64: iflt          14
+      67: new           #34                 // class java/io/IOException
+      70: dup
+      71: ldc           #62                 // String Chưa tìm thấy máy ADB sẵn sàng sau khi làm mới. Kiểm tra cáp và quyền USB debugging.
+      73: invokespecial #36                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+      76: athrow
+
+  public com.example.fxproject.ext.AdbWifiConnection$Result connectSaved(java.nio.file.Path, java.lang.String, boolean) throws java.lang.Exception;
+    Code:
+       0: aload_0
+       1: aload_2
+       2: iload_3
+       3: invokevirtual #63                 // Method open:(Ljava/lang/String;Z)Lcom/example/fxproject/ext/AdbWifiConnection$Session;
+       6: astore        4
+       8: aload_1
+       9: aload         4
+      11: getfield      #64                 // Field com/example/fxproject/ext/AdbWifiConnection$Session.serial:Ljava/lang/String;
+      14: invokestatic  #65                 // Method com/example/fxproject/ext/DeviceWifi.loadEffective:(Ljava/nio/file/Path;Ljava/lang/String;)Lcom/example/fxproject/ext/DeviceWifi$Profile;
+      17: astore        5
+      19: aload_0
+      20: aload         4
+      22: aload         5
+      24: invokevirtual #66                 // Method connectProfile:(Lcom/example/fxproject/ext/AdbWifiConnection$Session;Lcom/example/fxproject/ext/DeviceWifi$Profile;)Lcom/example/fxproject/ext/AdbWifiConnection$Result;
+      27: areturn
+
+  public com.example.fxproject.ext.AdbWifiConnection$Session openForKey(java.lang.String, java.lang.String) throws java.lang.Exception;
+    Code:
+       0: aload_1
+       1: ifnull        11
+       4: aload_1
+       5: invokevirtual #67                 // Method java/lang/String.isEmpty:()Z
+       8: ifeq          18
+      11: aload_0
+      12: aload_2
+      13: iconst_0
+      14: invokevirtual #63                 // Method open:(Ljava/lang/String;Z)Lcom/example/fxproject/ext/AdbWifiConnection$Session;
+      17: areturn
+      18: invokestatic  #47                 // Method java/lang/System.nanoTime:()J
+      21: getstatic     #48                 // Field java/util/concurrent/TimeUnit.SECONDS:Ljava/util/concurrent/TimeUnit;
+      24: ldc2_w        #49                 // long 15l
+      27: invokevirtual #51                 // Method java/util/concurrent/TimeUnit.toNanos:(J)J
+      30: ladd
+      31: lstore_3
+      32: aload_0
+      33: getfield      #18                 // Field keys:Lcom/example/fxproject/ext/AdbWifiConnection$KeyResolver;
+      36: aload_1
+      37: invokeinterface #68,  2           // InterfaceMethod com/example/fxproject/ext/AdbWifiConnection$KeyResolver.currentAdb:(Ljava/lang/String;)Ljava/lang/String;
+      42: astore        5
+      44: aload_0
+      45: getfield      #16                 // Field runner:Lcom/example/fxproject/ext/AdbWifiConnection$Runner;
+      48: ldc           #52                 // String devices
+      50: invokestatic  #53                 // Method java/util/Collections.singletonList:(Ljava/lang/Object;)Ljava/util/List;
+      53: ldc           #54                 // String
+      55: invokeinterface #55,  3           // InterfaceMethod com/example/fxproject/ext/AdbWifiConnection$Runner.run:(Ljava/util/List;Ljava/lang/String;)Ljava/lang/String;
+      60: aload         5
+      62: iconst_0
+      63: invokestatic  #56                 // Method select:(Ljava/lang/String;Ljava/lang/String;Z)Ljava/lang/String;
+      66: astore        6
+      68: aload         6
+      70: ifnull        84
+      73: new           #57                 // class com/example/fxproject/ext/AdbWifiConnection$Session
+      76: dup
+      77: aload_0
+      78: aload         6
+      80: invokespecial #58                 // Method com/example/fxproject/ext/AdbWifiConnection$Session."<init>":(Lcom/example/fxproject/ext/AdbWifiConnection;Ljava/lang/String;)V
+      83: areturn
+      84: ldc2_w        #59                 // long 500l
+      87: invokestatic  #61                 // Method java/lang/Thread.sleep:(J)V
+      90: invokestatic  #47                 // Method java/lang/System.nanoTime:()J
+      93: lload_3
+      94: lcmp
+      95: iflt          32
+      98: new           #34                 // class java/io/IOException
+     101: dup
+     102: ldc           #69                 // String API đã xác định máy nhưng ADB của máy đó chưa online. Kiểm tra kết nối USB.
+     104: invokespecial #36                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+     107: athrow
+
+  public com.example.fxproject.ext.AdbWifiConnection$Result connectSavedForKey(java.nio.file.Path, java.lang.String, java.lang.String) throws java.lang.Exception;
+    Code:
+       0: aload_0
+       1: aload_2
+       2: aload_3
+       3: invokevirtual #70                 // Method openForKey:(Ljava/lang/String;Ljava/lang/String;)Lcom/example/fxproject/ext/AdbWifiConnection$Session;
+       6: astore        4
+       8: aload_1
+       9: aload_2
+      10: aload         4
+      12: getfield      #64                 // Field com/example/fxproject/ext/AdbWifiConnection$Session.serial:Ljava/lang/String;
+      15: aload_3
+      16: invokestatic  #71                 // Method com/example/fxproject/ext/DeviceWifi.loadOwn:(Ljava/nio/file/Path;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lcom/example/fxproject/ext/DeviceWifi$Profile;
+      19: astore        5
+      21: aload         5
+      23: ifnonnull     32
+      26: aload_1
+      27: invokestatic  #72                 // Method com/example/fxproject/ext/DeviceWifi.loadDefault:(Ljava/nio/file/Path;)Lcom/example/fxproject/ext/DeviceWifi$Profile;
+      30: astore        5
+      32: aload_0
+      33: aload         4
+      35: aload         5
+      37: invokevirtual #66                 // Method connectProfile:(Lcom/example/fxproject/ext/AdbWifiConnection$Session;Lcom/example/fxproject/ext/DeviceWifi$Profile;)Lcom/example/fxproject/ext/AdbWifiConnection$Result;
+      40: areturn
+
+  private com.example.fxproject.ext.AdbWifiConnection$Result connectProfile(com.example.fxproject.ext.AdbWifiConnection$Session, com.example.fxproject.ext.DeviceWifi$Profile) throws java.lang.Exception;
+    Code:
+       0: aload_2
+       1: ifnonnull     12
+       4: new           #73                 // class com/example/fxproject/ext/AdbWifiConnection$MissingProfile
+       7: dup
+       8: invokespecial #74                 // Method com/example/fxproject/ext/AdbWifiConnection$MissingProfile."<init>":()V
+      11: athrow
+      12: iconst_0
+      13: istore_3
+      14: aload_1
+      15: ldc           #75                 // String getprop ro.twrp.version
+      17: invokevirtual #76                 // Method com/example/fxproject/ext/AdbWifiConnection$Session.shell:(Ljava/lang/String;)Ljava/lang/String;
+      20: invokevirtual #3                  // Method java/lang/String.trim:()Ljava/lang/String;
+      23: invokevirtual #67                 // Method java/lang/String.isEmpty:()Z
+      26: ifne          39
+      29: new           #34                 // class java/io/IOException
+      32: dup
+      33: ldc           #77                 // String Điện thoại đang trong recovery; hãy khởi động Android.
+      35: invokespecial #36                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+      38: athrow
+      39: aload_1
+      40: ldc           #78                 // String getprop sys.boot_completed
+      42: invokevirtual #76                 // Method com/example/fxproject/ext/AdbWifiConnection$Session.shell:(Ljava/lang/String;)Ljava/lang/String;
+      45: invokevirtual #3                  // Method java/lang/String.trim:()Ljava/lang/String;
+      48: ldc           #79                 // String 1
+      50: invokevirtual #5                  // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      53: ifeq          59
+      56: goto          87
+      59: iload_3
+      60: bipush        20
+      62: if_icmplt     75
+      65: new           #34                 // class java/io/IOException
+      68: dup
+      69: ldc           #80                 // String Android chưa khởi động xong; bấm Wi-Fi để thử lại khi máy sẵn sàng.
+      71: invokespecial #36                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+      74: athrow
+      75: ldc2_w        #81                 // long 1000l
+      78: invokestatic  #61                 // Method java/lang/Thread.sleep:(J)V
+      81: iinc          3, 1
+      84: goto          14
+      87: new           #83                 // class com/example/fxproject/ext/AdbWifiConnection$Result
+      90: dup
+      91: aload_1
+      92: getfield      #64                 // Field com/example/fxproject/ext/AdbWifiConnection$Session.serial:Ljava/lang/String;
+      95: aload_1
+      96: aload_2
+      97: invokestatic  #84                 // Method com/example/fxproject/ext/DeviceWifi.connect:(Lcom/example/fxproject/ext/DeviceWifi$Channel;Lcom/example/fxproject/ext/DeviceWifi$Profile;)Ljava/lang/String;
+     100: aload_2
+     101: invokespecial #85                 // Method com/example/fxproject/ext/AdbWifiConnection$Result."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/example/fxproject/ext/DeviceWifi$Profile;)V
+     104: areturn
+
+  private static java.lang.String execute(java.nio.file.Path, java.util.List<java.lang.String>, java.lang.String) throws java.lang.Exception;
+    Code:
+       0: aload_0
+       1: iconst_0
+       2: anewarray     #86                 // class java/nio/file/LinkOption
+       5: invokestatic  #87                 // Method java/nio/file/Files.isRegularFile:(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+       8: ifne          21
+      11: new           #34                 // class java/io/IOException
+      14: dup
+      15: ldc           #88                 // String Không thấy ADB trong thư mục data/adb của tool.
+      17: invokespecial #36                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+      20: athrow
+      21: new           #38                 // class java/util/ArrayList
+      24: dup
+      25: invokespecial #39                 // Method java/util/ArrayList."<init>":()V
+      28: astore_3
+      29: aload_3
+      30: aload_0
+      31: invokeinterface #89,  1           // InterfaceMethod java/nio/file/Path.toString:()Ljava/lang/String;
+      36: invokeinterface #90,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      41: pop
+      42: aload_3
+      43: aload_1
+      44: invokeinterface #91,  2           // InterfaceMethod java/util/List.addAll:(Ljava/util/Collection;)Z
+      49: pop
+      50: new           #92                 // class java/lang/ProcessBuilder
+      53: dup
+      54: aload_3
+      55: invokespecial #93                 // Method java/lang/ProcessBuilder."<init>":(Ljava/util/List;)V
+      58: iconst_1
+      59: invokevirtual #94                 // Method java/lang/ProcessBuilder.redirectErrorStream:(Z)Ljava/lang/ProcessBuilder;
+      62: invokevirtual #95                 // Method java/lang/ProcessBuilder.start:()Ljava/lang/Process;
+      65: astore        4
+      67: new           #96                 // class java/util/concurrent/CompletableFuture
+      70: dup
+      71: invokespecial #97                 // Method java/util/concurrent/CompletableFuture."<init>":()V
+      74: astore        5
+      76: new           #98                 // class java/lang/Thread
+      79: dup
+      80: aload         4
+      82: aload         5
+      84: invokedynamic #99,  0             // InvokeDynamic #3:run:(Ljava/lang/Process;Ljava/util/concurrent/CompletableFuture;)Ljava/lang/Runnable;
+      89: ldc           #100                // String pchanger-wifi-adb-output
+      91: invokespecial #101                // Method java/lang/Thread."<init>":(Ljava/lang/Runnable;Ljava/lang/String;)V
+      94: astore        6
+      96: aload         6
+      98: iconst_1
+      99: invokevirtual #102                // Method java/lang/Thread.setDaemon:(Z)V
+     102: aload         6
+     104: invokevirtual #103                // Method java/lang/Thread.start:()V
+     107: aload         4
+     109: invokevirtual #104                // Method java/lang/Process.getOutputStream:()Ljava/io/OutputStream;
+     112: astore        7
+     114: aload         7
+     116: aload_2
+     117: getstatic     #105                // Field java/nio/charset/StandardCharsets.UTF_8:Ljava/nio/charset/Charset;
+     120: invokevirtual #106                // Method java/lang/String.getBytes:(Ljava/nio/charset/Charset;)[B
+     123: invokevirtual #107                // Method java/io/OutputStream.write:([B)V
+     126: aload         7
+     128: ifnull        166
+     131: aload         7
+     133: invokevirtual #108                // Method java/io/OutputStream.close:()V
+     136: goto          166
+     139: astore        8
+     141: aload         7
+     143: ifnull        163
+     146: aload         7
+     148: invokevirtual #108                // Method java/io/OutputStream.close:()V
+     151: goto          163
+     154: astore        9
+     156: aload         8
+     158: aload         9
+     160: invokevirtual #110                // Method java/lang/Throwable.addSuppressed:(Ljava/lang/Throwable;)V
+     163: aload         8
+     165: athrow
+     166: aload         4
+     168: ldc2_w        #111                // long 25l
+     171: getstatic     #48                 // Field java/util/concurrent/TimeUnit.SECONDS:Ljava/util/concurrent/TimeUnit;
+     174: invokevirtual #113                // Method java/lang/Process.waitFor:(JLjava/util/concurrent/TimeUnit;)Z
+     177: ifne          190
+     180: new           #34                 // class java/io/IOException
+     183: dup
+     184: ldc           #114                // String ADB quá thời gian; kiểm tra kết nối USB.
+     186: invokespecial #36                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+     189: athrow
+     190: new           #24                 // class java/lang/String
+     193: dup
+     194: aload         5
+     196: ldc2_w        #115                // long 5l
+     199: getstatic     #48                 // Field java/util/concurrent/TimeUnit.SECONDS:Ljava/util/concurrent/TimeUnit;
+     202: invokevirtual #117                // Method java/util/concurrent/CompletableFuture.get:(JLjava/util/concurrent/TimeUnit;)Ljava/lang/Object;
+     205: checkcast     #118                // class "[B"
+     208: getstatic     #105                // Field java/nio/charset/StandardCharsets.UTF_8:Ljava/nio/charset/Charset;
+     211: invokespecial #119                // Method java/lang/String."<init>":([BLjava/nio/charset/Charset;)V
+     214: astore        7
+     216: aload         4
+     218: invokevirtual #120                // Method java/lang/Process.exitValue:()I
+     221: aload_1
+     222: aload_2
+     223: aload         7
+     225: invokestatic  #121                // Method successfulExit:(ILjava/util/List;Ljava/lang/String;Ljava/lang/String;)Z
+     228: ifne          241
+     231: new           #34                 // class java/io/IOException
+     234: dup
+     235: ldc           #122                // String Lệnh ADB không thành công; thiết bị có thể vừa ngắt kết nối. Bấm Wi-Fi để thử lại.
+     237: invokespecial #36                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+     240: athrow
+     241: aload         7
+     243: astore        8
+     245: aload         4
+     247: invokevirtual #123                // Method java/lang/Process.isAlive:()Z
+     250: ifeq          259
+     253: aload         4
+     255: invokevirtual #124                // Method java/lang/Process.destroyForcibly:()Ljava/lang/Process;
+     258: pop
+     259: aload         8
+     261: areturn
+     262: astore        10
+     264: aload         4
+     266: invokevirtual #123                // Method java/lang/Process.isAlive:()Z
+     269: ifeq          278
+     272: aload         4
+     274: invokevirtual #124                // Method java/lang/Process.destroyForcibly:()Ljava/lang/Process;
+     277: pop
+     278: aload         10
+     280: athrow
+    Exception table:
+       from    to  target type
+         114   126   139   Class java/lang/Throwable
+         146   151   154   Class java/lang/Throwable
+         107   245   262   any
+         262   264   262   any
+
+  private static void lambda$execute$2(java.lang.Process, java.util.concurrent.CompletableFuture);
+    Code:
+       0: aload_0
+       1: invokevirtual #125                // Method java/lang/Process.getInputStream:()Ljava/io/InputStream;
+       4: astore_2
+       5: aload_1
+       6: aload_2
+       7: invokevirtual #126                // Method java/io/InputStream.readAllBytes:()[B
+      10: invokevirtual #127                // Method java/util/concurrent/CompletableFuture.complete:(Ljava/lang/Object;)Z
+      13: pop
+      14: aload_2
+      15: ifnull        47
+      18: aload_2
+      19: invokevirtual #128                // Method java/io/InputStream.close:()V
+      22: goto          47
+      25: astore_3
+      26: aload_2
+      27: ifnull        45
+      30: aload_2
+      31: invokevirtual #128                // Method java/io/InputStream.close:()V
+      34: goto          45
+      37: astore        4
+      39: aload_3
+      40: aload         4
+      42: invokevirtual #110                // Method java/lang/Throwable.addSuppressed:(Ljava/lang/Throwable;)V
+      45: aload_3
+      46: athrow
+      47: goto          57
+      50: astore_2
+      51: aload_1
+      52: aload_2
+      53: invokevirtual #129                // Method java/util/concurrent/CompletableFuture.completeExceptionally:(Ljava/lang/Throwable;)Z
+      56: pop
+      57: return
+    Exception table:
+       from    to  target type
+           5    14    25   Class java/lang/Throwable
+          30    34    37   Class java/lang/Throwable
+           0    47    50   Class java/io/IOException
+
+  private static void lambda$select$1(java.util.List, java.lang.String, java.lang.String);
+    Code:
+       0: ldc           #25                 // String device
+       2: aload_2
+       3: invokevirtual #5                  // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+       6: ifeq          17
+       9: aload_0
+      10: aload_1
+      11: invokeinterface #90,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      16: pop
+      17: return
+
+  private static java.lang.String lambda$new$0(java.nio.file.Path, java.util.List, java.lang.String) throws java.lang.Exception;
+    Code:
+       0: aload_0
+       1: ldc           #130                // String data/adb/adb.exe
+       3: invokeinterface #131,  2          // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+       8: aload_1
+       9: aload_2
+      10: invokestatic  #132                // Method execute:(Ljava/nio/file/Path;Ljava/util/List;Ljava/lang/String;)Ljava/lang/String;
+      13: areturn
+}

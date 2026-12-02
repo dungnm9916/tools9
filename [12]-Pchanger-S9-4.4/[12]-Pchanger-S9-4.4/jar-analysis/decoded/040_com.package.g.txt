@@ -1,0 +1,32 @@
+Compiled from "o"
+public final class com.package.g {
+  public final java.lang.String A;
+
+  public final java.lang.String C;
+
+  public final java.lang.String m;
+
+  public final java.lang.String anyValidIdentifierName;
+
+  public com.package.g(java.lang.String, java.lang.String, java.lang.String, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload         4
+       3: astore_0
+       4: astore        4
+       6: aload_0
+       7: aload         4
+       9: dup_x1
+      10: aload_3
+      11: aload_2
+      12: aload         4
+      14: dup_x1
+      15: aload_1
+      16: aload         4
+      18: invokespecial #17                 // Method java/lang/Object."<init>":()V
+      21: putfield      #19                 // Field A:Ljava/lang/String;
+      24: putfield      #21                 // Field anyValidIdentifierName:Ljava/lang/String;
+      27: putfield      #23                 // Field C:Ljava/lang/String;
+      30: putfield      #25                 // Field m:Ljava/lang/String;
+      33: return
+}

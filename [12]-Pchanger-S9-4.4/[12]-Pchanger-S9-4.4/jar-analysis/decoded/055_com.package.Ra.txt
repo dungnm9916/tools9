@@ -1,0 +1,21 @@
+Compiled from "db"
+public final class com.package.Ra {
+  public double C;
+
+  public final com.package.Oa m;
+
+  public double anyValidIdentifierName;
+
+  public com.package.Ra(com.package.Oa);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: aload_1
+       5: dup
+       6: aload_0
+       7: putfield      #16                 // Field m:Lcom/package/Oa;
+      10: invokespecial #19                 // Method java/lang/Object."<init>":()V
+      13: return
+}

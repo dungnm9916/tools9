@@ -1,0 +1,284 @@
+Compiled from "k"
+public class com.package.V extends java.lang.Thread {
+  public final com.package.y C;
+
+  public final com.android.ddmlib.CollectingOutputReceiver m;
+
+  public final com.package.D anyValidIdentifierName;
+
+  public com.package.V(com.package.y, com.package.D, com.android.ddmlib.CollectingOutputReceiver);
+    Code:
+       0: aload_0
+       1: aload_3
+       2: astore_0
+       3: astore_3
+       4: aload_0
+       5: aload_3
+       6: dup_x1
+       7: dup_x2
+       8: aload_2
+       9: aload_3
+      10: aload_1
+      11: putfield      #17                 // Field C:Lcom/package/y;
+      14: putfield      #19                 // Field anyValidIdentifierName:Lcom/package/D;
+      17: putfield      #21                 // Field m:Lcom/android/ddmlib/CollectingOutputReceiver;
+      20: invokespecial #24                 // Method java/lang/Thread."<init>":()V
+      23: return
+
+  public void run();
+    Code:
+       0: aload_0
+       1: astore_2
+       2: aload_2
+       3: dup
+       4: invokespecial #31                 // Method java/lang/Thread.run:()V
+       7: new           #33                 // class java/lang/StringBuilder
+      10: dup
+      11: invokespecial #34                 // Method java/lang/StringBuilder."<init>":()V
+      14: astore        5
+      16: getfield      #19                 // Field anyValidIdentifierName:Lcom/package/D;
+      19: invokevirtual #39                 // Method com/package/D.anyValidIdentifierName:()Lcom/android/ddmlib/IDevice;
+      22: dup
+      23: astore_0
+      24: aload_2
+      25: getfield      #21                 // Field m:Lcom/android/ddmlib/CollectingOutputReceiver;
+      28: ldc           #41                 // DECODED "svc wifi disable"
+      30: invokestatic  #46                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      33: invokestatic  #51                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+      36: aload_0
+      37: aload_2
+      38: getfield      #21                 // Field m:Lcom/android/ddmlib/CollectingOutputReceiver;
+      41: ldc           #53                 // DECODED "rm -rf /sdcard/data* && rm -rf /sdcard/full* && /sdcard/TWRP"
+      43: invokestatic  #56                 // Method com/package/Q.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      46: invokestatic  #51                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+      49: aload_2
+      50: getfield      #19                 // Field anyValidIdentifierName:Lcom/package/D;
+      53: invokevirtual #39                 // Method com/package/D.anyValidIdentifierName:()Lcom/android/ddmlib/IDevice;
+      56: aload_2
+      57: getfield      #19                 // Field anyValidIdentifierName:Lcom/package/D;
+      60: invokevirtual #60                 // Method com/package/D.D:()Ljava/lang/String;
+      63: invokestatic  #63                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Ljava/lang/String;)Lcom/android/ddmlib/IDevice;
+      66: astore_0
+      67: aconst_null
+      68: astore_3
+      69: pop2
+      70: ldc2_w        #64                 // long 3000l
+      73: invokestatic  #69                 // Method java/lang/Thread.sleep:(J)V
+      76: aload_0
+      77: ifnonnull     115
+      80: aload_2
+      81: dup
+      82: getfield      #17                 // Field C:Lcom/package/y;
+      85: iconst_3
+      86: iconst_1
+      87: ishr
+      88: dup
+      89: dup
+      90: pop2
+      91: ldc           #71                 // DECODED "Không tìm thấy thiết bị"
+      93: invokestatic  #46                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      96: invokevirtual #74                 // Method com/package/y.anyValidIdentifierName:(ZLjava/lang/String;)V
+      99: getfield      #17                 // Field C:Lcom/package/y;
+     102: aload_2
+     103: dup
+     104: getfield      #19                 // Field anyValidIdentifierName:Lcom/package/D;
+     107: swap
+     108: getfield      #21                 // Field m:Lcom/android/ddmlib/CollectingOutputReceiver;
+     111: invokevirtual #77                 // Method com/package/y.anyValidIdentifierName:(Lcom/package/D;Lcom/android/ddmlib/CollectingOutputReceiver;)V
+     114: return
+     115: aload         5
+     117: invokestatic  #80                 // Method com/package/Ha.anyValidIdentifierName:(Ljava/lang/StringBuilder;)V
+     120: getstatic     #84                 // Field com/package/y.K:Lcom/package/Oa;
+     123: getfield      #90                 // Field com/package/Oa.aa:Ljavafx/scene/control/ChoiceBox;
+     126: invokevirtual #96                 // Method javafx/scene/control/ChoiceBox.getSelectionModel:()Ljavafx/scene/control/SingleSelectionModel;
+     129: invokevirtual #102                // Method javafx/scene/control/SingleSelectionModel.getSelectedItem:()Ljava/lang/Object;
+     132: checkcast     #104                // class java/lang/String
+     135: astore        4
+     137: aload_2
+     138: getfield      #17                 // Field C:Lcom/package/y;
+     141: getfield      #108                // Field com/package/y.A:Ljava/lang/String;
+     144: aload         4
+     146: invokestatic  #113                // Method com/package/Z.anyValidIdentifierName:(Ljava/lang/String;Ljava/lang/String;)Lcom/package/Z;
+     149: astore_3
+     150: ldc           #115                // DECODED "rm -rf /data/system/graphicsstats/* && rm -rf /data/system/dropbox/* && rm -rf /data/system/netstats/* && rm -rf /data/system/procstats/* && rm -rf /data/system/usagestats/* && rm -rf /data/system/syncmanager-log/* && mkdir /data/backup"
+     152: invokestatic  #56                 // Method com/package/Q.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     155: astore_1
+     156: aload         4
+     158: aload_0
+     159: aload_2
+     160: getfield      #21                 // Field m:Lcom/android/ddmlib/CollectingOutputReceiver;
+     163: aload_1
+     164: invokestatic  #51                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+     167: pop
+     168: getstatic     #120                // Field com/package/Ja.B:Ljava/lang/String;
+     171: invokevirtual #124                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     174: ifeq          301
+     177: aload_0
+     178: aload_2
+     179: getfield      #17                 // Field C:Lcom/package/y;
+     182: iconst_4
+     183: iconst_5
+     184: ixor
+     185: dup
+     186: dup
+     187: pop2
+     188: ldc           #126                // DECODED "Backup full data"
+     190: invokestatic  #46                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     193: invokevirtual #74                 // Method com/package/y.anyValidIdentifierName:(ZLjava/lang/String;)V
+     196: invokeinterface #131,  1          // InterfaceMethod com/android/ddmlib/IDevice.getSerialNumber:()Ljava/lang/String;
+     201: invokedynamic #143,  0            // InvokeDynamic #0:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     206: astore_1
+     207: aload_0
+     208: aload_2
+     209: getfield      #21                 // Field m:Lcom/android/ddmlib/CollectingOutputReceiver;
+     212: aload_1
+     213: invokedynamic #146,  0            // InvokeDynamic #1:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     218: invokestatic  #51                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+     221: aload_0
+     222: aload_2
+     223: getfield      #21                 // Field m:Lcom/android/ddmlib/CollectingOutputReceiver;
+     226: ldc           #148                // DECODED "twrp backup D data"
+     228: invokestatic  #56                 // Method com/package/Q.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     231: invokestatic  #51                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+     234: pop2
+     235: aload_0
+     236: aload_2
+     237: getfield      #21                 // Field m:Lcom/android/ddmlib/CollectingOutputReceiver;
+     240: aload_1
+     241: invokedynamic #151,  0            // InvokeDynamic #2:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     246: invokestatic  #51                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+     249: aload_0
+     250: aload_2
+     251: getfield      #21                 // Field m:Lcom/android/ddmlib/CollectingOutputReceiver;
+     254: ldc           #153                // DECODED "toybox tar -cf sdcard/data.tar.gz sdcard/data"
+     256: invokestatic  #46                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     259: invokestatic  #51                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+     262: pop2
+     263: aload_0
+     264: ldc           #155                // DECODED "/sdcard/data.tar.gz"
+     266: invokestatic  #56                 // Method com/package/Q.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     269: aload_3
+     270: invokevirtual #158                // Method com/package/Z.F:()Ljava/lang/String;
+     273: invokedynamic #161,  0            // InvokeDynamic #3:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     278: invokeinterface #165,  3          // InterfaceMethod com/android/ddmlib/IDevice.pullFile:(Ljava/lang/String;Ljava/lang/String;)V
+     283: aload_0
+     284: dup
+     285: aload_2
+     286: getfield      #21                 // Field m:Lcom/android/ddmlib/CollectingOutputReceiver;
+     289: ldc           #167                // DECODED "rm -rf /sdcard/TWRP && rm -rf /sdcard/data && rm -rf /sdcard/data.tar.gz"
+     291: invokestatic  #46                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     294: invokestatic  #51                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+     297: pop
+     298: goto          338
+     301: aload         4
+     303: getstatic     #169                // Field com/package/Ja.C:Ljava/lang/String;
+     306: invokevirtual #124                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     309: ifeq          321
+     312: aload_0
+     313: aload         5
+     315: invokestatic  #171                // Method com/package/Ha.D:(Ljava/lang/StringBuilder;)V
+     318: goto          338
+     321: aload         4
+     323: getstatic     #174                // Field com/package/Ja.d:Ljava/lang/String;
+     326: invokevirtual #124                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     329: ifeq          337
+     332: aload         5
+     334: invokestatic  #177                // Method com/package/Ha.L:(Ljava/lang/StringBuilder;)V
+     337: aload_0
+     338: aload_2
+     339: getfield      #21                 // Field m:Lcom/android/ddmlib/CollectingOutputReceiver;
+     342: getstatic     #180                // Field com/package/Ha.b:Ljava/lang/String;
+     345: invokestatic  #51                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+     348: pop
+     349: aload         5
+     351: invokedynamic #185,  0            // InvokeDynamic #4:makeConcatWithConstants:(Ljava/lang/StringBuilder;)Ljava/lang/String;
+     356: astore_1
+     357: aload_0
+     358: dup
+     359: aload_2
+     360: getfield      #17                 // Field C:Lcom/package/y;
+     363: iconst_5
+     364: iconst_2
+     365: ishr
+     366: dup
+     367: dup
+     368: pop2
+     369: ldc           #187                // DECODED "Wait for save file"
+     371: invokestatic  #56                 // Method com/package/Q.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     374: invokevirtual #74                 // Method com/package/y.anyValidIdentifierName:(ZLjava/lang/String;)V
+     377: aload_2
+     378: getfield      #21                 // Field m:Lcom/android/ddmlib/CollectingOutputReceiver;
+     381: aload_1
+     382: invokestatic  #51                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+     385: pop
+     386: ldc           #189                // DECODED "/data/backup/file"
+     388: invokestatic  #46                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     391: aload_3
+     392: invokevirtual #158                // Method com/package/Z.F:()Ljava/lang/String;
+     395: invokedynamic #192,  0            // InvokeDynamic #5:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     400: invokeinterface #165,  3          // InterfaceMethod com/android/ddmlib/IDevice.pullFile:(Ljava/lang/String;Ljava/lang/String;)V
+     405: aload_0
+     406: aload_2
+     407: dup_x1
+     408: getfield      #21                 // Field m:Lcom/android/ddmlib/CollectingOutputReceiver;
+     411: ldc           #194                // DECODED "rm -rf /data/backup/file && rm -rf /sdcard/data*"
+     413: invokestatic  #56                 // Method com/package/Q.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     416: invokestatic  #51                 // Method com/package/Ha.anyValidIdentifierName:(Lcom/android/ddmlib/IDevice;Lcom/android/ddmlib/CollectingOutputReceiver;Ljava/lang/String;)Ljava/lang/String;
+     419: getstatic     #198                // Field com/package/Oa.R:Lcom/package/f;
+     422: aload_3
+     423: invokevirtual #203                // Method com/package/f.anyValidIdentifierName:(Lcom/package/Z;)V
+     426: pop
+     427: invokedynamic #217,  0            // InvokeDynamic #6:run:(Lcom/package/V;)Ljava/lang/Runnable;
+     432: invokestatic  #223                // Method javafx/application/Platform.runLater:(Ljava/lang/Runnable;)V
+     435: return
+     436: astore        4
+     438: aload_3
+     439: aload_2
+     440: getfield      #17                 // Field C:Lcom/package/y;
+     443: iconst_3
+     444: iconst_1
+     445: ishr
+     446: dup
+     447: dup
+     448: pop2
+     449: ldc           #225                // DECODED "Backup lỗi!"
+     451: invokestatic  #46                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+     454: invokevirtual #74                 // Method com/package/y.anyValidIdentifierName:(ZLjava/lang/String;)V
+     457: ifnull        475
+     460: new           #227                // class java/io/File
+     463: dup
+     464: aload_3
+     465: invokevirtual #158                // Method com/package/Z.F:()Ljava/lang/String;
+     468: invokespecial #230                // Method java/io/File."<init>":(Ljava/lang/String;)V
+     471: invokevirtual #234                // Method java/io/File.delete:()Z
+     474: pop
+     475: aload         4
+     477: invokevirtual #237                // Method java/lang/Exception.printStackTrace:()V
+     480: return
+    Exception table:
+       from    to  target type
+          70   114   436   Class java/lang/Exception
+         115   435   436   Class java/lang/Exception
+
+  public void anyValidIdentifierName();
+    Code:
+       0: aload_0
+       1: dup
+       2: dup_x1
+       3: getfield      #17                 // Field C:Lcom/package/y;
+       6: new           #239                // class java/util/HashMap
+       9: dup
+      10: invokespecial #240                // Method java/util/HashMap."<init>":()V
+      13: invokevirtual #243                // Method com/package/y.anyValidIdentifierName:(Ljava/util/Map;)V
+      16: getfield      #17                 // Field C:Lcom/package/y;
+      19: new           #239                // class java/util/HashMap
+      22: dup
+      23: invokespecial #240                // Method java/util/HashMap."<init>":()V
+      26: invokevirtual #243                // Method com/package/y.anyValidIdentifierName:(Ljava/util/Map;)V
+      29: getfield      #17                 // Field C:Lcom/package/y;
+      32: new           #239                // class java/util/HashMap
+      35: dup
+      36: invokespecial #240                // Method java/util/HashMap."<init>":()V
+      39: invokevirtual #245                // Method com/package/y.D:(Ljava/util/Map;)V
+      42: return
+}

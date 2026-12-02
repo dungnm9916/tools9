@@ -1,0 +1,67 @@
+Compiled from "v"
+public class com.package.c extends javafx.scene.control.TableRow {
+  public final com.package.f anyValidIdentifierName;
+
+  public com.package.c(com.package.f);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: aload_1
+       5: dup
+       6: aload_0
+       7: putfield      #13                 // Field anyValidIdentifierName:Lcom/package/f;
+      10: invokespecial #16                 // Method javafx/scene/control/TableRow."<init>":()V
+      13: return
+
+  public void updateItem(java.lang.Object, boolean);
+    Code:
+       0: aload_0
+       1: iload_2
+       2: istore_0
+       3: astore_2
+       4: aload_2
+       5: aload_1
+       6: checkcast     #22                 // class com/package/Z
+       9: iload_0
+      10: invokevirtual #25                 // Method anyValidIdentifierName:(Lcom/package/Z;Z)V
+      13: return
+
+  public void anyValidIdentifierName(com.package.Z, boolean);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: iload_2
+       5: aload_1
+       6: dup
+       7: aload_0
+       8: iload_2
+       9: invokespecial #27                 // Method javafx/scene/control/TableRow.updateItem:(Ljava/lang/Object;Z)V
+      12: invokevirtual #31                 // Method getStyleClass:()Ljavafx/collections/ObservableList;
+      15: ldc           #33                 // DECODED "restored"
+      17: invokestatic  #38                 // Method com/package/h.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      20: invokeinterface #44,  2           // InterfaceMethod javafx/collections/ObservableList.remove:(Ljava/lang/Object;)Z
+      25: pop
+      26: ifne          72
+      29: aload_0
+      30: ifnull        72
+      33: aload_0
+      34: invokevirtual #47                 // Method com/package/Z.anyValidIdentifierName:()Z
+      37: ifeq          72
+      40: aload_1
+      41: invokevirtual #31                 // Method getStyleClass:()Ljavafx/collections/ObservableList;
+      44: ldc           #49                 // DECODED "restored"
+      46: invokestatic  #52                 // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      49: invokeinterface #55,  2           // InterfaceMethod javafx/collections/ObservableList.contains:(Ljava/lang/Object;)Z
+      54: ifne          72
+      57: aload_1
+      58: invokevirtual #31                 // Method getStyleClass:()Ljavafx/collections/ObservableList;
+      61: ldc           #33                 // DECODED "restored"
+      63: invokestatic  #38                 // Method com/package/h.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      66: invokeinterface #58,  2           // InterfaceMethod javafx/collections/ObservableList.add:(Ljava/lang/Object;)Z
+      71: pop
+      72: return
+}

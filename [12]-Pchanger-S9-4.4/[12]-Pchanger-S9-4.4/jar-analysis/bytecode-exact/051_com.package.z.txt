@@ -1,0 +1,78 @@
+Compiled from "y"
+public class com.package.z {
+  public java.lang.String C;
+
+  public java.lang.String m;
+
+  public java.lang.String anyValidIdentifierName;
+
+  public com.package.z(java.lang.String, java.lang.String, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_3
+       2: astore_0
+       3: astore_3
+       4: aload_0
+       5: aload_3
+       6: dup_x1
+       7: aload_2
+       8: aload_1
+       9: aload_3
+      10: dup_x1
+      11: invokespecial #14                 // Method java/lang/Object."<init>":()V
+      14: putfield      #16                 // Field C:Ljava/lang/String;
+      17: putfield      #18                 // Field anyValidIdentifierName:Ljava/lang/String;
+      20: putfield      #20                 // Field m:Ljava/lang/String;
+      23: return
+
+  public void L(java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: aload_1
+       5: aload_0
+       6: putfield      #20                 // Field m:Ljava/lang/String;
+       9: return
+
+  public java.lang.String L();
+    Code:
+       0: aload_0
+       1: getfield      #18                 // Field anyValidIdentifierName:Ljava/lang/String;
+       4: areturn
+
+  public java.lang.String D();
+    Code:
+       0: aload_0
+       1: getfield      #20                 // Field m:Ljava/lang/String;
+       4: areturn
+
+  public void D(java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: aload_1
+       5: aload_0
+       6: putfield      #18                 // Field anyValidIdentifierName:Ljava/lang/String;
+       9: return
+
+  public void anyValidIdentifierName(java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: astore_0
+       3: astore_1
+       4: aload_1
+       5: aload_0
+       6: putfield      #16                 // Field C:Ljava/lang/String;
+       9: return
+
+  public java.lang.String anyValidIdentifierName();
+    Code:
+       0: aload_0
+       1: getfield      #16                 // Field C:Ljava/lang/String;
+       4: areturn
+}

@@ -1,0 +1,6 @@
+Compiled from "module-info.java"
+module jdk.zipfs@11.0.23 {
+  requires java.base;
+  provides  java.nio.file.spi.FileSystemProvider with
+    jdk.nio.zipfs.ZipFileSystemProvider;
+}

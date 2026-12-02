@@ -1,0 +1,134 @@
+Compiled from "qa"
+public final class com.package.La extends java.lang.Enum {
+  public static final com.package.La b;
+
+  public static final com.package.La A;
+
+  public static final com.package.La C;
+
+  public static final com.package.La[] m;
+
+  public static final com.package.La anyValidIdentifierName;
+
+  public static com.package.La valueOf(java.lang.String);
+    Code:
+       0: ldc           #2                  // class com/package/La
+       2: aload_0
+       3: invokestatic  #19                 // Method java/lang/Enum.valueOf:(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+       6: checkcast     #2                  // class com/package/La
+       9: areturn
+
+  public com.package.La(java.lang.String, int);
+    Code:
+       0: aload_0
+       1: iload_2
+       2: istore_0
+       3: astore_2
+       4: aload_2
+       5: aload_1
+       6: iload_0
+       7: invokespecial #25                 // Method java/lang/Enum."<init>":(Ljava/lang/String;I)V
+      10: return
+
+  public static {};
+    Code:
+       0: new           #2                  // class com/package/La
+       3: dup
+       4: ldc           #29                 // String f\u0011(
+       6: invokestatic  #34                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+       9: iconst_3
+      10: iconst_2
+      11: ishr
+      12: iconst_1
+      13: dup
+      14: pop2
+      15: invokespecial #35                 // Method "<init>":(Ljava/lang/String;I)V
+      18: putstatic     #37                 // Field A:Lcom/package/La;
+      21: new           #2                  // class com/package/La
+      24: dup
+      25: ldc           #39                 // String \u001d(\u0016.G}
+      27: invokestatic  #42                 // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      30: iconst_4
+      31: iconst_5
+      32: ixor
+      33: dup
+      34: dup
+      35: pop2
+      36: invokespecial #35                 // Method "<init>":(Ljava/lang/String;I)V
+      39: putstatic     #44                 // Field anyValidIdentifierName:Lcom/package/La;
+      42: new           #2                  // class com/package/La
+      45: dup
+      46: ldc           #46                 // String Xw\u0018,
+      48: invokestatic  #34                 // Method com/package/s.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      51: iconst_5
+      52: iconst_1
+      53: ishr
+      54: iconst_1
+      55: dup
+      56: pop2
+      57: invokespecial #35                 // Method "<init>":(Ljava/lang/String;I)V
+      60: putstatic     #48                 // Field b:Lcom/package/La;
+      63: new           #2                  // class com/package/La
+      66: dup
+      67: ldc           #50                 // String 5\u000b=@d
+      69: invokestatic  #42                 // Method com/package/Da.anyValidIdentifierName:(Ljava/lang/Object;)Ljava/lang/String;
+      72: bipush        -3
+      74: ineg
+      75: iconst_1
+      76: dup
+      77: pop2
+      78: invokespecial #35                 // Method "<init>":(Ljava/lang/String;I)V
+      81: putstatic     #52                 // Field C:Lcom/package/La;
+      84: bipush        -4
+      86: ineg
+      87: iconst_1
+      88: dup
+      89: pop2
+      90: anewarray     #2                  // class com/package/La
+      93: iconst_1
+      94: dup
+      95: pop2
+      96: dup
+      97: iconst_2
+      98: iconst_5
+      99: iand
+     100: iconst_1
+     101: dup
+     102: pop2
+     103: getstatic     #37                 // Field A:Lcom/package/La;
+     106: aastore
+     107: dup
+     108: iconst_3
+     109: iconst_1
+     110: ishr
+     111: dup
+     112: dup
+     113: pop2
+     114: getstatic     #44                 // Field anyValidIdentifierName:Lcom/package/La;
+     117: aastore
+     118: dup
+     119: bipush        -2
+     121: ineg
+     122: iconst_1
+     123: dup
+     124: pop2
+     125: getstatic     #48                 // Field b:Lcom/package/La;
+     128: aastore
+     129: dup
+     130: bipush        -3
+     132: ineg
+     133: iconst_1
+     134: dup
+     135: pop2
+     136: getstatic     #52                 // Field C:Lcom/package/La;
+     139: aastore
+     140: putstatic     #54                 // Field m:[Lcom/package/La;
+     143: return
+
+  public static com.package.La[] values();
+    Code:
+       0: getstatic     #54                 // Field m:[Lcom/package/La;
+       3: invokevirtual #61                 // Method "[Lcom/package/La;".clone:()Ljava/lang/Object;
+       6: checkcast     #57                 // class "[Lcom/package/La;"
+       9: areturn
+}

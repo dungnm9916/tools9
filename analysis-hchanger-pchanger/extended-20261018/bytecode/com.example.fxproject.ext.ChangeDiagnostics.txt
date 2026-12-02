@@ -1,0 +1,205 @@
+Compiled from "ChangeDiagnostics.java"
+public final class com.example.fxproject.ext.ChangeDiagnostics {
+  private com.example.fxproject.ext.ChangeDiagnostics();
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  private static java.lang.String field(java.lang.Object, java.lang.String);
+    Code:
+       0: aload_0
+       1: ifnonnull     7
+       4: ldc           #2                  // String ?
+       6: areturn
+       7: aload_0
+       8: invokevirtual #3                  // Method java/lang/Object.getClass:()Ljava/lang/Class;
+      11: aload_1
+      12: invokevirtual #4                  // Method java/lang/Class.getField:(Ljava/lang/String;)Ljava/lang/reflect/Field;
+      15: aload_0
+      16: invokevirtual #5                  // Method java/lang/reflect/Field.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      19: invokestatic  #6                  // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+      22: areturn
+      23: astore_2
+      24: ldc           #2                  // String ?
+      26: areturn
+    Exception table:
+       from    to  target type
+           7    22    23   Class java/lang/ReflectiveOperationException
+           7    22    23   Class java/lang/RuntimeException
+
+  private static java.lang.String reason(java.lang.Throwable);
+    Code:
+       0: aload_0
+       1: ifnonnull     7
+       4: ldc           #9                  // String Không có chi tiết ngoại lệ
+       6: areturn
+       7: new           #10                 // class java/util/IdentityHashMap
+      10: dup
+      11: invokespecial #11                 // Method java/util/IdentityHashMap."<init>":()V
+      14: invokestatic  #12                 // Method java/util/Collections.newSetFromMap:(Ljava/util/Map;)Ljava/util/Set;
+      17: astore_1
+      18: aload_0
+      19: astore_2
+      20: aload_2
+      21: invokevirtual #13                 // Method java/lang/Throwable.getCause:()Ljava/lang/Throwable;
+      24: ifnull        58
+      27: aload_1
+      28: aload_2
+      29: invokeinterface #14,  2           // InterfaceMethod java/util/Set.add:(Ljava/lang/Object;)Z
+      34: ifeq          58
+      37: aload_1
+      38: aload_2
+      39: invokevirtual #13                 // Method java/lang/Throwable.getCause:()Ljava/lang/Throwable;
+      42: invokeinterface #15,  2           // InterfaceMethod java/util/Set.contains:(Ljava/lang/Object;)Z
+      47: ifne          58
+      50: aload_2
+      51: invokevirtual #13                 // Method java/lang/Throwable.getCause:()Ljava/lang/Throwable;
+      54: astore_2
+      55: goto          20
+      58: aload_2
+      59: invokevirtual #16                 // Method java/lang/Throwable.getMessage:()Ljava/lang/String;
+      62: astore_3
+      63: aload_3
+      64: ifnull        77
+      67: aload_3
+      68: invokevirtual #17                 // Method java/lang/String.trim:()Ljava/lang/String;
+      71: invokevirtual #18                 // Method java/lang/String.isEmpty:()Z
+      74: ifeq          85
+      77: aload_2
+      78: invokevirtual #3                  // Method java/lang/Object.getClass:()Ljava/lang/Class;
+      81: invokevirtual #19                 // Method java/lang/Class.getSimpleName:()Ljava/lang/String;
+      84: astore_3
+      85: aload_3
+      86: ldc           #20                 // String [\\r\\n\\t]+
+      88: ldc           #21                 // String
+      90: invokevirtual #22                 // Method java/lang/String.replaceAll:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      93: invokevirtual #17                 // Method java/lang/String.trim:()Ljava/lang/String;
+      96: astore_3
+      97: aload_3
+      98: invokevirtual #23                 // Method java/lang/String.length:()I
+     101: sipush        220
+     104: if_icmple     123
+     107: aload_3
+     108: iconst_0
+     109: sipush        220
+     112: invokevirtual #24                 // Method java/lang/String.substring:(II)Ljava/lang/String;
+     115: invokedynamic #25,  0             // InvokeDynamic #0:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     120: goto          124
+     123: aload_3
+     124: areturn
+
+  public static java.lang.String message(java.lang.Throwable, java.lang.Object);
+    Code:
+       0: aload_0
+       1: invokestatic  #26                 // Method reason:(Ljava/lang/Throwable;)Ljava/lang/String;
+       4: invokedynamic #27,  0             // InvokeDynamic #1:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+       9: astore_2
+      10: ldc           #28                 // String pchanger.root
+      12: ldc           #29                 // String user.dir
+      14: invokestatic  #30                 // Method java/lang/System.getProperty:(Ljava/lang/String;)Ljava/lang/String;
+      17: invokestatic  #31                 // Method java/lang/System.getProperty:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      20: iconst_0
+      21: anewarray     #32                 // class java/lang/String
+      24: invokestatic  #33                 // Method java/nio/file/Paths.get:(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;
+      27: astore_3
+      28: aload_3
+      29: ldc           #34                 // String data/extended/logs
+      31: invokeinterface #35,  2           // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+      36: astore        4
+      38: aload         4
+      40: iconst_0
+      41: anewarray     #36                 // class java/nio/file/attribute/FileAttribute
+      44: invokestatic  #37                 // Method java/nio/file/Files.createDirectories:(Ljava/nio/file/Path;[Ljava/nio/file/attribute/FileAttribute;)Ljava/nio/file/Path;
+      47: pop
+      48: aload         4
+      50: invokestatic  #38                 // Method java/util/UUID.randomUUID:()Ljava/util/UUID;
+      53: invokedynamic #39,  0             // InvokeDynamic #2:makeConcatWithConstants:(Ljava/util/UUID;)Ljava/lang/String;
+      58: invokeinterface #35,  2           // InterfaceMethod java/nio/file/Path.resolve:(Ljava/lang/String;)Ljava/nio/file/Path;
+      63: astore        5
+      65: new           #40                 // class java/io/PrintWriter
+      68: dup
+      69: aload         5
+      71: getstatic     #41                 // Field java/nio/charset/StandardCharsets.UTF_8:Ljava/nio/charset/Charset;
+      74: iconst_1
+      75: anewarray     #42                 // class java/nio/file/OpenOption
+      78: dup
+      79: iconst_0
+      80: getstatic     #43                 // Field java/nio/file/StandardOpenOption.CREATE_NEW:Ljava/nio/file/StandardOpenOption;
+      83: aastore
+      84: invokestatic  #44                 // Method java/nio/file/Files.newBufferedWriter:(Ljava/nio/file/Path;Ljava/nio/charset/Charset;[Ljava/nio/file/OpenOption;)Ljava/io/BufferedWriter;
+      87: invokespecial #45                 // Method java/io/PrintWriter."<init>":(Ljava/io/Writer;)V
+      90: astore        6
+      92: aload         6
+      94: invokestatic  #46                 // Method java/time/Instant.now:()Ljava/time/Instant;
+      97: invokedynamic #47,  0             // InvokeDynamic #3:makeConcatWithConstants:(Ljava/time/Instant;)Ljava/lang/String;
+     102: invokevirtual #48                 // Method java/io/PrintWriter.println:(Ljava/lang/String;)V
+     105: aload         6
+     107: aload_3
+     108: invokeinterface #49,  1           // InterfaceMethod java/nio/file/Path.toAbsolutePath:()Ljava/nio/file/Path;
+     113: invokeinterface #50,  1           // InterfaceMethod java/nio/file/Path.normalize:()Ljava/nio/file/Path;
+     118: invokedynamic #51,  0             // InvokeDynamic #4:makeConcatWithConstants:(Ljava/nio/file/Path;)Ljava/lang/String;
+     123: invokevirtual #48                 // Method java/io/PrintWriter.println:(Ljava/lang/String;)V
+     126: aload         6
+     128: invokestatic  #52                 // Method java/lang/Thread.currentThread:()Ljava/lang/Thread;
+     131: invokevirtual #53                 // Method java/lang/Thread.getName:()Ljava/lang/String;
+     134: invokedynamic #54,  0             // InvokeDynamic #5:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     139: invokevirtual #48                 // Method java/io/PrintWriter.println:(Ljava/lang/String;)V
+     142: aload         6
+     144: aload_1
+     145: ldc           #55                 // String p
+     147: invokestatic  #56                 // Method field:(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
+     150: aload_1
+     151: ldc           #57                 // String d
+     153: invokestatic  #56                 // Method field:(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
+     156: aload_1
+     157: ldc           #58                 // String v
+     159: invokestatic  #56                 // Method field:(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
+     162: invokedynamic #59,  0             // InvokeDynamic #6:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+     167: invokevirtual #48                 // Method java/io/PrintWriter.println:(Ljava/lang/String;)V
+     170: aload         6
+     172: aload_2
+     173: invokevirtual #48                 // Method java/io/PrintWriter.println:(Ljava/lang/String;)V
+     176: aload_0
+     177: ifnull        186
+     180: aload_0
+     181: aload         6
+     183: invokevirtual #60                 // Method java/lang/Throwable.printStackTrace:(Ljava/io/PrintWriter;)V
+     186: aload         6
+     188: invokevirtual #61                 // Method java/io/PrintWriter.checkError:()Z
+     191: ifeq          204
+     194: new           #62                 // class java/io/IOException
+     197: dup
+     198: ldc           #63                 // String Cannot write diagnostic log
+     200: invokespecial #64                 // Method java/io/IOException."<init>":(Ljava/lang/String;)V
+     203: athrow
+     204: aload         6
+     206: invokevirtual #65                 // Method java/io/PrintWriter.close:()V
+     209: goto          234
+     212: astore        7
+     214: aload         6
+     216: invokevirtual #65                 // Method java/io/PrintWriter.close:()V
+     219: goto          231
+     222: astore        8
+     224: aload         7
+     226: aload         8
+     228: invokevirtual #67                 // Method java/lang/Throwable.addSuppressed:(Ljava/lang/Throwable;)V
+     231: aload         7
+     233: athrow
+     234: goto          252
+     237: astore_3
+     238: aload_2
+     239: aload_3
+     240: invokevirtual #3                  // Method java/lang/Object.getClass:()Ljava/lang/Class;
+     243: invokevirtual #19                 // Method java/lang/Class.getSimpleName:()Ljava/lang/String;
+     246: invokedynamic #68,  0             // InvokeDynamic #7:makeConcatWithConstants:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+     251: astore_2
+     252: aload_2
+     253: areturn
+    Exception table:
+       from    to  target type
+          92   204   212   Class java/lang/Throwable
+         214   219   222   Class java/lang/Throwable
+          10   234   237   Class java/io/IOException
+          10   234   237   Class java/lang/RuntimeException
+}

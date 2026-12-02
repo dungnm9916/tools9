@@ -1,0 +1,50 @@
+/* itemDevice.css: Dark-mode styles for each device-item panel */
+
+#mVbox{
+    -fx-background-color: #1D1D1D;      /* dark blue-gray */
+    -fx-background-radius: 10px;        /* bo góc */
+    -fx-border-width: 1px;
+    -fx-font-family: "Segoe UI bolid", sans-serif;
+    -fx-padding: 10px;
+}
+#mVbox:hover{
+    -fx-background-color: #222326;      /* dark blue-gray */
+    -fx-background-radius: 10px;        /* bo góc */
+    -fx-border-width: 1px;
+    -fx-font-family: "Segoe UI bolid", sans-serif;
+}
+.label {
+    -fx-font-family: "Segoe UI", "Roboto", sans-serif;
+    -fx-font-size: 11px;
+    -fx-text-fill: #F7F7C0;
+    -fx-font-weight: bold;
+    -fx-background-color: transparent;
+    -fx-graphic-text-gap: 10; /* nếu dùng HBox/VBox */
+}
+
+
+/* Kích thước từng button */
+.button {
+    -fx-font-family: "Segoe UI", "Roboto", sans-serif;
+    -fx-background-color: #0e4e80;      /* nền button */
+    -fx-text-fill: #F3F3F3;
+    -fx-background-radius: 40px;
+    -fx-pref-height: 40px;
+    -fx-font-size: 13px;
+    -fx-padding: 10px;
+}
+
+/* Hiệu ứng hover cho button */
+.button:hover {
+    -fx-background-color: #3F3F46;
+    -fx-text-fill: #FFFFFF;
+}
+/* Đặt nền đen mờ, bo góc */
+.tooltip {
+    -fx-background-color: rgb(230, 210, 152);
+    -fx-background-radius: 6;
+    -fx-text-fill: #000000;
+    -fx-font-size: 12px;
+    -fx-font-family: "Segoe UI", "Roboto", sans-serif;
+    -fx-show-delay: 100ms;
+}

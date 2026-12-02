@@ -1,0 +1,30 @@
+Compiled from "q"
+public final class com.package.Y {
+  public final double m;
+
+  public final double anyValidIdentifierName;
+
+  public com.package.Y(double, double);
+    Code:
+       0: dload_3
+       1: aload_0
+       2: dup_x2
+       3: dload_1
+       4: aload_0
+       5: invokespecial #15                 // Method java/lang/Object."<init>":()V
+       8: putfield      #17                 // Field m:D
+      11: putfield      #19                 // Field anyValidIdentifierName:D
+      14: return
+
+  public double D();
+    Code:
+       0: aload_0
+       1: getfield      #17                 // Field m:D
+       4: dreturn
+
+  public double anyValidIdentifierName();
+    Code:
+       0: aload_0
+       1: getfield      #19                 // Field anyValidIdentifierName:D
+       4: dreturn
+}
