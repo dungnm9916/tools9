@@ -1,4 +1,4 @@
-# Archives
+﻿# Archives
 *.zip
 *.tar.gz
 *.rar
@@ -41,6 +41,11 @@ env/
 # Logs
 *.log
 
+# Local AI chat history / caches
+.aider.chat.history.md
+.aider.input.history
+.aider.tags.cache*/
+
 # OS
 .DS_Store
 Thumbs.db
@@ -51,3 +56,9 @@ desktop.ini
 .idea/
 *.suo
 *.user
+
+# Encryption keys and blobs (must never be committed)
+*.dpapi
+*.key
+Pchanger-4.4-Extended/data/extended/wifi/
+
