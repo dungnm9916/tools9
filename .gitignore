@@ -62,3 +62,6 @@ desktop.ini
 *.key
 Pchanger-4.4-Extended/data/extended/wifi/
 
+
+# s9tool inner repo (tracked separately)
+s9tool/

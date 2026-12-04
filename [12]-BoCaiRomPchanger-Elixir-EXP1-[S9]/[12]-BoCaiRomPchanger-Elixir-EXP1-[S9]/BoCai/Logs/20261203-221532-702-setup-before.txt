@@ -1,0 +1,3 @@
+﻿device_provisioned=0
+user_setup_complete=0
+package:com.customermobile.preload.vzw
